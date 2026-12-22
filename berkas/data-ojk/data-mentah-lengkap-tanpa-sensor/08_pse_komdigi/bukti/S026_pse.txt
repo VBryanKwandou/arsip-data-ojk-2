@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Alami Fintek Sharia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S026_pse.png)
+
+Kata kunci pencarian: Alami Fintek Sharia
+Nama PT di dataset: PT Alami Fintek Sharia
+
+sistem_elektronik: ALAMI SHARIA | domain: p2p.alamisharia.co.id | pse: ALAMI FINTEK SHARIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 01 Jul 2022
+sistem_elektronik: PLATFORM FUNDER DAN BENEFICIARY | domain: p2p.alamisharia.co.id | pse: ALAMI FINTEK SHARIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: WEBSITE COMPANY ALAMI SHARIA | domain: alamisharia.co.id | pse: ALAMI FINTEK SHARIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021

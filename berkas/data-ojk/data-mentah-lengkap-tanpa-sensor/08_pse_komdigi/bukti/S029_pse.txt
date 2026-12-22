@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sahabat Mikro Fintek)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S029_pse.png)
+
+Kata kunci pencarian: Sahabat Mikro Fintek
+Nama PT di dataset: PT Sahabat Mikro Fintek
+
+sistem_elektronik: SAMIR | domain: samir.co.id | pse: SAHABAT MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 27 Oct 2025
+sistem_elektronik: SAMIR | domain: samir.co.id | pse: SAHABAT MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 01 Jul 2021

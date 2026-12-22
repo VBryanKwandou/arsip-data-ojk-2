@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Duha Madani Syariah)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S004_pse.png)
+
+Kata kunci pencarian: Duha Madani Syariah
+Nama PT di dataset: PT Duha Madani Syariah
+
+sistem_elektronik: DUHA SYARIAH | domain: duhasyariah.id | pse: DUHA MADANI SYARIAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Feb 2021

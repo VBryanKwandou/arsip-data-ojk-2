@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pasar Dana Pinjaman)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S010_pse.png)
+
+Kata kunci pencarian: Pasar Dana Pinjaman
+Nama PT di dataset: PT Pasar Dana Pinjaman
+
+sistem_elektronik: DANAMAS | domain: danamas.co.id | pse: PASAR DANA PINJAMAN | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: LANCAR | domain: lancar.id | pse: PASAR DANA PINJAMAN | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jun 2021

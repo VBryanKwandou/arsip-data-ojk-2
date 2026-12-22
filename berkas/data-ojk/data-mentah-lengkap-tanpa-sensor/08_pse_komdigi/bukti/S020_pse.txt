@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Info Tekno Siaga)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S020_pse.png)
+
+Kata kunci pencarian: Info Tekno Siaga
+Nama PT di dataset: PT Info Tekno Siaga
+
+sistem_elektronik: ADAPUNDI | domain: adapundi.com | pse: INFO TEKNO SIAGA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Mar 2024
+sistem_elektronik: ADAPUNDI | domain: adapundi.com | pse: INFO TEKNO SIAGA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 11 May 2021

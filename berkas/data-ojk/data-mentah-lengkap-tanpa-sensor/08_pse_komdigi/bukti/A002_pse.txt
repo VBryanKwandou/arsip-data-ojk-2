@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pendanaan Teknologi Nusa)
+Diakses langsung: 2026-12-22 (Chrome, tangkapan layar pse_komdigi/tangkapan/A002_pse.png)
+
+Kata kunci pencarian: Pendanaan Teknologi Nusa
+Nama PT di dataset: PT Pendanaan Teknologi Nusa
+
+sistem_elektronik: KTA KILAT | domain: pendanaan.com | pse: PENDANAAN TEKNOLOGI NUSA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jun 2022
+sistem_elektronik: KTA KILAT BACKEND | domain: ptnadmin.com | pse: PENDANAAN TEKNOLOGI NUSA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 27 Oct 2022

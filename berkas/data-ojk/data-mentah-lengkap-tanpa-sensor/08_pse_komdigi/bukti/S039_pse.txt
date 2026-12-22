@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Grha Dana Bersama)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S039_pse.png)
+
+Kata kunci pencarian: Grha Dana Bersama
+Nama PT di dataset: PT Grha Dana Bersama
+
+sistem_elektronik: AVANTEE | domain: avantee.co.id | pse: GRHA DANA BERSAMA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Jul 2022
+sistem_elektronik: KlikCash | domain: klikcash.id | pse: GRHA DANA BERSAMA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 09 Oct 2025

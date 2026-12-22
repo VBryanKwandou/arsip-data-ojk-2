@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pinjaman Kemakmuran Rakyat)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S028_pse.png)
+
+Kata kunci pencarian: Pinjaman Kemakmuran Rakyat
+Nama PT di dataset: PT Pinjaman Kemakmuran Rakyat
+
+sistem_elektronik: APLIKASI KLIKUMKM | domain:  | pse: PINJAMAN KEMAKMURAN RAKYAT | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 28 Mar 2024
+sistem_elektronik: KLIKUMKM | domain: klikumkm.co.id | pse: PINJAMAN KEMAKMURAN RAKYAT | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021

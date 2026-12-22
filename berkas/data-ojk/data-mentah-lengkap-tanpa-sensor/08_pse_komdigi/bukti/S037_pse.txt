@@ -1,0 +1,15 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Amartha Mikro Fintek)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S037_pse.png)
+
+Kata kunci pencarian: Amartha Mikro Fintek
+Nama PT di dataset: PT Amartha Mikro Fintek
+
+sistem_elektronik: BP APP | domain:  | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: BP APP | domain:  | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Oct 2021
+sistem_elektronik: CORE BANKING | domain: na (private ip) | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: Celengan | domain: m.amartha.id | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Dihentikan Sementara | tanggal_terdaftar: 19 Jun 2025
+sistem_elektronik: LENDER APP | domain:  | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: MIS | domain: amartha.id/mis/#/login | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: Sistem Elektronik Amartha Mikro Fintek | domain: ngmis.amarthafinancial.id | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 10 Mar 2026
+sistem_elektronik: WEBSITE AMARTHA | domain: amartha.com | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: Website Amartha Mikro Fintek | domain: amarthafinancial.id | pse: AMARTHA MIKRO FINTEK | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Jan 2026

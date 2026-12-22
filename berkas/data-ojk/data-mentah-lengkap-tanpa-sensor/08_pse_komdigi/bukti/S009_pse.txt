@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mediator Komunitas Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S009_pse.png)
+
+Kata kunci pencarian: Mediator Komunitas Indonesia
+Nama PT di dataset: PT Mediator Komunitas Indonesia
+
+sistem_elektronik: CROWDO | domain: crowdo.co.id | pse: MEDIATOR KOMUNITAS INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Aug 2025
+sistem_elektronik: CROWDO | domain: crowdo.co.id | pse: MEDIATOR KOMUNITAS INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 29 Aug 2022

@@ -1,0 +1,11 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Artha Dana Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S040_pse.png)
+
+Kata kunci pencarian: Artha Dana Teknologi
+Nama PT di dataset: PT Artha Dana Teknologi
+
+sistem_elektronik: INDODANA | domain:  | pse: ARTHA DANA TEKNOLOGI | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: INDODANA MERCHANT | domain: merchant.indodana.id | pse: ARTHA DANA TEKNOLOGI | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 09 Nov 2022
+sistem_elektronik: INDODANA MITRA | domain:  | pse: ARTHA DANA TEKNOLOGI | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 09 Nov 2022
+sistem_elektronik: PT ARTHA DANA TEKNOLOGI (APLIKASI INDODANA FINTECH) | domain:  | pse: ARTHA DANA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 19 Feb 2024
+sistem_elektronik: WEBSITE PT ARTHA DANA TEKNOLOGI (INDODANAFINTECH.CO.ID) | domain: indodanafintech.co.id | pse: ARTHA DANA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 03 Jan 2024

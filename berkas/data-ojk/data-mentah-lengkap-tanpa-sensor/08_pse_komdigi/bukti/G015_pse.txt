@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: PAM Finansial Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G015_pse.png)
+
+Kata kunci pencarian: PAM Finansial Teknologi
+Nama PT di dataset: PT PAM Finansial Teknologi
+
+sistem_elektronik: KONTANKU | domain: kontanku.id | pse: PAM FINANSIAL TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 09 Dec 2021

@@ -1,0 +1,11 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Utama Fintech Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S012_pse.png)
+
+Kata kunci pencarian: Kredit Utama Fintech Indonesia
+Nama PT di dataset: PT Kredit Utama Fintech Indonesia
+
+sistem_elektronik: LOGIN RUPIAH CEPAT | domain: kufi.rupiahcepatweb.com/login | pse: KREDIT UTAMA FINTECH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 08 Nov 2021
+sistem_elektronik: LOGIN RUPIAH CEPAT | domain: kufi-ind.rupiahcepatweb.com/login | pse: KREDIT UTAMA FINTECH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 08 Nov 2021
+sistem_elektronik: RUPIAH CEPAT | domain: rupiahcepat.co.id | pse: KREDIT UTAMA FINTECH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: RUPIAHCEPAT | domain: rupiahcepat.co.id | pse: KREDIT UTAMA FINTECH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 12 Jul 2022
+sistem_elektronik: SISTEM BACKEND RUPIAH CEPAT | domain: rupiahcepatweb.com | pse: KREDIT UTAMA FINTECH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jun 2021

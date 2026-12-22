@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Satustop Finansial Solusi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S033_pse.png)
+
+Kata kunci pencarian: Satustop Finansial Solusi
+Nama PT di dataset: PT Satustop Finansial Solusi
+
+sistem_elektronik: SANDERS ONE STOP SOLUTION | domain: sanders.co.id | pse: SATUSTOP FINANSIAL SOLUSI | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 07 May 2021
+sistem_elektronik: sanders | domain: sanders.co.id | pse: SATUSTOP FINANSIAL SOLUSI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 08 Dec 2025

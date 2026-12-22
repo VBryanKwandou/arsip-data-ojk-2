@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ethis Fintek Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S027_pse.png)
+
+Kata kunci pencarian: Ethis Fintek Indonesia
+Nama PT di dataset: PT Ethis Fintek Indonesia
+
+sistem_elektronik: ETHIS | domain: ethis.co.id | pse: ETHIS FINTEK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 19 Jul 2022
+sistem_elektronik: ETHIS.CO.ID | domain: ethis.co.id | pse: ETHIS FINTEK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 04 Nov 2022

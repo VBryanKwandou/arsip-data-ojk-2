@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Investree Radhika Jaya)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G005_pse.png)
+
+Kata kunci pencarian: Investree Radhika Jaya
+Nama PT di dataset: PT Investree Radhika Jaya
+
+sistem_elektronik: INVESTREE | domain: investree.id | pse: INVESTREE RADHIKA JAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 11 Mar 2022

@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Akseleran Keuangan Inklusif Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S030_pse.png)
+
+Kata kunci pencarian: Akseleran Keuangan Inklusif Indonesia
+Nama PT di dataset: PT Akseleran Keuangan Inklusif Indonesia
+
+sistem_elektronik: AKSELERAN | domain: akseleran.co.id | pse: AKSELERAN KEUANGAN INKLUSIF INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 21 Jan 2022
+sistem_elektronik: AKSELERAN APPS (ANDROID & IOS) | domain: - | pse: AKSELERAN KEUANGAN INKLUSIF INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Jul 2022

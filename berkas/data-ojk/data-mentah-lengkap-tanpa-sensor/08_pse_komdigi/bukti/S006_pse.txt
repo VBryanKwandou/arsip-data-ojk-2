@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indonusa Bara Sejahtera)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S006_pse.png)
+
+Kata kunci pencarian: Indonusa Bara Sejahtera
+Nama PT di dataset: PT Indonusa Bara Sejahtera
+
+sistem_elektronik: OVO FINANSIAL | domain: ovofinansial.com | pse: INDONUSA BARA SEJAHTERA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 04 Jul 2023
+sistem_elektronik: TARALITE | domain: taralite.com | pse: INDONUSA BARA SEJAHTERA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 11 May 2021

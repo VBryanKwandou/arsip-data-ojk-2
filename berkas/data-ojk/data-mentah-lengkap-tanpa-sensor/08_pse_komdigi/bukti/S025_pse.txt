@@ -1,0 +1,10 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Ammana Fintek Syariah)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S025_pse.png)
+
+Kata kunci pencarian: Ammana Fintek Syariah
+Nama PT di dataset: PT Ammana Fintek Syariah
+
+sistem_elektronik: AMMANA | domain: ammana.id | pse: AMMANA FINTEK SYARIAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 19 Jul 2022
+sistem_elektronik: AMMANA LENDER | domain:  | pse: AMMANA FINTEK SYARIAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Sep 2022
+sistem_elektronik: AMMANA MOBILE APPLICATION | domain:  | pse: AMMANA FINTEK SYARIAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Sep 2022
+sistem_elektronik: AMMANA MOBILE IOS APPLICATION | domain:  | pse: AMMANA FINTEK SYARIAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Sep 2022

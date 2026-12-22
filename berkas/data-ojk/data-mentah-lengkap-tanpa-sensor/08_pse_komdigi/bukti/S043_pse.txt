@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Aman Cermat Cepat)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S043_pse.png)
+
+Kata kunci pencarian: Aman Cermat Cepat
+Nama PT di dataset: PT Aman Cermat Cepat
+
+sistem_elektronik: KlikA2C | domain: klika2c.co.id | pse: AMAN CERMAT CEPAT | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 21 Jul 2025
+sistem_elektronik: WWW.KLIKA2C.CO.ID | domain: klika2c.co.id | pse: AMAN CERMAT CEPAT | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Oct 2021

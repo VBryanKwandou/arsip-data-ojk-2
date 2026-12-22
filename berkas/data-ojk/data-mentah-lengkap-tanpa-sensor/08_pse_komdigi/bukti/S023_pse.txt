@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Bursa Akselerasi Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S023_pse.png)
+
+Kata kunci pencarian: Bursa Akselerasi Indonesia
+Nama PT di dataset: PT Bursa Akselerasi Indonesia
+
+sistem_elektronik: INDOFUND.ID | domain: indofund.id | pse: BURSA AKSELERASI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 06 Jul 2022

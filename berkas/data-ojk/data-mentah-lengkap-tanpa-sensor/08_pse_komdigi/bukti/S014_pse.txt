@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mitrausaha Indonesia Grup)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S014_pse.png)
+
+Kata kunci pencarian: Mitrausaha Indonesia Grup
+Nama PT di dataset: PT Mitrausaha Indonesia Grup
+
+sistem_elektronik: MODALKU | domain: modalku.co.id | pse: MITRAUSAHA INDONESIA GRUP | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Feb 2022
+sistem_elektronik: MODALKU FOR LENDERS APPS | domain: - | pse: MITRAUSAHA INDONESIA GRUP | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 14 Jul 2022

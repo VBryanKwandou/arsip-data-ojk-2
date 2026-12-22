@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Trust Teknologi Finansial)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S034_pse.png)
+
+Kata kunci pencarian: Trust Teknologi Finansial
+Nama PT di dataset: PT Trust Teknologi Finansial
+
+sistem_elektronik: Danaku | domain: danaku.id | pse: TRUST TEKNOLOGI FINANSIAL | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 28 Aug 2025
+sistem_elektronik: TRUSTIQ | domain: trustiq.id | pse: TRUST TEKNOLOGI FINANSIAL | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 07 May 2021
