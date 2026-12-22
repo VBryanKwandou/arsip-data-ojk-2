@@ -1,0 +1,16 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Kini Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S066_pse.png)
+
+Kata kunci pencarian: Dana Kini Indonesia
+Nama PT di dataset: PT Dana Kini Indonesia
+
+sistem_elektronik: BantuFazz | domain: bantufazz.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Feb 2026
+sistem_elektronik: DANAKINI | domain: danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Jul 2022
+sistem_elektronik: DASHBOARD LENDER | domain: danaku.danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 18 Jul 2022
+sistem_elektronik: MANAGEMENT INFORMATION SYSTEM DANAKINI | domain: mis.danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 18 Jul 2022
+sistem_elektronik: MERCHANT DASHBOARD | domain: merchant.danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 18 Jul 2022
+sistem_elektronik: PLATFORM MOBILE APPS IOS P2P LENDING DANAKINI | domain:  | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Sep 2023
+sistem_elektronik: PLATFORM MOBILE APPS ISO P2P LENDING DANAKINI | domain:  | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 07 Dec 2021
+sistem_elektronik: PLATFORM MOBILLEAPPS ANDROID P2P LENDING DANAKINI | domain:  | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 07 Dec 2021
+sistem_elektronik: WEBSITE ADMINISTRASI / BACKEND PLATFORM P2P LENDING DANAKINI | domain: ops.danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 07 Dec 2021
+sistem_elektronik: WEBSITE PLATFORM P2P LENDING DANAKINI - P2P.DANAKINI.CO.ID | domain: p2p.danakini.co.id | pse: DANA KINI INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Dec 2021

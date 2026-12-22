@@ -1,0 +1,10 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kreditku Teknologi Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S070_pse.png)
+
+Kata kunci pencarian: Kreditku Teknologi Indonesia
+Nama PT di dataset: PT Kreditku Teknologi Indonesia
+
+sistem_elektronik: KREDINESIA | domain: kredinesia.id | pse: KREDITKU TEKNOLOGI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 17 Feb 2021
+sistem_elektronik: KREDINESIA | domain: kredinesia.id | pse: KREDITKU TEKNOLOGI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 05 Mar 2021
+sistem_elektronik: KREDINESIA | domain: kredinesia.id | pse: KREDITKU TEKNOLOGI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 05 Mar 2021
+sistem_elektronik: KREDINESIA - PINJAMAN ONLINE | domain: kredinesia.id | pse: KREDITKU TEKNOLOGI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 04 Jul 2022

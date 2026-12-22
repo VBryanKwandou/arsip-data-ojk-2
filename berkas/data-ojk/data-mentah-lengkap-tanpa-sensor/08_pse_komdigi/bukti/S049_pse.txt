@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mapan Global Reksa)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S049_pse.png)
+
+Kata kunci pencarian: Mapan Global Reksa
+Nama PT di dataset: PT Mapan Global Reksa
+
+sistem_elektronik: FINDAYA (PLATFORM PINJAMAN) | domain: findaya.co.id | pse: MAPAN GLOBAL REKSA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: FINDAYA (PLATFORM PINJAMAN) | domain: findaya.com | pse: MAPAN GLOBAL REKSA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021

@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Mikro Kapital Indonesia)
+Diakses langsung: 2026-12-22 (Chrome, tangkapan layar pse_komdigi/tangkapan/X026_pse.png)
+
+Kata kunci pencarian: Mikro Kapital Indonesia
+Nama PT di dataset: PT Mikro Kapital Indonesia
+
+sistem_elektronik: BEESFUNDING | domain: beesfunding.id | pse: MIKRO KAPITAL INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 04 Mar 2021

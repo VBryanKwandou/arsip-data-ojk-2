@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Anugerah Digital Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S057_pse.png)
+
+Kata kunci pencarian: Anugerah Digital Indonesia
+Nama PT di dataset: PT Anugerah Digital Indonesia
+
+sistem_elektronik: SOLUSIKU | domain: solusi-ku.id | pse: ANUGERAH DIGITAL INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Oct 2024
+sistem_elektronik: SOLUSIKU | domain: solusi-ku.id | pse: ANUGERAH DIGITAL INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Oct 2024
+sistem_elektronik: SOLUSIKU | domain: solusi-ku.id | pse: ANUGERAH DIGITAL INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Feb 2021

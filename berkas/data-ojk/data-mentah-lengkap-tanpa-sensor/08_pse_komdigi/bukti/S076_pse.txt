@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Aktivaku Investama Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S076_pse.png)
+
+Kata kunci pencarian: Aktivaku Investama Teknologi
+Nama PT di dataset: PT Aktivaku Investama Teknologi
+
+sistem_elektronik: AKTIVAKU | domain: aktivaku.id | pse: AKTIVAKU INVESTAMA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Feb 2021
+sistem_elektronik: AKTIVAKU | domain: aktivaku.com | pse: AKTIVAKU INVESTAMA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Feb 2021

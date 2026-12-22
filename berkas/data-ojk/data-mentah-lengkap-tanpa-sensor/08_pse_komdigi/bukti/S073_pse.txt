@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Pinjaman Inklusif)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S073_pse.png)
+
+Kata kunci pencarian: Dana Pinjaman Inklusif
+Nama PT di dataset: PT Dana Pinjaman Inklusif
+
+sistem_elektronik: PINJAMANGO | domain: pinjamango.co.id | pse: DANA PINJAMAN INKLUSIF | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 11 May 2021

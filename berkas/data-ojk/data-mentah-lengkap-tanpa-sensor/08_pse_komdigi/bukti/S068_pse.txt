@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fidac Inovasi Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S068_pse.png)
+
+Kata kunci pencarian: Fidac Inovasi Teknologi
+Nama PT di dataset: PT Fidac Inovasi Teknologi
+
+sistem_elektronik: DUMI | domain: - | pse: FIDAC INOVASI TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 05 Aug 2022
+sistem_elektronik: WEBSITE DUMI | domain: dumi.id | pse: FIDAC INOVASI TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 30 Apr 2025

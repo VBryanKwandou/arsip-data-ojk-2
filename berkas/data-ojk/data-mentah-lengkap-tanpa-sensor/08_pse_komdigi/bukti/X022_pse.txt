@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Indo Fintek Digital)
+Diakses langsung: 2026-12-22 (Chrome, tangkapan layar pse_komdigi/tangkapan/X022_pse.png)
+
+Kata kunci pencarian: Indo Fintek Digital
+Nama PT di dataset: PT Indo Fintek Digital
+
+sistem_elektronik: KOIN-MASTER | domain: koin-master.id | pse: INDO FINTEK DIGITAL | jenis: Domestik | status: Dihentikan Sementara | tanggal_terdaftar: 08 Jul 2021
+sistem_elektronik: MODAL USAHA | domain: modalusaha.id | pse: INDO FINTEK DIGITAL | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021

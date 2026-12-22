@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inclusive Finance Group)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S053_pse.png)
+
+Kata kunci pencarian: Inclusive Finance Group
+Nama PT di dataset: PT Inclusive Finance Group
+
+sistem_elektronik: DANACITA | domain: danacita.co.id/ | pse: INCLUSIVE FINANCE GROUP | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 07 May 2021
+sistem_elektronik: WEBSITE DANACITA | domain: danacita.co.id | pse: INCLUSIVE FINANCE GROUP | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Jul 2022

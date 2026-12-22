@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kreasi Anak Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S048_pse.png)
+
+Kata kunci pencarian: Kreasi Anak Indonesia
+Nama PT di dataset: PT Kreasi Anak Indonesia
+
+sistem_elektronik: GANDENGTANGAN | domain: gandengtangan.co.id | pse: KREASI ANAK INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: GandengTangan | domain: gandengtangan.com | pse: KREASI ANAK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 22 May 2026

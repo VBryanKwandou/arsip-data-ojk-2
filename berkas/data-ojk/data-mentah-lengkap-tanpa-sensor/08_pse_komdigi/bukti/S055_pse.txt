@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Teknologi Merlin Sejahtera)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S055_pse.png)
+
+Kata kunci pencarian: Teknologi Merlin Sejahtera
+Nama PT di dataset: PT Teknologi Merlin Sejahtera
+
+sistem_elektronik: UKU | domain: ukuindo.com | pse: TEKNOLOGI MERLIN SEJAHTERA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Oct 2025
+sistem_elektronik: UKU | domain: ukuindo.com | pse: TEKNOLOGI MERLIN SEJAHTERA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 04 Jul 2022

@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Tri Digi Fin)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S056_pse.png)
+
+Kata kunci pencarian: Tri Digi Fin
+Nama PT di dataset: PT Tri Digi Fin
+
+sistem_elektronik: KREDITPRO | domain: kreditpro.id | pse: TRI DIGI FIN | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 03 Aug 2021

@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Doeku Peduli Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S083_pse.png)
+
+Kata kunci pencarian: Doeku Peduli Indonesia
+Nama PT di dataset: PT Doeku Peduli Indonesia
+
+sistem_elektronik: DOEKU | domain: doeku.id | pse: DOEKU PEDULI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 11 May 2021
+sistem_elektronik: KreditOK | domain: kreditok.id | pse: DOEKU PEDULI INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 15 Jul 2022
