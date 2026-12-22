@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-117
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pengguna individu untuk kebutuhan produktif maupun konsumtif; produk tanpa jaminan, limit Rp1.000.000 sampai Rp30.000.000.
+
+Calon pelanggan awal: Syarat pendaftaran: KTP, nomor rekening, dan nomor ponsel aktif; daftar via aplikasi dengan nomor telepon, isi data pribadi, verifikasi wajah.
+
+Produk: Produk pembiayaan di Aplikasi [platform].
+
+Layanan: Pengalaman pinjaman yang mudah dan cepat melalui platform digital.
+
+Saluran: Aplikasi [platform].
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga tidak lebih dari 0.3% per hari (tenor 90 hari); keterlambatan maksimal 0.3% per hari dan tidak lebih dari 100% pokok pinjaman.
+
+Struktur biaya: Laba rugi tahun b[platform] 2024 (rupiah, 2024 vs 2023): pendapatan 107.349.042.101 (165.299.779.800); beban penjualan 84.171.273.103 (139.830.295.617); beban umum dan administrasi 19.545.007.041 (20.622.884.744); laba usaha 3.632.761.957 (4.846.599.439).
+
+Tenor dan plafon: Limit dan tenor disesuaikan otomatis oleh sistem berdasarkan skor kredit peminjam.
+
+Penanganan gagal bayar: Penyelenggara menyampaikan prosedur penyelesaian dan penagihan jika terjadi wanprestasi.
+
+Perlindungan data: Data pribadi pengguna diakses dan digunakan setelah mendapat persetujuan pengguna.
+
+SDM: Halaman tentang kami memuat jajaran direksi [platform]; jumlah dan nama tidak tersedia di sumber.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 59.000 lembar saham (nominal Rp1.000.000) = Rp59.000.000.000 pada 31 Desember 2024 dan 31 Desember 2023 (laporan keuangan 2024 audited; laporan 2025 belum tersedia di berkas).
+

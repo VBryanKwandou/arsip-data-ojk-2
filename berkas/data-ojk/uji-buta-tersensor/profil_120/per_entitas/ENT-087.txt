@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-087
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pinjaman tunai konsumtif untuk perorangan (RIPLAY).
+
+Calon pelanggan awal: Penerima pinjaman: WNI berdomisili di Indonesia, usia 19-69 tahun, KTP berlaku, rekening bank aktif, berpenghasilan tetap.
+
+Produk: Layanan pinjaman tunai konsumtif melalui platform dan aplikasi [platform].
+
+Layanan: Pengajuan online lewat aplikasi (Google Play/App Store), verifikasi dan analisis kredit berbasis teknologi, persetujuan dan tanda tangan perjanjian elektronik, pencairan langsung ke rekening; juga layanan [platform] bagi pemberi dana.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Syarat berdomisili di Indonesia; sosialisasi 2020 di Pangkal Pinang, Kupang, Pekanbaru; kantor operasional di Jakarta.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga maksimal 0.3% per hari; simulasi RIPLAY mencantumkan biaya layanan 20% dari nominal pinjaman (Rp400.000 menerima Rp360.000, kembali Rp544.400) meski teks lain menyebut tidak ada pemotongan biaya di depan; denda keterlambatan tidak melebihi 100% pokok.
+
+Struktur biaya: Menurut dokumen RIPLAY ([platform].id): bunga pinjaman maksimal 0,3% per hari dan tidak ada pemotongan biaya di muka.
+
+Tenor dan plafon: Plafon Rp100.000 sampai Rp10.000.000; jangka waktu 150 hari (4 periode).
+
+Penanganan gagal bayar: [kalimat tentang status regulator disamarkan]
+
+Perlindungan data: Pemanfaatan data pribadi dengan persetujuan pengguna dan merujuk UU PDP No. 27 Tahun 2022 (akses kamera, lokasi, mikrofon); bersertifikasi ISO 27001:2013.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

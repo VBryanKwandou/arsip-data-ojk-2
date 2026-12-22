@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-095
+
+Deskripsi singkat: [platform] adalah aplikasi layanan pinjam meminjam uang berbasis finansial teknologi.
+
+Segmen pelanggan: Calon peminjam perseorangan cukup menyiapkan KTP untuk mengajukan pinjaman.
+
+Calon pelanggan awal: Hanya terbuka untuk warga Indonesia yang berprofesi sebagai petani, memiliki KTP, dan minimal berusia 18 tahun (arsip situs 2 Sep [platform]).
+
+Produk: Produk pinjaman online RUPIAH CEPAT: limit tinggi, pencairan cepat, tanpa agunan, syarat mudah (beranda arsip 2 Sep [platform]).
+
+Layanan: Pinjaman tanpa agunan yang cepat bagi peminjam.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Layanan hanya terbuka untuk masyarakat Indonesia; tidak dirinci per provinsi atau kota (arsip 2 Sep [platform]).
+
+Jenis pendanaan: Pinjaman untuk perseorangan dengan KTP.
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: Denda keterlambatan 0,1% per hari dari jumlah pinjaman (contoh: pinjaman Rp5.000.000, denda Rp5.000 per hari). Bunga dan biaya lain tidak dirinci di FAQ (arsip 2 Sep [platform]).
+
+Tenor dan plafon: (tidak ada data publik)
+
+Penanganan gagal bayar: Risiko gagal bayar ditanggung pemberi pinjaman, bukan lembaga negara.
+
+Perlindungan data: Data pengguna tidak dibocorkan ke pihak ketiga tanpa persetujuan, kecuali untuk kebutuhan penagihan dan layanan (arsip 2 Sep [platform]).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-107
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Kelompok unbanked dan underbanked.
+
+Calon pelanggan awal: GoPay Pinjam untuk pengguna aplikasi Gojek, GoPay, Tokopedia yang memenuhi syarat; GoPay [nama] untuk mitra GoFood dan mitra GoPay, serta Tokopedia seller terpilih ([nama]).
+
+Produk: Pinjaman tunai multiguna tanpa agunan (GoPay Pinjam).
+
+Layanan: Menyediakan rekening penampungan berisi dana pinjaman dari pemberi pinjaman kepada peminjam.
+
+Saluran: Tersedia di aplikasi Gojek, GoPay, dan Tokopedia.
+
+Wilayah: Layanan ditujukan untuk orang yang berdomisili di Indonesia.
+
+Jenis pendanaan: Produktif: pinjaman produktif tanpa agunan untuk mitra GoFood dan GoPay.
+
+Sumber pendapatan: Pendapatan tahun 2025 menurut laporan keuangan audited 31 Desember 2025 (dalam ribuan rupiah): Rp2.239.857.739 ribu (sekitar Rp2,24 triliun).
+
+Struktur biaya: Laporan keuangan 2025 (ribuan Rupiah): pendapatan 2.239.857.739 (2024: 1.224.538.517); beban pokok pendapatan (811.746.104) (2024: (260.621.468)); beban umum dan administrasi (357.844.319) (2024: (96.954.942)); beban penjualan dan pemasaran (24.717.447) (2024: (30.169.564)); laba tahun berjalan 808.809.126.
+
+Tenor dan plafon: Limit pinjaman GoPay Pinjam hingga Rp35.000.000 dan tenor cicilan sampai 12 bulan.
+
+Penanganan gagal bayar: Penagihan dilakukan terhadap kewajiban pengguna kepada [platform] atau afiliasinya.
+
+Perlindungan data: Data dan informasi pribadi dilindungi dan diamankan dengan upaya terbaik.
+
+SDM: Direktur Utama: [nama] (surat pernyataan laporan keuangan 2025, tertanggal 19 April 2026). Direksi dan komisaris lain, serta jumlah karyawan, tidak ditemukan di berkas.
+
+Modal disetor (laporan keuangan): Per 31 Desember 2025 (dan 2024): modal dasar, ditempatkan dan disetor penuh 300.000 lembar saham, nilai nominal Rp1.000 per saham, dicatat 300.000.000 (laporan dalam ribuan Rupiah).
+

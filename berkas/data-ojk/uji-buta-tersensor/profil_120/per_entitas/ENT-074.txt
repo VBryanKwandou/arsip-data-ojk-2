@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-074
+
+Deskripsi singkat: Platform peer to peer lending untuk pinjam meminjam uang berbasis teknologi informasi.
+
+Segmen pelanggan: Peminjam UKM yang membutuhkan modal usaha.
+
+Calon pelanggan awal: Pelaku usaha/UKM yang membutuhkan modal usaha (pinjaman bisnis); plafon mulai Rp. 10 juta.
+
+Produk: Pinjaman berbasis invoice (Invoice Financing) bagi bisnis.
+
+Layanan: [platform] memverifikasi payor lalu menawarkan invoice ke marketplace untuk didanai pendana.
+
+Saluran: Seluruh proses dilakukan online di situs perusahaan.
+
+Wilayah: Layanan untuk WNI berusia minimal 18 tahun yang tinggal di Indonesia (FAQ arsip 16 Juli [platform]). Cakupan wilayah tidak disebut lebih luas.
+
+Jenis pendanaan: Produktif: menyalurkan modal kerja kepada komunitas untuk meningkatkan pertumbuhan usaha UMKM.
+
+Sumber pendapatan: Biaya administrasi 3 sampai 3,5% dari jumlah pinjaman yang disetujui, dibebankan ke peminjam.
+
+Struktur biaya: Beranda situs (diakses 19 Des 2026): pinjaman yang disetujui dikenakan bunga rendah mulai 1% sampai 2,5% per bulan sesuai hasil analisa risiko, tanpa biaya tersembunyi.
+
+Tenor dan plafon: Plafon pinjaman mulai dari Rp10 juta; tenor tidak disebut.
+
+Penanganan gagal bayar: Penyelenggara menyampaikan prosedur penyelesaian dan penagihan jika terjadi wanprestasi.
+
+Perlindungan data: Data pribadi pengguna diakses dan digunakan setelah mendapat persetujuan pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

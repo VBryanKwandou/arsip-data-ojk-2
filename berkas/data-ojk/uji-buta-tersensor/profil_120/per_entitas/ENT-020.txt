@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-020
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Fokus pada layanan pinjaman untuk masyarakat Indonesia.
+
+Calon pelanggan awal: Klaim melayani lebih dari 5.000.000 pengguna di Indonesia.
+
+Produk: Produk pinjaman dengan jumlah maksimum Rp50.000.000.
+
+Layanan: Pengajuan dimulai dengan pendaftaran memakai nomor handphone dan melengkapi data.
+
+Saluran: Aplikasi [platform] diunduh di Google Play.
+
+Wilayah: Pengguna datang dari berbagai kota di Indonesia.
+
+Jenis pendanaan: Konsumen: pinjaman untuk masyarakat dengan jumlah maksimum Rp50.000.000.
+
+Sumber pendapatan: Bunga harian 0,02% sampai 0,3% per hari.
+
+Struktur biaya: Halaman produk [platform] menyatakan cicilan per bulan sudah termasuk biaya layanan, dengan contoh cicilan Rp590.000 (tanpa rincian plafon dan persentase biaya).
+
+Tenor dan plafon: Tenor pinjaman 2 sampai 9 bulan.
+
+Penanganan gagal bayar: Keterlambatan dikenai denda; tindakan penagihan: online (telepon, WhatsApp, email), kunjungan tim, data dapat diberikan ke pihak ketiga penagih; biaya penagihan dibebankan ke pinjaman dengan total maksimal 100% pokok.
+
+Perlindungan data: Menjamin keamanan dan kerahasiaan data pelanggan.
+
+SDM: Situs mencantumkan James [nama] sebagai [nama]; jumlah karyawan tidak tercantum.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-078
+
+Deskripsi singkat: Perusahaan fintech peer-to-peer lending yang menyalurkan pinjaman berjaminan melalui agen dari mitra.
+
+Segmen pelanggan: Peminjam WNI minimal 17 tahun dengan KTP berlaku dan HP layak.
+
+Calon pelanggan awal: Syarat pengajuan pinjaman (FAQ arsip Agustus 2020): berusia minimal 17 tahun dan memiliki KTP yang masih berlaku.
+
+Produk: Produk Pinjaman Multiguna dengan jaminan HP.
+
+Layanan: Layanan keuangan berjaminan sertifikat tanah dengan bunga flat 2,5% per bulan tanpa biaya admin.
+
+Saluran: Pengajuan dilakukan dengan mengunjungi agen terdekat.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Bantuan modal usaha dengan biaya ringan.
+
+Sumber pendapatan: Bunga pinjaman bergantung pada tenor, maksimal 8%.
+
+Struktur biaya: Bunga tergantung tenor/waktu pinjaman (sampai dengan maks 8%); biaya admin Rp35.000 untuk sekali transaksi; penalti Rp50.000 bila transaksi jatuh tempo (FAQ arsip 2020).
+
+Tenor dan plafon: Pinjaman berjaminan HP dengan tenor pendek.
+
+Penanganan gagal bayar: Jika 1 minggu tanpa konfirmasi, transaksi dinyatakan gagal bayar dan jaminan dialihkan.
+
+Perlindungan data: Penyelenggara memakai data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

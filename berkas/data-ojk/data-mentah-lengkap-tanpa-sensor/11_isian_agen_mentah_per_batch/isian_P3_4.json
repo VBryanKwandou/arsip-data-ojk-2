@@ -1,0 +1,795 @@
+{
+ "batch": "P3_4",
+ "entitas": [
+  {
+   "kode": "G027",
+   "nama_pt": "PT Amanah Karyananta Nusantara",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara P2P lending konvensional dengan aplikasi Mopinjam (PT Amanah Karyananta Nusantara), tercantum di daftar penyelenggara berizin/terdaftar OJK dengan nomor 123 pada daftar 7 Desember 2020; tanda terdaftar S-604/NB.213/2019 tanggal 30 Oktober 2019.",
+     "kutipan": "123. Mopinjam Mopinjam.id PT Amanah Karyananta Nusantara S-604/NB.213/2019 30 Oktober 2019",
+     "berkas": "G027__p2_ojk_daftar_2020.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/penyelenggara%20fintech%20P2P%20lending%20berizin%20terdaftar%20-%20per%207%20Desember%202020.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "G027__live_01.txt (situs parkir domain Hostinger, bukan situs Mopinjam; tidak ada info segmen)",
+     "G027__tambahan_1.txt (arsip Wayback tentangkami, hanya teks 'mopinjam')",
+     "G027__tambahan_2.txt (arsip Wayback faq, hanya teks 'mopinjam')",
+     "G027__p2_newall_riwayat.txt (direktori pihak ketiga, tidak memuat segmen)",
+     "cari: \"PT Amanah Karyananta Nusantara Mopinjam\" (hanya profil LinkedIn dan direktori bisnis, tidak relevan)"
+    ],
+    "calon_pelanggan_awal": [
+     "G027__live_01.txt (domain parkir, tidak ada)",
+     "G027__tambahan_2.txt (faq Wayback, hanya teks 'mopinjam')",
+     "G027__p2_newall_riwayat.txt (tidak ada syarat peminjam)",
+     "G027__p2_ojk_daftar_2020.txt (hanya baris pendaftaran)"
+    ],
+    "produk": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_1.txt (Wayback, kosong)",
+     "G027__p2_newall_riwayat.txt (tidak menyebut produk)",
+     "G027__p2_ojk_daftar_2020.txt (hanya kolom Jenis Usaha Konvensional dan Sistem Operasi Android)"
+    ],
+    "layanan": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_2.txt (Wayback faq, kosong)",
+     "G027__p2_newall_riwayat.txt (tidak ada uraian layanan)"
+    ],
+    "wilayah": [
+     "G027__live_01.txt (domain parkir, tidak ada)",
+     "G027__p2_newall_riwayat.txt (tidak ada wilayah layanan)",
+     "cari: \"PT Amanah Karyananta Nusantara\" wilayah layanan (hanya profil bisnis, tidak dipakai)"
+    ],
+    "pendapatan": [
+     "G027__p2_newall_riwayat.txt (tidak ada info pendapatan)",
+     "G027__p2_ojk_daftar_2020.txt (tidak ada)",
+     "arsip.py daftar mopinjam.id (hanya 2 tangkapan Wayback yang sudah tersimpan, tidak memuat angka keuangan)"
+    ],
+    "biaya": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_1.txt dan G027__tambahan_2.txt (Wayback, kosong)",
+     "G027__p2_newall_riwayat.txt (tidak ada biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_2.txt (faq Wayback, kosong)",
+     "RIPLAY tidak ada di berkas sumber"
+    ],
+    "rencana_gagal_bayar": [
+     "G027__tambahan_1.txt (kosong)",
+     "G027__p2_newall_riwayat.txt (tidak ada mitigasi)"
+    ],
+    "rencana_data": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_2.txt (faq Wayback, kosong)",
+     "G027__p2_newall_riwayat.txt (tidak ada kebijakan data)"
+    ],
+    "rencana_sdm": [
+     "G027__p2_newall_riwayat.txt (tidak ada info karyawan atau direksi)",
+     "cari: \"PT Amanah Karyananta Nusantara\" direksi (hanya profil LinkedIn individu, tidak dipakai)"
+    ],
+    "tahun_berdiri": [
+     "G027__p2_newall_riwayat.txt (hanya tanggal masuk daftar OJK 30 Oktober 2019, bukan tahun berdiri)",
+     "G027__p2_ojk_daftar_2020.txt (tidak ada tahun berdiri)"
+    ],
+    "alamat_kantor": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_1.txt (Wayback tentangkami, kosong)",
+     "cari: companyhouse/infobel (direktori pihak ketiga, alamat tidak diverifikasi, tidak dipakai)"
+    ],
+    "pemegang_saham": [
+     "cari: \"PT Amanah Karyananta Nusantara\" pemegang saham (hanya situs registri pihak ketiga tanpa kutipan tersimpan, tidak dipakai)",
+     "G027__p2_newall_riwayat.txt (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "G027__p2_newall_riwayat.txt (tidak ada)",
+     "G027__p2_ojk_daftar_2020.txt (tidak ada)",
+     "laporan keuangan belum ditemukan di berkas sumber"
+    ],
+    "kinerja_penyaluran": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__p2_newall_riwayat.txt (tidak ada data penyaluran)"
+    ],
+    "tkb90": [
+     "G027__p2_newall_riwayat.txt (tidak ada)",
+     "G027__tambahan_2.txt (faq Wayback, kosong)"
+    ],
+    "sertifikasi": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_1.txt dan G027__tambahan_2.txt (Wayback, kosong)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G027__p2_newall_riwayat.txt (tidak ada)",
+     "G027__tambahan_1.txt (Wayback, kosong)"
+    ],
+    "mitra_kerja_sama": [
+     "G027__live_01.txt (domain parkir)",
+     "G027__tambahan_1.txt (Wayback, kosong)"
+    ],
+    "kontak_pengaduan": [
+     "G027__live_01.txt (domain parkir, tidak ada kontak Mopinjam)",
+     "G027__p2_newall_riwayat.txt (kontak milik Newall, bukan Mopinjam, tidak dipakai)"
+    ],
+    "laporan_keuangan": [
+     "G027__live_01.txt, G027__tambahan_1.txt, G027__tambahan_2.txt (tidak ada laporan)",
+     "arsip.py daftar mopinjam.id \"laporan|keuangan|tentang|faq|pinjaman\" (hanya 2 tangkapan Wayback: faq 2021-05-06 dan tentangkami 2021-05-06, keduanya sudah tersimpan sebagai tambahan_1/2, tidak ada laporan)",
+     "cari: \"PT Amanah Karyananta Nusantara\" laporan keuangan (tidak ditemukan laporan publikasi)"
+    ]
+   },
+   "catatan": "Situs mopinjam.id pada 2026-12-19 adalah halaman parkir domain (Hostinger, 'Registered at'), bukan situs penyelenggara; tidak dipakai sebagai sumber. Arsip Wayback 2021 (tambahan_1/2) hanya memuat teks 'mopinjam'. Entitas gagal: riwayat keluar dari daftar OJK 4 Mei 2021 sudah ada di isian riwayat_perusahaan. Sumber pihak ketiga newall.network dipakai hanya sebagai penelusuran, tidak sebagai isian."
+  },
+  {
+   "kode": "G006",
+   "nama_pt": "PT Crowde Membangun Bangsa",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "CROWDE (PT Crowde Membangun Bangsa) adalah platform P2P lending untuk permodalan petani; perusahaan berbadan hukum Indonesia yang diatur dan diawasi OJK (arsip situs Wayback 2019).",
+     "kutipan": "CROWDE - Platform P2P Lending untuk Permodalan Petani ... PT. CROWDE Membangun Bangsa (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
+     "berkas": "G006__ketentuan_layanan_pengaduan_pengguna.txt",
+     "url": "https://web.archive.org/web/20190915073524/https://crowde.co/ketentuan-layanan-pengaduan-pengguna",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran utama adalah petani: situs (arsip Wayback 16 Januari 2021) menawarkan modal usaha ramah petani hingga Rp100 juta.",
+     "kutipan": "Di sini kamu bisa memperoleh modal usaha ramah petani hingga Rp100 juta dengan cara yang mudah",
+     "berkas": "G006__p2_uji_08b67042.txt",
+     "url": "https://web.archive.org/web/20210116174601/https://www.crowde.co/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pembiayaan diarahkan ke proyek budidaya komoditas cabai, jagung, dan padi (halaman Institutional Lender, arsip Wayback 13 November 2023).",
+     "kutipan": "The financing focuses on cultivation projects for chili, corn, and rice commodities.",
+     "berkas": "G006__en_institutional_lender.txt",
+     "url": "https://web.archive.org/web/20231113080944/https://crowde.co/en/institutional-lender",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Situs menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman, dan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko itu. Tidak ada rencana penagihan, asuransi, atau mitigasi yang disebut di bagian ini.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman",
+     "berkas": "G006__ketentuan_layanan_pengaduan_pengguna.txt",
+     "url": "https://web.archive.org/web/20190915073524/https://crowde.co/ketentuan-layanan-pengaduan-pengguna",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "PT Crowde Membangun Bangsa didirikan pada tahun 2015 (jurnal IPB, data perusahaan tahun 2020).",
+     "kutipan": "PT Crowde Membangun Bangsa didirikan pada tahun 2015",
+     "berkas": "G006__p2_uji_b09dc693.txt",
+     "url": "https://journal.ipb.ac.id/index.php/fagb/article/download/31953/22273/",
+     "jenis_sumber": "media"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut detik.com, Crowde menyalurkan pendanaan ke 37 ribu petani selama tahun 2021 dalam bentuk sarana produksi pertanian.",
+     "kutipan": "Crowde tercatat telah menyalurkan pendanaan ke 37 ribu petani selama tahun 2021",
+     "berkas": "G006__p2_uji_d8b64e03.txt",
+     "url": "https://inet.detik.com/business/d-6030401/butuh-modal-petani-umkm-startup-ini-punya-solusinya",
+     "jenis_sumber": "media"
+    },
+    "tkb90": {
+     "isi": "TKB90 sebesar 98,62 persen (halaman Institutional Lender, arsip Wayback 13 November 2023). Arsip Januari 2021 menulis TKB90 = 0 persen; angka 2023 dipakai karena lebih baru.",
+     "kutipan": "CROWDE - Institutional Lender TKB90 98.62%",
+     "berkas": "G006__en_institutional_lender.txt",
+     "url": "https://web.archive.org/web/20231113080944/https://crowde.co/en/institutional-lender",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "sertifikasi": {
+     "isi": "Klaim situs (arsip 13 November 2023): didukung sertifikasi ISO 270001. Tertulis demikian di halaman, kemungkinan maksudnya ISO 27001; belum diverifikasi ke sertifikat.",
+     "kutipan": "supported with ISO 270001 certification",
+     "berkas": "G006__en_institutional_lender.txt",
+     "url": "https://web.archive.org/web/20231113080944/https://crowde.co/en/institutional-lender",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Tabel mitra (jurnal IPB, data perusahaan 2020): investor institusional Bank Mandiri, Bank BJB, Bank BRI, Saison Modern Finance, Jasindo Syariah, Eight Four Capital, IFC, GREE Ventures; offtaker Indofood dan Japfa Comfeed Indonesia.",
+     "kutipan": "Investor Institusional Bank Mandiri, Bank BJB, Bank BRI, Saison Modern Finance ... Offtaker Indofood, Japfa Comfeed Indonesia",
+     "berkas": "G006__p2_uji_b09dc693.txt",
+     "url": "https://journal.ipb.ac.id/index.php/fagb/article/download/31953/22273/",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "G006__en_contactus.txt, G006__en_terms_and_condition.txt, G006__ketentuan_layanan_pengaduan_pengguna.txt (tidak ada nama direksi, komisaris, atau jumlah karyawan Crowde)",
+     "G006__p2_ojk_direktori_7nov2025.txt dan G006__p2_ojk_siaran_pers_cabut.txt (hanya pejabat OJK, bukan pengurus Crowde)",
+     "G006__p2_uji_08b67042.txt (nama direktur hanya milik testimoni mitra, tidak dipakai)",
+     "cari: \"PT Crowde Membangun Bangsa\" direksi (hasil Scribd dan media berita, tidak dipakai)"
+    ],
+    "pemegang_saham": [
+     "G006__p2_uji_b09dc693.txt (tidak ada susunan pemegang saham di bagian yang dibaca)",
+     "cari: \"PT Crowde Membangun Bangsa\" laporan keuangan dan pemegang saham (hasil EMIS berbayar dan Scribd, tidak dipakai)"
+    ],
+    "modal_disetor_aktual": [
+     "G006__p2_ojk_siaran_pers_cabut.txt (tidak ada angka modal)",
+     "G006__p2_uji_b09dc693.txt (tidak ada angka modal disetor)",
+     "laporan keuangan atau akta belum tersimpan di berkas sumber; EMIS (berbayar) tidak dipakai"
+    ],
+    "keanggotaan_asosiasi": [
+     "G006__ketentuan_layanan_pengaduan_pengguna.txt baris 41 dan G006__p2_uji_08b67042.txt: tertulis 'Terverifikasi dan anggota dari' tetapi nama asosiasi tidak tertulis (logo saja)",
+     "G006__en_privacy_policy.txt: menyebut AFPI hanya sebagai pendiri Fintech Data Center, bukan keanggotaan Crowde; tidak dipakai",
+     "G006__p2_ojk_direktori_7nov2025.txt (tidak ada keanggotaan asosiasi Crowde)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar crowde.co \"laporan|keuangan|financial|audit|.pdf|tentang|investor\" (0 tangkapan Wayback yang cocok)",
+     "cari: \"PT Crowde Membangun Bangsa laporan keuangan\" (hanya EMIS berbayar, Scribd, dan berita; tidak ada laporan publikasi resmi)",
+     "G006__p2_ojk_siaran_pers_cabut.txt (pengumuman pencabutan izin, tanpa angka keuangan)"
+    ]
+   },
+   "catatan": "Entitas gagal: izin dicabut OJK lewat KEP-68/D.06/2025 (riwayat sudah ada di isian lain). Sumber G006__live_01 sampai live_03 (juragan69.bayern) adalah situs lain yang tidak berhubungan dengan Crowde, jadi tidak dipakai. Sumber jurnal IPB dan detik.com dipakai sebagai media atau publikasi pihak ketiga, bukan dokumen resmi. Laporan keuangan publikasi tidak ditemukan di sumber yang tersimpan."
+  },
+  {
+   "kode": "S062",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "fakta": {
+    "layanan": {
+     "isi": "Layanan pendanaan berbentuk unit pendanaan proyek: iGrow meluncurkan proyek terpilih untuk mengumpulkan dana, lalu pendanaan disalurkan bertahap sesuai kebutuhan proyek; iGrow juga mengirim laporan perkembangan proyek berupa foto dan detail proyek secara berkala kepada pemberi pendanaan (situs igrow.asia, diakses 19 Desember 2026).",
+     "kutipan": "iGrow akan meluncurkan proyek terpilih dalam bentuk unit pendanaan untuk mengumpulkan dana proyek.",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Situs menyatakan data pengguna dijamin aman dan digunakan sebagaimana mestinya (situs igrow.asia, diakses 19 Desember 2026). Kebijakan Privasi ada di situs, tetapi isi lengkapnya tidak tersimpan sebagai berkas.",
+     "kutipan": "Data Anda dijamin aman dan digunakan dengan sebagaimana mestinya",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S062__live_01.txt, S062__live_02.txt, S062__live_03.txt, S062__p2_tentang.txt (tidak ada kata wilayah, kota, atau provinsi yang menyebut area layanan)",
+     "cari: \"PT iGrow Resources Indonesia laporan keuangan\" (hasil tidak memuat wilayah layanan)"
+    ],
+    "tenor_dan_plafon": [
+     "S062__live_01.txt, S062__live_02.txt (tidak ada tenor atau plafon pinjaman)",
+     "S062__live_03.txt (halaman pendaftaran peminjam, tanpa tenor)",
+     "S062__p2_tentang.txt (tidak ada tenor atau plafon)"
+    ],
+    "rencana_sdm": [
+     "S062__p2_tentang.txt dan S062__live_01.txt (hanya disebut Direktur dan Karyawan dalam klausul umum, tanpa nama atau jumlah)",
+     "cari: \"PT iGrow Resources Indonesia\" direksi (tidak dipakai)"
+    ],
+    "tahun_berdiri": [
+     "S062__p2_tentang.txt (tidak ada tahun berdiri, hanya tanggal izin 19 Agustus 2021)",
+     "cari: \"PT iGrow Resources Indonesia laporan keuangan\" (tidak ada tahun berdiri yang bisa dikutip)"
+    ],
+    "pemegang_saham": [
+     "S062__live_01.txt, S062__p2_tentang.txt (tidak ada susunan pemegang saham)",
+     "cari: laporan keuangan iGrow (tidak ada dokumen saham yang tersimpan)"
+    ],
+    "modal_disetor_aktual": [
+     "S062__live_01.txt dan S062__p2_tentang.txt (tidak ada angka modal)",
+     "laporan keuangan belum tersimpan sebagai berkas sumber"
+    ],
+    "sertifikasi": [
+     "S062__live_01.txt, S062__p2_tentang.txt (tidak ada sertifikasi yang disebut)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S062__live_01.txt dan S062__p2_tentang.txt: tertulis 'Anggota Terdaftar dari' tetapi nama asosiasi tidak tertulis (logo saja)"
+    ],
+    "mitra_kerja_sama": [
+     "S062__live_01.txt dan S062__p2_tentang.txt: 'Menjadi Mitra' dan 'mitra petani' hanya menyebut petani dan ajakan bergabung, tanpa nama mitra korporasi atau lembaga",
+     "cari: \"PT iGrow Resources Indonesia\" mitra (tidak dipakai)"
+    ],
+    "laporan_keuangan": [
+     "cari: \"PT iGrow Resources Indonesia laporan keuangan\" menghasilkan snippet igrow.asia/about yang menyebut laporan keuangan 31 Desember 2022, tetapi isi halaman yang tersimpan (S062__p2_tentang.txt) tidak memuat kalimat itu, sehingga tidak dikutip",
+     "arsip.py daftar igrow.asia \"laporan|keuangan|financial|audit|.pdf|tentang|berdiri\" (0 tangkapan Wayback)",
+     "ambil.py S062 https://igrow.asia/about (tersimpan sebagai S062__p2_tentang.txt, tanpa laporan keuangan)"
+    ]
+   },
+   "catatan": "Nama PT di daftar (PT LinkAja Modalin Nusantara) berbeda dengan nama di situs dan izin OJK (PT iGrow Resources Indonesia, KEP-75/D.05/2021). Situs (S062__p2_tentang.txt) juga memuat peringatan agar waspada terhadap informasi yang mengatasnamakan PT Linkaja Modalin Nusantara (Igrow). Perbedaan nama ini perlu dicek penguji. Kutipan dipilih dari situs resmi igrow.asia; angka kinerja sudah ada di isian lain."
+  },
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {
+    "layanan": {
+     "isi": "Layanan pendanaan untuk petani dan pengusaha: TaniFund menyediakan Pendanaan Pengembangan Usaha dan Pendanaan Nota Piutang; kelompok tani atau ternak juga dapat didanai untuk usaha budidaya (arsip situs tanifund.com/pinjaman, Wayback 12 Juni 2021).",
+     "kutipan": "TaniFund menyediakan Pendanaan Pengembangan Usaha dan Pendanaan Nota Piutang untuk petani maupun pengusaha di industri pangan & agrikultur.",
+     "berkas": "G003__p2_uji_91aa99dc.txt",
+     "url": "https://web.archive.org/web/20210612071220/https://tanifund.com/pinjaman",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Gudang dan cabang tersebar di enam kota, yakni Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar (Kontan; tanggal artikel tidak tertulis jelas di berkas).",
+     "kutipan": "gudang dan cabang tersebar di enam kota yakni Jakarta, Bogor, Bandung, Yogyakarta, Surabaya, dan Denpasar",
+     "berkas": "G003__p2_uji_78e7ddca.txt",
+     "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+     "jenis_sumber": "media"
+    },
+    "biaya": {
+     "isi": "Mitra mengembalikan dana sesuai kesepakatan di awal termasuk komisi dan bunga setelah proyek berakhir; besaran komisi tidak disebut di halaman (arsip tanifund.com/pinjaman, Wayback 12 Juni 2021).",
+     "kutipan": "Setelah proyek berakhir, mitra TaniFund melakukan proses pengembalian sesuai kesepakatan di awal termasuk komisi dan bunga.",
+     "berkas": "G003__p2_uji_91aa99dc.txt",
+     "url": "https://web.archive.org/web/20210612071220/https://tanifund.com/pinjaman",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pendiri dan pengurus yang disebut media: Pamitra Wineka sebagai Chairman dan co-founder TaniFund; Ivan Arie sebagai CEO dan co-founder (artikel SWA, tanggal pasti tidak tertulis di berkas). Jumlah karyawan tidak ditemukan.",
+     "kutipan": "Pamitra Wineka, Chairman & co-founder TaniFund",
+     "berkas": "G003__p2_uji_1a47da68.txt",
+     "url": "https://swa.co.id/read/170501/tanifund-dukung-permodalan-petani-melalui-crowdlending",
+     "jenis_sumber": "media"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut Kontan, penyaluran dana kepada petani melalui TaniFund mencapai Rp 86,8 miliar untuk 140 proyek budidaya tanaman dan pembiayaan transaksi, kepada 1.500 petani (tanggal artikel tidak tertulis jelas di berkas).",
+     "kutipan": "Penyaluran dana masyarakat kepada petani melalui fintech peer to peer lending TaniFund mencapai Rp 86,8 miliar",
+     "berkas": "G003__p2_uji_78e7ddca.txt",
+     "url": "https://keuangan.kontan.co.id/news/tanifund-telah-salurkan-pinjaman-sebesar-rp-868-miliar-kepada-1500-petani",
+     "jenis_sumber": "media"
+    },
+    "mitra_kerja_sama": {
+     "isi": "TaniFund bekerja sama dengan mitra perusahaan asuransi yang memberikan jaminan perlindungan sampai 80% dari dana pokok yang diberikan kepada borrower (blog TaniFund, Wayback 5 Desember 2021). Nama perusahaan asuransi tidak disebut.",
+     "kutipan": "TaniFund juga telah bekerjasama dengan mitra perusahaan asuransi yang memberikan jaminan perlindungan sampai dengan 80% dari dana pokok",
+     "berkas": "G003__blog_pinjaman_pahami_risiko_untuk_menjadi_pendana_.txt",
+     "url": "https://web.archive.org/web/20211205192035/https://tanifund.com/blog/pinjaman/pahami-risiko-untuk-menjadi-pendana-yang-cermat",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "G003__p2_uji_1a47da68.txt (artikel SWA: 'Sejak berdiri' tanpa tahun; 'sejak bulan April 2017' adalah awal pembiayaan proyek, bukan tahun berdiri)",
+     "G003__p2_ojk_cabut_izin.txt (pengumuman OJK tanpa tahun berdiri)",
+     "G003__blog_* dan G003__p2_uji_91aa99dc.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "G003__p2_uji_78e7ddca.txt (Kontan: hanya menyebut TaniFund anak perusahaan TaniHub Group, tanpa susunan saham)",
+     "G003__p2_uji_273fcca2.txt (halaman dokumen pihak ketiga, tidak memuat susunan saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G003__p2_ojk_cabut_izin.txt (tidak ada angka modal)",
+     "laporan keuangan belum tersimpan sebagai berkas resmi"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada seluruh berkas G003 (tidak ada hasil)",
+     "G003__blog_* dan G003__p2_uji_91aa99dc.txt (tidak ada ISO atau sertifikasi lain)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G003__p2_uji_1a47da68.txt, G003__p2_uji_78e7ddca.txt, G003__p2_ojk_cabut_izin.txt (tidak ada asosiasi, AFPI tidak disebut)"
+    ],
+    "laporan_keuangan": [
+     "G003__p2_ojk_cabut_izin.txt (pengumuman pencabutan izin tanpa angka keuangan)",
+     "G003__p2_uji_273fcca2.txt (halaman Scribd pihak ketiga yang menyebut laporan keuangan 31 Desember 2021 dan judul kasus 'Rekayasa Laporan Keuangan'; bukan publikasi resmi perusahaan, tidak dikutip)",
+     "G003__live_01.txt (situs zendejasbarandgrill.com, halaman menu; bukan situs TaniFund, tidak dipakai)"
+    ]
+   },
+   "catatan": "Entitas gagal: izin dicabut OJK (KEP-19/D.06/2024 sudah tercatat di isian riwayat). G003__live_01.txt berasal dari domain zendejasbarandgrill.com (halaman menu restoran), jadi tidak dipakai. Halaman Scribd (G003__p2_uji_273fcca2.txt) dan judul kasus 'Rekayasa Laporan Keuangan' adalah dokumen pihak ketiga, dipakai hanya sebagai penelusuran. Laporan keuangan resmi tidak ditemukan di sumber yang tersimpan. Angka Rp 86,8 miliar dan 1.500 petani berasal dari Kontan dan belum dicek ke laporan resmi."
+  },
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "biaya": {
+     "isi": "Situs meminta penerima dana mempertimbangkan tingkat margin pendanaan dan biaya lainnya sesuai kemampuan melunasi pembiayaan (arsip Wayback 22 Mei 2024). Besaran margin dan biaya tidak disebut.",
+     "kutipan": "Penerima Dana harus mempertimbangkan tingkat margin pendanaan dan biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.",
+     "berkas": "S035__pinjaman_tata_cara.txt",
+     "url": "https://web.archive.org/web/20240522145342/https://lahansikam.co.id/pinjaman/tata_cara",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Lahan Sikam berdiri sejak 17 Februari 2018 berdasarkan Akta Pendirian No. 01 (halaman Sejarah, arsip Wayback 12 April 2024).",
+     "kutipan": "Berdiri sejak 17 Februari 2018 (berdasarkan Akta Pendirian No. 01 yang dibuat dihadapan Notaris Merlia Diaz Endika SH., M.Kn )",
+     "berkas": "S035__p2_wb_20240412_sejarah.txt",
+     "url": "https://web.archive.org/web/20240412150126/https://lahansikam.co.id/sejarah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Halaman publikasi resmi (arsip Wayback 12 April 2024) mencantumkan laporan keuangan audited tahun buku 2019, 2020, 2021, dan 2022 dengan opini wajar. Tahun 2019 sampai 2021 diaudit KAP Amachi Arifin Mardani & Muliadi; 2022 oleh KAP Arifin Anissa Mardani & Muchammad. Angka pokok (pendapatan, laba, aset, ekuitas) belum bisa dikutip karena PDF laporan tidak terbaca teksnya.",
+     "kutipan": "Opini Laporan Keuangan terlampir menyajikan secara Wajar, dalam semua hal yang material, Posisi keuangan PT Lampung Berkah Finansial Teknologi tanggal 31 Desember 2019",
+     "berkas": "S035__p2_wb_20240412_publikasi_lk.txt",
+     "url": "https://web.archive.org/web/20240412150715/https://lahansikam.co.id/informasi/publikasi/laporan-keuangan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S035__pinjaman_tata_cara.txt, S035__informasi_syarat_dan_ketentuan.txt, S035__menu_pendana_syarat_ketentuan.txt (hanya skema bagi hasil antara pendana dan RELASI, tidak menyebut pendapatan platform)",
+     "grep 'pendapatan|keuntungan|imbal|margin|provisi|biaya platform' pada seluruh berkas S035 (tidak ada sumber pendapatan Lahan Sikam)"
+    ],
+    "pemegang_saham": [
+     "S035__p2_wb_20191020_tentang_kami.txt dan S035__p2_wb_20240412_sejarah.txt (tidak ada susunan saham)",
+     "arsip.py daftar lahansikam.co.id (tidak ada halaman kepemilikan)"
+    ],
+    "modal_disetor_aktual": [
+     "S035__p2_wb_20240412_publikasi_lk.txt (hanya daftar periode dan opini, tanpa angka modal)",
+     "PDF laporan keuangan 2019 sampai 2022 (data_assets/laporan_keuangan dan menu_pendana/showLaporanKeuangan): arsip.py ambil dicoba untuk 2021 dan 2022, hasil 0 karakter teks"
+    ],
+    "kinerja_penyaluran": [
+     "dataset entitas S035_pt_lampung_berkah_finansial_teknologi.txt memuat 'Jumlah Penyaluran (Sejak Berdiri)' dengan nilai Rp. 0, tetapi berkas itu tidak punya baris Sumber dan tidak bisa dikutip",
+     "S035__p2_wb_20240412_sejarah.txt dan S035__p2_wb_20191020_tentang_kami.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "dataset entitas S035_pt_lampung_berkah_finansial_teknologi.txt memuat 'Sertifikasi ISO 27001:2022', tetapi tidak ada halaman tersimpan dengan Sumber URL yang memuatnya; tidak dikutip",
+     "grep 'ISO|sertifikat' pada berkas sumber S035 (tidak ada hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "dataset entitas S035_pt_lampung_berkah_finansial_teknologi.txt memuat 'anggota dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)', tetapi tidak ada halaman tersimpan dengan Sumber URL yang memuatnya; tidak dikutip",
+     "grep 'AFPI|anggota' pada berkas sumber S035 (tidak ada hasil)"
+    ],
+    "mitra_kerja_sama": [
+     "S035__p2_wb_20240412_sejarah.txt dan S035__p2_wb_20191020_tentang_kami.txt (hanya 'mitra strategis' tanpa nama)",
+     "S035__live_01.txt (halaman depan, tanpa nama mitra)"
+    ]
+   },
+   "catatan": "Dataset entitas (S035_pt_lampung_berkah_finansial_teknologi.txt) memuat klaim AFPI, ISO 27001:2022, dan penyaluran Rp 0 tanpa baris Sumber, sehingga tidak dikutip. Situs (S035__p2_wb_20240412_publikasi_lk.txt) juga memuat peringatan penipuan yang mengatasnamakan Lahansikam dan menyatakan tidak memiliki aplikasi untuk peminjam dan pendanaan. Laporan keuangan PDF tidak terbaca teksnya; angka pokok belum ada. Penjelasan skema bagi hasil bukan pendapatan platform, sehingga pendapatan tetap kosong. Situs live_01 hanya berisi halaman depan singkat."
+  },
+  {
+   "kode": "S068",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited PT Fidac Inovasi Teknologi untuk tahun buku 2023 dan 2022, disertai laporan auditor independen (dokumen PDF di minjem.com, arsip Wayback 8 Agustus 2024). Angka pokok (pendapatan, laba rugi, aset, ekuitas, modal) belum bisa dikutip karena halaman angka tidak terbaca teksnya.",
+     "kutipan": "LAPORAN KEUANGAN PADA DAN UNTUK TAHUN YANG BERAKHIR TANGGAL 31 DESEMBER 2023 DAN 2022 BESERTA LAPORAN AUDITOR INDEPENDEN",
+     "berkas": "S068__p2_wb_20240808_lk_2023.txt",
+     "url": "https://web.archive.org/web/20240808150037/https://minjem.com/wp-content/uploads/2024/07/Report-audited-PT-Fidac-Inovasi-Teknologi-31-Des-2023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S068__tentang.txt, S068__id_syarat_ketentuan.txt, S068__id_kebijakan_privasi.txt, S068__cara_menyiapkan_dana_darurat.txt, S068__kontak_3_2.txt (tidak ada sumber pendapatan)",
+     "S068__p2_wb_20240808_lk_2023.txt (hanya daftar isi laporan keuangan, angka laba rugi tidak terbaca)"
+    ],
+    "biaya": [
+     "S068__id_syarat_ketentuan.txt dan S068__id_kebijakan_privasi.txt (grep 'biaya|fee|bunga' tidak menemukan struktur biaya)",
+     "S068__cara_menyiapkan_dana_darurat.txt (artikel edukasi, tanpa biaya platform)"
+    ],
+    "pemegang_saham": [
+     "S068__tentang.txt (ada judul 'Pemegang Saham' tetapi nama dan persentase tidak terbaca di teks tersimpan)",
+     "akta PDF minjem.com (arsip.py ambil S068 20230608025059, hasil 116 karakter, tidak tersimpan)"
+    ],
+    "modal_disetor_aktual": [
+     "akta PDF minjem.com (arsip.py ambil, 116 karakter, tidak tersimpan)",
+     "S068__p2_wb_20240808_lk_2023.txt (hanya daftar isi, tanpa angka modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S068__tentang.txt (hanya TKB90 99,5%, tanpa angka penyaluran)",
+     "S068__kontak_3_2.txt (hanya TKB0, TKB30, TKB60, TKB90, tanpa penyaluran)"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada seluruh berkas S068 (tidak ada hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S068__id_kebijakan_privasi.txt baris 65 menyebut AFPI untuk pelaporan informasi akun, bukan keanggotaan; tidak dipakai",
+     "grep 'anggota|AFPI' pada berkas S068 (tidak ada pernyataan keanggotaan)"
+    ]
+   },
+   "catatan": "Entitas sukses. Laporan keuangan PDF 2020, 2021, dan 2022 ada di arsip Wayback (wp-content/uploads 2023), tetapi hanya 2023 yang berhasil disimpan sebagai teks; 2022 menghasilkan 0 karakter. Angka laporan tidak bisa dikutip karena halaman angka berupa gambar. Akta pendirian tidak terbaca teksnya. Halaman Tentang Kami (2023) memuat direksi dan komisaris, tetapi itu sudah ada di isian rencana_sdm, sehingga tidak dicatat ulang."
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {
+    "tkb90": {
+     "isi": "Halaman Tentang Kami Danain (diakses 19 Desember 2026) menampilkan TKB 30, TKB 0, TKB 90, dan TKB 60 masing-masing 100 persen. Nilai TKB 90 tercatat 100 persen pada halaman tersebut.",
+     "kutipan": "TKB 30 100% TKB 0 100% TKB 90 100%",
+     "berkas": "S032__p2_live_tentang_kami.txt",
+     "url": "https://www.danain.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Situs meminta peminjam mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai kemampuan melunasi pinjaman (halaman beranda Danain, diakses 19 Desember 2026). Besaran bunga dan biaya tidak disebut.",
+     "kutipan": "Peminjam harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.",
+     "berkas": "S032__live_01.txt",
+     "url": "https://www.danain.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S032__live_01.txt dan S032__p2_live_tentang_kami.txt (hanya imbal hasil pendana 8-9% p.a. dan bunga pinjaman, tanpa sumber pendapatan platform)",
+     "S032__carakerja.txt, S032__faq.txt, S032__team.txt (kalimat risiko tanpa sumber pendapatan)"
+    ],
+    "modal_disetor_aktual": [
+     "S032__p2_live_tentang_kami.txt dan S032__team.txt (tidak ada angka modal)",
+     "cari: \"PT Mulia Inovasi Digital\" laporan keuangan (hasil tidak relevan, bukan perusahaan ini)"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada seluruh berkas S032 (tidak ada hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|anggota' pada seluruh berkas S032 (tidak ada hasil)"
+    ],
+    "laporan_keuangan": [
+     "S032__p2_live_laporan_keuangan.txt (https://www.danain.co.id/laporan-keuangan: halaman 404 'Tidak Ditemukan')",
+     "arsip.py daftar danain.co.id \"riplay|laporan|keuangan|financial|audit|.pdf|pendanaan\" (hanya KebijakanPrivasi.pdf, Syarat Danain Emas, listpendanaan, pendanaan; tidak ada laporan)",
+     "cari: \"PT Mulia Inovasi Digital Danain laporan keuangan\" (hasil dari perusahaan lain yang namanya mirip, tidak dipakai)"
+    ]
+   },
+   "catatan": "RIPLAY tidak tersedia: https://www.danain.co.id/riplay mengembalikan 404 (S032__p2_live_riplay.txt), sehingga biaya dan tenor resmi dari RIPLAY tidak bisa dikutip. Isian biaya memakai pernyataan umum situs. Hasil pencarian untuk laporan keuangan menampilkan muliabogaraya.com dan muliaindustrindo.com, yaitu perusahaan lain, sehingga tidak dipakai."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Situs menyatakan AdaKami tidak mengenakan potongan biaya di awal pinjaman, menerapkan cicilan tetap 30 hari per periode, dan menyampaikan seluruh biaya secara transparan sejak awal pengajuan (halaman beranda, diakses 19 Desember 2026). Besaran biaya tidak disebut di halaman.",
+     "kutipan": "AdaKami tidak mengenakan potongan biaya di awal pinjaman",
+     "berkas": "S064__live_01.txt",
+     "url": "https://www.adakami.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2025 (PDF resmi di static.adakami.id, dalam jutaan rupiah): pendapatan 2.058.494; laba bersih tahun berjalan 112.007; jumlah aset 1.243.651 per 31 Desember 2025.",
+     "kutipan": "Pendapatan 2.058.494 ... Laba Bersih Tahun Berjalan 112.007 ... Jumlah Aset 1.243.651",
+     "berkas": "S064__live_pdf_03.txt",
+     "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Situs RIPLAY AdaKami menyatakan perusahaan terdaftar sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan Asosiasi Fintech Indonesia (AFTECH).",
+     "kutipan": "terdaftar sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "S064__live_04.txt",
+     "url": "https://www.adakami.id/riplay/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Halaman About AdaKami mencatat memperoleh sertifikasi ISO 27001:2022 pada Juni (tahun tidak tertulis di potongan ini) sebagai komitmen manajemen keamanan informasi.",
+     "kutipan": "Memperoleh sertifikasi ISO 27001:2022 sebagai wujud komitmen dalam menerapkan standar internasional sistem manajemen keamanan informasi",
+     "berkas": "S064__live_03.txt",
+     "url": "https://www.adakami.id/about/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S064__live_03.txt (halaman About: garis waktu 2018 sampai 2025 tanpa kalimat pendirian; tahun berdiri tidak dinyatakan)",
+     "S064__live_01.txt, S064__live_05.txt (FAQ) dan S064__live_04.txt (RIPLAY): tidak ada tahun berdiri"
+    ],
+    "pemegang_saham": [
+     "S064__live_03.txt (hanya judul 'Informasi Pemegang Saham' tanpa nama atau persentase di teks tersimpan)",
+     "S064__live_pdf_01.txt sampai S064__live_pdf_03.txt (ringkasan laporan posisi keuangan tanpa rincian saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S064__live_pdf_01.txt sampai S064__live_pdf_03.txt (ringkasan tanpa angka modal disetor)",
+     "S064__live_03.txt (hanya 'Rp 82,77 Triliun' nilai pendanaan tersalurkan, bukan modal)"
+    ],
+    "tkb90": [
+     "grep 'TKB' pada seluruh berkas S064 (hanya label 'Periksa TKB' pada blog, tanpa nilai)",
+     "S064__live_01.txt dan S064__live_03.txt (tidak ada nilai TKB90 pada teks tersimpan)"
+    ],
+    "mitra_kerja_sama": [
+     "S064__live_01.txt (bagian 'Regulator, Keanggotaan, dan Sertifikasi' hanya menyebut 'Rekanan' tanpa nama)",
+     "S064__live_03.txt (kegiatan dengan PT BNI Tbk untuk penghargaan, bukan kerja sama usaha; tidak dipakai)"
+    ]
+   },
+   "catatan": "Entitas sukses. Laporan keuangan 2023 (S064__live_pdf_01.txt: pendapatan 2.239.580, laba bersih 268.550) dan 2024 (S064__live_pdf_02.txt: pendapatan 1.747.936, laba bersih (13.132)) juga tersedia sebagai teks, tetapi isian laporan_keuangan memakai tahun buku 2025 karena terbaru. Angka dalam jutaan rupiah. Pernyataan keanggotaan AFPI diambil dari RIPLAY, bukan dari blog (blog hanya menyebut saran AFPI)."
+  },
+  {
+   "kode": "S060",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun 2025 yang dimuat di halaman Tentang Kami danai.id (diakses 19 Desember 2026): total aset Rp 17.480.044.062; ekuitas Rp 16.182.045.426; pendapatan Rp 12.236.508.201; laba komprehensif Rp (4.588.995.530); opini audit 2025 wajar tanpa pengecualian.",
+     "kutipan": "Total Aset 17.480.044.062 ... Ekuitas 16.182.045.426 ... Pendapatan 12.236.508.201 ... Laba Komprehensif (4.588.995.530) ... Opini Audit 2025 Wajar tanpa pengecualian",
+     "berkas": "S060__live_02.txt",
+     "url": "https://www.danai.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tkb90": {
+     "isi": "Halaman Tentang Kami danai.id (arsip Wayback 4 Agustus 2020) mencantumkan TKB90 sebesar 98,78 persen. Arsip 2019 menulis TKB90 = 100 persen; nilai terkini tidak ditemukan di sumber yang tersimpan.",
+     "kutipan": "TKB90=98.78% TKB90=98.78%",
+     "berkas": "S060__tambahan_3.txt",
+     "url": "https://web.archive.org/web/20200804075447/https://danai.id/tentang-kami.xhtml",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S060__live_05.txt (pinjaman individu) dan S060__live_pdf_01.txt (RIPLAY pendanaan): 'Bunga Pendanaan' menjelaskan bunga untuk pemberi dana, bukan pendapatan platform",
+     "S060__live_02.txt: total pendapatan 2025 tercatat, tetapi tanpa rincian sumber (bunga, biaya platform), sehingga tidak diisikan ke pendapatan",
+     "grep 'biaya platform|komisi|fee|sumber pendapatan' pada seluruh berkas S060 (tidak ada hasil)"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'modal disetor|modal dasar' pada seluruh berkas S060 (tidak ada hasil)",
+     "S060__live_02.txt (laporan posisi keuangan 2025 tanpa rincian modal disetor)"
+    ],
+    "kinerja_penyaluran": [
+     "S060__live_01.txt (blok 'Nilai Pendanaan Tersalurkan' tampil 'Rp -' dan '-', tanpa angka)",
+     "S060__live_02.txt sampai S060__live_11.txt (blok Informasi Statistik kosong atau sama, tidak ada angka)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S060__live_01.txt baris 353: 'Anggota dari:' diikuti logo tanpa nama asosiasi dalam teks tersimpan",
+     "grep 'AFPI|AFTECH|asosiasi' pada seluruh berkas S060 (tidak ada nama asosiasi)"
+    ]
+   },
+   "catatan": "Entitas sukses. Angka laporan keuangan 2025 berasal dari halaman situs (live_02), bukan dari PDF laporan. Blok statistik penyaluran di situs tampil tanpa angka. Nilai TKB90 terbaru tidak tersedia, sehingga isian tkb90 memakai arsip 2020."
+  },
+  {
+   "kode": "S077",
+   "nama_pt": "PT Idana Solusi Sejahtera",
+   "fakta": {
+    "sertifikasi": {
+     "isi": "Situs Cairin mencantumkan ISO Certificate: ISO/IEC 27001:2022 pada blok Regulator, Sertifikasi dan Keanggotaan (halaman beranda, diakses 19 Desember 2026).",
+     "kutipan": "ISO Certificate: ISO/IEC 27001:2022",
+     "berkas": "S077__live_01.txt",
+     "url": "https://www.cairin.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S077__live_01.txt sampai S077__live_09.txt (hanya alamat kantor di Jakarta Selatan dan klausul umum; tidak ada cakupan wilayah layanan)",
+     "S077__live_pdf_01.txt dan S077__live_pdf_02.txt (laporan keuangan, tanpa wilayah)",
+     "grep 'wilayah|kota|provinsi|jabodetabek|jawa|sumatera' pada seluruh berkas S077 (hanya alamat dan klausul Peristiwa Keadaan Memaksa)"
+    ],
+    "modal_disetor_aktual": [
+     "S077__live_pdf_01.txt dan S077__live_pdf_02.txt (ringkasan posisi keuangan tanpa modal disetor)",
+     "grep 'modal|disetor' pada S077__live_pdf_0*.txt dan S077__live_04.txt (tidak ada hasil)"
+    ],
+    "tkb90": [
+     "S077__tambahan_1.txt, S077__tambahan_2.txt, S077__tambahan_3.txt (arsip Wayback 27 Januari 2022: baris 'TKB90:' kosong tanpa nilai, diperbarui 16 Juli 2021)",
+     "S077__live_01.txt sampai S077__live_09.txt (grep 'TKB' tidak menemukan nilai)"
+    ],
+    "mitra_kerja_sama": [
+     "S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt (blok 'Mitra Kami' tanpa nama mitra di teks tersimpan, hanya logo)"
+    ]
+   },
+   "catatan": "Entitas sukses. Laporan keuangan 2025 ada di S077__live_pdf_02.txt (pendapatan 275.344.533.007; jumlah aset 67.534.949.584; ekuitas 28.370.184.199, dalam rupiah). Isian laporan_keuangan sudah ada dan tidak diubah. Nilai TKB90 pada arsip Wayback tidak tercantum, sehingga tkb90 tetap kosong."
+  },
+  {
+   "kode": "S059",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "PT Qazwa Mitra Hasanah didirikan berdasarkan Akta No. 12 tanggal 16 Maret 2018 (catatan atas laporan keuangan audited, arsip Wayback 2024).",
+     "kutipan": "didirikan berdasarkan Akta No. 12 Tanggal 16 Maret 2018",
+     "berkas": "S059__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited PT Qazwa Mitra Hasanah tahun buku 2025 (dengan perbandingan 2024), dalam rupiah: jumlah aset per 31 Desember 2025 Rp 15.719.821.020 dan jumlah ekuitas Rp 15.143.230.920.",
+     "kutipan": "JUMLAH ASET 15.719.821.020 ... JUMLAH EKUITAS 15.143.230.920",
+     "berkas": "S059__live_pdf_07.txt",
+     "url": "https://qazwa.id/documents/LAI_PT_Qazwa_Mitra_Hasanah_GA_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada seluruh berkas S059: hanya definisi 'Sertifikat Elektronik' di syarat dan ketentuan (S059__live_06.txt), tanpa sertifikasi perusahaan",
+     "S059__live_01.txt sampai S059__live_07.txt (beranda, tentang kami, FAQ, kebijakan: tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S059__live_06.txt: AFPI disebut sebagai 'asosiasi resmi' dalam definisi, tanpa pernyataan Qazwa sebagai anggota; tidak dipakai",
+     "S059__live_02.txt (tentang kami) dan S059__live_01.txt (beranda): tidak ada pernyataan keanggotaan asosiasi",
+     "grep 'anggota AFPI|terdaftar sebagai anggota|AFTECH' pada seluruh berkas S059 (tidak ada hasil)"
+    ],
+    "mitra_kerja_sama": [
+     "S059__live_01.txt dan S059__live_02.txt (hanya 'Mitra Kredibel' yang merujuk UMKM dan properti, tanpa nama mitra korporasi)",
+     "S059__live_02.txt baris 45 sampai 46 berisi nama pemegang saham (PT Indo Mitra Hasanah, PT Tekno Mitra Hasanah), bukan mitra kerja sama; tidak dipakai"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 berasal dari PDF audit yang tersimpan sebagai teks (S059__live_pdf_07.txt). Angka pendapatan usaha tidak dikutip karena baris catatan terpotong di kutipan. Pemegang saham dan modal sudah ada di isian lain. Entitas ini sukses dan tidak ada isian riwayat."
+  },
+  {
+   "kode": "S023",
+   "nama_pt": "PT Bursa Akselerasi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S023__live_01.txt (beranda indofund.id, 31 KB): hanya contoh plafon produk 'hingga Rp 200 juta' dan testimoni, tanpa total penyaluran",
+     "S023__live_04.txt (tentang profil) dan S023__p2_profil_www.txt (tentang profil www): tidak ada angka penyaluran",
+     "S023__p2_lk_s3_2022.txt dan S023__p2_lk_s3_2022_ocr.txt (laporan keuangan 2022): hanya rencana 'Meningkatkan penyaluran pinjaman', tanpa angka penyaluran kumulatif",
+     "grep 'penyaluran|tersalur|total pendanaan|nilai pendanaan|miliar|triliun' pada seluruh berkas S023 (tidak ada angka)",
+     "arsip.py daftar indofund.id \"tkb|statistik|tentang|profil|penyaluran|pendanaan-tersalur\" (tidak ada tangkapan Wayback)",
+     "cari: \"Indofund TKB90 tingkat keberhasilan bayar pendanaan tersalurkan\" (hanya artikel umum tentang TKB90, tidak memuat data Indofund)"
+    ],
+    "tkb90": [
+     "grep 'TKB' pada seluruh berkas S023 (tidak ada nilai TKB)",
+     "S023__live_01.txt sampai S023__live_15.txt (tidak ada halaman statistik TKB; kalimat 'TKB' tidak muncul)",
+     "arsip.py daftar indofund.id (tidak ada tangkapan halaman statistik)",
+     "cari: \"Indofund TKB90\" (tidak ditemukan nilai untuk Indofund)"
+    ]
+   },
+   "catatan": "Entitas sukses dengan isian_kosong kosong. Dari dua isian tambahan yang belum ada, keduanya tidak tersedia di sumber publik yang tersimpan. Laporan keuangan 2022 sudah ada di isian lain (tidak diulang). Hasil cari hanya memuat artikel umum, tidak dikutip."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-079
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pengguna smartphone Android di Indonesia.
+
+Calon pelanggan awal: Pengguna berusia produktif 18 sampai 55 tahun.
+
+Produk: Pinjaman [platform] berupa [nama] (KTA).
+
+Layanan: Produk Pinjaman UMKM dengan limit tinggi dan tenor panjang.
+
+Saluran: Aplikasi [platform] di Google Play Store.
+
+Wilayah: Berdomisili di wilayah Indonesia (WNI).
+
+Jenis pendanaan: Campuran: pinjaman konsumtif dan pinjaman produktif (UMKM).
+
+Sumber pendapatan: Bunga 0,2% sampai 0,3% per hari dari nilai pinjaman.
+
+Struktur biaya: Beban usaha 2025 vs 2024: beban pemasaran Rp18.089.307.097 (2025) dan Rp35.441.026.034 (2024); beban administrasi dan umum Rp14.189.176.438 (2025) dan Rp23.842.266.702 (2024).
+
+Tenor dan plafon: Pinjaman mulai dari Rp 10 juta sampai Rp 100 juta dengan tenor 61 sampai 360 hari (produk UMKM).
+
+Penanganan gagal bayar: Pinjaman hanya diberikan kepada pemohon yang lolos uji kelayakan kredit dan verifikasi data.
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi pengguna setelah mendapat persetujuan pengguna.
+
+SDM: Didirikan oleh berbagai tim generasi digital natives dengan pengalaman yang luas; jumlah karyawan dan direksi tidak tercantum.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 100.000 lembar saham, sebesar Rp10.000.000.000 (laporan keuangan 2025, per 31 Desember 2025 dan 2024).
+

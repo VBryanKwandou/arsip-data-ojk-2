@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-082
+
+Deskripsi singkat: [platform] memberikan solusi pinjaman untuk pengembangan usaha dan kelancaran arus kas bisnis.
+
+Segmen pelanggan: Peminjam dapat berupa perorangan atau perusahaan (sasaran UMKM dan usaha bisnis).
+
+Calon pelanggan awal: Calon peminjam mendaftar sebagai perorangan atau perusahaan dengan nama sesuai KTP dan nomor telepon, kemudian membuat sandi akun.
+
+Produk: Pinjaman modal usaha tanpa agunan hingga Rp2 miliar dengan dokumen persyaratan minim, dapat dicicil 3 sampai 12 bulan (arsip 21 April 2021).
+
+Layanan: Pengajuan dan proses dilakukan online melalui aplikasi [platform] di smartphone.
+
+Saluran: Aplikasi tersedia 24 jam sehari.
+
+Wilayah: Layanan ditawarkan untuk UMKM di Indonesia (nasional); cakupan provinsi tidak dirinci. Kantor pusat di Jakarta Pusat.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga pinjaman disesuaikan dengan credit risk rating; penyelenggara memperoleh komisi 1%.
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Rentang [platform] sampai Rp 2.000.000.000 pada simulasi.
+
+Penanganan gagal bayar: Penilaian risiko kredit memakai credit risk rating sheet untuk tiap peminjam.
+
+Perlindungan data: Melindungi kerahasiaan dan keamanan seluruh data pribadi pengguna.
+
+SDM: [nama] menjabat Komisaris Utama di [platform].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

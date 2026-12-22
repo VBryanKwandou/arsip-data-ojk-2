@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-060
+
+Deskripsi singkat: Fintech P2P lending bernama [platform].
+
+Segmen pelanggan: Karyawan perusahaan mitra yang membutuhkan pinjaman dana.
+
+Calon pelanggan awal: Calon peminjam adalah pegawai tetap perusahaan mitra dengan gaji tetap.
+
+Produk: Produk [platform] multiguna [nama] (LPBBTI/Pindar) dengan pilihan tenor dan jumlah [platform] sesuai kebutuhan; pencairan via transfer ke rekening bank, pembayaran via [nama].
+
+Layanan: Pembayaran angsuran dengan pemotongan gaji karyawan atas persetujuan manajemen perusahaan mitra.
+
+Saluran: Pendaftaran melalui situs [platform].[situs].
+
+Wilayah: Kantor operasional di Jakarta dan Yogyakarta; kantor pusat di Jakarta Selatan. Halaman tidak merinci wilayah layanan (diakses 19 Des 2026).
+
+Jenis pendanaan: Konsumen (pinjaman karyawan).
+
+Sumber pendapatan: Biaya administrasi dan provisi serta biaya asuransi dikenakan saat pengajuan pinjaman.
+
+Struktur biaya: Biaya administrasi 5% dari pokok pinjaman (contoh simulasi: pinjaman Rp1.000.000 tenor 30 hari, admin Rp50.000, PPN 11% atas biaya admin Rp5.500). Biaya lain: tanda tangan elektronik, e-meterai, pajak; denda keterlambatan sesuai perjanjian (RIPLAY 2026).
+
+Tenor dan plafon: [nama] 200.000 sampai Rp 100.000.000; jangka waktu 30, 60, 90, 120, 150, dan 180 hari; suku bunga mulai 0,03%* - 0,3% (sudah termasuk biaya admin; * hanya pelanggan terpilih).
+
+Penanganan gagal bayar: Setiap pengajuan pinjaman dinilai dengan credit scoring dan dikonfirmasi kepada calon peminjam.
+
+Perlindungan data: Informasi pribadi disimpan dengan aman di wilayah Republik Indonesia; pengiriman ke luar negeri sesuai peraturan dan UU PDP 27/2022; data hanya diakses setelah persetujuan Pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

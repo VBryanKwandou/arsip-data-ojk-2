@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-104
+
+Deskripsi singkat: [platform] sebagai penyelenggara fintech P2P lending.
+
+Segmen pelanggan: Pelaku usaha kecil dan menengah (UKM).
+
+Calon pelanggan awal: Usaha yang sudah berjalan lebih dari 1 tahun dan berlokasi di Jabodetabek, Banten, atau Bandung.
+
+Produk: Pinjaman Karyawan; Pinjaman Multiguna dan Konsumtif; Online Merchant Financing (modal kerja seller online); Pinjaman Bisnis (Invoice, Receivable/PO/SPK/Kontrak, Inventory, [produk] Financing); Supply Chain Financing; Distributor/Buyer Financing; [produk] Bisnis.
+
+Layanan: Penilaian laporan keuangan calon peminjam dengan cross check ke rekening koran.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Di luar wilayah itu hanya bisa menggunakan layanan untuk pinjaman di atas Rp200 juta.
+
+Jenis pendanaan: Produktif (UMKM).
+
+Sumber pendapatan: Penerima dana membayar bunga dan biaya administrasi (kompetitif dan fleksibel); pemberi dana tanpa biaya tambahan memberi [platform] tetapi pengembalian dana lender ke rekening dikenakan biaya administrasi.
+
+Struktur biaya: Halaman ajukan pinjaman menyebut bunga dan biaya administrasi yang kompetitif dan fleksibel, tanpa angka.
+
+Tenor dan plafon: Contoh kampanye pinjaman usaha: jumlah pinjaman Rp1.800.000 dengan tenor 12 bulan dan bunga efektif 12.00 persen. Halaman tidak menyebut plafon minimal atau maksimal.
+
+Penanganan gagal bayar: Menggunakan proteksi asuransi 99% dari pokok pinjaman.
+
+Perlindungan data: Data pribadi disimpan dengan enkripsi sesuai standar ISO 27001, di pusat data dan pusat pemulihan bencana di Indonesia, minimal 5 tahun setelah pengguna berakhir; hanya diakses setelah persetujuan.
+
+SDM: [nama] adalah CEO sekaligus Co-Founder [platform].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

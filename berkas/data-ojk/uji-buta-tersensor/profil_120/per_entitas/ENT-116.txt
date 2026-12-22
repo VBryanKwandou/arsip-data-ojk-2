@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-116
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pemberi pinjaman dan peminjam. Pemberi pinjaman yang belum berpengalaman disarankan tidak memakai layanan ini.
+
+Calon pelanggan awal: Syarat usia pengguna (arsip Kebijakan Privasi 2020): pengguna harus berusia 21 tahun ke atas.
+
+Produk: Pinjaman konsumtif dan pinjaman produktif.
+
+Layanan: Seleksi, analisa, dan persetujuan pengajuan pinjaman, serta penyediaan escrow account untuk dana pinjaman.
+
+Saluran: Aplikasi [platform] yang diunduh dari Playstore dan App Store.
+
+Wilayah: Layanan ditujukan untuk orang yang berdomisili di Indonesia.
+
+Jenis pendanaan: Campuran: pinjaman konsumtif dan produktif.
+
+Sumber pendapatan: Total bunga pinjaman: konsumtif 0,3% per hari dan produktif 0,1% per hari; bagian platform tidak disebut.
+
+Struktur biaya: Suku bunga pinjaman menurut halaman RIPLAY situs (diakses 2026-12-19): 0,3% per hari untuk konsumtif dan 2% per bulan untuk produktif.
+
+Tenor dan plafon: Tenor pinjaman konsumtif 14 sampai 21 hari dan produktif 90 sampai 180 hari; plafon tidak disebut.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga yang menanggung.
+
+Perlindungan data: Data dilindungi dengan firewall, encrypted data, dan TLS ([nama]).
+
+SDM: Didukung tim yang berpengalaman, berkompeten, dan berkomitmen; jumlah karyawan dan direksi tidak disebut.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

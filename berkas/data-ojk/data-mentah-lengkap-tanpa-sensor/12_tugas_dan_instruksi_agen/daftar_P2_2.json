@@ -1,0 +1,900 @@
+{
+ "batch": "P2_2",
+ "entitas": [
+  {
+   "kode": "S066",
+   "label": "sukses",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "aplikasi": "BantuFazz",
+   "situs": "www.bantufazz.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "deskripsi_singkat",
+     "isi": "Platform LPBBTI (pendanaan bersama berbasis teknologi informasi) konvensional bernama BantuFazz, dikelola badan hukum Indonesia yang di situs resmi tertulis PT Kami Inovasi Fintek.",
+     "kutipan": "PT Kami Inovasi Fintek adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI secara konvensional dengan nama platform yaitu “BantuFazz”;",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "segmen",
+     "isi": "Peminjam individu (penerima dana perorangan) dan pemberi dana institusi.",
+     "kutipan": "Total Peminjam Individu...Pemberi Dana Institusi",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk",
+     "isi": "Pinjaman digital melalui aplikasi dengan limit tertinggi hingga 80.000.000 Rupiah.",
+     "kutipan": "Limit tertinggi hingga ​80.000.000 Rupiah.",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "layanan",
+     "isi": "Pengajuan dan persetujuan secara digital; dana setelah persetujuan langsung ditransfer ke akun peminjam; tersedia pendaftaran lewat aplikasi di Google Play atau App Store.",
+     "kutipan": "Pengajuan mudah, persetujuan cepat — kapan saja, di mana saja...Setelah persetujuan, dana akan langsung ditransfer ke akun Anda.",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Plafon tertinggi 80.000.000 Rupiah; tenor tidak disebut di halaman.",
+     "kutipan": "Limit tertinggi hingga ​80.000.000 Rupiah.",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dana dan penerima dana bila terjadi wanprestasi; seluruh risiko pendanaan ditanggung pemberi dana; pembayaran tepat waktu menjaga skor kredit.",
+     "kutipan": "BantuFazz menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Data pribadi pengguna hanya diakses, disimpan, dikelola dan diproses setelah persetujuan pengguna; akses gawai terbatas pada kamera, lokasi, dan mikrofon.",
+     "kutipan": "BantuFazz hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Kantor Pusat dan Kantor Pengaduan: Sequis Tower Lt 16, Jl. Jend. Sudirman Kav. 71, SCBD, Kebayoran Baru, Jakarta Selatan 12190.",
+     "kutipan": "Sequis Tower Lt 16.",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Nilai akumulasi pendanaan sejak berdiri 2,81T+; total peminjam individu sejak berdiri 329.302; 12 pemberi dana institusi (tanggal akses halaman 7 Des 2026).",
+     "kutipan": "2,81T+...Nilai Akumulasi Pendanaan Sejak Berdiri...329.302...Total Peminjam Individu",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Layanan pelanggan 021-30077080; WhatsApp resmi +62 821-2106-221; Senin-Sabtu 08:00-19:30; pengaduan tidak dikenai biaya.",
+     "kutipan": "Layanan pelanggan: 021-30077080",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan_lain",
+     "isi": "WhatsApp resmi BantuFazz",
+     "kutipan": "WhatsApp Resmi BantuFazz: +62 821-2106-221",
+     "berkas_lama": "S066__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G029",
+   "label": "gagal",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "aplikasi": "iKredo",
+   "situs": "www.ikredo.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G014",
+   "label": "gagal",
+   "nama_pt": "PT Satrio Jaya Persada",
+   "aplikasi": "Tree+",
+   "situs": "www.treeplus.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G016",
+   "label": "gagal",
+   "nama_pt": "PT Newline Fintech Indonesia",
+   "aplikasi": "ProsperiTree",
+   "situs": "www.prosperitree.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Warga Negara Indonesia berusia 21-50 tahun ber-KTP, memiliki pekerjaan atau kegiatan usaha, serta tidak punya kredit macet aktif di penyelenggara P2P lain (Pusat Bantuan, arsip 2021).",
+     "kutipan": "Calon Pemohon berusia 21-50 Tahun dan memiliki Kartu Tanda Penduduk.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "wilayah",
+     "isi": "Pemohon boleh tinggal dan menetap di seluruh Indonesia.",
+     "kutipan": "Calon pemohon tinggal dan menetap di wilayah seluruh Indonesia.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan_lengkap",
+     "isi": "Pinjaman cepat: bunga 0,2% per hari, biaya administrasi 0,5% per hari; UMKM: bunga 9% per bulan (6 bulan) atau 18% per bulan (12 bulan), biaya administrasi 1% per bulan; ada denda keterlambatan bertingkat.",
+     "kutipan": "Suku bunga yang diberikan oleh ProsperiTree adalah 0,2% per hari serta pilihan jangka waktu 14 dan 28 hari.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon_lengkap",
+     "isi": "Pinjaman cepat tenor 14 atau 28 hari; UMKM tenor 6 atau 12 bulan; beranda menyebut jumlah pinjaman Rp. 250.000 hingga Rp. 1.000.000.",
+     "kutipan": "Suku bunga yang diberikan oleh ProsperiTree adalah 9% per bulan untuk pilihan jangka waktu 6 bulan dan 18% per bulan untuk pilihan jangka waktu 12 bulan.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Pihak ketiga penyedia SMS, EKYC, kredit skoring, transfer dana, dan tanda tangan digital; pembayaran via virtual account BNI; pendanaan hanya dari perusahaan (super lender) mitra.",
+     "kutipan": "Data pribadi akan terkoneksi dengan layanan jasa pihak ketiga penyedia fasilitas EKYC, Kredit Skoring, Fasilitas Transfer Dana dan Tanda Tangan Digital.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemberi_dana",
+     "isi": "Pendaftaran pemberi dana perorangan belum dibuka; dana hanya dari perusahaan (super lender) yang bekerja sama.",
+     "kutipan": "dana yang dikelola hanya berasal dari perusahaan (super lender) yang bekerja sama dengan PT. Newline Fintech Indonesia.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data_lengkap",
+     "isi": "Aplikasi meminta akses mikrofon, kamera, lokasi; data hanya untuk verifikasi dan transaksi; perjanjian kerahasiaan dengan pihak ketiga.",
+     "kutipan": "Aman, ProsperiTree hanya menggunakan data pribadi Anda untuk kebutuhan verifikasi dan transaksi.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar_lengkap",
+     "isi": "Langkah legal oleh tim internal atau eksternal, pelaporan ke Arsip Kredit Nasional dan Fintech Data Center.",
+     "kutipan": "Kami juga akan melaporkan catatan kredit Anda pada Arsip Kredit Nasional.",
+     "berkas_lama": "G016__r3_hal_7.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S029",
+   "label": "sukses",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "aplikasi": "SAMIR",
+   "situs": "www.samir.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya_lengkap_2024",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tahun_berdiri",
+     "isi": "PT Sahabat Mikro Fintek didirikan berdasarkan Akta Notaris No. 08 tanggal 9 September 2019 (Wahyuni Asih, S.H., M.Kn.); disahkan Menkumham 12 September 2019.",
+     "kutipan": "Akta Notaris No. 08 tanggal 9 September 2019 oleh Wahyuni",
+     "berkas_lama": "S029__r3_dok_lk_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Per 31 Desember 2022 dan 2021: PT Teknologi Putra Daerah 2.805 saham (51,00%), PT Agro Wijaya Prima 2.445 saham (44,45%), David Sebastian 250 saham (4,55%).",
+     "kutipan": "PT Teknologi Putra Daerah...PT Agro Wijaya Prima...David Sebastian",
+     "berkas_lama": "S029__r3_dok_lk_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Situs resmi (diakses 7 Des 2026) menampilkan Total Disbursement Rp.8.849.173.179.907 (Rp8,85 T total transaksi dari awal), 2.096.124 borrower, 19 pemberi dana.",
+     "kutipan": "Rp.8.849.173.179.907",
+     "berkas_lama": "S029__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Laporan keuangan 2022 dan 2021: Komisaris Handy Juniandri, Direktur Sahala Masda Parulian Siahaan; 10 karyawan tetap (tidak diaudit) pada 31 Des 2022 dan 2021.",
+     "kutipan": "Handy Juniandri...: Sahala Masda Parulian Siahaan...Perusahaan memiliki 10 karyawan tetap",
+     "berkas_lama": "S029__r3_dok_lk_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "modal_disetor_aktual",
+     "isi": "Modal ditempatkan dan disetor penuh Rp 5.500.000.000 (5.500 saham, nilai nominal Rp 1.000.000; modal dasar 10.000 saham), naik dari Rp 2.500.000.000 berdasarkan akta 10 September 2021; tetap 5.500 saham pada laporan 31 Des 2022.",
+     "kutipan": "2.500 saham menjadi Rp 5.500.000.000,- dengan 5.500 saham.",
+     "berkas_lama": "S029__r3_dok_lk_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Beban umum dan administrasi 2022 Rp 5.007.966.181 (2021 Rp 1.998.506.180): gaji dan tunjangan Rp 1.353.656.470, jasa profesional Rp 948.255.924, pelatihan dan pengembangan Rp 712.195.222, langganan Rp 649.420.926, internet dan komunikasi Rp 404.168.397, amortisasi Rp 250.000.000, sewa Rp 238.714.680 (2022).",
+     "kutipan": "Gaji dan tunjangan...Jasa profesional...Pelatihan dan pengembangan",
+     "berkas_lama": "S029__r3_dok_lk_2.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S089",
+   "label": "sukses",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "aplikasi": "Boost",
+   "situs": "https://www.myboost.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_2",
+    "pendapatan_3",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Diperbarui 6 Des 2026: akumulasi pendanaan sejak berdiri Rp 8.245.567.228.470; tahun berjalan Rp 1.464.649.169.107; pendanaan berjalan Rp 302.634.203.118; peminjam akumulasi 8561, aktif 478; pemberi dana sejak berdiri 15, aktif 9.",
+     "kutipan": "Rp 8.245.567.228.470...Total Akumulasi Pendanaan Sejak Berdiri",
+     "berkas_lama": "S089__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Gedung Lippo Kuningan Lantai 16 Unit A&F, Jl. H. R. Rasuna Said Kav B-12, Kelurahan Karet Kuningan, Kecamatan Setiabudi, Jakarta Selatan 12940 (PT Creative Mobile Adventure, nomor 0212010231916).",
+     "kutipan": "Gedung Lippo Kuningan Lantai 16 Unit A&F, Jl. H. R. Rasuna Said",
+     "berkas_lama": "S089__lk2_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Penerima Dana adalah individu warga negara Indonesia atau pelaku usaha yang didirikan berdasarkan hukum Indonesia.",
+     "kutipan": "7.1. Penerima Dana adalah individu warga negara Indonesia atau pelaku usaha yang",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "layanan",
+     "isi": "Layanan BOOST memfasilitasi pendanaan serta layanan penyediaan produk pembiayaan lainnya yang dapat ditambahkan dari waktu ke waktu; BOOST tidak menyediakan simpanan atau deposito.",
+     "kutipan": "memfasilitasi Pendanaan serta layanan penyediaan produk pembiayaan lainnya yang",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Dari penerima dana: biaya pengaturan fasilitas pendanaan, biaya administratif fasilitas, serta denda, biaya keterlambatan, biaya penagihan, dan biaya lainnya (besaran tidak disebut dalam syarat dan ketentuan).",
+     "kutipan": "pengaturan fasilitas Pendanaan, biaya lain-lain dalam melakukan pengaturan dan ... tambahan, Penerima Dana sepakat untuk membayar semua denda, biaya",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "BOOST sebagai fasilitator dapat menggunakan jasa pihak ketiga untuk penagihan dan melakukan tindakan hukum; skema pembayaran kembali dapat direstrukturisasi sesuai peraturan.",
+     "kutipan": "BOOST sebagai fasilitator Pendanaan, dapat menggunakan jasa pihak ketiga untuk ... melakukan penagihan dan dapat melakukan tindakan hukum dalam proses",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Prinsip T.R.U.S.T (Transparent, respecting Rights, Use of data, cyber-security, Transfer) dalam Privacy Notice.",
+     "kutipan": "underpinned by our T.R.U.S.T principles of being Transparent, respecting your Rights, in our",
+     "berkas_lama": "S089__lk2_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "keanggotaan_asosiasi",
+     "isi": "Syarat dan ketentuan mengizinkan pengelolaan data pribadi pengguna oleh AFPI termasuk FinTech Data Center (FDC); keanggotaan AFPI tidak dinyatakan eksplisit.",
+     "kutipan": "Indonesia (AFPI) termasuk namun tidak terbatas FinTech Data Center (FDC)",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data_lengkap",
+     "isi": "Sistem BOOST diuji berkala agar mekanisme keamanan selalu mutakhir.",
+     "kutipan": "secara berkala untuk memastikan mekanisme keamanan BOOST selalu mutakhir.",
+     "berkas_lama": "S089__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G013",
+   "label": "gagal",
+   "nama_pt": "PT Perlu Fintech Indonesia",
+   "aplikasi": "iTernak",
+   "situs": "https://iternak.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S081",
+   "label": "sukses",
+   "nama_pt": "PT Stanford Teknologi Indonesia",
+   "aplikasi": "PinjamDuit",
+   "situs": "https://pinjamduit.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_2",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "rencana_data",
+     "isi": "Pemanfaatan data pribadi pengguna dilakukan dengan persetujuan pengguna dan pemberitahuan tujuan, batasan, dan mekanisme pemanfaatan.",
+     "kutipan": "3. Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi",
+     "berkas_lama": "S081__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "PT Stanford Teknologi Indonesia (PinjamDuit), email bantuan cs@stanfordtek.com; Senin-Jumat 09:00-18:00 WIB, Sabtu-Minggu 09:00-17:00 WIB.",
+     "kutipan": "Email Bantuan Pengguna: cs@stanfordtek.com",
+     "berkas_lama": "S081__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G008",
+   "label": "gagal",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "aplikasi": "Maucash",
+   "situs": "https://maucash.id/",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S045",
+   "label": "sukses",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "aplikasi": "Finplus",
+   "situs": "https://finplus.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "biaya_2",
+     "isi": "Pendapatan 2024 Rp100.319 juta.",
+     "kutipan": "Pendapatan...100.319",
+     "berkas_lama": "S045__live_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "posisi_keuangan_2024",
+     "isi": "Posisi keuangan 31 Des 2024 (dalam jutaan): jumlah aset 51.118; liabilitas 44.823; ekuitas 6.295. Modal disetor tidak dirinci.",
+     "kutipan": "Jumlah Aset...51.118...Jumlah Ekuitas...6.295",
+     "berkas_lama": "S045__live_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Situs live 7 Des 2026: total pendanaan sejak didirikan IDR 21.042.072.436.800; tahun berjalan IDR 3.425.222.500.000; outstanding IDR 491.571.245.149; akumulasi borrower 2.379.977.",
+     "kutipan": "Total Pendanaan Sejak Didirikan...IDR 21.042.072.436.800...IDR 3.425.222.500.000...2.379.977",
+     "berkas_lama": "S045__live_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Call Center 021-5761001 (Senin-Jumat 08.00-18.00 WIB), WhatsApp 0813-3377-1109, email umum support@rbt.id, email restrukturisasi restrukturisasi@rbt.id.",
+     "kutipan": "021-5761001 ... 0813-3377-1109 ... support@rbt.id ... restrukturisasi@rbt.id",
+     "berkas_lama": "S045__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "penanganan_pengaduan",
+     "isi": "Pengaduan ditindaklanjuti paling lama 5 hingga 10 hari kerja, dapat diperpanjang maksimal 10 hari kerja; bila tidak puas dapat ke OJK atau LAPS SJK.",
+     "kutipan": "paling lama 5 (lima) hingga 10 (sepuluh) hari kerja.",
+     "berkas_lama": "S045__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S033",
+   "label": "sukses",
+   "nama_pt": "PT Satustop Finansial Solusi",
+   "aplikasi": "Sanders One Stop Solution",
+   "situs": "http://sanders.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Data per April 2026: nilai pendanaan tersalurkan sejak berdiri Rp 2,9 T, 193 pemberi dana dan 8.804 penerima dana sejak berdiri; tahun berjalan Rp 257,6 M (39 pemberi dana, 1.855 penerima dana); posisi akhir Rp 85 M; total outstanding Rp 61,2 M.",
+     "kutipan": "NILAI PENDANAAN YANG TERSALURKAN SEJAK BERDIRI...PEMBERI DANA SEJAK BERDIRI...PENERIMA DANA SEJAK BERDIRI",
+     "berkas_lama": "S033__live_13.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Anchor/perusahaan mitra: layanan Cashloan (Personal & Payday) untuk karyawan lingkup Nabati Group; edukasi pendana menyebut perlindungan asuransi kredit.",
+     "kutipan": "Layanan Cashloan (Personal & Payday) saat ini diperuntukkan bagi karyawan di lingkup Nabati Group.",
+     "berkas_lama": "S033__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S001",
+   "label": "sukses",
+   "nama_pt": "PT Artha Permata Makmur",
+   "aplikasi": "Cashcepat",
+   "situs": "http://cashcepat.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_2",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "tkb90_2",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  }
+ ]
+}

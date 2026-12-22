@@ -1,0 +1,1020 @@
+{
+ "batch": "P4_6",
+ "entitas": [
+  {
+   "kode": "G024",
+   "nama_pt": "PT Teknologi Finansial Asia",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'deskripsi_singkat'",
+     "cari: periksa.py grep G024 (kata kunci 'deskripsi_singkat' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "segmen": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'segmen'",
+     "cari: periksa.py grep G024 (kata kunci 'segmen' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "calon_pelanggan_awal": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'calon_pelanggan_awal'",
+     "cari: periksa.py grep G024 (kata kunci 'calon_pelanggan_awal' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "produk": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'produk'",
+     "cari: periksa.py grep G024 (kata kunci 'produk' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "layanan": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'layanan'",
+     "cari: periksa.py grep G024 (kata kunci 'layanan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "wilayah": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'wilayah'",
+     "cari: periksa.py grep G024 (kata kunci 'wilayah' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "pendapatan": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep G024 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "biaya": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'biaya'",
+     "cari: periksa.py grep G024 (kata kunci 'biaya' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "tenor_dan_plafon": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'tenor_dan_plafon'",
+     "cari: periksa.py grep G024 (kata kunci 'tenor_dan_plafon' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "rencana_gagal_bayar": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'rencana_gagal_bayar'",
+     "cari: periksa.py grep G024 (kata kunci 'rencana_gagal_bayar' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "rencana_data": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'rencana_data'",
+     "cari: periksa.py grep G024 (kata kunci 'rencana_data' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "rencana_sdm": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'rencana_sdm'",
+     "cari: periksa.py grep G024 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "tahun_berdiri": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep G024 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "alamat_kantor": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'alamat_kantor'",
+     "cari: periksa.py grep G024 (kata kunci 'alamat_kantor' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "pemegang_saham": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep G024 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "modal_disetor_aktual": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep G024 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "kinerja_penyaluran": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'kinerja_penyaluran'",
+     "cari: periksa.py grep G024 (kata kunci 'kinerja_penyaluran' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "tkb90": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep G024 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "sertifikasi": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep G024 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep G024 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "mitra_kerja_sama": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep G024 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "kontak_pengaduan": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'kontak_pengaduan'",
+     "cari: periksa.py grep G024 (kata kunci 'kontak_pengaduan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "laporan_keuangan": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep G024 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "direksi_komisaris": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'direksi_komisaris'",
+     "cari: periksa.py grep G024 (kata kunci 'direksi_komisaris' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "akta_pendirian": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep G024 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ],
+    "putusan_pengadilan": [
+     "G024: berkas sumber yang sudah ada diperiksa (periksa.py berkas G024); tidak ada kutipan untuk 'putusan_pengadilan'",
+     "cari: periksa.py grep G024 (kata kunci 'putusan_pengadilan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Teknologi Finansial Asia\" pailit / laporan keuangan (TIDAK ADA HASIL)",
+     "arsip.py daftar tfa.co.id (tidak ada tangkapan)"
+    ]
+   },
+   "catatan": "about_us_html memuat profil PT. TELEFORINDO ASIA (perusahaan lain), ditolak. Direktori Newall hanya memuat status OJK, tanpa profil bisnis."
+  },
+  {
+   "kode": "X038",
+   "nama_pt": "PT Seva Kreasi Digital",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Nomor SK Kemenkumham untuk PT Seva Kreasi Digital: AHU-0006436.AH.01.02.TAHUN 2018 (halaman pihak ketiga; nomor dan notaris akta tidak dicantumkan di kutipan).",
+     "kutipan": "AHU-0006436.AH.01.02.TAHUN 2018",
+     "berkas": "X038__p2_companyhouse.txt",
+     "url": "https://companyhouse.id/seva-kreasi-digital",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "wilayah": {
+     "isi": "Penyaluran Danalaut mencakup nelayan rumput laut dan garam di Jawa, Maluku, dan Sulawesi; rencana ekspansi ke NTB, NTT, dan Kalimantan (artikel Kontan, tahun terbit tidak tercantum di teks).",
+     "kutipan": "pinjaman tersebut sudah diberikan ke ratusan nelayan rumput laut dan garam di Jawa, Maluku, dan Sulawesi ... Danalaut akan mengekspansi jangkauannya ke daerah Nusa Tenggara Barat, Nusa Tenggara Timur, dan Kalimantan",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam berupa koperasi atau individu; individu wajib membentuk kelompok terlebih dahulu (artikel Kontan, tahun terbit tidak tercantum di teks).",
+     "kutipan": "peminjam di Danalaut dapat berbentuk koperasi maupun individu ... individu yang ingin mengajukan pinjaman harus membentuk kelompok terlebih dahulu",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    },
+    "layanan": {
+     "isi": "Pinjaman koperasi untuk invoice financing perdagangan (artikel Kontan, tahun terbit tidak tercantum di teks).",
+     "kutipan": "Pinjaman koperasi ke Danalaut biasanya untuk invoice financing untuk perdagangan",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Rata-rata pinjaman individu Rp 10 juta sampai Rp 40 juta (plafon rata-rata saja; tenor tidak tercantum di artikel Kontan).",
+     "kutipan": "Rata-rata pinjaman individu adalah Rp 10 juta-Rp 40 juta",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "pendapatan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "produk": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'produk'",
+     "cari: periksa.py grep X038 (kata kunci 'produk' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "pendapatan": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep X038 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "biaya": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'biaya'",
+     "cari: periksa.py grep X038 (kata kunci 'biaya' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "rencana_gagal_bayar": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'rencana_gagal_bayar'",
+     "cari: periksa.py grep X038 (kata kunci 'rencana_gagal_bayar' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "rencana_data": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'rencana_data'",
+     "cari: periksa.py grep X038 (kata kunci 'rencana_data' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "rencana_sdm": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'rencana_sdm'",
+     "cari: periksa.py grep X038 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "pemegang_saham": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep X038 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "modal_disetor_aktual": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep X038 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "tkb90": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep X038 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "sertifikasi": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep X038 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep X038 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "mitra_kerja_sama": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep X038 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "kontak_pengaduan": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'kontak_pengaduan'",
+     "cari: periksa.py grep X038 (kata kunci 'kontak_pengaduan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "laporan_keuangan": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep X038 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "direksi_komisaris": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'direksi_komisaris'",
+     "cari: periksa.py grep X038 (kata kunci 'direksi_komisaris' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ],
+    "putusan_pengadilan": [
+     "X038: berkas sumber yang sudah ada diperiksa (periksa.py berkas X038); tidak ada kutipan untuk 'putusan_pengadilan'",
+     "cari: periksa.py grep X038 (kata kunci 'putusan_pengadilan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Seva Kreasi Digital\" laporan keuangan (sini.id hanya alamat, tanpa LK)",
+     "cari.py \"PT Seva Kreasi Digital\" pailit (TIDAK ADA HASIL)",
+     "X038__p2_ojk_batal.txt dan X038__p2_merdeka_batal.txt (OJK batalkan STT 2020, tanpa isian baru)"
+    ]
+   },
+   "catatan": "Laporan berbayar companyhouse (direksi, pemegang saham, modal) tidak terbaca di berkas. Tidak ada LK."
+  },
+  {
+   "kode": "X014",
+   "nama_pt": "PT Digital Bertahan Indonesia",
+   "fakta": {
+    "wilayah": {
+     "isi": "Tentang Kami PasarPinjam (arsip 18 Okt 2019) menyebut layanan untuk konsumen di Indonesia; rincian wilayah operasi tidak tercantum.",
+     "kutipan": "bagi konsumen di Indonesia",
+     "berkas": "X014__p2_wb_20191018_tentang.txt",
+     "url": "https://www.pasarpinjam.co.id/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep X014 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "biaya": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'biaya'",
+     "cari: periksa.py grep X014 (kata kunci 'biaya' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "tenor_dan_plafon": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'tenor_dan_plafon'",
+     "cari: periksa.py grep X014 (kata kunci 'tenor_dan_plafon' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "rencana_gagal_bayar": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'rencana_gagal_bayar'",
+     "cari: periksa.py grep X014 (kata kunci 'rencana_gagal_bayar' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "rencana_sdm": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'rencana_sdm'",
+     "cari: periksa.py grep X014 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "tahun_berdiri": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep X014 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "pemegang_saham": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep X014 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "modal_disetor_aktual": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep X014 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "kinerja_penyaluran": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'kinerja_penyaluran'",
+     "cari: periksa.py grep X014 (kata kunci 'kinerja_penyaluran' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "sertifikasi": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep X014 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep X014 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "mitra_kerja_sama": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep X014 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "laporan_keuangan": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep X014 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "direksi_komisaris": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'direksi_komisaris'",
+     "cari: periksa.py grep X014 (kata kunci 'direksi_komisaris' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "akta_pendirian": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep X014 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ],
+    "putusan_pengadilan": [
+     "X014: berkas sumber yang sudah ada diperiksa (periksa.py berkas X014); tidak ada kutipan untuk 'putusan_pengadilan'",
+     "cari: periksa.py grep X014 (kata kunci 'putusan_pengadilan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar pasarpinjam.co.id (3 tangkapan)",
+     "X014__p2_wb_20191018_syarat.txt (tanpa angka perusahaan)",
+     "cari.py \"PT Digital Bertahan Indonesia\" putusan / PKPU (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Berkas X014_pt_digital_bertahan_indonesia.txt tidak memiliki baris Sumber, jadi tidak dipakai sebagai kutipan. Angka 'Pendapatan bulanan min. Rp3,5 juta' adalah syarat peminjam, bukan pendapatan perusahaan, ditolak."
+  },
+  {
+   "kode": "X025",
+   "nama_pt": "PT Kinerja Sukses Gemilang",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'wilayah'",
+     "cari: periksa.py grep X025 (kata kunci 'wilayah' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "pendapatan": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep X025 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "rencana_sdm": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'rencana_sdm'",
+     "cari: periksa.py grep X025 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "tahun_berdiri": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep X025 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "pemegang_saham": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep X025 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "modal_disetor_aktual": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep X025 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "kinerja_penyaluran": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'kinerja_penyaluran'",
+     "cari: periksa.py grep X025 (kata kunci 'kinerja_penyaluran' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "sertifikasi": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep X025 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep X025 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "mitra_kerja_sama": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep X025 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "laporan_keuangan": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep X025 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "direksi_komisaris": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'direksi_komisaris'",
+     "cari: periksa.py grep X025 (kata kunci 'direksi_komisaris' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "akta_pendirian": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep X025 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ],
+    "putusan_pengadilan": [
+     "X025: berkas sumber yang sudah ada diperiksa (periksa.py berkas X025); tidak ada kutipan untuk 'putusan_pengadilan'",
+     "cari: periksa.py grep X025 (kata kunci 'putusan_pengadilan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Kinerja Sukses Gemilang\" putusan / pailit (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Tidak ada LK atau dokumen akta pada berkas. Halaman FAQ wb 2019 dan beranda wb 2021 tidak memuat wilayah atau pendapatan."
+  },
+  {
+   "kode": "S041",
+   "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Eksekutif UangMe (arsip 13 Jan 2026) memuat Go Gunawan Wijaya sebagai Komisaris sejak 20 September 2020 (biodata pada halaman yang sama).",
+     "kutipan": "Keahliannya yang luar biasa telah mengantarkannya pada penunjukan sebagai Komisaris PT UangMe Fintek Indonesia, sebuah peran yang dijalankannya dengan dedikasi yang teguh sejak 20 September 2020",
+     "berkas": "S041__p2_wb_20260113_exec.txt",
+     "url": "https://web.archive.org/web/20260113123557/https://uangme.id/explore/about/executive-team",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'calon_pelanggan_awal'",
+     "cari: periksa.py grep S041 (kata kunci 'calon_pelanggan_awal' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "rencana_sdm": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'rencana_sdm'",
+     "cari: periksa.py grep S041 (kata kunci 'rencana_sdm' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "tahun_berdiri": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep S041 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "pemegang_saham": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep S041 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "modal_disetor_aktual": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep S041 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "kinerja_penyaluran": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'kinerja_penyaluran'",
+     "cari: periksa.py grep S041 (kata kunci 'kinerja_penyaluran' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "tkb90": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep S041 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep S041 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "mitra_kerja_sama": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep S041 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "laporan_keuangan": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep S041 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ],
+    "akta_pendirian": [
+     "S041: berkas sumber yang sudah ada diperiksa (periksa.py berkas S041); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S041 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "arsip.py daftar uangme.id (13 tangkapan)",
+     "S041__p2_wb_20200814_about.txt (tanpa profil)"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan (explore/about/financial-report) hanya mendaftar nama berkas PDF 2020-2024, tanpa angka. Tidak ada akta atau direksi."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep S078 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "biaya": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'biaya'",
+     "cari: periksa.py grep S078 (kata kunci 'biaya' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "pemegang_saham": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep S078 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "modal_disetor_aktual": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep S078 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "tkb90": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep S078 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep S078 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "laporan_keuangan": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep S078 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "direksi_komisaris": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'direksi_komisaris'",
+     "cari: periksa.py grep S078 (kata kunci 'direksi_komisaris' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ],
+    "akta_pendirian": [
+     "S078: berkas sumber yang sudah ada diperiksa (periksa.py berkas S078); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S078 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Indo Fin Tek\" laporan keuangan (tidak ada hasil relevan)"
+    ]
+   },
+   "catatan": "Halaman laporan-keuangan hanya berisi 'Page Not Found'. Riplay menyebut izin KEP-47/D.05/2019 (sudah di profil)."
+  },
+  {
+   "kode": "A001",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Kami KoinP2P (arsip 4 Agustus 2020) mencantumkan Benedicto Haryono pada jabatan Direktur; Willy Arifin tercantum sebagai Komisaris pada halaman yang sama.",
+     "kutipan": "Benedicto Haryono",
+     "berkas": "A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+     "url": "https://web.archive.org/web/20200804195930/https://koinp2p.com/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "tahun_berdiri",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep A001 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "tahun_berdiri": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep A001 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "tkb90": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep A001 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "sertifikasi": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep A001 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep A001 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "mitra_kerja_sama": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep A001 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "kontak_pengaduan": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'kontak_pengaduan'",
+     "cari: periksa.py grep A001 (kata kunci 'kontak_pengaduan' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "akta_pendirian": [
+     "A001: berkas sumber yang sudah ada diperiksa (periksa.py berkas A001); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep A001 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ]
+   },
+   "catatan": "Profil pemegang saham memuat Akta Pernyataan Keputusan Rapat No 02 tanggal 4 Desember 2019, bukan akta pendirian, sehingga tidak diisi. LK 2023 memuat nama Jonathan Bryan sebagai Direktur Utama, namun nama tidak dapat dikutip utuh tanpa baris pemisah."
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman profil Danain mencantumkan Budiardjo Rustanto dengan jabatan CEO & Co-founder (tanggal data halaman tidak tercantum).",
+     "kutipan": "Budiardjo Rustanto",
+     "berkas": "S032__p2_live_tentang_kami.txt",
+     "url": "https://www.danain.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'pendapatan'",
+     "cari: periksa.py grep S032 (kata kunci 'pendapatan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ],
+    "modal_disetor_aktual": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep S032 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ],
+    "sertifikasi": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep S032 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'keanggotaan_asosiasi'",
+     "cari: periksa.py grep S032 (kata kunci 'keanggotaan_asosiasi' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ],
+    "laporan_keuangan": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep S032 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ],
+    "akta_pendirian": [
+     "S032: berkas sumber yang sudah ada diperiksa (periksa.py berkas S032); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S032 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip",
+     "cari.py \"PT Mulia Inovasi Digital\" laporan keuangan (lihat cari_r2_a.txt)"
+    ]
+   },
+   "catatan": "Profil pemegang saham memuat Sutanto Adi Lunarso, Alif Ajus Priyono, Pranajaya; pemetaan jabatan tidak jelas dari teks, hanya Budiardjo yang dikutip."
+  },
+  {
+   "kode": "S018",
+   "nama_pt": "PT Fintech Bina Bangsa",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Menurut halaman Tentang Kami, Edufund dibangun dari ide yang dikemukakan pada tahun 2018.",
+     "kutipan": "Edufund dibangun dari sebuah ide yang dikemukakan oleh Ir. Budi Wong Setiawan dan direktur lainnya pada tahun 2018.",
+     "berkas": "S018__live_03.txt",
+     "url": "https://www.edufund.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman tim Edufund memuat biodata Aries (President Director) dan Robin Bastian (Director); tanggal data halaman tidak tercantum.",
+     "kutipan": "Aries, S.Kom, lahir di Jakarta pada tahun 1989. ... Robin Bastian, S.Kom, lahir di Jakarta pada tahun 1990.",
+     "berkas": "S018__live_03.txt",
+     "url": "https://www.edufund.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S018: berkas sumber yang sudah ada diperiksa (periksa.py berkas S018); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep S018 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "kinerja_penyaluran": [
+     "S018: berkas sumber yang sudah ada diperiksa (periksa.py berkas S018); tidak ada kutipan untuk 'kinerja_penyaluran'",
+     "cari: periksa.py grep S018 (kata kunci 'kinerja_penyaluran' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "tkb90": [
+     "S018: berkas sumber yang sudah ada diperiksa (periksa.py berkas S018); tidak ada kutipan untuk 'tkb90'",
+     "cari: periksa.py grep S018 (kata kunci 'tkb90' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "laporan_keuangan": [
+     "S018: berkas sumber yang sudah ada diperiksa (periksa.py berkas S018); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep S018 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "akta_pendirian": [
+     "S018: berkas sumber yang sudah ada diperiksa (periksa.py berkas S018); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S018 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan (financial-statements) hanya daftar tahun 2019-2025 tanpa angka."
+  },
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Kami AdaModal mencantumkan Safety Welya Niti sebagai Direktur (tanggal data halaman tidak tercantum).",
+     "kutipan": "Safety Welya Niti",
+     "berkas": "S042__live_03.txt",
+     "url": "https://www.adamodal.co.id/teamus",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris_2": {
+     "isi": "Halaman Tim Kami AdaModal (arsip 8 Desember 2019) mencantumkan Allan Benner Lumbantiobing dan Liem Meiliana Susanti sebagai Direktur, serta Drs Darwin Marpaung, AK sebagai Komisaris.",
+     "kutipan": "ALLAN BENNER LUMBANTIOBING ... DRS DARWIN MARPAUNG, AK",
+     "berkas": "S042__p2_wb_20191208_r3_teamus_2019.txt",
+     "url": "https://web.archive.org/web/20191208165917/http://adamodal.co.id:80/teamus",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S042: berkas sumber yang sudah ada diperiksa (periksa.py berkas S042); tidak ada kutipan untuk 'tahun_berdiri'",
+     "cari: periksa.py grep S042 (kata kunci 'tahun_berdiri' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "S042: berkas sumber yang sudah ada diperiksa (periksa.py berkas S042); tidak ada kutipan untuk 'modal_disetor_aktual'",
+     "cari: periksa.py grep S042 (kata kunci 'modal_disetor_aktual' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "mitra_kerja_sama": [
+     "S042: berkas sumber yang sudah ada diperiksa (periksa.py berkas S042); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep S042 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "laporan_keuangan": [
+     "S042: berkas sumber yang sudah ada diperiksa (periksa.py berkas S042); tidak ada kutipan untuk 'laporan_keuangan'",
+     "cari: periksa.py grep S042 (kata kunci 'laporan_keuangan' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "akta_pendirian": [
+     "S042: berkas sumber yang sudah ada diperiksa (periksa.py berkas S042); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S042 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ]
+   },
+   "catatan": "Halaman report hanya daftar tautan LK 2020-2022 tanpa angka."
+  },
+  {
+   "kode": "S076",
+   "nama_pt": "PT Aktivaku Investama Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Surat pernyataan direksi laporan keuangan 31 Desember 2020 PT Aktivaku Investama Teknologi memuat Tuan Ricky Gandawijaya (Direktur Utama) dan Tuan Tofan Saban (Direktur).",
+     "kutipan": "Tuan Ricky Gandawijaya ... Tuan Tofan Saban",
+     "berkas": "S076__r3_dok_lk_2_ocr.txt",
+     "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S076: berkas sumber yang sudah ada diperiksa (periksa.py berkas S076); tidak ada kutipan untuk 'pemegang_saham'",
+     "cari: periksa.py grep S076 (kata kunci 'pemegang_saham' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "sertifikasi": [
+     "S076: berkas sumber yang sudah ada diperiksa (periksa.py berkas S076); tidak ada kutipan untuk 'sertifikasi'",
+     "cari: periksa.py grep S076 (kata kunci 'sertifikasi' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "mitra_kerja_sama": [
+     "S076: berkas sumber yang sudah ada diperiksa (periksa.py berkas S076); tidak ada kutipan untuk 'mitra_kerja_sama'",
+     "cari: periksa.py grep S076 (kata kunci 'mitra_kerja_sama' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ],
+    "akta_pendirian": [
+     "S076: berkas sumber yang sudah ada diperiksa (periksa.py berkas S076); tidak ada kutipan untuk 'akta_pendirian'",
+     "cari: periksa.py grep S076 (kata kunci 'akta_pendirian' dan istilah terkait) tanpa hasil yang bisa dikutip"
+    ]
+   },
+   "catatan": "LK FY2020 OCR berisi pendapatan dan modal (sudah diisi di isian lain)."
+  }
+ ]
+}

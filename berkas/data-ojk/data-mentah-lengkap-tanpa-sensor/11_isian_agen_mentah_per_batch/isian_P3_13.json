@@ -1,0 +1,1474 @@
+{
+ "batch": "P3_13",
+ "entitas": [
+  {
+   "kode": "A003",
+   "nama_pt": "PT Pinduit Teknologi Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PT Pinduit Teknologi Indonesia (Pintek) adalah perusahaan teknologi finansial yang menawarkan pendampingan kepada bisnis dan akses pendanaan untuk kegiatan bisnis (blog resmi Pintek).",
+     "kutipan": "PT Pinduit Teknologi Indonesia (Pintek) adalah perusahaan teknologi finansial",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Sasaran pasar pelaku bisnis dari berbagai sektor, disebut contohnya FMCG, fesyen dan kecantikan, serta bahan bangunan (blog resmi Pintek).",
+     "kutipan": "menyediakan akses pendanaan untuk kegiatan bisnis dari berbagai sektor seperti FMCG, Fesyen & Kecantikan, Bahan Bangunan",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Inventory Financing (pendanaan untuk mengisi ulang stok) dengan dana hingga 50% dari total nilai inventori, serta layanan invoice financing (blog resmi Pintek).",
+     "kutipan": "Pintek menyediakan layanan Inventory Financing yang memungkinkan Anda mendapatkan pendanaan hingga 50% dari total nilai inventori",
+     "berkas": "A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt",
+     "url": "https://web.archive.org/web/20250320081805/https://pintek.id/blog/mengoptimalkan-cara-berbisnis-online-dengan-inventory-financing/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Pendampingan kepada bisnis untuk maju dengan menyediakan akses pendanaan, termasuk invoice financing dan inventory financing (blog resmi Pintek).",
+     "kutipan": "yang menawarkan pendampingan kepada bisnis untuk maju dengan menyediakan akses pendanaan",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "saluran": {
+     "isi": "Situs pintek.id (arsip 25 Agustus 2019) menampilkan menu Daftar Pinjaman, Ajukan Pinjaman, dan Akun Saya.",
+     "kutipan": "Daftar Pinjaman Akun Saya Ajukan Pinjaman Keluar",
+     "berkas": "A003__p2_wb_20190825_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190825085114/https://pintek.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pendanaan produktif untuk kegiatan bisnis (invoice dan inventory financing). Status syariah atau konvensional tidak disebut di sumber web; kolom daftar OJK menulis jenis usaha konvensional.",
+     "kutipan": "menyediakan akses pendanaan untuk kegiatan bisnis dari berbagai sektor seperti FMCG, Fesyen & Kecantikan, Bahan Bangunan",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Plafon pinjaman inventory financing mencapai 500 juta rupiah. Tenor tidak disebut di sumber.",
+     "kutipan": "dengan plafon pinjaman mencapai 500 juta rupiah",
+     "berkas": "A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt",
+     "url": "https://web.archive.org/web/20250320081805/https://pintek.id/blog/mengoptimalkan-cara-berbisnis-online-dengan-inventory-financing/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tahun_berdiri": {
+     "isi": "Pintek berdiri pada tahun 2018 (menurut blog resmi); tanda terdaftar OJK juga bertarikh 2018-10-16.",
+     "kutipan": "Sejak berdiri pada tahun 2018, Pintek telah menyalurkan dana ke lebih dari 3,000 pelaku bisnis di sektor esensial",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut blog resmi Pintek (arsip 2025), sejak berdiri 2018 telah menyalurkan dana ke lebih dari 3.000 pelaku bisnis; angka kumulatif, tanpa nilai rupiah.",
+     "kutipan": "telah menyalurkan dana ke lebih dari 3,000 pelaku bisnis di sektor esensial",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor operasional PT Pinduit Teknologi Indonesia: Jl. KH. Wahid Hasyim No. 137 G, 2nd Floor, Tanah Abang, Jakarta Pusat (halaman Tentang Kami, arsip 25 Agustus 2019).",
+     "kutipan": "Jl. KH. Wahid Hasyim No. 137 G, 2nd Floor, Tanah Abang, Jakarta Pusat",
+     "berkas": "A003__p2_wb_20190825_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190825085114/https://pintek.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham tercantum (arsip 25 Agustus 2019): Ayo Technology Pte. Ltd. dan PT Pintek Digital Indonesia. Persentase kepemilikan tidak disebutkan.",
+     "kutipan": "Ayo Technology Pte. Ltd. ... PT Pintek Digital Indonesia",
+     "berkas": "A003__p2_wb_20190825_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190825085114/https://pintek.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 tertera 98,74 persen pada halaman arsip 25 Agustus 2019 (angka lama, bukan data terkini).",
+     "kutipan": "021 - 30060799 TKB90: 98.74%",
+     "berkas": "A003__p2_wb_20190825_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190825085114/https://pintek.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Susunan pengurus (arsip 25 Agustus 2019): komisaris Bambang Rudy Setiawan; direksi Tommy Yuwono (Co-Founder - Direktur Utama) dan Ioann Fainsilber (Co-Founder - Direktur). Jumlah karyawan tidak disebutkan.",
+     "kutipan": "Komisaris Bambang Rudy Setiawan ... Direksi Tommy Yuwono Co-Founder - Direktur Utama ... Ioann Fainsilber Co-Founder - Direktur",
+     "berkas": "A003__p2_wb_20190825_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190825085114/https://pintek.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Pintek bekerja sama dengan berbagai badan usaha hingga komunitas untuk mengembangkan ekosistem supply chain di seluruh Indonesia (blog resmi).",
+     "kutipan": "bekerjasama dengan berbagai Badan Usaha hingga Komunitas",
+     "berkas": "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt",
+     "url": "https://web.archive.org/web/20250320074152/https://pintek.id/blog/cara-mendapatkan-invoice-financing-proses-dan-syarat-yang-perlu-diketahui/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (tidak ada wilayah layanan spesifik)",
+     "A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt (tidak ada wilayah layanan spesifik; hanya 'seluruh Indonesia' untuk ekosistem supply chain)",
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada wilayah)",
+     "arsip.py daftar pintek.id \"tentang|laporan|keuangan|...\" (40 hasil, tidak ada halaman wilayah)"
+    ],
+    "calon_pelanggan_awal": [
+     "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (hanya kriteria umum penyedia layanan: kredibilitas klien dan riwayat kredit; tidak ada syarat peminjam Pintek)",
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada syarat peminjam)"
+    ],
+    "pendapatan": [
+     "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (hanya ketentuan umum: 'biaya layanan, suku bunga' tanpa angka Pintek)",
+     "A003__blog_mengoptimalkan_cara_berbisnis_online_dengan_i.txt (tidak ada sumber pendapatan)"
+    ],
+    "biaya": [
+     "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (tidak ada struktur biaya spesifik Pintek)",
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada tabel biaya)"
+    ],
+    "rencana_gagal_bayar": [
+     "A003__blog_cara_mendapatkan_invoice_financing_proses_dan.txt (hanya proses pemeriksaan klien; tidak ada penagihan atau asuransi Pintek)",
+     "arsip.py daftar pintek.id \"syarat|privasi|disclaimer|risiko|faq|...\" (tidak ada halaman syarat atau disclaimer yang tersimpan)"
+    ],
+    "rencana_data": [
+     "A003__p2_wb_20240318_kebijakan_privasi_2024.txt (halaman tersimpan hanya kerangka blog; isi kebijakan privasi tidak ikut tertangkap)",
+     "arsip.py daftar pintek.id (tidak ada halaman kebijakan privasi berisi teks aturan)"
+    ],
+    "kontak_pengaduan": [
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (hanya kontak umum 021-30060799 dan info@pintek.id tanpa label pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar pintek.id \"laporan|keuangan|financial|audit|\\.pdf\" (hanya artikel blog tentang laporan keuangan, tidak ada laporan publikasi Pintek)",
+     "cari.py \"PT Pinduit Teknologi Indonesia laporan keuangan\" (8 hasil, tidak ada laporan keuangan Pintek; hasil berupa situs lain seperti BEI, PLN, dan Asetku)"
+    ],
+    "modal_disetor_aktual": [
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada modal disetor)",
+     "cari.py \"PT Pinduit Teknologi Indonesia laporan keuangan\" (tidak ada angka modal yang dipakai)"
+    ],
+    "sertifikasi": [
+     "A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada sertifikasi, hanya TKB90)",
+     "A003__blog_*.txt (tidak ada sertifikasi ISO atau lainnya)"
+    ],
+    "keanggotaan_asosiasi": [
+     "A003__blog_*.txt dan A003__p2_wb_20190825_tentang_kami_2019.txt (tidak ada keanggotaan AFPI atau asosiasi lain)"
+    ]
+   },
+   "catatan": "Sumber utama Pintek adalah blog resmi (arsip 2025) dan halaman Tentang Kami arsip 2019; angka TKB90 dan direksi/komisaris dari 2019 dan mungkin sudah berubah. Halaman beranda 2026 yang direncanakan tidak tersimpan. Halaman kebijakan privasi (arsip 2024) hanya memuat kerangka blog tanpa isi, sehingga tidak dikutip. Jenis usaha konvensional diambil dari kolom daftar OJK, bukan dari kutipan web."
+  },
+  {
+   "kode": "X004",
+   "nama_pt": "PT Arthatech Internasional Manajemen",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Kaching! adalah penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (P2P fintech lending) milik PT Arthatech Internasional Manajemen (halaman arsip Agustus 2020).",
+     "kutipan": "PT Arthatech Internasional Manajemen (Kaching!), sebagai penyelenggara layanan pinjam-meminjam uang berbasis teknologi informasi, atau Peer to Peer (P2P) Fintech Lending",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pembiayaan tagihan (pembiayaan berbasis tagihan) dan pinjaman (halaman arsip Agustus 2020).",
+     "kutipan": "Pembiayaan Tagihan",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Pendanaan penuh dalam waktu 72 jam (halaman arsip Agustus 2020).",
+     "kutipan": "Pendanaan penuh dalam waktu 72 jam",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan pinjaman secara online (halaman arsip Agustus 2020).",
+     "kutipan": "mengajukan pinjaman secara online",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pembiayaan tagihan untuk kebutuhan bisnis (produktif). Status syariah atau konvensional tidak disebut di halaman; daftar OJK mencatat jenis usaha konvensional.",
+     "kutipan": "Pembiayaan Tagihan",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga mulai 12 persen sampai 20 persen per tahun untuk pembiayaan tagihan. Komponen biaya lain: biaya manajemen akun, biaya risiko hukum, biaya assessmen risiko, biaya penagihan, dan biaya mitigasi risiko.",
+     "kutipan": "Bunga mulai 12% sampai 20% per tahun",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Komponen biaya penagihan dan biaya mitigasi risiko tercantum dalam perhitungan pinjaman; mekanisme penagihan dan asuransi tidak dijelaskan (halaman arsip Agustus 2020).",
+     "kutipan": "Biaya penagihan ... Biaya mitigasi risiko",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Kaching! (PT Arthatech Internasional Manajemen) terdaftar di OJK dengan tanda terdaftar S-286/NB.213/2019 tertanggal 30 April 2019 dan tercantum pada daftar penyelenggara fintech terdaftar OJK per 11 Juni 2020. Tanggal pendirian tidak ditemukan. Keluar dari OJK tidak dikonfirmasi oleh sumber OJK atau berita yang tersimpan.",
+     "kutipan": "PT Arthatech Internasional Manajemen ... S-286/N B.213/2019",
+     "berkas": "X004__p2_ojk_terdaftar_jun2020.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Documents/Penyelenggara%20Fintech%20Terdaftar%20dan%20Berizin%20di%20OJK%20per%2011%20Juni%202020.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada wilayah layanan rinci)"
+    ],
+    "segmen": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada sasaran pasar rinci; testimoni peminjam tidak dijadikan segmen)"
+    ],
+    "calon_pelanggan_awal": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada syarat peminjam rinci)"
+    ],
+    "pendapatan": [
+     "X004_pt_arthatech_internasional_manajemen.txt (hanya bunga pembiayaan yang tercantum di biaya; sumber pendapatan rinci tidak ada)"
+    ],
+    "tenor_dan_plafon": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada tenor atau plafon)"
+    ],
+    "rencana_data": [
+     "X004_pt_arthatech_internasional_manajemen.txt (hanya disclaimer pemanfaatan data pribadi)"
+    ],
+    "rencana_sdm": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada direksi atau karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada tahun berdiri)"
+    ],
+    "alamat_kantor": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada alamat)"
+    ],
+    "pemegang_saham": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada akta atau laporan keuangan tersimpan untuk X004"
+    ],
+    "kinerja_penyaluran": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada mitra kerja sama bernama)"
+    ],
+    "kontak_pengaduan": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada kontak pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar kaching.id (2 tangkapan: FAQ dan perincian pinjaman; tidak ada laporan keuangan)",
+     "cari.py \"Kaching PT Arthatech Internasional Manajemen OJK\" (hasil situs pemeriksa dan berita investor.id, tidak dikutip)"
+    ]
+   },
+   "catatan": "Tangkapan kaching.id Agustus 2020 dan daftar OJK 11 Juni 2020 dipakai. Daftar OJK menulis jenis usaha konvensional dan tanda terdaftar 30 April 2019; tanggal keluar dari daftar yang tercatat di Direktori (2020-06-11) tidak dikutip karena tidak ada sumber OJK pencabutan yang tersimpan. Kaching! tidak muncul di artikel pencabutan CNBC 2021 yang diunduh."
+  },
+  {
+   "kode": "X009",
+   "nama_pt": "PT Coco Digital Technology",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PT Coco Digital Technology (aplikasi KOTAK KOIN) merupakan badan hukum Indonesia yang menyediakan layanan interfacing penghubung pemberi pinjaman dan pihak yang membutuhkan pinjaman (situs kotakkoin.id, arsip 2020).",
+     "kutipan": "PT. Coco Digital Technology merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
+     "berkas": "X009__contact.txt",
+     "url": "https://web.archive.org/web/20200204015118/http://kotakkoin.id:80/contact",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan interfacing sebagai penghubung antara pemberi pinjaman dan pihak yang membutuhkan pinjaman, meliputi pendanaan dari individu, organisasi, maupun badan hukum (situs kotakkoin.id, arsip 2020).",
+     "kutipan": "Perusahaan menyediakan layanan interfacing sebagai penghubung pihak yang memberikan pinjaman dan pihak yang membutuhkan pinjaman",
+     "berkas": "X009__contact.txt",
+     "url": "https://web.archive.org/web/20200204015118/http://kotakkoin.id:80/contact",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Peminjam berbadan usaha yang harus menyerahkan dokumen legalitas perusahaan, menurut FAQ peminjam (arsip 2020).",
+     "kutipan": "dokumen legalitas perusahaan yang masih berlaku",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon peminjam diminta memberikan rincian pribadi, termasuk invoice dan dokumen legalitas perusahaan yang masih berlaku (FAQ peminjam, arsip 2020).",
+     "kutipan": "termasuk invoice dan dokumen legalitas perusahaan yang masih berlaku",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Pinjaman yang ditawarkan di marketplace kepada pemberi pinjaman (FAQ peminjam, arsip 2020).",
+     "kutipan": "pinjaman yang ditawarkan di marketplace",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman usaha berbasis invoice (produktif). Status syariah atau konvensional tidak disebut di sumber.",
+     "kutipan": "termasuk invoice dan dokumen legalitas perusahaan yang masih berlaku",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Tingkat bunga pinjaman bergantung pada profil setiap pinjaman dan ditetapkan melalui analisis kredit Kotakkoin.",
+     "kutipan": "Tingkat bunga akan bergantung pada profil setiap pinjaman",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya yang dikenakan kepada peminjam: biaya bunga, biaya administrasi, dan biaya pengikatan jaminan (FAQ peminjam, arsip 2020).",
+     "kutipan": "Biaya yang dikenakan adalah biaya bunga, biaya administrasi, dan biaya pengikatan jaminan",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pinjaman berkisar dari Rp5 juta sampai maksimal Rp10 juta, dengan jangka waktu 3, 6, 9, dan 12 bulan (FAQ peminjam, arsip 2020).",
+     "kutipan": "Pinjaman di Kotakkoin berkisai dari RP 5juta sampai maksimal RP 10juta ... dengan jangka waktu pinjaman yang dapat dipilih adalah 3,6,9 dan 12 bulan",
+     "berkas": "X009__faq_borrower.txt",
+     "url": "https://web.archive.org/web/20200204014833/http://kotakkoin.id:80/faq-borrower",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara, dengan persetujuan pengguna, mengakses, memperoleh, menyimpan, dan mengelola data pengguna (syarat dan ketentuan, arsip 2020).",
+     "kutipan": "mengakses, memperoleh, menyimpan, mengelola",
+     "berkas": "X009__contact.txt",
+     "url": "https://web.archive.org/web/20200204015118/http://kotakkoin.id:80/contact",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Pencabutan tanda terdaftar: OJK mencabut tanda bukti terdaftar lima pinjol pada September 2021, termasuk PT Coco Digital Technology, karena ketidakmampuan meneruskan kegiatan operasional (CNBC Indonesia, 7 September 2021, mengutip OJK). Tanggal pendirian dan tanggal pendaftaran awal tidak ditemukan di sumber ini.",
+     "kutipan": "Tercatat ada 5 pinjol yang dicabut tanda daftarnya oleh OJK ... 4. PT Coco Digital Technology ... dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional",
+     "berkas": "X009__p2_cnbc_5pinjol_2021.txt",
+     "url": "https://www.cnbcindonesia.com/news/20210907095049-4-274190/ada-5-pinjol-dicabut-dari-daftar-ojk-karena-tak-mampu",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "saluran",
+    "wilayah",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "X009__contact.txt (hanya email contactus@kotakkoin.id; tidak ada keterangan aplikasi atau situs sebagai saluran pinjaman)",
+     "X009__faq_borrower.txt (tidak ada saluran pengajuan spesifik)"
+    ],
+    "wilayah": [
+     "X009__contact.txt, X009__faq_borrower.txt, X009__faq_lender.txt, X009__syarat.txt (tidak ada wilayah layanan)"
+    ],
+    "rencana_gagal_bayar": [
+     "X009__contact.txt (hanya pernyataan risiko gagal bayar ditanggung Pemberi Pinjaman; tidak ada rencana penagihan, asuransi, atau mitigasi)",
+     "X009__syarat.txt (tidak diperiksa ulang untuk penagihan; bagian risiko sama)"
+    ],
+    "rencana_sdm": [
+     "X009__contact.txt, X009__faq_borrower.txt (tidak ada direksi, komisaris, atau jumlah karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X009__contact.txt (tidak ada tahun berdiri)",
+     "riwayat: daftar OJK menulis tanda terdaftar 2019-12-20, namun tanggal itu bukan dari sumber web (tidak dikutip)"
+    ],
+    "alamat_kantor": [
+     "X009__contact.txt (tidak ada alamat kantor)",
+     "cari.py \"PT Coco Digital Technology\" (hanya situs pemetaan perusahaan, bukan sumber resmi)"
+    ],
+    "pemegang_saham": [
+     "X009__contact.txt, X009__faq_borrower.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta tersimpan untuk X009"
+    ],
+    "kinerja_penyaluran": [
+     "X009__faq_borrower.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X009__contact.txt, X009__faq_borrower.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X009__contact.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X009__contact.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X009__faq_lender.txt (tidak ada mitra kerja sama yang disebut)"
+    ],
+    "kontak_pengaduan": [
+     "X009__contact.txt (hanya email contactus@kotakkoin.id tanpa label pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar kotakkoin.id (0 tangkapan dengan saring laporan, keuangan, tentang, dan kontak)",
+     "cari.py \"PT Coco Digital Technology\" (tidak ada laporan keuangan publikasi)"
+    ]
+   },
+   "catatan": "Situs kotakkoin.id tidak punya tangkapan Wayback pada daftar saring (0 hasil), sehingga halaman yang tersimpan adalah arsip 2020 dari contact dan FAQ. Berita CNBC 7 September 2021 dipakai sebagai satu-satunya sumber riwayat. Cari.py 'PT Coco Digital Technology kotakkoin OJK' menghasilkan situs pemetaan dan dokumen OJK yang tidak memuat pencabutan Coco."
+  },
+  {
+   "kode": "X014",
+   "nama_pt": "PT Digital Bertahan Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PasarPinjam menawarkan dana talangan untuk segala kebutuhan yang diajukan melalui aplikasi (halaman depan arsip April 2021).",
+     "kutipan": "Dana Talangan Segala Kebutuhan ... Ajukan dana talangan melalui aplikasi.",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Pemohon warga negara Indonesia berusia minimal 21 tahun (halaman depan arsip April 2021).",
+     "kutipan": "Usia minimal 21 tahun ... Warga negara Indonesia",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat pemohon: usia minimal 21 tahun, WNI, pendapatan bulanan minimal Rp3,5 juta, dan memiliki akun bank terverifikasi (halaman depan arsip April 2021).",
+     "kutipan": "Usia minimal 21 tahun ... Pendapatan bulanan min. Rp3,5 juta ... Memiliki akun bank terverifikasi",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Dana talangan (pinjaman) untuk segala kebutuhan (halaman depan arsip April 2021).",
+     "kutipan": "Dana Talangan Segala Kebutuhan",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Proses pengajuan: lengkapi data diri, evaluasi melalui telepon, lalu terima pencairan dana (halaman depan arsip April 2021).",
+     "kutipan": "Lengkapi Data Diri Anda ... Evaluasi Via Telepon ... Terima Pencairan Dana",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan dana talangan melalui aplikasi PasarPinjam (halaman depan arsip April 2021).",
+     "kutipan": "Ajukan dana talangan melalui aplikasi.",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "36-117, Jalan Jend. Sudirman No. Kav 5, Tanah Abang, RT.10/RW.11, Jakarta (halaman depan arsip April 2021).",
+     "kutipan": "36-117, Jalan Jend. Sudirman No. Kav 5, Tanah Abang, RT.10/RW.11, Jakarta, Indonesia",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Halaman PasarPinjam (arsip Februari 2021) menampilkan dua angka TKB90: 100 persen dan 70,33 persen. Keterangan mana yang berlaku tidak jelas.",
+     "kutipan": "TKB90 = 100 % PasarPinjam TKB90 = 70.33%",
+     "berkas": "X014__p2_wb_20210228_ketentuan_layanan_2021.txt",
+     "url": "https://web.archive.org/web/20210228011519/https://www.pasarpinjam.co.id/ketentuan-layanan/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Layanan Pengaduan Pengguna melalui e-mail bantuan@pasarpinjam.co.id, telepon, dan WhatsApp 082112722992, Senin sampai Jumat pukul 09.00 sampai 17.00 WIB (ketentuan layanan, arsip Februari 2021).",
+     "kutipan": "Kirimkan pengaduan, pertanyaan, kritik dan saran ke bantuan@pasarpinjam.co.id",
+     "berkas": "X014__p2_wb_20210228_ketentuan_layanan_2021.txt",
+     "url": "https://web.archive.org/web/20210228011519/https://www.pasarpinjam.co.id/ketentuan-layanan/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara, dengan persetujuan pengguna, mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi pengguna setelah memberitahukan tujuan, batasan, dan mekanismenya (halaman depan arsip April 2021).",
+     "kutipan": "mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X014_pt_digital_bertahan_indonesia.txt",
+     "url": "https://web.archive.org/web/20210414103115/https://www.pasarpinjam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "PT Digital Bertahan Indonesia (PasarPinjam) termasuk dalam daftar 45 pinjol yang dicabut izin terdaftarnya oleh OJK, menurut CNBC Indonesia, 4 November 2021. Tanggal pendirian dan tanggal pendaftaran awal tidak ditemukan di sumber ini.",
+     "kutipan": "Berikut daftar pinjol yang dicabut izin terdaftarnya oleh OJK ... PT Digital Bertahan Indonesia",
+     "berkas": "X014__p2_cnbc_45_cabut_2021.txt",
+     "url": "https://www.cnbcindonesia.com/tech/20211104184455-37-289124/perhatian-izin-45-pinjol-ini-dicabut-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada wilayah layanan)"
+    ],
+    "jenis_pendanaan": [
+     "X014_pt_digital_bertahan_indonesia.txt (dana talangan konsumtif tidak dinyatakan; status syariah atau konvensional tidak disebut)"
+    ],
+    "pendapatan": [
+     "X014_pt_digital_bertahan_indonesia.txt (hanya pernyataan umum soal biaya lainnya; sumber pendapatan tidak ada)"
+    ],
+    "biaya": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada angka biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada tenor atau plafon)",
+     "arsip.py daftar pasarpinjam.co.id (13 tangkapan; tidak ada halaman produk yang memuat tenor)"
+    ],
+    "rencana_gagal_bayar": [
+     "X014_pt_digital_bertahan_indonesia.txt (hanya disclaimer bahwa risiko gagal bayar ditanggung Pemberi Pinjaman)"
+    ],
+    "rencana_sdm": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X014_pt_digital_bertahan_indonesia.txt (hanya hak cipta '2021', bukan tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada akta atau laporan keuangan tersimpan untuk X014"
+    ],
+    "kinerja_penyaluran": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X014_pt_digital_bertahan_indonesia.txt (tidak ada mitra)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar pasarpinjam.co.id (tidak ada halaman laporan keuangan)",
+     "cari.py \"PasarPinjam PT Digital Bertahan Indonesia OJK\" (hasil berita pencabutan, tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Tangkapan beranda 2021 (April) dan ketentuan layanan (Februari 2021) adalah sumber utama. Dua nilai TKB90 pada halaman tidak diberi keterangan, sehingga dikutip apa adanya. Daftar OJK menulis tercatat hingga 2021-05-04, dan tanggal itu tidak dikutip. Kata kunci 'Izin 45 pinjol' pada artikel CNBC sama dengan daftar pencabutan OJK per November 2021."
+  },
+  {
+   "kode": "X019",
+   "nama_pt": "PT Evian Teknologi Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Optima adalah penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (fintech P2P lending) milik PT Evian Teknologi Indonesia (halaman depan arsip Oktober 2021).",
+     "kutipan": "Optima sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Dua produk pinjaman: Pinjaman Personal dan Pinjaman Produktif (halaman depan arsip Oktober 2021).",
+     "kutipan": "Pinjaman Personal ... Pinjaman Produktif",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Seluruh proses pengajuan diverifikasi otomatis melalui sistem, tanpa jaminan, dan dana ditransfer ke rekening peminjam (halaman depan arsip Oktober 2021).",
+     "kutipan": "Tanpa jaminan, 100% online, cuma melalui ponsel bisa pengajuan hingga cair!",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan 100% online melalui ponsel (halaman depan arsip Oktober 2021).",
+     "kutipan": "cuma melalui ponsel bisa pengajuan hingga cair!",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Pelaku UMKM (untuk pinjaman produktif) dan perorangan (pinjaman personal) (halaman depan arsip Oktober 2021).",
+     "kutipan": "menyalurkan pinjaman kepada para pelaku UMKM",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman produktif untuk UMKM dan pinjaman personal (halaman depan arsip Oktober 2021). Status syariah atau konvensional tidak disebut; daftar OJK mencatat jenis usaha konvensional.",
+     "kutipan": "menyalurkan pinjaman kepada para pelaku UMKM",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga pinjaman hingga 1,8 persen per bulan untuk pinjaman personal dan hingga 0,66 persen per bulan untuk pinjaman produktif (halaman depan arsip Oktober 2021).",
+     "kutipan": "Bunga hingga 1.8%/bulan",
+     "berkas": "X019_pt_evian_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20211028173918/https://www.optimaapp.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK mencabut tanda daftar pinjol Optima pada September 2021 karena ketidakmampuan penyelenggara meneruskan kegiatan operasional. Pemegang saham memutuskan pembubaran dan likuidasi PT Evian Teknologi Indonesia terhitung sejak 13 April 2022 (The Econopost, 18 April 2022). Tanggal pendirian dan tanggal pendaftaran awal tidak ditemukan di sumber ini.",
+     "kutipan": "Tanda daftar perusahaan diumumkan tidak lagi berlaku pada September 2021 lalu ... Para pemegang saham telah memutuskan pembubaran PT Evian Teknologi Indonesia terhitung sejak tanggal 13 April 2022",
+     "berkas": "X019__p2_econopost_optima.txt",
+     "url": "https://www.theeconopost.com/pinjol-optima-dilikuidasi-kreditur-punya-waktu-60-hari/",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada wilayah layanan)"
+    ],
+    "pendapatan": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya kalimat umum bahwa penerima pinjaman mempertimbangkan bunga dan biaya; tidak ada sumber pendapatan spesifik)"
+    ],
+    "tenor_dan_plafon": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada tenor atau plafon)",
+     "arsip.py daftar optimaapp.co.id (134 tangkapan; halaman produk tidak memuat tenor)"
+    ],
+    "rencana_gagal_bayar": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya pernyataan risiko ditanggung Pemberi Pinjaman; tidak ada rencana penagihan atau asuransi)"
+    ],
+    "rencana_data": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya disclaimer pemanfaatan data pribadi; tidak ada rencana perlindungan data)"
+    ],
+    "rencana_sdm": [
+     "X019__p2_econopost_optima.txt (tidak ada direksi atau karyawan)",
+     "cari.py \"Optima PT Evian Teknologi Indonesia OJK\" (hasil LinkedIn dan Jobstreet, tidak dikutip)"
+    ],
+    "alamat_kantor": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada alamat)"
+    ],
+    "tahun_berdiri": [
+     "X019__p2_econopost_optima.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X019__p2_econopost_optima.txt (hanya menyebut pemegang saham tanpa nama)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta tersimpan untuk X019"
+    ],
+    "kinerja_penyaluran": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya rumus TKB90 tanpa angka pada halaman depan)"
+    ],
+    "sertifikasi": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada sertifikasi; logo 'Telah Tersertifikasi Oleh' tanpa nama)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X019_pt_evian_teknologi_indonesia.txt (bagian Mitra tanpa nama mitra)"
+    ],
+    "kontak_pengaduan": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada kontak pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar optimaapp.co.id (tidak ada halaman laporan keuangan; halaman Keuangan tidak tercantum)"
+    ],
+    "calon_pelanggan_awal": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya kata 'Verifikasi cepat' tanpa syarat rinci)"
+    ]
+   },
+   "catatan": "Halaman depan arsip Oktober 2021 dan artikel The Econopost (April 2022) adalah dua-satunya sumber tersimpan. Daftar OJK menyatakan tanda terdaftar 2019-12-20 dan tercatat hingga 2021-07-27, tetapi tanggal itu bukan dari sumber web dan tidak dikutip. Arsip optimaapp.co.id 2022 berisi konten situs lain (berita game), sehingga tidak dipakai."
+  },
+  {
+   "kode": "X024",
+   "nama_pt": "PT Kas Wagon Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Cashwagon adalah layanan pinjam online milik PT Kas Wagon Indonesia (blog Cashwagon, arsip 2020).",
+     "kutipan": "tempat pinjam online terpercaya dengan proses yang cepat dan mudah",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Pinjaman online; pada 2020 Cashwagon menawarkan promo pinjaman bunga 0 persen untuk pinjaman pertama (blog Cashwagon, arsip 2020).",
+     "kutipan": "Saat ini, Cashwagon sedang menawarkan pinjaman bunga 0% pada pinjaman pertama Anda",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan pinjaman melalui form yang disediakan di situs Cashwagon (blog Cashwagon, arsip 2020).",
+     "kutipan": "mengajukan pinjaman melalui form yang disediakan Cashwagon",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat promo bunga 0 persen: berusia 22 sampai 60 tahun (blog Cashwagon, arsip 2020).",
+     "kutipan": "Berusia 22-60 tahun",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor pinjaman promo bunga 0 persen hanya 20 hari. Plafon tidak disebut di sumber.",
+     "kutipan": "Tenor yang diajukan hanya untuk 20 hari.",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Pinjaman bunga 0 persen dijelaskan sebagai pinjaman tanpa komisi atau biaya tambahan; biaya normal tidak dirinci (blog Cashwagon, arsip 2020).",
+     "kutipan": "transaksi keuangan yang dilakukan tanpa komisi atau biaya tambahan",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK memberikan surat tanda bukti terdaftar kepada PT Kas Wagon Indonesia sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi; pengumuman OJK bertarikh 17 November 2017. Sumber ini tidak memuat pencabutan. Keluarnya dari OJK tidak dapat dikonfirmasi dari sumber OJK yang tersimpan.",
+     "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Kas Wagon Indonesia ... November 17, 2017",
+     "berkas": "X024__p2_ojk_pengumuman_terdaftar.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Kas-Wagon-Indonesia-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "layanan",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "dicukupkan dari isian, lihat fakta"
+    ],
+    "wilayah": [
+     "X024__blog_*.txt (tidak ada wilayah layanan)"
+    ],
+    "segmen": [
+     "X024__blog_*.txt (hanya syarat usia; tidak ada sasaran pasar tertulis)"
+    ],
+    "layanan": [
+     "X024__blog_*.txt, X024__syarat_pinjaman_ksp_pangestu.txt (tidak diterima: halaman 2026 di domain ini berisi konten pinjaman pihak lain, Akulaku dan KSP Pangestu)"
+    ],
+    "jenis_pendanaan": [
+     "X024__blog_*.txt (tidak ada status syariah atau konvensional)"
+    ],
+    "pendapatan": [
+     "X024__blog_*.txt (tidak ada sumber pendapatan rinci)"
+    ],
+    "rencana_gagal_bayar": [
+     "X024__blog_*.txt (tidak ada rencana penagihan, asuransi, atau mitigasi)"
+    ],
+    "rencana_data": [
+     "X024__blog_*.txt (tidak ada kebijakan data)",
+     "X024__cara_melihat_kontak_darurat_di_akulaku.txt (bukan milik Cashwagon; tidak dipakai)"
+    ],
+    "rencana_sdm": [
+     "X024__pt_kas_wagon_indonesia.txt dan blog (tidak ada direksi atau karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X024__p2_ojk_pengumuman_terdaftar.txt (hanya tanggal pengumuman 2017, bukan tanggal berdiri)"
+    ],
+    "alamat_kantor": [
+     "X024__blog_*.txt (tidak ada alamat)"
+    ],
+    "pemegang_saham": [
+     "X024__blog_*.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta tersimpan untuk X024"
+    ],
+    "kinerja_penyaluran": [
+     "X024__blog_*.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X024__blog_*.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X024__blog_*.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X024__blog_*.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X024__blog_*.txt (tidak ada mitra)"
+    ],
+    "kontak_pengaduan": [
+     "X024__blog_*.txt (tidak ada kontak pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "cari.py \"PT Kas Wagon Indonesia cashwagon OJK\" (hasil situs pemeringkat dan EMIS, tidak dikutip)",
+     "arsip.py daftar cashwagon.id (tidak ada laporan keuangan dalam 31 tangkapan)"
+    ]
+   },
+   "catatan": "Domain cashwagon.id memiliki tangkapan 2026 (Akulaku, KSP Pangestu, dan dc lapangan) yang bukan konten Cashwagon, sehingga tidak dipakai. Tanggal keluar dari OJK menurut daftar Direktori (tercatat sampai 2021-11-17) tidak dikutip karena tidak ada sumber OJK yang tersimpan untuk pencabutan. Pernyataan 'tercatat hingga 2021' perlu dikonfirmasi dari pengumuman pencabutan OJK. Cari.py menemukan pengumuman OJK 2017, dan itu satu-satunya sumber OJK."
+  },
+  {
+   "kode": "X029",
+   "nama_pt": "PT Nusantara Digital Techno",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Plaza Pinjaman adalah marketplace peer-to-peer lending yang mempertemukan lender dengan borrower (halaman depan arsip Desember 2019).",
+     "kutipan": "Plazapinjaman.id memiliki peran dalam menjalankan marketplace: mempertemukan Lender dengan Borrower terpercaya",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Pinjaman P2P untuk mitra usaha kecil yang didanai lender, misalnya pembiayaan untuk warung sembako, warung kopi, konter pulsa, dan warung bakso (halaman depan arsip Desember 2019).",
+     "kutipan": "Cara mudah mendapatkan pinjaman dana dengan layanan Online P2P lending Plaza Pinjaman",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Mitra usaha kecil, seperti warung dan konter pulsa, dengan nilai pembiayaan contoh Rp10.000.000 (halaman depan arsip Desember 2019).",
+     "kutipan": "Pembiayaan untuk Warung Sembako",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan credit scoring: peminjam mengisi data diri dan form credit score, lalu lender memberi penawaran (halaman depan arsip Desember 2019).",
+     "kutipan": "Isi data diri dan isi form credit score anda sebagai penilaian kami",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pendaftaran akun member di situs; verifikasi informasi dalam 1 x 24 jam oleh admin (halaman depan arsip Desember 2019).",
+     "kutipan": "Buat akun member dan tunggu verifikasi informasi yang anda berikan dalam waktu 1 x 24 jam",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Jl. RM. Harsono No.54, RT.2/RW.4, Ragunan, Ps. Minggu, Kota Jakarta Selatan, DKI Jakarta 12550 (halaman depan arsip Desember 2019).",
+     "kutipan": "Jl. RM. Harsono No.54, RT.2/RW.4, ... Ragunan, Ps. Minggu, Kota Jakarta Selatan",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Hotline pengaduan Telepon +62 21 7883 8282, e-mail info@plazapinjaman.id (halaman depan arsip Desember 2019).",
+     "kutipan": "Hotline pengaduan Telepon: +6221 7883 8282 E-mail: info@plazapinjaman.id",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara dengan persetujuan pengguna mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi pengguna (disclaimer risiko, arsip Desember 2019).",
+     "kutipan": "mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Mitigasi risiko dengan memanfaatkan teknologi dan data untuk membangun credit scoring (halaman depan arsip Desember 2019). Penagihan dan asuransi tidak disebut.",
+     "kutipan": "Kami mengelola risiko secara hati-hati dengan memanfaatkan teknologi dan data untuk membangun credit scoring",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "PT Nusantara Digital Techno tercatat sebagai penyelenggara Plaza Pinjaman dengan tanda terdaftar S-1073/NB.213/2018 tertanggal 07 Desember 2018 dalam daftar OJK per Februari 2019. Tidak ditemukan sumber OJK atau berita yang menyebut tanggal dan sebab keluarnya dari OJK; tanggal berhenti tidak dapat dikonfirmasi.",
+     "kutipan": "PT Nusantara Digital Techno ... S-1073/NB.213/2018 ... 07 Desember 2018",
+     "berkas": "X029__p2_ojk_terdaftar_feb2019.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-Februari-2019/Perusahaan%20Fintech%20Lending%20Berizin%20dan%20Terdaftar%20di%20OJK%20-%20Februari%202019.pdf.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada wilayah layanan rinci)"
+    ],
+    "jenis_pendanaan": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada status syariah atau konvensional; pembiayaan mitra usaha bersifat produktif tetapi tidak dinyatakan)"
+    ],
+    "pendapatan": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada sumber pendapatan rinci)"
+    ],
+    "biaya": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada angka biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada tenor; angka Rp10.000.000 hanya contoh pembiayaan mitra, bukan plafon)"
+    ],
+    "rencana_sdm": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada direksi atau karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X029_pt_nusantara_digital_techno.txt dan X029__p2_ojk_terdaftar_feb2019.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada akta atau laporan keuangan tersimpan untuk X029"
+    ],
+    "kinerja_penyaluran": [
+     "X029_pt_nusantara_digital_techno.txt (angka 850.123, 4.502.132, dan 90.593.871 adalah penghitung pengguna di beranda, bukan kinerja penyaluran)"
+    ],
+    "tkb90": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada mitra kerja sama bernama)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar plazapinjaman.id (31 tangkapan; tidak ada halaman laporan keuangan)",
+     "cari.py \"Plaza Pinjaman PT Nusantara Digital Techno OJK\" (hasil daftar pinjol 2026 dan berita, tidak memuat laporan)"
+    ],
+    "calon_pelanggan_awal": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada syarat peminjam rinci; hanya registrasi member dan verifikasi)"
+    ],
+    "rencana_data_tambahan": [
+     "lihat rencana_data"
+    ]
+   },
+   "catatan": "Tangkapan beranda Desember 2019 adalah sumber utama; angka pada beranda (850.123 potensial lender dan lainnya) adalah penghitung tampilan dan tidak dipakai sebagai kinerja. Daftar OJK per Februari 2019 dicantumkan sebagai dokumen resmi. Cari.py dan arsip Wayback tidak menemukan pengumuman pencabutan Plaza Pinjaman, sehingga keluarnya perusahaan dari OJK belum terkonfirmasi. Daftar Direktori 2019-12-20 tidak dikutip."
+  },
+  {
+   "kode": "X034",
+   "nama_pt": "PT Pundiku Mitra Sejahtera",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Pundiku menyediakan layanan online yang menghubungkan pendana dengan peminjam untuk modal usaha (situs pundiku.net, arsip 2020).",
+     "kutipan": "menghubungkan pendana dengan peminjam",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Layanan online berbasis situs pundiku.net bagi pendana dan peminjam (arsip 2020).",
+     "kutipan": "menghubungkan pendana dengan peminjam",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Pendana: siapa pun yang berusia di atas 18 tahun dan tinggal di Indonesia (FAQ pendana, arsip 2020).",
+     "kutipan": "Siapapun yang berusia diatas 18 tahun yang tinggal di Indonesia",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam adalah pihak yang membutuhkan dana untuk modal usaha; calon peminjam dianalisis dengan skor kredit (arsip 2020 dan 2021).",
+     "kutipan": "pihak yang membutuhkan dana untuk modal usaha",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Analisis calon peminjam memakai sistem algoritma skor kredit dikombinasikan dengan analisis kredit standar perbankan (arsip 2021).",
+     "kutipan": "memakai sistem algoritma skor kredit dikombinasikan dengan metode analisa kredit dengan standar yang berlaku di sektor perbankan",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pendanaan produktif untuk modal usaha. Status syariah atau konvensional tidak disebut.",
+     "kutipan": "pihak yang membutuhkan dana untuk modal usaha",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Pendaftaran pendana gratis. Jasa pengelolaan pendanaan 1,5 persen dikenakan saat pendana menerima pengembalian setiap bulan (FAQ pendana, arsip 2020).",
+     "kutipan": "Jasa pengelolaan pendanaan sebesar 1.5% akan dikenakan pada saat anda menerima pengembalian",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan platform berasal dari jasa pengelolaan pendanaan 1,5 persen yang dipotong dari pengembalian pendana (FAQ pendana, arsip 2020).",
+     "kutipan": "Jasa pengelolaan pendanaan sebesar 1.5% akan dikenakan pada saat anda menerima pengembalian",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Setiap pinjaman yang dipublikasikan diberi waktu 14 hari untuk pengumpulan dana. Plafon pinjaman tidak disebut.",
+     "kutipan": "Semua pinjaman yang ditawarkan melalui platform Pundiku akan diberikan waktu 14 hari untuk pengumpulan dana",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Mitigasi risiko: Pundiku menganalisis calon peminjam secara ketat dengan sistem scoring dan metode analisis kredit (FAQ pendana, arsip 2020). Penagihan dan asuransi tidak disebut.",
+     "kutipan": "melakukan analisa calon peminjam secara ketat dengan menggunakan sistem scoring",
+     "berkas": "X034__faq.txt",
+     "url": "https://web.archive.org/web/20200322151311/http://pundiku.net:80/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Ruko Unit 3, Jl. Gatot Subroto Barat No 8x, Badung, Bali (halaman Kontak, arsip Maret 2020).",
+     "kutipan": "Ruko Unit 3, JL. Gatot Subroto Barat No 8x, Badung, Bali.",
+     "berkas": "X034__p2_wb_20200322_kontak_2020.txt",
+     "url": "https://web.archive.org/web/20200322151256/http://pundiku.net:80/kontak",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Satgas Waspada Investasi OJK menyebut tujuh pinjol ilegal yang tanda terdaftarnya dibatalkan, termasuk PT Pundiku Mitra Sejahtera (Pundiku), menurut CNBC Indonesia 31 Oktober 2021. Tanggal pendirian dan tanggal pendaftaran awal tidak ditemukan di sumber ini.",
+     "kutipan": "PT Pundiku Mitra Sejahtera (Pundiku), PT Serba Digital Teknologi",
+     "berkas": "X034__p2_cnbc_cabut_2021.txt",
+     "url": "https://www.cnbcindonesia.com/tech/20211031173316-37-287880/perhatian-izin-7-pinjol-ini-dicabut-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "wilayah",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X034__faq.txt, X034__register_pendana.txt (tidak ada wilayah layanan rinci selain Indonesia)"
+    ],
+    "rencana_data": [
+     "X034__faq.txt, X034__register_pendana.txt (tidak ada kebijakan data pribadi tersimpan)"
+    ],
+    "rencana_sdm": [
+     "X034__p2_wb_20200322_kontak_2020.txt (tidak ada direksi, komisaris, atau karyawan)"
+    ],
+    "tahun_berdiri": [
+     "X034__p2_wb_20200322_kontak_2020.txt dan X034__faq.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X034__faq.txt, X034__p2_wb_20200322_kontak_2020.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada akta atau laporan keuangan dengan angka modal tersimpan untuk X034"
+    ],
+    "kinerja_penyaluran": [
+     "X034__faq.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X034__faq.txt, X034__register_pendana.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X034__faq.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X034__faq.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X034__faq.txt (tidak ada mitra)"
+    ],
+    "kontak_pengaduan": [
+     "X034__p2_wb_20200322_kontak_2020.txt (hanya kontak umum +6282146129107 dan support@pundiku.net, tidak berlabel pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "X034__p2_wb_20210918_keuangan_2021.txt (halaman hanya menulis 'Laporan Keuangan Tahun 2020' dengan tombol Download tanpa angka)",
+     "cari.py tidak menemukan laporan keuangan terkait Pundiku"
+    ],
+    "produk": [
+     "X034__faq.txt, X034__pr_025025_tabel_pinjaman_akulaku.txt (tidak diterima: tabel 2023 berisi konten pinjaman Akulaku, bukan Pundiku)"
+    ]
+   },
+   "catatan": "FAQ Pundiku menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, sedangkan nama di daftar OJK dan CNBC adalah PT Pundiku Mitra Sejahtera; isi FAQ itu tidak dipakai untuk identitas badan hukum. Halaman pr-025025 (2023) dan lainnya berisi konten Akulaku, sehingga tidak dipakai. Halaman keuangan 2021 tidak memuat angka dan hanya menjadi jejak."
+  },
+  {
+   "kode": "X039",
+   "nama_pt": "PT Sinergi Mitra Finansial",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Kredible adalah layanan pinjam meminjam uang berbasis teknologi informasi yang dijalankan PT Sinergi Mitra Finansial, berkantor di Jakarta Selatan (syarat dan ketentuan, arsip Agustus 2020).",
+     "kutipan": "PT Sinergi Mitra Finansial, sebuah perusahaan yang didirikan berdasarkan hukum Negara Republik Indonesia, berkantor di Jakarta Selatan",
+     "berkas": "X039__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20200806003057/https://www.kredible.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Penyelenggaraan jasa pinjam meminjam uang berbasis teknologi informasi untuk mempertemukan pendana dengan peminjam melalui sistem elektronik (syarat dan ketentuan, arsip Agustus 2020).",
+     "kutipan": "penyelenggaraan jasa pinjam meminjam uang berbasis teknologi informasi untuk mempertemukan Pendana dengan Peminjam",
+     "berkas": "X039__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20200806003057/https://www.kredible.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Pinjaman modal kerja UMKM (halaman arsip Agustus 2020).",
+     "kutipan": "Pinjaman Pinjaman Modal Kerja UMKM",
+     "berkas": "X039__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20200806003057/https://www.kredible.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Pelaku UMKM yang membutuhkan modal kerja (menu pinjaman, arsip Agustus 2020).",
+     "kutipan": "Pinjaman Pinjaman Modal Kerja UMKM",
+     "berkas": "X039__tentang_kami_tim_kredible.txt",
+     "url": "https://web.archive.org/web/20200806014830/https://www.kredible.co.id/tentang-kami/tim-kredible",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman modal kerja UMKM, termasuk produktif. Status syariah atau konvensional tidak disebut; daftar OJK mencatat jenis usaha konvensional.",
+     "kutipan": "Pinjaman Pinjaman Modal Kerja UMKM",
+     "berkas": "X039__tentang_kami_tim_kredible.txt",
+     "url": "https://web.archive.org/web/20200806014830/https://www.kredible.co.id/tentang-kami/tim-kredible",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Layanan diakses melalui situs dan/atau aplikasi Kredible (syarat dan ketentuan, arsip Agustus 2020).",
+     "kutipan": "melalui Situs dan/atau Aplikasi Kredible",
+     "berkas": "X039__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20200806003057/https://www.kredible.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pengurus yang tercantum (halaman Tim Kredible, arsip Agustus 2020): Vincent Tandanu sebagai Co-Founder dan CEO; Karman Tandanu sebagai Komisaris Utama; Dewi Sentosa sebagai Komisaris; Kyung Min Bang sebagai Co-Founder dan CTO; Jaeyeon Noh sebagai Co-Founder dan CPO. Jumlah karyawan tidak disebutkan.",
+     "kutipan": "Karman Tandanu adalah Komisaris Utama di Kredible",
+     "berkas": "X039__tentang_kami_tim_kredible.txt",
+     "url": "https://web.archive.org/web/20200806014830/https://www.kredible.co.id/tentang-kami/tim-kredible",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara dengan persetujuan pengguna mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi pengguna (syarat dan ketentuan, arsip Agustus 2020).",
+     "kutipan": "mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X039__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20200806003057/https://www.kredible.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Layanan Pengaduan Kredible melalui e-mail help@kredible.co.id (halaman Tim Kredible, arsip Agustus 2020).",
+     "kutipan": "Layanan Pengaduan Kredible",
+     "berkas": "X039__tentang_kami_tim_kredible.txt",
+     "url": "https://web.archive.org/web/20200806014830/https://www.kredible.co.id/tentang-kami/tim-kredible",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Kredible (PT Sinergi Mitra Finansial) termasuk dalam daftar 45 pinjol yang dicabut izin terdaftarnya oleh OJK, menurut CNBC Indonesia, 4 November 2021. Tanggal pendirian dan tanggal efektif pencabutan tidak disebut di artikel ini.",
+     "kutipan": "Berikut daftar pinjol yang dicabut izin terdaftarnya oleh OJK ... PT Sinergi Mitra Finansial",
+     "berkas": "X039__p2_cnbc_45_cabut_2021.txt",
+     "url": "https://www.cnbcindonesia.com/tech/20211104184455-37-289124/perhatian-izin-45-pinjol-ini-dicabut-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X039__syarat_dan_ketentuan.txt (hanya 'berkantor di Jakarta Selatan', tidak dijadikan wilayah layanan)"
+    ],
+    "pendapatan": [
+     "X039__syarat_dan_ketentuan.txt (layanan memberi masukan suku bunga; tidak ada angka pendapatan)"
+    ],
+    "biaya": [
+     "X039__syarat_dan_ketentuan.txt, X039__tentang_kami_tim_kredible.txt (tidak ada angka biaya; hanya komisi referral untuk pengguna)"
+    ],
+    "tenor_dan_plafon": [
+     "X039__syarat_dan_ketentuan.txt, X039__tentang_kami_tim_kredible.txt (tidak ada tenor atau plafon)"
+    ],
+    "calon_pelanggan_awal": [
+     "X039__syarat_dan_ketentuan.txt (hanya definisi peminjam orang perorangan; syarat rinci tidak ada)"
+    ],
+    "rencana_gagal_bayar": [
+     "X039__syarat_dan_ketentuan.txt (hanya disclaimer risiko gagal bayar ditanggung Pemberi Pinjaman; tidak ada rencana penagihan atau asuransi)"
+    ],
+    "tahun_berdiri": [
+     "X039__tentang_kami_tim_kredible.txt (tidak ada tahun berdiri perusahaan; tahun hanya pada riwayat pribadi pengurus)"
+    ],
+    "alamat_kantor": [
+     "X039__syarat_dan_ketentuan.txt (hanya 'berkantor di Jakarta Selatan', tanpa alamat lengkap)",
+     "X039__tentang_kami_tim_kredible.txt (tidak ada alamat)"
+    ],
+    "pemegang_saham": [
+     "X039__tentang_kami_tim_kredible.txt, X039__syarat_dan_ketentuan.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada akta atau laporan keuangan tersimpan untuk X039"
+    ],
+    "kinerja_penyaluran": [
+     "X039__tentang_kami_blog_*.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X039__syarat_dan_ketentuan.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X039__tentang_kami_tim_kredible.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X039__tentang_kami_tim_kredible.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X039__tentang_kami_blog_142 (lihat arsip; tidak ada mitra bernama)",
+     "X039__tentang_kami_blog_*.txt (tidak ada mitra kerja sama bernama)"
+    ],
+    "laporan_keuangan": [
+     "X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt (artikel edukasi tentang laporan keuangan, bukan laporan perusahaan)",
+     "arsip.py daftar kredible.co.id (21 tangkapan; tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Situs kredible.co.id memakai nama 'Kredible' untuk PT Sinergi Mitra Finansial. Halaman tim dan syarat tahun 2020 dipakai. Artikel CNBC 2021 mencantumkan PT Sinergi Mitra Finansial dalam daftar pencabutan, tanggal berlaku tidak dicantumkan. Daftar Direktori (tanda terdaftar 2019-04-08) tidak dikutip."
+  },
+  {
+   "kode": "X044",
+   "nama_pt": "PT Teknologi Indonesia Sentosa",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Syarat pinjaman One Hope: Warga Negara Indonesia minimal berusia 18 tahun, memiliki rekening bank lokal, dan pendapatan stabil (halaman pinjaman, arsip 2020).",
+     "kutipan": "Warga Negara Indonesia (WNI) minimum berusia 18 tahun",
+     "berkas": "X044__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor pinjaman 30, 61, dan 90 hari; pilihan jumlah pinjaman Rp1.000.000 sampai Rp2.800.000 (halaman pinjaman, arsip 2020).",
+     "kutipan": "30 Hari,61 Hari dan 90 Hari",
+     "berkas": "X044__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga 0,035 persen sampai 0,060 persen per hari; biaya admin sekali di awal 0,11 persen sampai 0,76 persen; biaya admin per cicilan 0,59 persen sampai 0,62 persen per hari (halaman pinjaman, arsip 2020).",
+     "kutipan": "Bunga 0.035% - 0.060% per hari",
+     "berkas": "X044__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan yang tertulis 'Unaudited' untuk tahun 2019 dan 2020: pendapatan 2019 sebesar 53.700.419.800, laba kotor 2019 sebesar 8.232.250.800, dan laba operasional 2019 sebesar 2.918.011.335 (kolom 2020 untuk pendapatan dan laba kotor tertulis '-'; rugi operasional 2020 sebesar 1.020.836.027). Angka tanpa keterangan satuan.",
+     "kutipan": "Pendapatan 53,700,419,800 ... Laba kotor 8,232,250,800 ... Laba (rugi) operasional 2,918,011,335",
+     "berkas": "X044__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "riwayat_perusahaan": {
+     "isi": "One Hope pernah terdaftar di OJK sejak 2019, tetapi mengembalikan tanda daftar terhitung per Agustus 2021. OJK menyebut One Hope termasuk pinjol ilegal, dan One Hope hanya boleh menagih dan tidak memberi pinjaman baru (kumparan, 18 Oktober 2021). Tanggal pendirian tidak ditemukan di sumber ini.",
+     "kutipan": "pernah terdaftar di OJK sejak 2019 lalu ... mengembalikan tanda daftar tersebut terhitung per Agustus 2021",
+     "berkas": "X044__p2_kumparan_ilegal.txt",
+     "url": "https://kumparan.com/kumparanbisnis/disebut-ilegal-oleh-ojk-pinjol-one-hope-tetap-tagih-utang-nasabahnya-1wkG8GRQdR6",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "X044__pinjaman_html.txt dan X044__pinjaman_umkm_html.txt (hanya syarat dan produk pinjaman; tidak ada deskripsi perusahaan yang dikutip)"
+    ],
+    "segmen": [
+     "X044__pinjaman_umkm_html.txt (hanya nama halaman UMKM; sasaran tidak dirinci)"
+    ],
+    "produk": [
+     "X044__pinjaman_html.txt (hanya judul Syarat Pinjaman; jenis produk tidak dirinci)"
+    ],
+    "layanan": [
+     "X044__pinjaman_html.txt dan X044__pinjaman_umkm_html.txt (tidak ada layanan tambahan yang dikutip)"
+    ],
+    "saluran": [
+     "X044__pinjaman_html.txt (tidak ada saluran pengajuan yang dikutip)",
+     "cari.py \"PT Teknologi Indonesia Sentosa OneHope OJK\" (hasil berita tanpa saluran)"
+    ],
+    "wilayah": [
+     "X044__pinjaman_html.txt (tidak ada wilayah layanan)"
+    ],
+    "jenis_pendanaan": [
+     "X044__pinjaman_html.txt (tidak ada status syariah atau konvensional)"
+    ],
+    "pendapatan": [
+     "X044__pinjaman_html.txt (bunga dan biaya sudah dicatat di biaya; sumber pendapatan rinci tidak ada)"
+    ],
+    "rencana_gagal_bayar": [
+     "X044__pinjaman_html.txt (tidak ada rencana penagihan atau asuransi; hanya status penagihan dari berita kumparan)"
+    ],
+    "rencana_data": [
+     "X044__pinjaman_html.txt (tidak ada kebijakan data yang dikutip)"
+    ],
+    "rencana_sdm": [
+     "X044__pinjaman_html.txt, kumparan (tidak ada direksi atau karyawan; Project Manager Frentzen Caesar disebut di berita tanpa jabatan lengkap)"
+    ],
+    "tahun_berdiri": [
+     "X044__pinjaman_html.txt (tidak ada tahun berdiri)"
+    ],
+    "alamat_kantor": [
+     "X044__pinjaman_html.txt (tidak ada alamat)"
+    ],
+    "pemegang_saham": [
+     "X044__r3_dok_lk_1.txt dan X044__r3_dok_lk_2.txt (tidak ada daftar pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "X044__r3_dok_lk_2.txt (neraca hanya memuat aset; modal disetor tidak terbaca pada salinan)"
+    ],
+    "kinerja_penyaluran": [
+     "X044__pinjaman_html.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X044__pinjaman_html.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "X044__pinjaman_html.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X044__pinjaman_html.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "investor.id dan detikFinance pada hasil cari (berita inklusi keuangan, tidak dikutip)"
+    ],
+    "kontak_pengaduan": [
+     "X044__pinjaman_html.txt (tidak ada kontak pengaduan)"
+    ]
+   },
+   "catatan": "Laporan keuangan dari dua berkas PDF (audit sheet) yang tertulis 'Unaudited' dan kolom tahunnya terbaca dengan pemetaan 2019 dan 2020 dari urutan baris; pembacaan kolom perlu dikonfirmasi karena PDF hasil tangkapan memisahkan kolom. Pendirian dan keluar dari OJK: sumber OJK tidak ditemukan untuk One Hope; hasil cari OJK 'Siaran Pers' terkait lain. Entitas ini juga muncul dalam daftar pencabutan CNBC/Econopost September 2021, tetapi kutipan itu belum dipakai karena berasal dari berkas lain."
+  }
+ ]
+}

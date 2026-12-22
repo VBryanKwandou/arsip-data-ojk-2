@@ -1,0 +1,212 @@
+URL: https://web.archive.org/web/20200812153354/https://www.restock.id/procedure
+
+Restock ID - Grow Together 
+ :
+ ✕ 
+ Pemberi Pembiayaan 
+ Produk Pembiayaan 
+ Skema 
+ Simulasi Pembiayaan 
+ Penerima Pembiayaan 
+ Produk Pembiayaan 
+ Skema 
+ Simulasi Pembiayaan 
+ Cara Kerja 
+ P2P Lending 
+ Cara Kerja Restock 
+ Penilaian Kredit 
+ Tingkat Bunga 
+ Risiko 
+ Blog
+ FAQ
+ Tentang Kami
+ TKB90 : 100% 
+ MASUK 
+ Apa yang akan Anda cari?
+ CARI 
+ MASUK KE AKUN ANDA
+ Ingat Saya
+ Lupa Kata Sandi
+ Login 
+ Belum memiliki Akun?
+ BUAT AKUN 
+ Tingkat Keberhasilan Penyelesaian Kewajiban Pinjam Meminjam 
+ oleh Restock
+ Dalam rangka mematuhi prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan
+ Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi
+ Informasi, Restock sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi
+ wajib mempublikasikan tingkat keberhasilan dalam memfasilitasi penyelesaian kewajiban pinjam meminjam
+ antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung
+ sejak jatuh tempo (“Tingkat Keberhasilan 90 atau TKB90”) pada laman utama Restock. Semakin tinggi
+ persentase TKB90 yang tertera, semakin baik pula penyelenggaraan pinjam meminjam yang dilaksanakan
+ oleh Restock.
+ Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+ TKB90 = 100% - TWP90
+ Outstanding wanprestasi di atas 90 hari 
+ TWP90 =
+ x 100 %
+ Total Outstanding 
+ TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P) lending
+ dalam menfasilitasi penyelesaian kewajiban pinjam meminjam dalam jangka waktu sampai dengan 90 hari
+ terhitung sejak jatuh tempo.
+ TWP90 adalah ukuran tingkat wanprestasi atau kelalaian penyelesaian kewajiban yang tertera
+ dalam perjanjian di atas 90 hari sejak tanggal jatuh tempo.
+ Peer-to-Peer Lending
+ Cara lebih baik untuk mendanai dan membiayai bisnis
+ Beranda 
+ Cara Kerja 
+ Peer-to-peer lending memungkinkan pengajuan aplikasi pemberian pembiayaan serta pembiayaan yang
+ lebih transparan, cepat, aman, nyaman, dan profesional.
+ Apa Itu P2P Lending
+ Kebutuhan UMKM saat ini sudah sangat berbeda, dan dalam dunia keuangan global, perkembangan
+ sistem pembiayaan tidak sejalan dengan perubahan yang terjadi. Dalam skenario seperti ini, P2P
+ lending hadir membawa gairah baru dalam bisnis keuangan. P2P lending merupakan aplikasi terbaik
+ dari kombinasi teknologi dan metode pembiayaan konvensional yang mendatangkan solusi unik yang
+ menguntungkan bagi Pemberi Pembiayaan dan Penerima Pembiayaan.
+ Dengan berkembangnya teknologi dan e-commerce, kegiatan pembiayaan turut berkembang dalam bentuk
+ online dalam bentuk platform yang serupa dengan e-commerce. Dengan itu, seorang Penerima Pembiayaan
+ bisa mendapatkan pemberi pembiayaan dari banyak individu. Dan sebaliknya, seorang Pemberi Pembiayaan
+ juga bisa membiayai sekaligus beberapa UMKM. Pemberi Pembiayaan dan Penerima Pembiayaan bahkan
+ tidak perlu bertemu secara fisik dan seringkali tidak saling mengenal.
+ RESTOCK hadir untuk membantu mengamankan hubungan antara Pemberi Pembiayaan dan Penerima
+ Pembiayaan sehingga keduanya sama-sama menikmati keuntungan; pembiayaan dengan bunga kompetitif
+ bagi Penerima Pembiayaan dan return terbaik bagi Pemberi Pembiayaan.
+ Bagaimana Cara Kerja Restock?
+ Penerimaan Pembiayaan
+ 1
+ Mengajukan Pembiayaan
+ Melengkapi informasi yang dibutuhkan pada aplikasi penerima pembiayaan: data aset dan
+ inventaris usaha sebagai jaminan, dokumen legal, dan pilihan gudang.
+ 2
+ Analisis dan persetujuan
+ Tim RESTOCK menganalisa dan meyetujui aplikasi pembiayaan sebelum ditawarkan kepada
+ Pemberi Pembiayaan
+ 3
+ Membayar Pembiayaan
+ Penerima pembiayaan membayar pengembalian pembiayaan melalui RESTOCK sesuai dengan
+ jadwal yang ditentukan
+ Pemberi Pembiayaan
+ 1
+ Mengajukan Pemberian Pembiayaan
+ Pemberi Pembiayaan menganalisa penerima pembiayaan berdasarkan informasi yang tertera di lembar fakta.
+ 2
+ Membiayai Tawaran Pembiayaan
+ Pemberi Pembiayaan menentukan jumlah pemberian pembiayaan pada tawaran pembiayaan yang dipilih
+ 3
+ Menerima Pengembalian Pembiayaan
+ Pemberi Pembiayaan menerima pengembalian pembiayaan beserta bunga yang dapat didanai
+ kembali pada tawaran pembiayaan lain.
+ Penilaian Kredit
+ RESTOCK melakukan penilaian kelayakan dan risiko pembiayaan dengan sistem penilaian kredit yang fokus kepada 4 hal :
+ Traction
+ Data Keuangan
+ Loan-to-Value
+ Payment Security
+ Karakter UMKM ( BI Checking ) 
+ Traction atau traksi menjadi acuan RESTOCK untuk menilai keberhasilan Penerima Pembiayaan
+ dalam menjalankan bisnisnya. Traksi yang baik menunjukkan potensi serta masa depan dari
+ Penerima Pembiayaan, yang tentunya akan memberikan kesan yang baik kepada pihak terkait,
+ dalam hal ini adalah Pemberi Pembiayaan. Traksi juga menjadi validasi bahwa layanan atau
+ produk yang ditawarkan Penerima Pembiayaan direspon baik oleh pasar, yang tepatnya bisa
+ dinilai dari data pergantian aset dan inventori usaha di platform Warehouse serta performa
+ Penerima Pembiayaan.
+ RESTOCK melakukan validasi keuangan melalui dua aspek:
+ Kapasitas Pembayaran 
+ Kecermatan dan ketelitian RESTOCK dalam penghitungan kapasitas pembayaran
+ menjadi salah satu titik awal kualitas kredit yang akan diberikan pada
+ Penerima Pembiayaan.
+ Interest Coverage 
+ RESTOCK melihat perhitungan interest coverage ratio dengan mengukur kemampuan
+ Penerima Pembiayaan dalam membayar bunga pembiayaan saat ini dengan pemasukan
+ yang ada. Dengan kata lain, RESTOCK mengukur margin of safety yang dimiliki
+ oleh Penerima Pembiayaan dalam periode tertentu, yang diperlukan oleh Penerima
+ Pembiayaan untuk bertahan di masa mendatang.
+ Bila diperlukan, RESTOCK akan menilai rasio LTV dari inventori dan kemudahan
+ likuidasi barang sebagai salah satu faktor risiko utama yang diukur untuk
+ pemenuhan syarat pembiayaan.
+ Berbicara khusus mengenai eCommerce, keamanan menjadi salah satu masalah paling
+ serius yang memerlukan perhatian. Kasus-kasus seperti pencurian identitas dan penipuan
+ pembayaran cenderung meningkat dari hari ke hari di segmen eCommerce. RESTOCK
+ memahami pentingnya bagi pemilik usaha untuk memberi lingkungan belanja yang
+ aman dan terjamin bagi pelanggannya, dan untuk itu, kita perlu memahami ancaman
+ keamanan ini untuk mengurangi risikonya melalui 3 aspek:
+ Kerjasama Payment Gateway 
+ Cash Collection 
+ Giro Mundur 
+ BI adalah institusi negara dengan tugas pokok menjaga stabilitas nilai rupiah
+ yang tercermin pada angka inflasi. Sebagai otoritas moneter yang independen, BI
+ adalah mitra Pemerintah dalam ikut serta mendukung perkembangan UMKM. Salah satu
+ wujud dukungan itu adalah dengan membantu membuka akses UMKM ke sektor finansial
+ untuk pembiayaan yang berkelanjutan.
+ Tingkat Bunga
+ Rating AAA mempunyai risiko terendah sehingga terefleksi terhadap tingkat bunga yang didapatkan
+ paling rendah. Sedangkan untuk rating BBB+ mempunyai risiko yang lebih tinggi sehingga tingkat
+ bunga yang didapatkan juga semakin tinggi.
+ Risiko
+ Risiko Pemberian Pembiayaan
+ Risiko Penerima Pembiayaan
+ Risiko Gagal Bayar 
+ Risiko utama dalam pemberian pembiayaan adalah kemungkinan gagal bayar oleh
+ Penerima Pembiayaan. Untuk meminimalisasi risiko ini, RESTOCK melakukan
+ analisis kelayakan dan risiko pinjaman secara ketat menggunakan data aset
+ dan inventori usaha secara realtime .
+ Risiko Proses Hukum 
+ Perselisihan hukum dengan Penerima Pembiayaan akan diselesaikan melalui
+ proses peradilan. Namun hasil dari proses peradilan tidak bisa diprediksi
+ dan berpotensi memakan waktu yang panjang. RESTOCK akan menempuh jalur
+ hukum yang paling efektif dengan dibantu oleh konsultan hukum berpengalaman
+ dalam menghadapi setiap perselisihan hukum dengan Penerima Pembiayaan.
+ Sebagai Penerima Pembiayaan, anda bertanggung jawab untuk melakukan pembayaran
+ pembiayaan anda. sesuai pasal 1131 KUHPerdata, setiap aset milik penerima pinjaman
+ menjadi jaminan untuk setiap perikatan yang dibuat. dengan demikian, dalam hal anda
+ gagal melakukan pembayaran, Anda dapat kehilangan aset atau harta kekayaan anda.
+ Pastikan anda mengajukan pembiayaan sesuai kemampuan anda.
+ Proses Penagihan Pembiayaan yang gagal bayar dilakukan Restock dengan proses sebagai berikut:
+ Peringatan ( T-5 hingga T-1) 
+ Email otomatis ke akun email Pemberi Pembiayaan yang terdaftar untuk
+ mengingatkan jadwal jatuh tempo pembayaran.
+ Desk collection akan melakukan peringatan melalui whatsapp dan
+ panggilan telepon ke nomor pengurus yang terdaftar di sistem.
+ Jatuh tempo (T+1) 
+ RESTOCK akan melakukan panggilan telepon ke Penerima atau Pemberi Pembiayaan
+ untuk notifikasi debet rekening serta meminta email approval kepada payment
+ gateway untuk debet pembayaran.
+ T+1 hingga T+30 
+ Soft Collection berupa email harian dan kunjungan ke calon Penerima
+ Pembiayaan untuk melakukan pembayaran, sementara Warehouse Platform akan
+ diinstruksikan untuk menahan inventori.
+ T + 30 hingga T + 60 
+ Penjualan inventori di dalam Warehouse Platform dan eksekusi Giro tahap 1
+ dengan diberikan SP 1 kepada Penerima Pembiayaan.
+ T + 60 hingga T + 90 
+ Apabila sisa dari collateral inventory belum mencukupi untuk
+ melunasi pembiayaan plus bunga, desk collection akan menagih
+ sisa pembayaran ke Pemberi Pembiayaan, memberikan SP2 serta eksekusi Giro tahap 2.
+ T + 90 
+ Memberikan SP3 serta eksekusi Giro tahap 3 dan proses akan tetap dilanjutkan secara persuasif.
+ Disclaimer Resiko :
+ Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak.
+ Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.
+ Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dimaksud.
+ Pemberi Pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam meminjam, disarankan untuk tidak menggunakan layanan ini.
+ Penerima Pinjaman harus mempertimbangkan tingkat bunga pinjaman dan biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman
+ Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketahui masyarakat luas di media sosial
+ Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan menjadi Pemberi Pinjaman atau Penerima Pinjaman.
+ Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman.
+ Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masing-masing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.
+ Produk
+ Pemberi Pembiayaan
+ Penerima Pembiayaan
+ Dukungan
+ FAQ
+ Hubungi Kami
+ Perusahaan
+ Tentang Kami
+ Legal
+ Syarat & Ketentuan
+ Kebijakan Privasi
+ Kebijakan PrivyID
+ (021) 5794 1845 
+ Senin - Jumat 10.00 - 18.00 WIB 
+ admin@restock.id
+ Copyright © 2020 Restock.ID

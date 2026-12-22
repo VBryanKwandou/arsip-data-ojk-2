@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-025
+
+Deskripsi singkat: [platform] mengoperasikan website [platform].[platform].id yang memfasilitasi proses pemberian pinjaman.
+
+Segmen pelanggan: Sasaran: mahasiswa aktif.
+
+Calon pelanggan awal: Mahasiswa aktif (dibuktikan KTP dan KTM, foto diri) yang butuh [platform] kuliah, notebook, ponsel, tempat tinggal, kendaraan, atau buku.
+
+Produk: Produk Dana Khusus UKT.
+
+Layanan: Penggunaan dana untuk uang kuliah atau pendidikan.
+
+Saluran: Pengajuan melalui aplikasi [platform].
+
+Wilayah: Kegiatan sosialisasi [platform] tercatat di banyak kota (antara lain Medan, Yogyakarta, Surabaya, Bandung, Jakarta, Bali); cakupan wilayah layanan tidak dirinci di halaman.
+
+Jenis pendanaan: Konsumen: [platform] kebutuhan pendidikan mahasiswa.
+
+Sumber pendapatan: Peminjam wajib membayar biaya lain-lain kepada [platform] dalam pengaturan fasilitas pinjaman, serta pembayaran pinjaman disertai bunga.
+
+Struktur biaya: Laporan keuangan tahun buku 2024 (rupiah, 2024 vs 2023): beban penjualan dan pemasaran (774.555.849) vs (794.016.245); beban umum dan administrasi (4.230.808.767) vs (5.419.613.510); rugi operasi (4.243.193.723) vs (6.060.369.713).
+
+Tenor dan plafon: [platform] mulai dari Rp300 ribu sampai Rp15 juta, dengan tenor mulai dari 71 hari sampai 181 hari (sesuai halaman produk situs; istilah Pinjaman Siaga dan Dana Khusus UKT tidak dibahas di halaman ini).
+
+Penanganan gagal bayar: Jika peminjam gagal bayar, [platform] memberikan peringatan tertulis dengan jangka waktu tertentu sebelum tindakan lanjut.
+
+Perlindungan data: [platform] dapat mengumpulkan, menyimpan, memproses, dan menggunakan data pribadi peminjam.
+
+SDM: Laporan keuangan 2024 (laporan tahunan DBI 2023-2024): Komisaris Peterson Joe Handjaja; Direktur Utama Mario Iwan; Direktur Asep Supriatna; jumlah karyawan tetap 8 orang per 31 Desember 2024 dan 11 orang per 31 Desember 2023 (tidak diaudit).
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 29.820 lembar saham (nilai nominal Rp1.000.000 per saham), total Rp29.820.000.000 pada 31 Desember 2024 (modal dasar 29.820 saham).
+

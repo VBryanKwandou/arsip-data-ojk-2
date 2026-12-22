@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-070
+
+Deskripsi singkat: Jembatan yang menghubungkan peminjam dan pemberi dana ([platform]).
+
+Segmen pelanggan: Produk payday loan untuk kebutuhan jangka pendek karyawan dan invoice financing untuk pemasok.
+
+Calon pelanggan awal: Ekosistem [platform] yang menghubungkan perusahaan, mitra bisnis, karyawan, dan pemberi dana.
+
+Produk: Payday loan untuk kebutuhan jangka pendek karyawan.
+
+Layanan: Pinjaman personal ([nama]) dengan opsi cicilan bulanan.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Payday Loan: masa kerja khusus >4 bulan untuk pemilik KTP Bandung, Cimahi, Garut, Sumedang; kantor pusat di Bandung.
+
+Jenis pendanaan: Produktif (invoice financing untuk pemasok).
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: Laporan keuangan 2020 (jutaan Rupiah): [nama] 1.850; [nama] (3.913); rugi operasional (2.063); rugi komprehensif (2.050). Laporan 2021-2022 hanya tersedia sampai neraca (rincian beban tidak terbaca).
+
+Tenor dan plafon: Tenor personal loan 3 sampai 12 bulan.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar sepenuhnya ditanggung pemberi dana (Lender).
+
+Perlindungan data: [kalimat tentang status regulator disamarkan]
+
+SDM: Komisaris: [nama], SH, M.M. [kalimat tentang status regulator disamarkan]
+
+Modal disetor (laporan keuangan): Neraca 31 Desember 2022 (dan 2021): Modal (Catatan 17) Rp 7.000.000.000.
+

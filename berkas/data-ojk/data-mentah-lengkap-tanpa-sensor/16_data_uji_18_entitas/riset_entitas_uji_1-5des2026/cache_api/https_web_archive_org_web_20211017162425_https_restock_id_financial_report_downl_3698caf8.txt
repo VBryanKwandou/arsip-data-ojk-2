@@ -1,0 +1,135 @@
+URL: https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf
+
+           PT CERITA TEKNOLOGI INDONESIA
+
+                      LAPORAN KEUANGAN
+UNTUK TAHUN YANG BERAKHIR PADA 31 DESEMBER 2020
+
+                    FINANCIAL STATEMENTS
+         FOR THE YEAR ENDED DECEMBER 31, 2020
+Opini                                                   Opinion
+                                                        As explained in the notes to the financial statements,
+Sebagaimana dijelaskan di dalam catatan laporan         the company has not calculated the estimated debt for
+keuangan, perusahaan belum menghitung utang             the severance pay and other compensation in case of
+diestimasi atas besarnya uang pesangon dan              termination of employment as stipulated in PSAK No.
+kompensasi lainnya apabila terjadi pemutusan            24 and Labor Law No.13/2003 concerning Manpower
+hubungan kerja sebagaimana diatur dalam PSAK No.        Decree no.150/Men/2000 on June 20, 2000.
+24 dan UU Ketenagakerjaan No.13/2003 tentang
+Ketenagakerjaan sebagai pengganti Keputusan             In our opinion, except the paragraph stated above, the
+Menteri Tenaga Kerja No. 15/Men/2000 tanggal 20         accompanying financial statements present fairly, in all
+Juni 2000.                                              material respects, the financial position of PT Cerita
+                                                        Teknologi Indonesia as of December 31, 2020, and its
+Menurut opini kami, kecuali paragraf tersebut di atas,  financial performance and cash flows for the year then
+laporan keuangan terlampir menyajikan secara wajar,     ended, in accordance with Indonesian Financial
+dalam semua hal yang material, posisi keuangan          Accounting Standards.
+PT Cerita Teknologi Indonesia tanggal 31 Desember
+2020, serta kinerja keuangan, dan arus kas untuk
+tahun yang berakhir pada tanggal tersebut sesuai
+dengan Standar Akuntansi Keuangan di Indonesia.
+
+KAP Teguh Heru & Rekan
+
+                            Teguh Heru Irianto CA, CPA
+Nomor Registrasi Akuntan Publik/ Public Accountant Registration AP.0275
+
+                      26 Februari 2021/ February 26, 2021
+                                                   PT CERITA TEKNOLOGI INDONESIA
+
+LAPORAN POSISI KEUANGAN                                                                              STATEMENT OF FINANCIAL POSITION
+Per 31 Desember 2020                                                                                                 As of December 31, 2020
+
+(Disajikan dalam Rupiah, kecuali dinyatakan lain)                                                (Expressed in Rupiah, unless otherwise stated)
+
+                                       31 Desember 2020/            Catatan/  31 Desember 2019/
+                                       31 December 2020              Notes    31 December 2019
+
+ASET                                                                                              ASSETS
+
+Aset Lancar                                        275.710.816      5a        661.006.912                       Current Assets
+                                                                              661.006.912
+Kas dan setara kas                                 275.710.816                                    Cash and cash equivalents
+Jumlah aset lancar                                                                                 Total Non-current Assets
+
+Aset Tidak Lancar                                  384.870.362      5b        440.873.761                 Non-current Assets
+Aset tetap  setelah dikurangi                                                 94.494.862                 Fixed assets  net of
+                                                   448.365.899      5c                            accumulated depreciation
+  akumulasi penyusutan                                                        190.692.625               Intangble assets - net
+Aset tak berwujud - neto                           190.692.625      5d                      -            Refundable deposits
+Jaminan                                                                                             Other non current assets
+Aset tidak lancar lainnya                          554.130.890      5e        726.061.248          Total Non-current Assets
+Jumlah aset tidak lancar
+                                                   1.578.059.776
+
+JUMLAH ASET                                        1.853.770.592              1.387.068.160       TOTAL ASSETS
+
+LIABILITAS DAN EKUITAS                                                                            LIABILITIES & EQUITY
+
+Liabilitas Lancar                                  10.527.500       5f                         -               Current Liabilities
+Utang pajak                                                                       30.000.000                        Taxes payable
+Beban yang masih harus dibayar                     30.000.000       5g           587.312.872
+Liabilitas jangka pendek lainnya                                                617.312.872                     Accrued expenses
+Jumlah Liabilitas lancar                           65.273.584       5h                               Other short-term liabilities
+                                                                              2.500.000.000
+EKUITAS                                            105.801.084                (1.730.244.712)            Total Current liabilities
+Modal saham  modal dasar
+                                                   5.000.000.000    5i          769.755.288                                 EQUITY
+  4.000 lembar saham biasa dengan                                                                    Share capital  authorized
+  nilai nominal Rp1.000.000 per saham              (3.252.030.492)
+  per saham, ditempatkan                                                                                4,000 ordinary shares
+  dan disetor penuh 5.000 saham                    1.747.969.508                                      par value IDR1,000,000
+Saldo laba                                                                                        (USD100) per share, issued
+JUMLAH EKUITAS                                                                                    and fully paid 5,000 shares
+
+                                                                                                               Retained earnings
+                                                                                                                   TOTAL EQUITY
+
+JUMLAH LIABILITAS DAN EKUITAS                      1.853.770.592              1.387.068.160       TOTAL LIABILITIES AND EQUITY
+
+Lihat catatan atas laporan keuangan yang merupakan bagian yang tidak 1        See accompanying notes to the financial statements which form an
+terpisahkan dari laporan keuangan secara keseluruhan                                                        integral part of these financial statements
+                                                             PT CERITA TEKNOLOGI INDONESIA            STATEMENT OF PROFIT OR LOSS
+LAPORAN LABA RUGI                                                                              For the year ended December 31, 2020
+Untuk tahun yang berakhir pada 31 Desember 2020
+                                                                                            (Expressed in Rupiah, unless otherwise stated)
+(Disajikan dalam Rupiah, kecuali dinyatakan lain)
+
+                                    31 Desember 2020/           Catatan/  31 Desember 2019/
+                                    31 December 2020             Notes    31 December 2019
+
+PENDAPATAN                          1.922.207.420               5j                332.578.000                               REVENUE
+BEBAN USAHA                                                                         17.198.000              OPERATING EXPENSES
+                                    62.450.400                  5k
+LABA KOTOR                                                                        315.380.000                         GROSS PROFIT
+BEBAN PENJUALAN DAN                 1.859.757.020                                                      SELLING AND MARKETING
+PEMASARAN                                                                            8.385.000
+                                    10.140.000                  5l                                                          EXPENSES
+BEBAN ADMINISTRASI DAN                                                          2.037.042.946
+UMUM                                 3.449.767.968 5m                          (1.730.047.946)  GENERAL AND ADMINISTRATIVE
+                                    (1.600.150.948)                                                                         EXPENSES
+RUGI USAHA
+                                                                                                                   OPERATING LOSS
+
+PENDAPATAN (BEBAN) LAIN-LAIN           (80.000.000)                                     -           OTHER INCOME (EXPENSES)
+Pendpatan lain                             (271.668)                                                                  Other income
+Pendapatan bunga                                                                  196.766
+kerugian atas pelepasan aset tidak          730.000                               196.766                           Interest income
+berwujud                                  1.176.500                       (1.730.244.712)
+Lain-lain                                                                                       loss on disposal intangible asset
+Pendapatan (beban) lain-lain          (78.365.168)                                     -                                     Others
+bersih                                                                                  -
+RUGI SEBELUM PAJAK                  (1.521.785.780)                                              Other income (expenses)  net
+                                                                                           -                          LOSS BEFORE
+  PENGHASILAN BADAN                               -                       (1.730.244.712)
+                                                  -                                                 CORPORATE INCOME TAX
+Pajak Penghasilan Badan                           -
+Pajak kini                          (1.521.785.780)                                                       Corporate Income Tax
+Pajak tangguhan                                                                                                          Current tax
+
+RUGI BERSIH                                                                                                            Deferred tax
+
+                                                                                                                           NET LOSS
+
+Lihat catatan atas laporan keuangan yang merupakan bagian yang  2         See accompanying notes to the financial statements which form
+                                                                                                an integral part of these financial statements
+tidak terpisahkan dari laporan keuangan secara keseluruhan
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-073
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Halaman pendaftaran peminjam [platform] (arsip Wayback 9 Juli 2018) membagi pinjaman menjadi empat kelas ukuran: micro (10 juta sampai 50 juta), small (50 juta sampai 100 juta), medium (100 juta sampai 1 miliar), dan big (1 miliar sampai 2 miliar). Halaman tidak menyebut sektor usaha, sehingga ini hanya petunjuk sasaran berdasarkan ukuran pinjaman.
+
+Calon pelanggan awal: Halaman pendaftaran peminjam [platform] (arsip 9 Juli 2018) mengajak calon peminjam untuk mengajukan pinjaman.
+
+Produk: Empat kategori pinjaman di situs (arsip Juli 2018): micro loan (min 10 juta sampai maks 50 juta), small loan (50 juta sampai 100 juta), medium loan (100 juta sampai 1 miliar), dan big loan (1 miliar sampai 2 miliar).
+
+Layanan: Layanan pinjam meminjam online: [platform] dan pengajuan pinjaman dilakukan secara online melalui platform [platform] P2P Lending.
+
+Saluran: Saluran: situs www.[platform].[situs] dan aplikasi [platform] untuk perangkat Android (arsip Juli 2018).
+
+Wilayah: Kantor pusat di Wilayah Indonesia Timur (alamat di Ternate) dan kantor cabang di Makassar, Sulawesi Selatan (arsip 9 Juli 2018).
+
+Jenis pendanaan: Halaman pendaftaran peminjam [platform] (arsip 9 Juli 2018) menyebut PT [platform] [nama] sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (Peer to [nama]).
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Plafon pinjaman menurut arsip situs Juli 2018: 10 juta sampai 2 miliar rupiah sesuai kategori. Tenor tidak tercantum di sumber.
+
+Penanganan gagal bayar: Tidak ada rencana mitigasi gagal bayar di halaman; disclaimer menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip Juli 2018).
+
+Perlindungan data: Penyelenggara memakai data pribadi pengguna hanya dengan persetujuan masing-masing pengguna dan setelah memberitahukan tujuan, batasan, dan mekanismenya (arsip Juli 2018).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

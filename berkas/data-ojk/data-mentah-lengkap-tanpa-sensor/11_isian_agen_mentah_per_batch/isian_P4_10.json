@@ -1,0 +1,1322 @@
+{
+ "batch": "P4_10",
+ "entitas": [
+  {
+   "kode": "X012",
+   "nama_pt": "PT Danon Digital Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "segmen": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "produk": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "layanan": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "biaya": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X012__p2_companyhouse.txt, X012__p2_ojk_4mei2021.txt (dibaca penuh untuk nama PT dan alamat)",
+     "ambil.py arsip Wayback 20210414232358 (https://web.archive.org/web/20210414232358/https://www.danon.id/): KOSONG/terlalu pendek (0 karakter), tidak tersimpan",
+     "cari.py \"PT Danon Digital Nusantara\": TIDAK ADA HASIL",
+     "companyhouse.id (direktori pihak ketiga) hanya memuat nomor usaha 972190 dan alamat; tidak ada isi profil, direksi, atau LK tanpa membeli laporan",
+     "ambil.py putusan_ma (search.html?q=\"PT Danon Digital Nusantara\"): TERSIMPAN tetapi diblokir Cloudflare (Akses Ditolak), tidak ada isi putusan",
+     "arsip.py daftar danon.id: 0 tangkapan",
+     "cari.py \"PT Danon Digital Nusantara Danon fintech\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang dapat dikutip dari berkas yang tersedia. Berkas OJK 4 Mei 2021 hanya memuat pembatalan tanda terdaftar (sudah ada sebagai alasan_keluar_resmi_ojk). companyhouse.id (pihak ketiga) menulis status 'Active', bertentangan dengan OJK; tidak dipakai."
+  },
+  {
+   "kode": "X037",
+   "nama_pt": "PT Semangat Gotong Royong",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Menurut siaran pers OJK (12 Juli 2024), Dhanapala (PT Semangat Gotong Royong) beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan.",
+     "kutipan": "Dhanapala yang beralamat di Ciputra World 2, Lantai 15, Jl. Prof. DR. Satrio Kav 11, Karet Semanggi, Jakarta Selatan",
+     "berkas": "X037__p2_ojk_pengembalian_2024.txt",
+     "url": "https://web.archive.org/web/20240712230440/https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Pengembalian-Izin-Dua-Penyelenggara-Layanan-Pendanaan-Bersama-Berbasis-Teknologi-Informasi-LPBBTI.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "kontak_pengaduan": {
+     "isi": "Syarat dan ketentuan Dhanapala (salinan arsip 2022) mencantumkan email layanan pengaduan bantuan@dhanapala.id dan live-chat di situs/aplikasi.",
+     "kutipan": "Email: bantuan@dhanapala.id",
+     "berkas": "X037__syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20220119200324/https://www.dhanapala.id/syarat-dan-ketentuan/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "produk": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "layanan": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "biaya": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: 9 berkas (X037__p2_ojk_pengembalian_2024.txt, X037__p2_media_katadata_tutup.txt, X037__p2_media_bisnis_likuidasi.txt, X037__syarat_dan_ketentuan.txt, X037__kebijakan_privasi.txt, dan berkas halaman desktop/mobile)",
+     "berkas halaman desktop/mobile (slots, casino, terms-of-use) berisi konten judi/spam dan TIDAK dipakai",
+     "arsip.py daftar dhanapala.id \"tentang|about|kontak|contact|laporan|keuangan|karir|faq\": 0 tangkapan",
+     "grep (pola akta/notaris/direktur/komisaris/pemegang saham/LK): tidak ada isian pendirian atau direksi untuk PT Semangat Gotong Royong",
+     "media Katadata dan Bisnis.com: pemegang saham disebut hanya sebagai 'grup pemegang saham' tanpa nama; didirikan Mei 2019 tercantum di blurb berita yang tidak jelas keterkaitannya, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Semangat Gotong Royong\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py daftar dhanapala.id: 0 tangkapan",
+     "cari.py \"PT Semangat Gotong Royong Dhanapala LPBBTI\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Nama PT pemilik Dhanapala: PT Semangat Gotong Royong (OJK). PT Akur Dana Abadi (Jembatan Emas) adalah entitas lain dan DITOLAK. Halaman spam judi di berkas arsip dhanapala.id tidak dipakai. Tahun berdiri Mei 2019 hanya ada di blurb berita yang tidak jelas keterkaitannya, tidak dipakai."
+  },
+  {
+   "kode": "X031",
+   "nama_pt": "PT Pasar Dana Teknologi",
+   "fakta": {
+    "wilayah": {
+     "isi": "Katadata (pemberitaan Januari 2024) menulis bahwa DANAdidik mengelola dan menyalurkan dana kepada mahasiswa di seluruh Indonesia.",
+     "kutipan": "DANAdidik mengelola dan menyalurkan setiap dana kepada mahasiswa di seluruh Indonesia",
+     "berkas": "X031__p2_katadata_tak_terdaftar.txt",
+     "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+     "jenis_sumber": "media"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Katadata (pemberitaan Januari 2024) mencatat DANAdidik menyalurkan dana total Rp 9,4 miliar kepada 761 peminjam.",
+     "kutipan": "Startup pinjol DANAdidik tercatat menyalurkan dana total Rp 9,4 miliar kepada 761 peminjam",
+     "berkas": "X031__p2_katadata_tak_terdaftar.txt",
+     "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+     "jenis_sumber": "media"
+    },
+    "tkb90": {
+     "isi": "Katadata (pemberitaan Januari 2024) mengutip TKB90 DANAkami sebesar 95%. Bisnis.com (4 Jan 2024) menulis 2,95%; angka itu tidak dipakai karena berbeda.",
+     "kutipan": "Tingkat keberhasilan bayar dalam 90 hari atau TKB 90 DANAkami 95%",
+     "berkas": "X031__p2_katadata_tak_terdaftar.txt",
+     "url": "https://katadata.co.id/digital/fintech/659ba13810632/startup-pinjol-danadidik-milik-anak-rizal-ramli-tak-lagi-terdaftar-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X031__kebijakan_privasi.txt, X031__syarat_ketentuan.txt, X031__p2_wb_20190507_tentang_kami.txt, X031__p2_katadata_tak_terdaftar.txt, X031__p2_bisnis_ojk_dibatalkan.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/tenor/plafon/wilayah): hanya kata 'akta' pada daftar dokumen KYC dan 'Direktur' sebagai alamat surat, tidak ada isian",
+     "isian tenor/biaya: syarat dan kebijakan hanya menyebut 'tingkat bunga dan biaya lainnya' tanpa angka",
+     "Bisnis.com (X031__p2_bisnis_ojk_dibatalkan.txt) menyebut TKB90 2,95%; berbeda dengan Katadata, tidak dipakai",
+     "ambil.py putusan_ma (search.html?q=\"PT Pasar Dana Teknologi\"): TERSIMPAN, kata kunci tidak ditemukan di putusan",
+     "arsip.py ambil danadidik.id faq 20200808224858: gagal (0 karakter)",
+     "arsip.py ambil danadidik.id cicilan 20200924110810: gagal (9 karakter)",
+     "arsip.py daftar danadidik.id: 3 tangkapan (tentang-kami 2019 sudah tersimpan sebagai X031__p2_wb_20190507_tentang_kami.txt, tanpa isian ini)",
+     "cari.py \"PT Pasar Dana Teknologi DANAdidik\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Entitas DANAdidik = PT Pasar Dana Teknologi, BUKAN PT Pasar Dana Pinjaman (S010). Angka TKB90 Katadata 95% dipakai; Bisnis.com menulis 2,95%."
+  },
+  {
+   "kode": "G025",
+   "nama_pt": "PT Jayindo Fintek Pratama",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman tim jayindo.id (arsip 13 Agustus 2020, versi Indonesia) mencantumkan Komisaris Indra Wibisono Wahyudi, Direktur Yoe Indriyani Rahwati, dan Direktur Tulus Rahardjo. Versi Inggris (arsip 30 September 2020) memuat susunan berbeda (Commissioner Angeline Lim; Director Prabhadi Nusantara Wargatjie); tidak dipakai.",
+     "kutipan": "Komisaris Indra Wibisono Wahyudi ... Direktur Yoe Indriyani Rahwati ... Direktur Tulus Rahardjo",
+     "berkas": "G025__team_html.txt",
+     "url": "https://web.archive.org/web/20200813044105/http://jayindo.id/team.html",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "biaya": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G025__borrow_html.txt (fitur pinjaman, kolom Tenor kosong tanpa angka), G025__contactus_html.txt, G025__english_*.txt, G025__p2_linkedin.txt (jumlah karyawan saja), G025__p2_companyhouse.txt, G025__p2_ojk_direktori_20des2019.txt, G025__p2_ojk_direktori_27jul2021.txt",
+     "grep (wilayah/biaya/tenor/pendapatan/akta/notaris/pemegang saham/modal): tidak ada angka atau nama yang relevan di berkas OJK direktori (hanya daftar menu)",
+     "companyhouse.id: halaman berisi ringkasan dan tombol pembelian laporan, tidak ada data akta atau pemegang saham yang dapat dikutip",
+     "arsip.py ambil jayindo.id team 20191219231820: TERSIMPAN G025__p2_wb_20191219_team_2019.txt, hanya susunan pengurus, tidak ada wilayah, biaya, atau tenor",
+     "arsip.py daftar jayindo.id: 3 tangkapan (team, English team, team lama), tidak ada halaman biaya atau tenor",
+     "ambil.py putusan_ma (search.html?q=\"PT Jayindo Fintek Pratama\"): belum berhasil dijalankan (alur putusan diblokir pada entitas lain)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\": hasil hanya daftar umum (Wikipedia, AHU, BAN-PT), tidak memuat profil perusahaan"
+    ]
+   },
+   "catatan": "Entitas SolusiKita = PT Jayindo Fintek Pratama (LinkedIn dan halaman arsip). Data direksi dari arsip 2020; belum diverifikasi ke dokumen resmi OJK/AHU. Arsip Desember 2019 (G025__p2_wb_20191219_team_2019.txt) mencantumkan Komisaris Angeline Lim, Direktur Yoe Indriyani Rahwati, dan satu direktur lain; susunan 2020 yang dikutip berbeda dan tetap dipakai sebagai arsip Agustus 2020."
+  },
+  {
+   "kode": "S010",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "fakta": {
+    "wilayah": {
+     "isi": "Halaman Perusahaan Danamas (diakses 19 Desember 2026) menyatakan jangkauan layanan diperluas bagi pelaku usaha di seluruh Indonesia.",
+     "kutipan": "Kami terus memperluas jangkauan agar pelaku usaha di seluruh Indonesia mendapat kesempatan yang sama untuk mengembangkan usahanya.",
+     "berkas": "S010__live_03.txt",
+     "url": "https://danamas.co.id/perusahaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Danamas menyatakan akan menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana jika penerima dana wanprestasi.",
+     "kutipan": "Danamas akan menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana.",
+     "berkas": "S010__live_01.txt",
+     "url": "https://danamas.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "akta_pendirian": {
+     "isi": "Catatan atas laporan keuangan 2025 (Catatan 1, Pendirian dan Informasi Umum): PT Pasar Dana Pinjaman didirikan dengan nama PT Komunindo Arga Digital berdasarkan Akta No. 12 tanggal 17 Maret 2000, dibuat di hadapan Imam Santoso, S.H., notaris di Jakarta; pengesahan Menteri Kehakiman dengan Surat Keputusan No. C-14.889 HT.01.01.TH.2000 tanggal 24 Juli 2000.",
+     "kutipan": "didirikan dengan nama PT Komunindo Arga Digital berdasarkan Akta No. 12 tanggal 17 Maret 2000, dibuat dihadapan Imam Santoso, S.H., notaris di Jakarta ... Surat Keputusan No. C-14.889 HT.01.01.TH.2000 tanggal 24 Juli 2000",
+     "berkas": "S010__live_pdf_01.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahunan PT Pasar Dana Pinjaman untuk tahun yang berakhir 31 Desember 2025 dan 2024 (pernyataan keuangan 2025, tahun buku 2025). Jumlah karyawan 36 orang (31 Desember 2025) dan 49 orang (2024), tidak diaudit.",
+     "kutipan": "Laporan Keuangan Tahunan PT Pasar Dana Pinjaman ... Financial Statements - For the Years Ended December 31, 2025 and 2024 ... Jumlah karyawan Perusahaan (tidak diaudit) ... masing-masing adalah 36 orang dan 49",
+     "berkas": "S010__live_pdf_01.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Laporan keuangan 2025 mencantumkan Direktur Jackson Budiyanto Suteno dan Direktur Hugo Solly G. Masie (bagian personel manajemen kunci).",
+     "kutipan": "Direktur : Jackson Budiyanto Suteno ... Hugo Solly G. Masie",
+     "berkas": "S010__live_pdf_01.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: S010__live_01.txt sampai live_14.txt (halaman situs), S010__live_pdf_01.txt (LK 2025, OCR dan non-OCR), S010__live_pdf_02.txt (LK 2024), S010__r3_dok_tahunan_1.txt, S010__r3_dok_tahunan_2.txt",
+     "grep 'pendapatan (dari|layanan|platform)|jumlah pendapatan|total pendapatan|biaya layanan': hanya 'Pendapatan dari investasi' dan 'Pendapatan bunga' pada LK tanpa rincian kolom yang jelas (tata letak pdf terpecah), tidak dipakai",
+     "grep 'Pendapatan' di live_01..14 dan LK: tidak ada ringkasan pendapatan perusahaan (model pendapatan) yang dapat dikutip",
+     "arsip.py daftar danamas.co.id: dijalankan, hasil tidak dicatat pada log, tidak dipakai"
+    ]
+   },
+   "catatan": "Entitas Danamas = PT Pasar Dana Pinjaman. Komisaris Utama menurut situs resmi: Loa Johnny Mailoa (persetujuan OJK 19 Agustus 2025), belum dimasukkan karena isian direksi_komisaris hanya boleh satu berkas. Laporan keuangan 2025 tercantum sebagai isian; angka pokok neraca tidak dikutip karena tata letak pdf terpecah. Bukan entitas PT Pasar Dana Teknologi (X031)."
+  },
+  {
+   "kode": "S047",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "biaya": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
+     "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
+     "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
+     "arsip.py daftar tokomodal.co.id: 0 tangkapan",
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang dapat dikutip dari berkas yang tersedia. Kantor pusat dan tahun berdiri sudah ada di isian_sudah_ada."
+  },
+  {
+   "kode": "X018",
+   "nama_pt": "PT Empat Kali Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X018__p2_riwayat_newall.txt, X018__p2_wb_20210118_about.txt, X018__p2_wb_20210118_contact_us.txt, X018__p2_wb_20210118_faq.txt (arsip 18 Januari 2021)",
+     "grep (direktur/komisaris/pemegang saham/akta/notaris/karyawan/ISO/AFPI/modal/penyaluran): tidak ada baris cocok",
+     "arsip.py daftar empatkali.co.id: 15 tangkapan, seluruh artikel blog keuangan pribadi, tidak ada halaman profil atau direksi",
+     "cari.py: tidak dijalankan untuk entitas ini (mesin pencari tidak terjangkau pada entitas lain)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang dapat dikutip. Berkas arsip situs 2021 hanya memuat TKB90 dan FAQ umum."
+  },
+  {
+   "kode": "S008",
+   "nama_pt": "PT Klikcair Magga Jaya",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman profil perusahaan KlikCair (diakses 19 Desember 2026) mencantumkan Komisaris Hendwi dan Direktur Andreaw. Tanggal pengangkatan tidak tercantum; nama Komisaris Utama dan Direktur Utama tidak terbaca dalam kutipan.",
+     "kutipan": "Komisaris Hendwi ... Direktur Andreaw",
+     "berkas": "S008__live_04.txt",
+     "url": "https://klikcair.com/profil-perusahaan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S008__live_01.txt sampai live_12.txt, S008__p2_uji_*.txt, S008__kebijakan_privasi_*.txt, S008__syarat_ketentuan.txt",
+     "grep 'seluruh Indonesia|provinsi|kota|wilayah': hanya alamat kantor Jakarta Barat (Wisma Presisi), bukan wilayah layanan, tidak dipakai",
+     "grep 'Akta|Notaris|AHU-|modal (ditempatkan|disetor)': tidak ada baris cocok",
+     "halaman 'Laporan Keuangan 2023/2024/2025' (S008__live_05.txt) hanya tautan tanpa angka pokok yang dapat dikutip",
+     "arsip.py ambil klikcair profil-perusahaan 20260606073338: TERSIMPAN S008__p2_wb_20260606_profil_2026b.txt, tidak ada wilayah atau LK bernilai",
+     "arsip.py ambil klikcair tentang-kami 20260114033806: TERSIMPAN S008__p2_wb_20260114_tentang_2026.txt, tidak ada wilayah atau akta"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S008__live_01.txt sampai live_12.txt, S008__p2_uji_*.txt, S008__kebijakan_privasi_*.txt, S008__syarat_ketentuan.txt",
+     "grep 'seluruh Indonesia|provinsi|kota|wilayah': hanya alamat kantor Jakarta Barat (Wisma Presisi), bukan wilayah layanan, tidak dipakai",
+     "grep 'Akta|Notaris|AHU-|modal (ditempatkan|disetor)': tidak ada baris cocok",
+     "halaman 'Laporan Keuangan 2023/2024/2025' (S008__live_05.txt) hanya tautan tanpa angka pokok yang dapat dikutip",
+     "arsip.py ambil klikcair profil-perusahaan 20260606073338: TERSIMPAN S008__p2_wb_20260606_profil_2026b.txt, tidak ada wilayah atau LK bernilai",
+     "arsip.py ambil klikcair tentang-kami 20260114033806: TERSIMPAN S008__p2_wb_20260114_tentang_2026.txt, tidak ada wilayah atau akta"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S008__live_01.txt sampai live_12.txt, S008__p2_uji_*.txt, S008__kebijakan_privasi_*.txt, S008__syarat_ketentuan.txt",
+     "grep 'seluruh Indonesia|provinsi|kota|wilayah': hanya alamat kantor Jakarta Barat (Wisma Presisi), bukan wilayah layanan, tidak dipakai",
+     "grep 'Akta|Notaris|AHU-|modal (ditempatkan|disetor)': tidak ada baris cocok",
+     "halaman 'Laporan Keuangan 2023/2024/2025' (S008__live_05.txt) hanya tautan tanpa angka pokok yang dapat dikutip",
+     "arsip.py ambil klikcair profil-perusahaan 20260606073338: TERSIMPAN S008__p2_wb_20260606_profil_2026b.txt, tidak ada wilayah atau LK bernilai",
+     "arsip.py ambil klikcair tentang-kami 20260114033806: TERSIMPAN S008__p2_wb_20260114_tentang_2026.txt, tidak ada wilayah atau akta"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S008__live_01.txt sampai live_12.txt, S008__p2_uji_*.txt, S008__kebijakan_privasi_*.txt, S008__syarat_ketentuan.txt",
+     "grep 'seluruh Indonesia|provinsi|kota|wilayah': hanya alamat kantor Jakarta Barat (Wisma Presisi), bukan wilayah layanan, tidak dipakai",
+     "grep 'Akta|Notaris|AHU-|modal (ditempatkan|disetor)': tidak ada baris cocok",
+     "halaman 'Laporan Keuangan 2023/2024/2025' (S008__live_05.txt) hanya tautan tanpa angka pokok yang dapat dikutip",
+     "arsip.py ambil klikcair profil-perusahaan 20260606073338: TERSIMPAN S008__p2_wb_20260606_profil_2026b.txt, tidak ada wilayah atau LK bernilai",
+     "arsip.py ambil klikcair tentang-kami 20260114033806: TERSIMPAN S008__p2_wb_20260114_tentang_2026.txt, tidak ada wilayah atau akta"
+    ]
+   },
+   "catatan": "Entitas KlikCair = PT Klikcair Magga Jaya. Halaman profil mencantumkan KSP Maju Wijaya sebagai pemegang 15% saham (tidak dikutip sebagai pemegang saham karena isian pemegang_saham sudah ada)."
+  },
+  {
+   "kode": "S048",
+   "nama_pt": "PT Kreasi Anak Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Halaman syarat dan ketentuan GandengTangan menyatakan PT Kreasi Anak Indonesia terdaftar di Jakarta dengan nomor 34 di hadapan notaris Muhammad Indra Sentosa, SH, MKn pada 11 September 2014. Nomor SK Kemenkumham tidak tercantum.",
+     "kutipan": "yang terdaftar di Jakarta dengan nomor 34 Notaris Muhammad Indra Sentosa, SH, MKn pada tanggal 11 September 2014",
+     "berkas": "S048__live_08.txt",
+     "url": "https://www.gandengtangan.co.id/id/syarat-dan-ketentuan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami GandengTangan (diakses 19 Desember 2026) mencantumkan Mushfi Ridho sebagai Direktur Utama dan Budi Hermawan sebagai Direktur.",
+     "kutipan": "Mushfi Ridho, Direktur Utama ... Budi Hermawan, Direktur",
+     "berkas": "S048__live_04.txt",
+     "url": "https://www.gandengtangan.co.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "berkas diperiksa: S048__live_01.txt sampai live_11.txt, S048__live_pdf_01.txt, S048__live_pdf_02.txt (LK 2025 OCR), S048_pt_kreasi_anak_indonesia.txt",
+     "grep 'TKB|penyaluran|Rp.*miliar': halaman menyebut rasio NPL/TKB90 'pada level yang aman' tanpa angka; 'penyaluran' hanya deskripsi kemitraan, tidak dipakai",
+     "grep 'ISO 27001|sertifikasi|AFPI|AFSI|asosiasi': tidak ada pernyataan keanggotaan atau sertifikasi perusahaan (FDC-AFPI hanya sumber data di kebijakan privasi)",
+     "pemegang saham: halaman Tentang Kami hanya memuat judul 'Pemegang Saham' tanpa nama atau persentase",
+     "cari.py \"PT Kreasi Anak Indonesia GandengTangan laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S048__live_01.txt sampai live_11.txt, S048__live_pdf_01.txt, S048__live_pdf_02.txt (LK 2025 OCR), S048_pt_kreasi_anak_indonesia.txt",
+     "grep 'TKB|penyaluran|Rp.*miliar': halaman menyebut rasio NPL/TKB90 'pada level yang aman' tanpa angka; 'penyaluran' hanya deskripsi kemitraan, tidak dipakai",
+     "grep 'ISO 27001|sertifikasi|AFPI|AFSI|asosiasi': tidak ada pernyataan keanggotaan atau sertifikasi perusahaan (FDC-AFPI hanya sumber data di kebijakan privasi)",
+     "pemegang saham: halaman Tentang Kami hanya memuat judul 'Pemegang Saham' tanpa nama atau persentase",
+     "cari.py \"PT Kreasi Anak Indonesia GandengTangan laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S048__live_01.txt sampai live_11.txt, S048__live_pdf_01.txt, S048__live_pdf_02.txt (LK 2025 OCR), S048_pt_kreasi_anak_indonesia.txt",
+     "grep 'TKB|penyaluran|Rp.*miliar': halaman menyebut rasio NPL/TKB90 'pada level yang aman' tanpa angka; 'penyaluran' hanya deskripsi kemitraan, tidak dipakai",
+     "grep 'ISO 27001|sertifikasi|AFPI|AFSI|asosiasi': tidak ada pernyataan keanggotaan atau sertifikasi perusahaan (FDC-AFPI hanya sumber data di kebijakan privasi)",
+     "pemegang saham: halaman Tentang Kami hanya memuat judul 'Pemegang Saham' tanpa nama atau persentase",
+     "cari.py \"PT Kreasi Anak Indonesia GandengTangan laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S048__live_01.txt sampai live_11.txt, S048__live_pdf_01.txt, S048__live_pdf_02.txt (LK 2025 OCR), S048_pt_kreasi_anak_indonesia.txt",
+     "grep 'TKB|penyaluran|Rp.*miliar': halaman menyebut rasio NPL/TKB90 'pada level yang aman' tanpa angka; 'penyaluran' hanya deskripsi kemitraan, tidak dipakai",
+     "grep 'ISO 27001|sertifikasi|AFPI|AFSI|asosiasi': tidak ada pernyataan keanggotaan atau sertifikasi perusahaan (FDC-AFPI hanya sumber data di kebijakan privasi)",
+     "pemegang saham: halaman Tentang Kami hanya memuat judul 'Pemegang Saham' tanpa nama atau persentase",
+     "cari.py \"PT Kreasi Anak Indonesia GandengTangan laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S048__live_01.txt sampai live_11.txt, S048__live_pdf_01.txt, S048__live_pdf_02.txt (LK 2025 OCR), S048_pt_kreasi_anak_indonesia.txt",
+     "grep 'TKB|penyaluran|Rp.*miliar': halaman menyebut rasio NPL/TKB90 'pada level yang aman' tanpa angka; 'penyaluran' hanya deskripsi kemitraan, tidak dipakai",
+     "grep 'ISO 27001|sertifikasi|AFPI|AFSI|asosiasi': tidak ada pernyataan keanggotaan atau sertifikasi perusahaan (FDC-AFPI hanya sumber data di kebijakan privasi)",
+     "pemegang saham: halaman Tentang Kami hanya memuat judul 'Pemegang Saham' tanpa nama atau persentase",
+     "cari.py \"PT Kreasi Anak Indonesia GandengTangan laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Entitas GandengTangan = PT Kreasi Anak Indonesia. Nomor akta pendirian dari halaman ketentuan situs, bukan dari akta asli."
+  },
+  {
+   "kode": "S023",
+   "nama_pt": "PT Bursa Akselerasi Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Laporan keuangan 2022 PT Bursa Akselerasi Indonesia: didirikan berdasarkan Akta No. 2 tanggal 5 Oktober 2017 di hadapan notaris Rini Yulianti, S.H., di Jakarta Timur, disahkan Menteri Hukum dan HAM dengan No. AHU-0044463.AH.01.01 Tahun 2017 tanggal 9 Oktober 2017.",
+     "kutipan": "Akta No. 2 tanggal 5 Oktober 2017 yang dibuat di hadapan Rini Yulianti, S.H., notaris di Jakarta Timur ... No. AHU-0044463.AH.01.01 Tahun 2017",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Laporan keuangan 2022 mencantumkan Komisaris Utama Arwani Pranajaya dan Komisaris Marianto (data tahun buku 2022).",
+     "kutipan": "Komisaris Utama : Arwani Pranajaya ... Komisaris : Marianto",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S023__live_01.txt sampai live_15.txt, S023__p2_lk_s3_2022.txt (LK 2022 non-OCR dan OCR), S023__p2_profil_www.txt, S023__tambahan_1.txt",
+     "grep 'TKB|TWP|penyaluran|total (pendanaan|penyaluran)|Rp.*(miliar|triliun)': tidak ada angka kinerja penyaluran atau TKB90 perusahaan, hanya kata 'penyaluran pinjaman' tanpa angka pada LK 2022",
+     "arsip.py ambil indofund about-us 20190325054512: gagal, tidak tersimpan",
+     "cari.py \"PT Bursa Akselerasi Indonesia Indofund laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S023__live_01.txt sampai live_15.txt, S023__p2_lk_s3_2022.txt (LK 2022 non-OCR dan OCR), S023__p2_profil_www.txt, S023__tambahan_1.txt",
+     "grep 'TKB|TWP|penyaluran|total (pendanaan|penyaluran)|Rp.*(miliar|triliun)': tidak ada angka kinerja penyaluran atau TKB90 perusahaan, hanya kata 'penyaluran pinjaman' tanpa angka pada LK 2022",
+     "arsip.py ambil indofund about-us 20190325054512: gagal, tidak tersimpan",
+     "cari.py \"PT Bursa Akselerasi Indonesia Indofund laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Entitas Indofund = PT Bursa Akselerasi Indonesia. Data direksi dari LK 2022 (bukan tahun terbaru)."
+  },
+  {
+   "kode": "S017",
+   "nama_pt": "PT Abadi Sejahtera Finansindo",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S017__live_01.txt sampai live_15.txt, S017__p2_laporan_keuangan.txt, S017__r3_dok_riplay_1_ocr.txt, S017__r3_dok_riplay_2_ocr.txt, S017__live_pdf_01.txt, artikel blog S017__*.txt",
+     "halaman 'Laporan Keuangan' (S017__live_04.txt, p2_laporan_keuangan.txt) hanya judul dan tautan, tanpa angka pokok yang dapat dikutip",
+     "TKB90 pada artikel blog bernilai berbeda antar artikel (97,77%; 98,42%), tidak dipakai karena tidak jelas periode datanya",
+     "grep 'Komisaris|Direktur|Pemegang|Akta|Notaris|modal': tidak ada nama pejabat atau akta pendirian pada berkas situs",
+     "cari.py \"PT Abadi Sejahtera Finansindo Singa Fintech laporan keuangan\": mesin pencari tidak terjangkau (timeout)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang dapat dikutip. Sertifikasi ISO/IEC 27001:2013 dan AFPI sudah ada di isian_sudah_ada."
+  }
+ ]
+}

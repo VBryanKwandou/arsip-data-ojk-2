@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-092
+
+Deskripsi singkat: [platform] adalah platform P2P lending yang mempertemukan pendana dan peminjam dalam satu platform pembiayaan yang berfokus pada produk berdampak sosial tinggi.
+
+Segmen pelanggan: Pelajar Indonesia, dengan pembiayaan pendidikan melalui [produk].
+
+Calon pelanggan awal: Penerbit: UKM penyedia layanan esensial (air bersih, energi, kesehatan) dan proyek berdampak; investor: individu dan institusi (12.852 investor); donor/CSR lewat blended finance.
+
+Produk: Produk [produk] untuk pinjaman karyawan melalui kerjasama korporasi.
+
+Layanan: Proses pinjaman tanpa agunan; agunan tambahan dapat menurunkan bunga pinjaman.
+
+Saluran: Aplikasi [platform].
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Pembiayaan produktif untuk usaha kecil dan menengah dengan jaminan invoice dan pengadaan barang.
+
+Sumber pendapatan: Peminjam membayar bunga bulanan yang diterima pemberi pinjaman.
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Tenor pinjaman hingga 6 bulan; plafon tidak tercantum dalam kutipan.
+
+Penanganan gagal bayar: Penilaian kredit ketat (credit scoring) sebelum pinjaman ditawarkan kepada pemberi pinjaman.
+
+Perlindungan data: Pengumpulan, penyimpanan, dan penggunaan informasi pengguna didasarkan pada persetujuan pengguna saat data dikirim.
+
+SDM: Tim [platform]: [nama] (CEO), [nama] (CIO), [nama] (CGO), [nama] (Advisor).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

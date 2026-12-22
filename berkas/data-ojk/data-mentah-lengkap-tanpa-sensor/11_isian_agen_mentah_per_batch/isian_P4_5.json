@@ -1,0 +1,815 @@
+{
+ "batch": "P4_5",
+ "entitas": [
+  {
+   "kode": "G018",
+   "nama_pt": "PT Semesta Gerakan Persada",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara fintech P2P lending (SGP Indonesia) yang mengembalikan tanda daftar OJK pada 2019; kontan.co.id, 13 Agustus 2019.",
+     "kutipan": "Penyelenggara fintech peer to peer (P2P) lending PT Semesta Gerakan Persada (SGP Indonesia) mengembalikan tanda daftar yang sudah diberikan Otoritas Jasa Keuangan (OJK)",
+     "berkas": "G018__p2_kontan_cabut.txt",
+     "url": "https://keuangan.kontan.co.id/news/sgp-indonesia-terdepak-dari-daftar-p2p-lending-terdaftar-berikut-penjelasan-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "G018__p2_newall_status.txt (hanya 'Jenis usaha Konvensional', tanpa segmen pelanggan)",
+     "G018__p2_kontan_cabut.txt (tidak ada segmen SGP)"
+    ],
+    "calon_pelanggan_awal": [
+     "G018__p2_kontan_cabut.txt (tidak ada info calon pelanggan SGP)"
+    ],
+    "produk": [
+     "G018__live_01.txt (bukan milik SGP: situs sgpindonesia.co.id sekarang milik PT. Sentra Global Proteksindo, fire protection; DITOLAK)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tidak ada produk)"
+    ],
+    "layanan": [
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (tidak ada layanan SGP)"
+    ],
+    "wilayah": [
+     "G018__p2_kontan_cabut.txt (tidak ada wilayah SGP)"
+    ],
+    "pendapatan": [
+     "G018__p2_kontan_cabut.txt (tidak ada data pendapatan)"
+    ],
+    "biaya": [
+     "G018__p2_kontan_cabut.txt (tidak ada biaya layanan)"
+    ],
+    "tenor_dan_plafon": [
+     "G018__p2_kontan_cabut.txt (tidak ada tenor/plafon)",
+     "G018__live_01.txt (bukan SGP; DITOLAK)"
+    ],
+    "rencana_gagal_bayar": [
+     "G018__p2_kontan_cabut.txt (hanya pengembalian dana lender, bukan rencana gagal bayar)"
+    ],
+    "rencana_data": [
+     "G018__p2_kontan_cabut.txt (tidak ada info data)"
+    ],
+    "rencana_sdm": [
+     "G018__p2_kontan_cabut.txt (tidak ada info SDM)"
+    ],
+    "tahun_berdiri": [
+     "G018_pt_semesta_gerakan_persada.txt (tidak ada tahun berdiri)",
+     "cari: \"PT Semesta Gerakan Persada\" putusan (hanya newall dan kontan)"
+    ],
+    "alamat_kantor": [
+     "G018__live_01.txt (alamat Gading Serpong milik PT. Sentra Global Proteksindo; DITOLAK)",
+     "G018__p2_newall_status.txt (tidak ada alamat)"
+    ],
+    "pemegang_saham": [
+     "G018__p2_kontan_cabut.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G018_pt_semesta_gerakan_persada.txt (tidak ada modal)"
+    ],
+    "kinerja_penyaluran": [
+     "G018__p2_kontan_cabut.txt (hanya angka industri fintech Juni 2019, bukan SGP)"
+    ],
+    "tkb90": [
+     "G018__p2_kontan_cabut.txt (tidak ada TKB90 SGP)"
+    ],
+    "sertifikasi": [
+     "G018__live_01.txt (bukan SGP; DITOLAK)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G018__p2_kontan_cabut.txt (AFPI disebut sebagai asosiasi umum, tanpa keanggotaan SGP)"
+    ],
+    "mitra_kerja_sama": [
+     "G018__p2_kontan_cabut.txt (tidak ada mitra SGP)"
+    ],
+    "kontak_pengaduan": [
+     "G018__live_01.txt (kontak milik perusahaan lain; DITOLAK)"
+    ],
+    "laporan_keuangan": [
+     "G018_pt_semesta_gerakan_persada.txt (tidak ada LK)",
+     "cari: \"PT Semesta Gerakan Persada\" laporan keuangan (tidak ada hasil)"
+    ],
+    "direksi_komisaris": [
+     "G018__p2_kontan_cabut.txt (tidak ada nama direksi SGP)"
+    ],
+    "akta_pendirian": [
+     "grep G018 'Akta|Notaris|AHU' (tidak ada)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Semesta Gerakan Persada\" putusan (hasil: hanya newall dan kontan, tidak ada putusan)",
+     "G018__p2_kontan_cabut.txt: 'tidak ada gugatan hukum' (OJK, 2019), bukan putusan"
+    ]
+   },
+   "catatan": "Situs sgpindonesia.co.id pada 2026 menampilkan PT. Sentra Global Proteksindo (fire protection), perusahaan lain, sehingga seluruh isinya ditolak. Jejak 2019 (kontan, newall) dipakai. Status dari newall: tidak lagi tercantum di daftar OJK sejak edisi 7 Agustus 2019."
+  },
+  {
+   "kode": "X044",
+   "nama_pt": "PT Teknologi Indonesia Sentosa",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Fintech P2P lending PT Teknologi Indonesia Sentosa (One Hope) yang disebut ilegal oleh OJK pada 2021 dan diminta hanya melakukan penagihan; kumparan, 18 Oktober 2021.",
+     "kutipan": "Fintech peer to peer (P2P) lending PT Teknologi Indonesia Sentosa atau One Hope",
+     "berkas": "X044__p2_kumparan_ilegal.txt",
+     "url": "https://kumparan.com/kumparanbisnis/disebut-ilegal-oleh-ojk-pinjol-one-hope-tetap-tagih-utang-nasabahnya-1wkG8GRQdR6",
+     "jenis_sumber": "media"
+    },
+    "produk": {
+     "isi": "Produk pinjaman One Hope pada 2021: Pinjaman Multiguna dan Pinjaman UMKM, di samping menu Pendanaan (laman Pinjaman UMKM, arsip 10 Mei 2021).",
+     "kutipan": "Pinjaman Multiguna Pinjaman UMKM Pendanaan",
+     "berkas": "X044__pinjaman_umkm_html.txt",
+     "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Peminjam UMKM: usaha aktif minimal 3 bulan dengan melampirkan rekening koran; pinjaman tanpa jaminan (laman arsip 10 Mei 2021).",
+     "kutipan": "Ayo nikmati kemudahan mengajukan pinjaman tanpa menggunakan jaminan apapun ... Aktif beroperasional >=3 bulan dengan melampirkan rekening koran",
+     "berkas": "X044__pinjaman_umkm_html.txt",
+     "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan pendanaan (penempatan dana oleh pendana) di platform One Hope; setoran minimal Rp 50.000.000 dan periode pendanaan 30 hari (laman arsip 10 Mei 2021).",
+     "kutipan": "Setoran minimal untuk memulai pendanaan di One Hope adalah Rp 50.000.000, tanpa maksimal ... Periode pendanaan yang tersedia saat ini adalah 30 hari",
+     "berkas": "X044__pinjaman_umkm_html.txt",
+     "url": "https://web.archive.org/web/20210510003802/https://www.onehope.co.id/pinjaman-umkm.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan tahun 2020 Rp53.700.419.800 pada laporan keuangan yang belum diaudit (kolom 2020 dari laporan laba-rugi).",
+     "kutipan": "Untuk Tahun yang Berakhir 31 Desember 2020 ... Pendapatan 53,700,419,800",
+     "berkas": "X044__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal saham ditempatkan dan disetor penuh Rp6.250.000.000 pada 31 Desember 2020 (2019: Rp2.500.000.000), dari LK yang tertulis Unaudited.",
+     "kutipan": "Modal saham: Capital stock: - - - - 6,250,000,000",
+     "berkas": "X044__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20210804233705/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet1.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat di laman Hubungi Kami: Wisma Nugra Santana, Jl. Jenderal Sudirman Kav 7-8, Jakarta 11470 (arsip 14 Agustus 2020).",
+     "kutipan": "Wisma Nugra Santana Jl. Jenderal Sudirman Kav 7-8 Jakarta 11470, Indonesia",
+     "berkas": "X044__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak customer service One Hope: customer.service@onehope.co.id dan +62 838 6276 8066 (arsip 14 Agustus 2020).",
+     "kutipan": "customer.service@onehope.co.id +62 838 6276 8066",
+     "berkas": "X044__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20200814120004/https://www.onehope.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan_lengkap": {
+     "isi": "LK 31 Desember 2020 (tertulis Unaudited): pendapatan Rp53.700.419.800 dan laba bersih tahun berjalan Rp2.206.824.006 (2020); laba bersih 2019 rugi Rp1.021.112.113.",
+     "kutipan": "Untuk Tahun yang Berakhir 31 Desember 2020 ... Pendapatan 53,700,419,800",
+     "berkas": "X044__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20210804231744/https://www.onehope.co.id/assets/templates/onehope/documents/laporan-audit-sheet2.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X044__pinjaman_html.txt (hanya alamat Jakarta, tidak ada wilayah layanan)",
+     "X044__p2_kumparan_ilegal.txt (tidak ada)"
+    ],
+    "rencana_gagal_bayar": [
+     "X044__p2_kumparan_ilegal.txt (OJK mengarahkan hanya penagihan, bukan rencana gagal bayar)",
+     "X044__r3_dok_lk_1.txt (tidak ada)"
+    ],
+    "rencana_data": [
+     "X044__pinjaman_html.txt (hanya S&K dan kebijakan privasi, bukan rencana data)"
+    ],
+    "rencana_sdm": [
+     "X044__r3_dok_lk_1.txt (tidak ada info SDM)",
+     "X044__pinjaman_html.txt (tidak ada)"
+    ],
+    "tahun_berdiri": [
+     "grep X044 'berdiri|didirikan' (tidak ada)",
+     "X044__p2_kumparan_ilegal.txt (hanya terdaftar OJK sejak 2019, bukan tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X044__r3_dok_lk_2.txt (tidak ada daftar pemegang saham)"
+    ],
+    "kinerja_penyaluran": [
+     "X044__p2_kumparan_ilegal.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "grep X044 'TKB|90 hari' (tidak ada)"
+    ],
+    "sertifikasi": [
+     "grep X044 'ISO|sertifikat' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X044 'AFPI|AFSI' (tidak ada)"
+    ],
+    "mitra_kerja_sama": [
+     "X044__pinjaman_html.txt (tidak ada mitra)",
+     "X044__p2_kumparan_ilegal.txt (tidak ada)"
+    ],
+    "direksi_komisaris": [
+     "X044__r3_dok_lk_1.txt (tidak ada nama direksi)",
+     "X044__pinjaman_html.txt (tidak ada)"
+    ],
+    "akta_pendirian": [
+     "grep X044 'Akta|Notaris|AHU' (tidak ada)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Teknologi Indonesia Sentosa\" putusan (hasil: hanya kumparan)",
+     "cari: One Hope OJK ilegal pinjol Polda Jabar (hasil: detik, tribun, portal OJK tentang Satgas PASTI, tidak ada putusan One Hope; tidak diunduh)"
+    ]
+   },
+   "catatan": "Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap."
+  },
+  {
+   "kode": "X029",
+   "nama_pt": "PT Nusantara Digital Techno",
+   "fakta": {
+    "tenor_dan_plafon": {
+     "isi": "Contoh tawaran pembiayaan di situs arsip 2019: Rp10.000.000 per mitra usaha (contoh Warung Sembako); tenor tidak tercantum.",
+     "kutipan": "Pembiayaan untuk Warung Sembako Rp.10.000.000",
+     "berkas": "X029_pt_nusantara_digital_techno.txt",
+     "url": "https://web.archive.org/web/20191206082542/https://plazapinjaman.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan_lengkap": {
+     "isi": "OJK membatalkan tanda bukti terdaftar PT Nusantara Digital Techno (platform Plaza Pinjaman) melalui beberapa surat OJK tanggal 7 dan 12 Februari 2020; pengumuman OJK 19 Februari 2020.",
+     "kutipan": "Jakarta, 19 Februari 2020 ... PT Nusantara Digital Techno, dengan platform Plaza Pinjaman",
+     "berkas": "X029__p2_ojk_batal_lpmubti.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/-Pembatalan-Tanda-Terdaftar-Penyelenggara-LPMUBTI-.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "X029_pt_nusantara_digital_techno.txt (hanya angka umum 850.123 potensial lender dan 4.502.132 UMKM, tanpa segmen awal)",
+     "X029__p2_cnbc_46_cabut_2022.txt (tidak ada)"
+    ],
+    "wilayah": [
+     "X029_pt_nusantara_digital_techno.txt (hanya alamat Jakarta Selatan, tidak ada wilayah layanan)",
+     "X029__p2_ojk_terdaftar_feb2019.txt (tidak ada wilayah)"
+    ],
+    "pendapatan": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada data pendapatan)",
+     "X029__p2_cnbc_46_cabut_2022.txt (tidak ada)"
+    ],
+    "biaya": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada biaya; hanya 'Dimulai Rp.500.000' untuk lender)",
+     "X029__p2_ojk_terdaftar_feb2019.txt (tidak ada)"
+    ],
+    "rencana_sdm": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada info SDM)"
+    ],
+    "tahun_berdiri": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada tahun berdiri)",
+     "grep X029 'berdiri|didirikan' (tidak ada)"
+    ],
+    "pemegang_saham": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada modal)"
+    ],
+    "kinerja_penyaluran": [
+     "X029_pt_nusantara_digital_techno.txt (hanya angka umum, bukan kinerja perusahaan)"
+    ],
+    "tkb90": [
+     "grep X029 'TKB|90 hari' (tidak ada)"
+    ],
+    "sertifikasi": [
+     "grep X029 'ISO|sertifikat' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X029 'AFPI|AFSI' (tidak ada)"
+    ],
+    "mitra_kerja_sama": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada mitra kerja sama perusahaan)"
+    ],
+    "laporan_keuangan": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada LK)",
+     "cari: \"PT Nusantara Digital Techno\" putusan (tidak ada LK)"
+    ],
+    "direksi_komisaris": [
+     "X029_pt_nusantara_digital_techno.txt (tidak ada nama direksi)"
+    ],
+    "akta_pendirian": [
+     "grep X029 'Akta|Notaris|AHU' (tidak ada)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Nusantara Digital Techno\" putusan (lihat hasil cari di atas)",
+     "X029__p2_cnbc_46_cabut_2022.txt (CNBC 10 Januari 2022: 46 pinjol dicabut tanda terdaftarnya, nama PT Nusantara Digital Techno tidak tercantum)"
+    ]
+   },
+   "catatan": "Profil X029 bersumber dari dataset_90_30 (teks situs arsip 2019), bukan dari sumber_halaman; deskripsi, layanan, alamat, dan kontak dari profil sudah ada sehingga tidak ditulis ulang. Pengumuman OJK 19 Februari 2020 (dokumen_resmi_ojk) dipakai untuk riwayat_perusahaan_lengkap. Tabel PDF OJK Februari 2019 terbaca berantakan dan tidak dipakai. CNBC 10 Januari 2022 tidak memuat nama PT Nusantara Digital Techno."
+  },
+  {
+   "kode": "X043",
+   "nama_pt": "PT Syarfi Teknologi Finansial",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan pengurus pada halaman Tim arsip 20 Oktober 2019: Ramzi A. Zuhdi (President Commissioner), Kuseryansyah (Commissioner), Krisna S. Gunawan (CIBO); Syauki (CEO) dan Ratih Nuralitha Pratika (CFRO) juga tercantum.",
+     "kutipan": "Ramzi A. Zuhdi President Commissioner ... Krisna S. Gunawan CIBO",
+     "berkas": "X043__tim.txt",
+     "url": "https://web.archive.org/web/20191020034237/http://www.syarfi.id:80/tim",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Pembiayaan Barang memakai akad Murabahah dengan margin keuntungan yang disepakati di atas harga pokok; besaran margin tidak tercantum (arsip 20 Oktober 2019).",
+     "kutipan": "Pembiayaan Barang menggunakan Perjanjian/Akad Murabahah ... margin keuntungan yang disepakati",
+     "berkas": "X043__p2_wb_20191020_investor_2019.txt",
+     "url": "https://web.archive.org/web/20191020034200/http://www.syarfi.id:80/investor",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pembiayaan Barang dibayar dengan mekanisme cicilan bulanan (arsip 20 Oktober 2019); angka tenor dan plafon tidak tercantum.",
+     "kutipan": "mekanisme pembayaran secara cicilan bulanan",
+     "berkas": "X043__p2_wb_20191020_investor_2019.txt",
+     "url": "https://web.archive.org/web/20191020034200/http://www.syarfi.id:80/investor",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "X043__tentang.txt (tidak ada angka pendapatan)",
+     "X043__p2_wb_20191020_investor_2019.txt (tidak ada)"
+    ],
+    "pemegang_saham": [
+     "X043__p2_companyhouse.txt (direktori pihak ketiga: menyebut detail pemegang saham hanya di laporan berbayar, tidak tampil)",
+     "X043__tentang.txt (hanya pendiri, tanpa persentase saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X043 'modal|saham|Rp' (hanya biaya layanan companyhouse, tidak ada modal)"
+    ],
+    "kinerja_penyaluran": [
+     "X043__p2_wb_20191020_investor_2019.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "grep X043 'TKB|90 hari' (tidak ada)"
+    ],
+    "sertifikasi": [
+     "grep X043 'ISO|sertifikat' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X043 'AFPI|AFSI' (tidak ada)"
+    ],
+    "mitra_kerja_sama": [
+     "X043__tim.txt (tidak ada mitra)",
+     "X043__tentang.txt (tidak ada mitra)"
+    ],
+    "laporan_keuangan": [
+     "grep X043 'laba|rugi|pendapatan|aset' (tidak ada LK)"
+    ],
+    "akta_pendirian": [
+     "X043__tentang.txt (hanya tanggal pendirian 4 April 2017, tanpa nomor akta/notaris)",
+     "X043__p2_companyhouse.txt (SK Number tertulis '—', tidak ada akta)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Syarfi Teknologi Finansial\" putusan OR pailit OR dicabut (tidak ada hasil)",
+     "X043__p2_riwayat_newall.txt (tidak lagi tercantum di daftar OJK sejak edisi 11 Juni 2020; tanpa putusan)"
+    ]
+   },
+   "catatan": "Halaman Tim dan Tentang berasal dari arsip Wayback 2019, sehingga susunan pengurus merujuk tanggal itu. Companyhouse.id adalah direktori pihak ketiga, dipakai hanya untuk alamat terdaftar (sudah ada). Tidak ada LK atau dokumen OJK khusus untuk X043 dalam berkas; sumber resmi tidak ditemukan."
+  },
+  {
+   "kode": "S005",
+   "nama_pt": "PT Indonesia Fintopia Technology",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direktur Utama Easycash Nucky Poedjiardjo, dan Direktur Easycash Harza Sandityo, sebagaimana disebut di halaman penghargaan situs (2025).",
+     "kutipan": "Nucky Poedjiardjo, Direktur Utama Easycash, mendapatkan penghargaan ... Harza Sandityo (Direktur Easycash)",
+     "berkas": "S005__live_05.txt",
+     "url": "https://www.easycash.id/about/us/compliance-qualifications",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Simulasi pinjaman di halaman borrow menampilkan cicilan per bulan yang sudah termasuk bunga (contoh Rp684.667); besaran biaya admin tidak tercantum.",
+     "kutipan": "Cicilan per bulan Termasuk bunga Rp684.667",
+     "berkas": "S005__live_03.txt",
+     "url": "https://www.easycash.id/borrow",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "S005__live_01.txt (hanya tagline dan testimoni, tanpa segmen pengguna resmi)",
+     "S005__about_faq_borrow.txt (tidak ada segmen)"
+    ],
+    "wilayah": [
+     "S005__about_faq_borrow.txt (hanya alamat Jakarta Selatan, tidak ada wilayah layanan)",
+     "S005__live_05.txt (tidak ada wilayah)"
+    ],
+    "pendapatan": [
+     "grep S005 'Pendapatan|laba|rugi' (tidak ada)",
+     "S005__live_01.txt (angka Rp 18,19 Triliun dan Rp 106,18 Triliun adalah penyaluran/dana, bukan pendapatan)"
+    ],
+    "tahun_berdiri": [
+     "S005__live_01.txt (hanya '9 Tahun Melangkah Bersamamu', tanpa tahun pendirian)",
+     "grep S005 'didirikan|berdiri' (tidak ada tahun pendirian)"
+    ],
+    "pemegang_saham": [
+     "grep S005 'saham|pemegang' (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "grep S005 'modal|saham' (tidak ada angka modal)"
+    ],
+    "laporan_keuangan": [
+     "S005__p2_wb_20230131_lk_halaman.txt (halaman LK hanya menyebut file PDF Audited Annual Financial Report 2020 dan 2021, PDF tidak tersedia)",
+     "cari: \"PT Indonesia Fintopia Technology\" laporan keuangan audited (tidak ada hasil)"
+    ],
+    "akta_pendirian": [
+     "grep S005 'Akta|Notaris|AHU' (tidak ada)"
+    ]
+   },
+   "catatan": "Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology."
+  },
+  {
+   "kode": "G001",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan direksi menurut halaman Profil arsip 22 Juli 2019: Muhammad Aidil bin Zulkifli (Presiden Direktur) dan Jefrey Joey (Direktur), berdasarkan Akta No.06/2018; Denis Ergana Gaos dan Steve Ting Tuang Toon menjabat komisaris sejak RUPS 19 Oktober 2016.",
+     "kutipan": "Berdasarkan Akta No.06/2018, susunan anggota Direksi UangTeman adalah sebagaimana berikut ... Muhammad Aidil bin Zulkifli - Presiden Direktur",
+     "berkas": "G001__p2_uji_91508621.txt",
+     "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Sepanjang 2018, UangTeman menyalurkan 193.000 pinjaman senilai Rp430 miliar, rata-rata Rp2,4 juta per pinjaman (Kontan, 6 Februari 2019).",
+     "kutipan": "sepanjang 2018, UangTeman telah menyalurkan sebanyak 193.000 pinjaman dengan nilai Rp 430 miliar",
+     "berkas": "G001__p2_uji_27f6ce35.txt",
+     "url": "https://keuangan.kontan.co.id/news/uangteman-patok-suku-bunga-pinjaman-sebesar-05-hingga-08-per-hari",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "G001__live_01.txt, G001__live_02.txt (tidak ada calon pelanggan awal)",
+     "G001__faq_apa_itu_biaya_layanan.txt (hanya layanan mikro, tanpa calon pelanggan awal)"
+    ],
+    "modal_disetor_aktual": [
+     "grep G001 'modal|saham|Rp' (hanya persentase saham Jefrey 15%, tanpa angka modal)",
+     "G001__p2_uji_91508621.txt (tidak ada angka modal)"
+    ],
+    "tkb90": [
+     "grep G001 'TKB|90 hari' (tidak ada)"
+    ],
+    "sertifikasi": [
+     "grep G001 'ISO|sertifikat' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G001__faq_apa_itu_biaya_layanan.txt (teks 'Anggota dari:' diikuti logo yang tidak terbaca, tidak dipakai)",
+     "G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt (hanya menyebut kode etik AFPI untuk seluruh anggotanya, tanpa keanggotaan UangTeman tertulis)"
+    ],
+    "laporan_keuangan": [
+     "grep G001 'laporan keuangan|Laporan Keuangan|laba|aset' (tidak ada LK)"
+    ],
+    "akta_pendirian": [
+     "G001__p2_uji_91508621.txt (hanya 'Akta No.06/2018' untuk susunan direksi, bukan akta pendirian)",
+     "grep G001 'Akta|Notaris|AHU' (hanya itu)"
+    ],
+    "putusan_pengadilan": [
+     "G001__p2_media_detik.txt (gugatan PTUN Jakarta terdaftar nomor 125/G/2022/PTUN.JKT, 13 Mei 2022; amar belum ditemukan)",
+     "cari: \"125/G/2022/PTUN.JKT Digital Alpha Indonesia putusan\" (TIDAK ADA HASIL)",
+     "cari: putusan PTUN Jakarta Digital Alpha Indonesia OJK KEP-14/D.05/2022 (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Pencabutan izin: Keputusan DK OJK KEP-14/D.05/2022 tanggal 2 Maret 2022 (dikutip media CNN dan detik). Gugatan ke PTUN Jakarta nomor 125/G/2022/PTUN.JKT (detik, 17 Mei 2022) tercatat sebagai perkara, tetapi amar putusan tidak ditemukan, sehingga putusan_pengadilan kosong. Halaman tim 2026 (uangteman.com/tim, 19 Desember 2026) mencantumkan Chandra Tjan sebagai Presiden Komisaris; tidak dipakai karena tidak dalam kutipan yang sama dengan Akta 2018."
+  },
+  {
+   "kode": "G008",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "PT Astra Welab Digital Arta (AWDA) didirikan pada April 2018 (halaman Tentang Kami, arsip 5 November 2019).",
+     "kutipan": "PT. Astra Welab Digital Arta (AWDA), didirikan pada April 2018",
+     "berkas": "G008__p2_wb_20191105_about_2019.txt",
+     "url": "https://web.archive.org/web/20191105124846/https://maucash.id/about.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pemegang_saham": {
+     "isi": "Perusahaan ventura bersama antara PT Sedaya Multi Investama, anak perusahaan PT Astra International Tbk, dengan WeLab (halaman Tentang Kami, arsip 5 November 2019).",
+     "kutipan": "perusahaan ventura bersama antara PT Sedaya Multi Investama yang merupakan anak perusahaan PT Astra International tbk dengan WeLab",
+     "berkas": "G008__p2_wb_20191105_about_2019.txt",
+     "url": "https://web.archive.org/web/20191105124846/https://maucash.id/about.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Halaman Tentang Kami arsip 5 November 2019 mencantumkan TKB90 = 100%.",
+     "kutipan": "TKB90 = 100% TENTANG KAMI",
+     "berkas": "G008__p2_wb_20191105_about_2019.txt",
+     "url": "https://web.archive.org/web/20191105124846/https://maucash.id/about.html",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "direksi_komisaris",
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "direksi_komisaris": [
+     "G008__p2_wb_20200918_tentang_kami_2020.txt (tidak ada nama direksi atau komisaris)",
+     "G008__live_01.txt (pengumuman likuidasi, hanya nama Tim Likuidasi, bukan direksi)"
+    ],
+    "akta_pendirian": [
+     "grep G008 'Akta|Notaris|AHU' (hanya Akta Pernyataan Keputusan Sirkuler di G008__live_01.txt, bukan akta pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "G008__p2_uji_e8b22729.txt (Laporan Keuangan 2024 tanpa rincian modal disetor)",
+     "grep G008 'modal dasar|modal ditempatkan' (tidak ada)"
+    ],
+    "sertifikasi": [
+     "grep G008 'ISO|sertifikat' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep G008 'AFPI|AFTECH' (tidak ada)"
+    ],
+    "mitra_kerja_sama": [
+     "G008__p2_uji_5cd1da8e.txt (hanya layanan korporasi, tanpa nama mitra)",
+     "G008__p2_wb_20200918_tentang_kami_2020.txt (tidak ada mitra)"
+    ],
+    "putusan_pengadilan": [
+     "ambil.py G008 putusan3.mahkamahagung.go.id search PT Astra Welab Digital Arta (Cloudflare: Akses Ditolak, G008__p2_putusan_ma.txt)",
+     "cari: \"PT Astra Welab Digital Arta\" akta pendirian direksi komisaris (pencarian gagal: browser cari.py error)"
+    ]
+   },
+   "catatan": "Pencabutan izin: OJK KEP-11/D.06/2026 tanggal 2 April 2026 (pengumuman OJK, G008__p2_ojk_peng6.txt). Pengumuman likuidasi di maucash.id (G008__live_01.txt) menyebut Perseroan (Dalam Likuidasi). Unduhan baru: arsip Tentang Kami 2019 dan 2020, putusan MA (diblokir), halaman live tentang-kami dan keterbukaan-informasi (kosong), pencarian web gagal."
+  },
+  {
+   "kode": "S058",
+   "nama_pt": "PT Dana Syariah Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Danasyariah.id didirikan secara hukum dengan akta pendirian nomor 09 di hadapan notaris Ariani L. Rachim, SH; tanggal akta tidak tercantum (halaman Sejarah, arsip 18 November 2025).",
+     "kutipan": "deed of establishment number 09 in the presence of notary Ariani L. Rachim, SH",
+     "berkas": "S058__p2_wb_20251118_sejarah_2025.txt",
+     "url": "https://web.archive.org/web/20251118015623/https://www.danasyariah.id/en/about?site=history",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "direksi_komisaris": {
+     "isi": "Pengurus pada halaman Direksi arsip 18 November 2025: Taufiq Aljufri (Founder & President Director) dan Arie Rizal Lesmana (Co-Founder and Commissioner).",
+     "kutipan": "TAUFIQ ALJUFRI Founder & President Director ... ARIE RIZAL LESMANA Co-Founder and Commissioner",
+     "berkas": "S058__p2_wb_20251118_direksi_2025.txt",
+     "url": "https://web.archive.org/web/20251118015733/https://www.danasyariah.id/en/about?site=direksi",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "grep S058 'Pendapatan|revenue|laba|profit' (tidak ada angka pendapatan)",
+     "S058__en_faq_by_category.txt (hanya contoh perhitungan imbal hasil pendana, bukan pendapatan perusahaan)"
+    ],
+    "modal_disetor_aktual": [
+     "grep S058 'modal|capital' (tidak ada angka modal)",
+     "S058__p2_wb_20251118_direksi_2025.txt (tidak ada modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S058__en_news_detil_324_danasyariah_operational_service_.txt (tidak ada angka penyaluran)",
+     "grep S058 'disbursed|penyaluran' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S058__p2_wb_20251118_direksi_2025.txt (hanya menyebut AFPI sebagai asosiasi FDC, tanpa keanggotaan tertulis)",
+     "grep S058 'anggota AFPI|AFTECH' (tidak ada)"
+    ],
+    "laporan_keuangan": [
+     "grep S058 'laporan keuangan|financial statement|audit' (tidak ada LK)",
+     "ambil.py S058 putusan3 (captcha, tidak dilewati)",
+     "arsip.py daftar danasyariah.id 'laporan|keuangan|financial|pdf|audit' (lihat hasil unduhan)"
+    ]
+   },
+   "catatan": "Halaman Direksi dan Sejarah arsip 18 November 2025 dipakai. Pencarian putusan MA diblokir captcha, sehingga tidak disimpan. Isian putusan_pengadilan tidak ditulis karena entitas sukses."
+  },
+  {
+   "kode": "S012",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Pengurus pada halaman Tim Kami arsip 14 Oktober 2026: N. Balandina T. Siburian (Direktur Utama) dan Milko Hutabarat (Komisaris Utama) PT Kredit Utama Fintech Indonesia.",
+     "kutipan": "N. Balandina T. Siburian DIREKTUR UTAMA PT Kredit Utama Fintech Indonesia ... Milko Hutabarat KOMISARIS UTAMA PT Kredit Utama Fintech Indonesia",
+     "berkas": "S012__about.txt",
+     "url": "https://web.archive.org/web/20261014022202/https://www.rupiahcepat.co.id/about/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S012__about.txt (hanya nominal kepemilikan saham Green Mobile Rp12.750.000.000 dan PT TTI Rp 2.250.000.000, bukan modal disetor)",
+     "grep S012 'modal dasar|modal disetor' (tidak ada)"
+    ],
+    "kinerja_penyaluran": [
+     "S012__p2_wb_20260715_ppp2025.txt (data pengaduan, bukan penyaluran)",
+     "ppp2023_2024 (ambil arsip PDF 11 Oktober 2025, data pengaduan, bukan penyaluran)",
+     "S012__faq.txt (tidak ada angka penyaluran perusahaan)"
+    ],
+    "tkb90": [
+     "S012__about.txt (tidak ada TKB90)",
+     "ambil.py S012 https://www.rupiahcepat.co.id/tkb90 (hasil lihat unduhan tkb90_live)"
+    ],
+    "mitra_kerja_sama": [
+     "S012__about.txt (hanya menyebut 'mitra RupiahCepat' secara umum, tanpa nama mitra)"
+    ],
+    "laporan_keuangan": [
+     "grep S012 'laporan keuangan|audit' (tidak ada LK)",
+     "arsip.py daftar rupiahcepat.co.id 'pdf|laporan|keuangan|financial' (hanya PDF pengaduan PPP 2023-2024 dan 2023-2025)"
+    ],
+    "akta_pendirian": [
+     "grep S012 'Akta|Notaris|AHU' (tidak ada akta pendirian)"
+    ]
+   },
+   "catatan": "Halaman Tim Kami arsip 14 Oktober 2026 dipakai untuk direksi dan komisaris. Unduhan baru: PDF pengaduan PPP 2023-2024 (arsip), halaman about live dan arsip 2024, halaman live tkb90 dan faq. PDF pengaduan tidak dipakai untuk isian karena bukan data penyaluran."
+  },
+  {
+   "kode": "S045",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami arsip 18 Februari 2020 menyebut Andrian Jahjamalik sebagai Direktur Utama dan Todotua Pasaribu sebagai Komisaris Utama FinPlus.",
+     "kutipan": "Andrian Jahjamalik merupakan Direktur Utama di FinPlus ... Todotua Pasaribu merupakan Komisaris Utama dari FinPlus",
+     "berkas": "S045__about_html.txt",
+     "url": "https://web.archive.org/web/20200218135725/http://www.finplus.co.id:80/about.html",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S045__p2_wb_20200218_about_2020.txt (tidak ada pemegang saham)",
+     "S045__p2_wb_20250625_gov_2025.txt (hanya menyebut RUPS sebagai bagian GCG, tanpa nama pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep S045 'modal|saham' (tidak ada angka modal)",
+     "S045__live_02.txt (laporan laba rugi 2025 tanpa angka modal)"
+    ],
+    "sertifikasi": [
+     "S045__live_01.txt (hanya menyebut PSrE pihak lain yang tersertifikasi Kominfo, bukan sertifikasi perusahaan; tidak dipakai)",
+     "grep S045 'ISO' (tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S045 'AFPI|AFTECH|asosiasi' (tidak ada)"
+    ],
+    "akta_pendirian": [
+     "grep S045 'Akta|Notaris|AHU' (tidak ada)",
+     "cari putusan/akta lewat ambil.py putusan3 (captcha, tidak disimpan)"
+    ]
+   },
+   "catatan": "Unduhan baru: arsip Tata Kelola 25 Juni 2025 (memuat TKB90=100%, sudah ada di data), arsip Tentang Kami 18 Februari 2020 (TKB90=87.56%). Halaman putusan MA diblokir captcha. Isian laporan_keuangan tidak ditulis ulang karena sudah ada."
+  },
+  {
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Tim Eksekutif pada halaman Tentang Kami arsip 25 Desember 2024: Kim Sam (Direktur Utama), Zainal Arifin (Direktur), dan Ferdinand L.Tobing (Komisaris).",
+     "kutipan": "Kim Sam Direktur Utama ... Ferdinand L.Tobing Komisaris",
+     "berkas": "S072__p2_wb_20241225_about_2024.txt",
+     "url": "https://web.archive.org/web/20241225203837/https://www.asetku.co.id/aboutUs/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S072__p2_wb_20241225_about_2024.txt (tidak ada angka modal)",
+     "S072__live_02.txt (syarat dan ketentuan, tanpa modal)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S072 'AFPI|AFTECH|asosiasi' (tidak ada keanggotaan tertulis)"
+    ],
+    "laporan_keuangan": [
+     "S072__p2_wb_20241225_about_2024.txt (hanya menu Laporan Keuangan tanpa isi angka)",
+     "ambil PDF profil 2022 (S072__p2_wb_20220523_profil_pdf_2022.txt berisi sertifikat ISO, bukan LK)",
+     "tab.py buka aboutUs (gagal konek CDP) - link LK tidak terbaca"
+    ],
+    "akta_pendirian": [
+     "grep S072 'Akta|Notaris|AHU' (tidak ada)"
+    ]
+   },
+   "catatan": "Pemegang saham (PT Akulaku Silvrr Indonesia, Martha) dan ISO sudah ada di data sebelumnya. Unduhan baru: profil PDF 2022 (sertifikat ISO 37001 dan sejenisnya), halaman aboutUs arsip 25 Desember 2024, sertifikat ISO 37001 2025. tab.py gagal konek CDP. Catatan: nama PT di Tentang Kami cocok (PT Pintar Inovasi Digital)."
+  }
+ ]
+}

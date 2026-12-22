@@ -1,0 +1,787 @@
+{
+ "batch": "P4_8",
+ "entitas": [
+  {
+   "kode": "X033",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Prima Fintech Indonesia",
+   "aplikasi": "TEMAN PRIMA",
+   "situs": "https://www.temanprima.co.id",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S-615/NB.213/2019 2019-10-30",
+   "tercatat_di_direktori": "2019-10-30 s.d. 2021-09-02",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha",
+   "arsip_situs": "https://web.archive.org/web/20210922085755/http://temanprima.co.id/",
+   "berkas_sumber_yang_sudah_ada": 4,
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "riwayat_perusahaan",
+    "saluran"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "deskripsi_singkat": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "segmen": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "calon_pelanggan_awal": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "produk": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "layanan": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "wilayah": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "pendapatan": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "tenor_dan_plafon": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_gagal_bayar": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_data": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_sdm": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "X045",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Tujuh Mandiri Sejahtera",
+   "aplikasi": "vestia",
+   "situs": "http://web.vestia.co.id",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S-1074/NB.213/2018 2018-12-07",
+   "tercatat_di_direktori": "2018-12-09 s.d. 2021-08-25",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha",
+   "arsip_situs": "https://web.archive.org/web/20220706075830/https://web.vestia.co.id/",
+   "berkas_sumber_yang_sudah_ada": 3,
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "calon_pelanggan_awal": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "produk": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "layanan": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "pendapatan": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "tenor_dan_plafon": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_gagal_bayar": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_data": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_sdm": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "G023",
+   "label": "gagal",
+   "nama_pt": "PT Digital Yinshan Technology",
+   "aplikasi": "LadangModal",
+   "situs": "www.ladangmodal.com",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S-443/NB.213/2019 2019-08-07",
+   "tercatat_di_direktori": "2019-08-07 s.d. 2021-04-21",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha (hilang dari Direktori OJK)",
+   "arsip_situs": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+   "berkas_sumber_yang_sudah_ada": 2,
+   "isian_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "pendapatan": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "tenor_dan_plafon": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_sdm": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "G020",
+   "label": "gagal",
+   "nama_pt": "PT Digital Tunai Kita",
+   "aplikasi": "TunaiKita",
+   "situs": "https://www.tunaikita.com",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S-3973/NB.111/2017 2017-08-24",
+   "tercatat_di_direktori": "2018-01-25 s.d. 2021-10-06",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha (hilang dari Direktori OJK)",
+   "arsip_situs": "https://web.archive.org/web/20210923092647/https://www.tunaikita.com",
+   "berkas_sumber_yang_sudah_ada": 7,
+   "isian_kosong": [
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ],
+    "rencana_sdm": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "G016",
+   "label": "gagal",
+   "nama_pt": "PT Newline Fintech Indonesia",
+   "aplikasi": "ProsperiTree",
+   "situs": "www.prosperitree.co.id",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S-66/NB.213/2019 2019-02-01",
+   "tercatat_di_direktori": "2019-02-28 s.d. 2021-05-04",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha (hilang dari Direktori OJK)",
+   "arsip_situs": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/",
+   "berkas_sumber_yang_sudah_ada": 6,
+   "isian_kosong": [
+    "wilayah"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "wilayah": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "S026",
+   "label": "sukses",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "aplikasi": "Alami",
+   "situs": "https://alamisharia.co.id/",
+   "jenis": "syariah",
+   "izin_usaha": "KEP-21/D.05/2020 2020-05-27",
+   "tanda_terdaftar": "S-288/NB.213/2019 2019-04-30",
+   "tercatat_di_direktori": "2019-05-28 s.d. 2026-08-28",
+   "status_ojk": "berizin dan tercantum di Direktori OJK Agustus 2026",
+   "arsip_situs": "https://web.archive.org/web/20260829171001/https://alamisharia.co.id/",
+   "berkas_sumber_yang_sudah_ada": 7,
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "X028",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Mitra Pendanaan Mandiri",
+   "aplikasi": "MITRA P2P LENDING",
+   "situs": "http://mitrapendanaan.co.id",
+   "jenis": "konvensional",
+   "izin_usaha": "",
+   "tanda_terdaftar": "S -721/NB.213/2019 2019-12-20",
+   "tercatat_di_direktori": "2019-12-20 s.d. 2021-04-21",
+   "status_ojk": "tanda terdaftar berakhir sebelum memperoleh izin usaha",
+   "arsip_situs": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+   "berkas_sumber_yang_sudah_ada": 4,
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {}
+  },
+  {
+   "kode": "S028",
+   "label": "sukses",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "aplikasi": "klikUMKM",
+   "situs": "www.klikUMKM.co.id",
+   "jenis": "konvensional",
+   "izin_usaha": "KEP-13/D.05/2021 2021-02-23",
+   "tanda_terdaftar": "S-220/NB.213/2019 2019-04-08",
+   "tercatat_di_direktori": "2019-04-28 s.d. 2026-08-28",
+   "status_ojk": "berizin dan tercantum di Direktori OJK Agustus 2026",
+   "arsip_situs": "https://web.archive.org/web/20260811081526/https://klikumkm.co.id/",
+   "berkas_sumber_yang_sudah_ada": 10,
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "riplay_laporan",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {}
+  },
+  {
+   "kode": "S036",
+   "label": "sukses",
+   "nama_pt": "PT Modal Rakyat Indonesia",
+   "aplikasi": "ModalRakyat",
+   "situs": "http://modalrakyat.id",
+   "jenis": "konvensional",
+   "izin_usaha": "KEP-27/D.05/2021 2021-04-21",
+   "tanda_terdaftar": "S-386/NB.213/2018 2018-06-08",
+   "tercatat_di_direktori": "2018-08-28 s.d. 2026-08-28",
+   "status_ojk": "berizin dan tercantum di Direktori OJK Agustus 2026",
+   "arsip_situs": "https://web.archive.org/web/20260809162442/https://www.modalrakyat.id/",
+   "berkas_sumber_yang_sudah_ada": 21,
+   "isian_kosong": [
+    "wilayah"
+   ],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_lengkap",
+    "rencana_sdm",
+    "rencana_sdm_2",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "wilayah": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  },
+  {
+   "kode": "S014",
+   "label": "sukses",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "aplikasi": "Modalku",
+   "situs": "https://modalku.co.id/",
+   "jenis": "konvensional",
+   "izin_usaha": "KEP-81/D.05/2019 2019-09-30",
+   "tanda_terdaftar": "S-2493/NB.111/2017 2017-05-31",
+   "tercatat_di_direktori": "2018-01-25 s.d. 2026-08-28",
+   "status_ojk": "berizin dan tercantum di Direktori OJK Agustus 2026",
+   "arsip_situs": "https://web.archive.org/web/20260808154400/https://modalku.co.id/",
+   "berkas_sumber_yang_sudah_ada": 20,
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {}
+  },
+  {
+   "kode": "S087",
+   "label": "sukses",
+   "nama_pt": "PT Digital Micro Indonesia",
+   "aplikasi": "danabijak",
+   "situs": "danabijak.com",
+   "jenis": "konvensional",
+   "izin_usaha": "KEP-92/D.05/2021 2021-09-08",
+   "tanda_terdaftar": "S-381/NB.213/2018 2018-06-08",
+   "tercatat_di_direktori": "2018-08-28 s.d. 2026-08-28",
+   "status_ojk": "berizin dan tercantum di Direktori OJK Agustus 2026",
+   "arsip_situs": "https://web.archive.org/web/20260905124914/https://danabijak.com/",
+   "berkas_sumber_yang_sudah_ada": 13,
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tkb90",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "jejak_penelusuran_P3_yang_gagal": {
+    "biaya": [
+     "status",
+     "berkas_arsip_diperiksa",
+     "daftar_berkas",
+     "penelusuran_tambahan"
+    ]
+   }
+  }
+ ]
+}

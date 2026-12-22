@@ -1,0 +1,830 @@
+{
+ "batch": "P2_9",
+ "entitas": [
+  {
+   "kode": "G018",
+   "label": "gagal",
+   "nama_pt": "PT Semesta Gerakan Persada",
+   "aplikasi": "SGPIndonesia",
+   "situs": "https://www.sgpindonesia.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S071",
+   "label": "sukses",
+   "nama_pt": "PT Oriente Mas Sejahtera",
+   "aplikasi": "Finmas",
+   "situs": "www.finmas.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "rencana_sdm",
+     "isi": "Peter Lydian tercatat sebagai Presiden Direktur Finmas (kutipan berita bertanggal 18/04/2018).",
+     "kutipan": "Peter Lydian, Presiden Direktur Finmas",
+     "berkas_lama": "S071__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S058",
+   "label": "sukses",
+   "nama_pt": "PT Dana Syariah Indonesia",
+   "aplikasi": "DANA SYARIAH",
+   "situs": "http://danasyariah.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Didirikan 2017 (akta pendirian nomor 09, notaris Ariani L. Rachim, SH), beroperasi 2018; terdaftar dan diawasi OJK Juni 2018.",
+     "kutipan": "Established in 2017 and began running its operations in 2018",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Halaman tim menyebut Mery Yuniarni sebagai Shareholder dan Arie Rizal Lesmana sebagai Co-Founder dan Komisaris (persentase tidak tertulis).",
+     "kutipan": "MERY YUNIARNI...Shareholder",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "Arsip 18 Nov 2025: TKB 90 : 99.82%; arsip 18 Feb 2026 (halaman detail proyek): TKB 90 : 6.92% (nilai berbeda antar arsip, tidak dipastikan).",
+     "kutipan": "TKB 90 : 99.82%",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "ISO 9001:2015 (Quality Management System), nomor sertifikat QMS1001614, diperoleh 2024.",
+     "kutipan": "through certificate number QMS1001614",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "2022: kolaborasi dengan BPRS Al Barokah untuk produk Dana Rumah (pembiayaan kepemilikan rumah syariah); 2023: mitra asosiasi pengembang properti.",
+     "kutipan": "This product is called Dana Rumah with BPRS Al Barokah.",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Call Center 021 5050 7969; cso@danasyariah.id; WhatsApp Funder 6281510017070, Borrower 628111238022 (chat only).",
+     "kutipan": "Call Center:021 5050 7969",
+     "berkas_lama": "S058__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Taufiq Aljufri (Founder & President Director); Arie Rizal Lesmana (Co-Founder and Commissioner); Ahmad Ifham (Sharia Supervisory Board).",
+     "kutipan": "TAUFIQ ALJUFRI...Founder & President Director...Sharia Supervisory Board",
+     "berkas_lama": "S058__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Contoh proyek pendanaan (arsip Feb 2026): tenor 4 bulan, kebutuhan Rp 1.000.000.000, akad Murabahah, kelipatan pendanaan Rp 1.000.000, imbal hasil setara hingga 18% per tahun untuk pendana.",
+     "kutipan": "Funding Multiples Rp 1.000.000...Attractive returns equivalent to up to 18% per year.",
+     "berkas_lama": "S058__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S004",
+   "label": "sukses",
+   "nama_pt": "PT Duha Madani Syariah",
+   "aplikasi": "Duha SYARIAH",
+   "situs": "www.duhasyariah.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Pemohon yang bekerja pada perusahaan pemberi kerja yang sudah bekerja sama dengan Duha Syariah dengan skema potong gaji (pemohon dari perusahaan lain dapat mengusulkan kerja sama).",
+     "kutipan": "Bekerja pada perusahaan pemberi kerja yang sudah bekerja sama dengan Duha Syariah dalam pembiayaan dengan skema potong gaji.",
+     "berkas_lama": "S004__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "wilayah",
+     "isi": "Melayani wilayah Jabodetabek dan Bandung (arsip FAQ Des 2018).",
+     "kutipan": "Saat ini Duha Syariah melayani wilayah Jabodetabek dan Bandung",
+     "berkas_lama": "S004__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "PT Duha Madani Syariah, Gedung Office 8 Lt.31, SCBD Lot 28, Jl. Jend. Sudirman Kav.52-53, Jakarta Selatan 12190.",
+     "kutipan": "Office 8 Lt.31 ... SCBD Lot 28 ... Jl. Jend.Sudirman Kav.52-53 ... Jakarta Selatan 12190",
+     "berkas_lama": "S004__r3_hal_5.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "deskripsi_singkat",
+     "isi": "Platform pembiayaan syariah (bebas riba) untuk pembelian barang dan jasa berbasis teknologi informasi.",
+     "kutipan": "Platform layanan pembiayaan pembelian barang dan jasa berbasis teknologi informasi yang sesuai dengan prinsip Syariah (Bebas riba).",
+     "berkas_lama": "S004__r3_hal_1.txt",
+     "url_lama": "https://web.archive.org/web/20181220205544/http://www.duhasyariah.com:80/",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S053",
+   "label": "sukses",
+   "nama_pt": "PT Inclusive Finance Group",
+   "aplikasi": "Danacita",
+   "situs": "www.danacita.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 97.65% (TKB0 92.52%, TKB30 95.18%, TKB60 96.32%) pada arsip halaman 9 Juli 2025.",
+     "kutipan": "TKB90... 97.65%",
+     "berkas_lama": "S053__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Didirikan di Indonesia pada 4 Mei 2017 (Akta No. 4, Notaris Mudita Chitta Odang), disahkan Menkumham 29 Mei 2017; beroperasi komersial sejak 2017.",
+     "kutipan": "4 Mei 2017 berdasarkan Akta No. 4 dari ... komersial sejak tahun 2017.",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Kantor pusat di Gedung Noble House level 29, Jalan Doktor Ide Anak Agung Gde Agung Kav. E4.2 No.2, Jakarta Selatan 12950.",
+     "kutipan": "Kantor pusat Perusahaan berada di Gedung ... Noble House level 29 Jalan Doktor Ide Anak ... Agung Gde Agung Kav. E4.2 No.2, Jakarta",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Erudifi Pte. Ltd 226.296 saham (85%, nilai Rp36.074.524.248) dan PT Nuansa Digital Indonesia 39.935 saham (15%, nilai Rp6.366.158.155); total 266.231 saham (Rp42.440.682.403), posisi 2025 dan 2024. Entitas induk terakhir: Erudifi Holdings Pte. Ltd., Singapura.",
+     "kutipan": "226.296 ... 85% ... 36.074.524.248 ... 39.935 ... 15% ... 6.366.158.155",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "modal_disetor_aktual",
+     "isi": "Per 31 Des 2025 modal ditempatkan dan disetor penuh 266.231 saham (nilai nominal Rp159.413 per saham; modal dasar 746.524 saham) = Rp42.440.682.403, sama dengan 2024; ditambah uang muka setoran modal Rp36.394.784.965 (2024: Rp19.593.930.069).",
+     "kutipan": "Modal dasar - 746.524 saham ... Modal ditempatkan dan disetor penuh - ... 266.231 saham ... 36.394.784.965",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Komisaris Utama Naga Tan Zheng Yan; Komisaris Isabella; Direktur Utama Alfonsus Dwianto Wibowo; Direktur Harry Noviandry (posisi 31 Des 2025 dan 2024). Karyawan tetap 46 (2025) dan 67 (2024), tidak diaudit.",
+     "kutipan": "Naga Tan Zheng Yan ... Alfonsus Dwianto Wibowo ... Harry Noviandry ... Perusahaan memiliki masing-masing 46 dan ... 67 karyawan tetap (tidak diaudit).",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Beban umum dan administrasi 2025 Rp18.242.872.432 (2024 Rp17.640.590.527): gaji Rp13.610.085.015; amortisasi aset takberwujud Rp1.279.768.156; imbalan pasca kerja Rp853.585.067; sewa kantor Rp421.708.520; telekomunikasi Rp349.828.675; administrasi bank Rp302.347.950; pemasaran dan iklan Rp203.425.123; penyusutan Rp195.025.014; jasa profesional Rp192.384.615; tanda tangan elektronik Rp131.132.298.",
+     "kutipan": "Beban umum dan administrasi ... (18.242.872.432) ... 13.610.085.015 ... Pemasaran dan iklan ... 203.425.123 ... Tanda tangan elektronik ... 131.132.298",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Pendapatan 2025 Rp5.508.488.833 (2024 Rp11.105.961.344): jasa platform Rp5.309.323.755 (2024 Rp10.697.748.327) dan pendapatan denda Rp199.165.078 (2024 Rp408.213.017). Pendapatan diakui saat tiap pembayaran kembali pelajar.",
+     "kutipan": "Jasa platform ... 5.309.323.755 ... Pendapatan denda ... 199.165.078",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "laporan_keuangan_2025",
+     "isi": "Tahun 2025: total aset Rp15.010.663.603 (2024 Rp10.533.343.347); total liabilitas Rp2.833.654.754; total ekuitas Rp12.177.008.849; pendapatan Rp5.508.488.833; rugi usaha Rp12.734.383.599; rugi neto Rp12.774.783.023 (2024 Rp6.770.303.022); defisit Rp66.868.474.211.",
+     "kutipan": "15.010.663.603 ... 2.833.654.754 ... 12.177.008.849 ... (12.774.783.023)",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Setiap tahun diaudit untuk ISO 27001:2022 guna memastikan infrastruktur TI memenuhi persyaratan organisasi TI yang profesional dan aman.",
+     "kutipan": "Setiap tahun Perusahaan diaudit",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Perusahaan hanya perantara; risiko kredit atau gagal bayar pinjaman yang disalurkan sepenuhnya pada pemberi dana, sehingga pinjaman berjalan dicatat di luar neraca. RIPLAY: risiko riwayat pembayaran buruk tercatat di SLIK; denda 3% dari pembayaran bulanan.",
+     "kutipan": "pada pemberi dana sehingga pinjaman yang",
+     "berkas_lama": "S053__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon_lengkap",
+     "isi": "RIPLAY Pembiayaan Produktif (pendanaan multiguna pembayaran pendidikan tanpa agunan): jumlah Rp1.500.000 s.d. Rp250.000.000, tenor 6 sampai 24 bulan, suku bunga 2% - 2.25% per bulan.",
+     "kutipan": "Rp 1.500.000,- s.d. Rp ... 6 sampai 24 bulan ... 2% - 2.25% per bulan",
+     "berkas_lama": "S053__lk2_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan_lengkap_riplay",
+     "isi": "Biaya ke penerima dana: biaya platform 2% s/d 2.25% per bulan, biaya persetujuan 5% s/d 7% di awal, biaya TTE Rp40.000, denda 3% dari pembayaran bulanan. Simulasi pokok Rp5.000.000 tenor 6 bulan: administrasi Rp250.000 (5%), bunga Rp600.000, total dikembalikan Rp5.870.000, cicilan Rp975.000.",
+     "kutipan": "Biaya persetujuan sebesar 5% s/d ... Denda: 3% dari pembayaran bulanan",
+     "berkas_lama": "S053__lk2_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Customer care +6281122811212; email info@danacita.co.id.",
+     "kutipan": "Customer care +6281122811212 ... info@danacita.co.id",
+     "berkas_lama": "S053__lk2_02.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S056",
+   "label": "sukses",
+   "nama_pt": "PT Tri Digi Fin",
+   "aplikasi": "KreditPro",
+   "situs": "www.kreditpro.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "izin_usaha",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "rencana_sdm",
+     "isi": "Komisaris: Alexander Rusli, Adelheid Helena Bokau; Direktur Utama Rully Hariwinata; Direktur Rizky Jonathan (arsip 2023).",
+     "kutipan": "Alexander Rusli...Adelheid Helena Bokau...Rully Hariwinata",
+     "berkas_lama": "S056__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Laporan di halaman profil (arsip 2023, tahun 2022): Income Rp14.974.240.000; Operating Expenses Rp2.276.092 (dalam jutaan Rupiah menurut judul tabel; angka dicatat apa adanya).",
+     "kutipan": "Operating Expenses...Income statement",
+     "berkas_lama": "S056__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan_lengkap",
+     "isi": "Biaya kepada borrower: interest sesuai tingkat risiko hasil credit-scoring, biaya platform sekali per pinjaman dipotong saat pencairan, penalty keterlambatan sejak hari pertama.",
+     "kutipan": "Biaya yang dibebankan kepada borrower ketika pinjaman disetujui, dibayarkan pada saat pencairan dana pinjaman yang dipotong langsung.",
+     "berkas_lama": "S056__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Biaya platform dibebankan kepada borrower saat pinjaman disetujui, dibayarkan sekali per pinjaman dan dipotong langsung saat pencairan.",
+     "kutipan": "Biaya yang dibebankan kepada borrower ketika pinjaman disetujui, dibayarkan pada saat pencairan dana pinjaman yang dipotong langsung.",
+     "berkas_lama": "S056__r3_hal_1.txt",
+     "url_lama": "https://web.archive.org/web/20230528064417/https://kreditpro.id/biaya-biaya",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G019",
+   "label": "gagal",
+   "nama_pt": "PT Maslahat Indonesia Mandiri",
+   "aplikasi": "bsalam",
+   "situs": "www.bsalam.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S076",
+   "label": "sukses",
+   "nama_pt": "PT Aktivaku Investama Teknologi",
+   "aplikasi": "Aktivaku",
+   "situs": "aktivaku.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Per akses 7 Des 2026: akumulasi pinjaman sejak berdiri Rp 930.33 miliar, tahun berjalan Rp 59.85 miliar, sisa pokok Rp 44.12 miliar.",
+     "kutipan": "Rp 930.33 Miliar ... Rp 59.85 Miliar ... Rp 44.12 Miliar",
+     "berkas_lama": "S076__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran_lengkap",
+     "isi": "Per akses 7 Des 2026: total penerima dana 460 (179 institusi, 281 personal); total pemberi dana 538 (22 institusi, 516 personal).",
+     "kutipan": "179Institusi ... 281Personal ... 22Institusi ... 516Personal",
+     "berkas_lama": "S076__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 96.75% pada arsip halaman depan 8 Agu 2026.",
+     "kutipan": "TKB90 ... 96.75%",
+     "berkas_lama": "S076_pt_aktivaku_investama_teknologi.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G005",
+   "label": "gagal",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "aplikasi": "investree",
+   "situs": "https://www.investree.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "status_likuidasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S064",
+   "label": "sukses",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "aplikasi": "AdaKami",
+   "situs": "https://www.adakami.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "biaya",
+     "isi": "Laporan posisi keuangan ringkas (dalam jutaan Rupiah): 2025 pendapatan 2.058.494, beban pokok -1.569.188, laba usaha 489.306, lain-lain -377.299, laba bersih 112.007; 2024 pendapatan 1.747.936, beban pokok dan beban operasional (1.322.290), laba bersih (13.132); 2023 pendapatan 2.239.580, beban pokok dan beban operasional (1.330.362), laba bersih 268.550. Tidak ada rincian pos beban.",
+     "kutipan": "Beban Poko ... -1.569.188",
+     "berkas_lama": "S064__live_pdf_03.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S002",
+   "label": "sukses",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "aplikasi": "Restock",
+   "situs": "Restock.ID",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "biaya_lengkap",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "ekuitas_2025",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S007",
+   "label": "sukses",
+   "nama_pt": "PT JULO Teknologi Finansial",
+   "aplikasi": "JULO",
+   "situs": "https://www.julo.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-018
+
+Deskripsi singkat: [platform] adalah perusahaan P2P lending yang menyediakan layanan peminjaman dana tunai secara online.
+
+Segmen pelanggan: Pelaku usaha mikro, kecil, dan menengah (UMKM).
+
+Calon pelanggan awal: Peminjam yang tidak mempunyai akses pinjaman bank.
+
+Produk: Pinjaman untuk pertumbuhan usaha mikro, kecil, dan menengah.
+
+Layanan: Layanan peminjaman dana secara online (P2P lending) dengan analisa kredit menyeluruh, mitigasi risiko, dan transparansi profil UMKM; pencairan hari yang sama bila persyaratan terpenuhi.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Layanan diarahkan kepada penduduk Indonesia yang belum memiliki akses perbankan dan UMKM yang belum terjangkau [platform] bank (nasional); cakupan provinsi tidak dirinci.
+
+Jenis pendanaan: Produktif: menyasar pelaku UMKM.
+
+Sumber pendapatan: Pendapatan neto tahun 2023 sebesar Rp22.102.301, dibandingkan Rp2.507.498.899 untuk 2022 (disajikan kembali), menurut laporan keuangan 2023 (hasil OCR PDF resmi). Sumber pendapatan tidak dirinci.
+
+Struktur biaya: Beban umum dan administrasi tahun 2023 sebesar Rp4.672.238.966 (2022 disajikan kembali Rp4.692.340.367), menurut laporan keuangan 2023 (hasil OCR; tanda kurung pada angka diduga salah baca OCR). Biaya yang dibebankan kepada pengguna tidak dinyatakan.
+
+Tenor dan plafon: Plafon pinjaman Rp500.000 hingga Rp15.000.000 (situs 2026); tenor bervariasi, untuk kredit siklus singkat mulai 1 minggu sampai 7 bulan (FAQ arsip 2018).
+
+Penanganan gagal bayar: Pemberi dana menanggung sepenuhnya risiko gagal bayar atas pemberian fasilitas pinjaman; tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko tersebut. Asuransi dan mekanisme penagihan tidak disebut pada halaman ini.
+
+Perlindungan data: Pengelolaan data pribadi atas persetujuan pengguna (Pemanfaatan Data); tidak ada rincian teknis perlindungan di sumber (arsip [platform]).
+
+SDM: Tim terdiri dari profesional dengan latar belakang beragam, terutama perbankan, pembiayaan, dan industri keuangan lainnya.
+
+Modal disetor (laporan keuangan): Modal saham tercatat Rp28.000.000.000 pada 31 Desember 2022 dan Rp18.000.000.000 pada 31 Desember 2021, menurut laporan keuangan 2022 (hasil OCR PDF resmi, audit KAP Budiandru dan Rekan).
+

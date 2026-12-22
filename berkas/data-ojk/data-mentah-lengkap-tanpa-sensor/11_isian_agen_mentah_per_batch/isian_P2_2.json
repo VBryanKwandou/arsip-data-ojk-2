@@ -1,0 +1,513 @@
+{
+ "batch": "P2_2",
+ "entitas": [
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Platform LPBBTI konvensional bernama BantuFazz; halaman situs menyebut operatornya PT Kami Inovasi Fintek (badan hukum Indonesia, diawasi OJK). Halaman diakses 19 Des 2026.",
+     "kutipan": "PT Kami Inovasi Fintek adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI secara konvensional dengan nama platform yaitu “BantuFazz”;",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Sasaran: peminjam individu dan pemberi dana institusi. Halaman menampilkan 329.302 total peminjam individu sejak berdiri dan 12 pemberi dana institusi (diakses 19 Des 2026).",
+     "kutipan": "Total Peminjam Individu...Pemberi Dana Institusi",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Pinjaman digital melalui aplikasi dengan limit tertinggi 80.000.000 Rupiah.",
+     "kutipan": "Limit tertinggi hingga 80.000.000 Rupiah.",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Pengajuan dan persetujuan secara digital; setelah persetujuan dana langsung ditransfer ke akun peminjam (halaman diakses 19 Des 2026).",
+     "kutipan": "Pengajuan mudah, persetujuan cepat — kapan saja, di mana saja...Setelah persetujuan, dana akan langsung ditransfer ke akun Anda.",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Plafon tertinggi 80.000.000 Rupiah; tenor tidak disebut pada halaman yang tersimpan.",
+     "kutipan": "Limit tertinggi hingga 80.000.000 Rupiah.",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Penyelesaian dan penagihan kepada pemberi dan penerima dana bila terjadi wanprestasi; seluruh risiko pendanaan ditanggung pemberi dana. Asuransi tidak disebut.",
+     "kutipan": "BantuFazz menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana...Seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Data pribadi pengguna hanya diakses, disimpan, dan diproses setelah persetujuan pengguna; akses gawai terbatas pada kamera, lokasi, dan mikrofon.",
+     "kutipan": "BantuFazz hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna...BantuFazz hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor Pusat dan Kantor Pengaduan: Sequis Tower Lt 16, Jl. Jend. Sudirman Kav. 71, SCBD, Kebayoran Baru, Jakarta Selatan 12190.",
+     "kutipan": "Sequis Tower Lt 16...Jl. Jend. Sudirman Kav. 71, SCBD, Kebayoran Baru, Jakarta Selatan, DKI Jakarta 12190",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Nilai akumulasi pendanaan sejak berdiri 2,81T+; total peminjam individu sejak berdiri 329.302 (halaman diakses 19 Des 2026).",
+     "kutipan": "Nilai Akumulasi Pendanaan Sejak Berdiri...Total Peminjam Individu",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Layanan pelanggan 021-30077080; WhatsApp resmi +62 821-2106-221; Senin-Sabtu 08:00-19:30.",
+     "kutipan": "Layanan pelanggan: 021-30077080...WhatsApp Resmi BantuFazz: +62 821-2106-221",
+     "berkas": "S066__live_01.txt",
+     "url": "https://www.bantufazz.id/home",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "biaya",
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S066__live_01.txt",
+     "S066__p2_faq.txt (daftar pertanyaan FAQ saja, jawabannya tidak tersimpan)"
+    ],
+    "wilayah": [
+     "S066__live_01.txt",
+     "S066__p2_faq.txt (tidak ada info wilayah)"
+    ],
+    "biaya": [
+     "S066__live_01.txt (hanya klaim 100% transparansi biaya, tanpa struktur biaya)"
+    ],
+    "pendapatan": [
+     "S066__live_01.txt (tidak ada info sumber pendapatan)"
+    ],
+    "rencana_sdm": [
+     "S066__live_01.txt (tidak ada info direksi atau karyawan)"
+    ]
+   },
+   "catatan": "Operator di situs (PT Kami Inovasi Fintek) berbeda dengan nama PT pada daftar penugasan (PT Dana Kini Indonesia); isian memakai nama PT dari daftar, perbedaan dicatat di sini. Halaman yang tersimpan diakses 19 Des 2026, bukan 7 Des. Jawaban FAQ tidak tersimpan (hanya daftar pertanyaan). Halaman tentang-kami tidak terunduh (kosong). Isian fakta_belum_cocok lama (deskripsi, kinerja) diperbarui dari halaman yang tersimpan sekarang."
+  },
+  {
+   "kode": "G029",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Per 5 November 2020 OJK mencatat 154 fintech lending terdaftar dan berizin. OJK membatalkan Surat Tanda Bukti Terdaftar PT Investdana Fintek Nusantara (iKredo) sebagai satu-satunya pembatalan, diumumkan lewat keterangan OJK (berita 25 Nov 2020). Alasan tidak disebut. Direktori OJK mencatat tahun 2019-02-28 s.d. 2020-10-14 dan tidak tercantum lagi per 2020-11-05.",
+     "kutipan": "Adapun terdapat 1 penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Investdana Fintek Nusantara",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "G029__tambahan_1.txt (arsip FAQ 2022, isi kosong)",
+     "https://www.ikredo.id/ dan /about (ERR_CONNECTION_TIMED_OUT)",
+     "arsip Wayback ikredo.id (7 tangkapan, unduhan kosong)"
+    ],
+    "laporan_keuangan": [
+     "cari.py: tidak ada dokumen laporan keuangan yang ditemukan di hasil pencarian"
+    ]
+   },
+   "catatan": "Entitas gagal: situs ikredo.id mati (timeout) dan tangkapan Wayback yang dicoba kosong saat diunduh, sehingga isian profil hampir semua kosong. Riwayat diambil dari berita Bareksa dan detik (25 dan 24 Nov 2020) yang mengutip keterangan OJK. Kutipan dari berita, bukan dari halaman OJK langsung, jadi jenis_sumber media."
+  },
+  {
+   "kode": "G014",
+   "nama_pt": "PT Satrio Jaya Persada",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Hanya terbuka untuk warga Indonesia yang berprofesi sebagai petani, memiliki KTP, dan minimal berusia 18 tahun (arsip situs 2 Sep 2019).",
+     "kutipan": "Untuk sekarang Tree+ hanya terbuka untuk masyarakat Indonesia yang berprofesi sebagai petani. Petani harus memiliki KTP dan minimal berusia 18 tahun.",
+     "berkas": "G014__p2_wb_20190902_faq_2019.txt",
+     "url": "https://web.archive.org/web/20190902183817/http://www.treeplus.id:80/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Layanan hanya terbuka untuk masyarakat Indonesia; tidak dirinci per provinsi atau kota (arsip 2 Sep 2019).",
+     "kutipan": "hanya terbuka untuk masyarakat Indonesia",
+     "berkas": "G014__p2_wb_20190902_faq_2019.txt",
+     "url": "https://web.archive.org/web/20190902183817/http://www.treeplus.id:80/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Denda keterlambatan 0,1% per hari dari jumlah pinjaman (contoh: pinjaman Rp5.000.000, denda Rp5.000 per hari). Bunga dan biaya lain tidak dirinci di FAQ (arsip 2 Sep 2019).",
+     "kutipan": "Denda keterlambatan sebesar 0.1%/hari",
+     "berkas": "G014__p2_wb_20190902_faq_2019.txt",
+     "url": "https://web.archive.org/web/20190902183817/http://www.treeplus.id:80/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Data pengguna tidak dibocorkan ke pihak ketiga tanpa persetujuan, kecuali untuk kebutuhan penagihan dan layanan (arsip 2 Sep 2019).",
+     "kutipan": "Kami berjanji bahwa kami tidak akan membocorkan data anda pada pihak ketiga tanpa persetujuan dari anda",
+     "berkas": "G014__p2_wb_20190902_faq_2019.txt",
+     "url": "https://web.archive.org/web/20190902183817/http://www.treeplus.id:80/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pinjaman online RUPIAH CEPAT: limit tinggi, pencairan cepat, tanpa agunan, syarat mudah (beranda arsip 2 Sep 2019).",
+     "kutipan": "Limit tinggi Pencairan cepat Tanpa agunan Syarat mudah",
+     "berkas": "G014__p2_wb_20190902_index_2019.txt",
+     "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor: Wisma 76, Jl. Letjen S. Parman Kav 76, Slipi, Jakarta Barat (beranda arsip 2 Sep 2019).",
+     "kutipan": "Wisma 76, Jl. Letjen S. Parman Kav 76, Slipi, Jakarta Barat",
+     "berkas": "G014__p2_wb_20190902_index_2019.txt",
+     "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon 021-39506840; WA 087798826638; email treeplus@mpaidloan.com; jam kerja Senin-Minggu 08:30-17:30 (beranda arsip 2 Sep 2019).",
+     "kutipan": "021-39506840 087798826638 treeplus@mpaidloan.com",
+     "berkas": "G014__p2_wb_20190902_index_2019.txt",
+     "url": "https://web.archive.org/web/20190902183812/http://www.treeplus.id:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Tree+ (PT Satrio Jaya Persada, S-449/NB.213/2019 tanggal 7 Agustus 2019) tercatat terakhir di daftar OJK edisi 27 Juli 2021 dan tidak lagi tercantum sejak edisi 25 Agustus 2021. Penelusuran tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "No longer on the OJK list since the edition of 25 August 2021...We found no OJK announcement that gives the reason",
+     "berkas": "G014__p2_newall.txt",
+     "url": "https://newall.network/en/check-lender/satriojayapersada/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "G014__p2_wb_20190902_index_2019.txt",
+     "G014__p2_wb_20190902_faq_2019.txt (tidak ada info sumber pendapatan)"
+    ],
+    "tenor_dan_plafon": [
+     "G014__p2_wb_20190902_faq_2019.txt (tenor dan plafon tidak disebut)",
+     "G014__p2_wb_20190902_index_2019.txt (hanya 'Limit tinggi' tanpa angka)"
+    ],
+    "rencana_sdm": [
+     "G014__contact_html.txt (tidak ada direksi atau karyawan)",
+     "cari.py: hasil pencarian tidak memuat direksi atau jumlah karyawan"
+    ]
+   },
+   "catatan": "Berkas G014__about_us.txt, G014__contact.txt (versi 2021) dan G014__live_01.txt dipakai tidak: milik blog TreePlus.id (artikel game dan APK, alamat Gedebage) atau halaman error cPanel, bukan Tree+ fintech. Isian memakai arsip 2019 (contact_html, faq, index). Pendaftaran OJK terkonfirmasi di PDF OJK per 22 Des 2020 (Tree+ www.treeplus.id, PT Satrio Jaya Persada, S-449/NB.213/2019), tetapi belum ada kutipan dari PDF itu di isian ini. Situs dan halaman OJK per 2021 tidak tersedia."
+  },
+  {
+   "kode": "G016",
+   "nama_pt": "PT Newline Fintech Indonesia",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Tidak dibatasi pekerjaan, pendapatan, atau kondisi lain; syarat yang tertulis: berumur 20 tahun ke atas, memiliki pendapatan dan nomor ponsel yang tetap (halaman arsip 4 Mar 2021).",
+     "kutipan": "Selama umur Anda sudah mencapai 20 tahun dan Anda memiliki pendapatan dan nomor ponsel yang tetap",
+     "berkas": "G016__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20210304034659/http://www.prosperitree.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga pinjaman 0,8% per hari (beranda arsip 5 Feb 2021). Biaya administrasi dan denda tidak dirinci pada halaman yang tersimpan.",
+     "kutipan": "Suku bunga rendah hanya 0.8% per hari.",
+     "berkas": "G016_pt_newline_fintech_indonesia.txt",
+     "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Penerima pinjaman dikenai bunga 0,8% per hari (beranda arsip 5 Feb 2021). Halaman tidak menyatakan secara eksplisit bahwa bunga adalah sumber pendapatan perusahaan.",
+     "kutipan": "Suku bunga rendah hanya 0.8% per hari.",
+     "berkas": "G016_pt_newline_fintech_indonesia.txt",
+     "url": "https://web.archive.org/web/20210205173938/http://www.prosperitree.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pilihan jumlah pinjaman Rp 250.000 sampai Rp 1.000.000, jangka waktu 14 atau 28 hari (halaman arsip 4 Mar 2021).",
+     "kutipan": "Jumlah Pinjaman Rp 250.000 Rp 500.000 Rp 750.000 Rp 1.000.000 Jangka Waktu Pinjaman 14 hari 28 hari",
+     "berkas": "G016__pinjaman_html.txt",
+     "url": "https://web.archive.org/web/20210304034659/http://www.prosperitree.co.id/pinjaman.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "ProsperiTree (PT Newline Fintech Indonesia, S-66/NB.213/2019 tanggal 1 Februari 2019) tercatat terakhir di daftar OJK edisi 4 Mei 2021 dan tidak lagi tercantum sejak edisi 24 Mei 2021. Penelusuran tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "No longer on the OJK list since the edition of 24 May 2021...We found no OJK announcement that gives the reason",
+     "berkas": "G016__p2_newall.txt",
+     "url": "https://newall.network/en/check-lender/newlinefintechindonesia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G016__pinjaman_html.txt (tidak ada info wilayah)",
+     "G016__tentang_html.txt (hanya alamat kantor Jakarta Selatan)",
+     "G016__investasi_html.txt"
+    ],
+    "laporan_keuangan": [
+     "G016__tentang_html.txt (angka portofolio kosong di halaman arsip)"
+    ]
+   },
+   "catatan": "Penugasan menyebut berkas G016__r3_hal_7.txt yang tidak ada di disk. Kutipan lama (usia 21-50, KTP, wilayah seluruh Indonesia, EKYC) tidak dipakai karena berkas asalnya tidak tersedia; isi diganti dengan isi halaman arsip 2021 yang ada di disk (usia 20 tahun, tanpa KTP). Dokumen 'pinjaman' dan 'tentang' versi 2021 mencantumkan direksi (Sebastian Teguh) dan komisaris (Yusuf Saputra) tanpa jumlah karyawan. Situs prosperitree.co.id saat ini tidak diunduh. Riwayat ditarik dari Newall (pihak ketiga) dengan referensi ke dokumen OJK 4 Mei 2021 yang tidak diunduh."
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "fakta": {
+    "wilayah": {
+     "isi": "Kantor operasional di Jakarta dan Yogyakarta; kantor pusat di Jakarta Selatan. Halaman tidak merinci wilayah layanan (diakses 19 Des 2026).",
+     "kutipan": "Kantor Operasional Jakarta...Kantor Operasional Yogyakarta",
+     "berkas": "S029__live_03.txt",
+     "url": "https://www.samir.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Biaya administrasi 5% dari pokok pinjaman (contoh simulasi: pinjaman Rp1.000.000 tenor 30 hari, admin Rp50.000, PPN 11% atas biaya admin Rp5.500). Biaya lain: tanda tangan elektronik, e-meterai, pajak; denda keterlambatan sesuai perjanjian (RIPLAY 2026).",
+     "kutipan": "Biaya Administrasi merupakan biaya yang dikenakan oleh Penyelenggara atas penyediaan layanan, pengelolaan sistem elektronik, serta operasional pendanaan...Admin % (dihitung dari pokok pinjaman)",
+     "berkas": "S029__live_05.txt",
+     "url": "https://www.samir.co.id/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Total disbursement Rp9.024.940.900.778 (Rp9,02 T total transaksi dari awal) pada beranda yang diakses 19 Des 2026.",
+     "kutipan": "Rp.9.024.940.900.778...Total Disbursement",
+     "berkas": "S029__live_01.txt",
+     "url": "https://www.samir.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2024 (jutaan rupiah, laporan audit): total aset 23.259; total modal (ekuitas) 8.411; jumlah penghasilan 132.381; laba (rugi) tahun berjalan (4.598) per 31 Des 2024.",
+     "kutipan": "Total Aset / Total Assets 23.259...Total Modal / Total Equitas 8.411...Jumlah Penghasilan / Amount of income...Laba (rugi) tahun berjalan / Current year profit (loss)",
+     "berkas": "S029__live_pdf_02.txt",
+     "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2024_lengkap.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S029__live_04.txt (halaman karir: hanya kalimat umum, tanpa jumlah karyawan)",
+     "S029__live_03.txt (daftar 'Tim Eksekutif' dan 'Tim Pemegang Saham' tanpa nama tercantum)",
+     "S029__live_pdf_03.txt (PDF 2025 berupa gambar tanpa teks)"
+    ],
+    "tahun_berdiri": [
+     "S029__live_03.txt (timeline 2019-2024 memuat 'Mendapatkan Tanda Daftar OJK' 2019, bukan tanggal berdiri)"
+    ],
+    "pemegang_saham": [
+     "S029__live_03.txt (hanya judul 'Tim Pemegang Saham Samir', tanpa nama dan persentase)"
+    ]
+   },
+   "catatan": "Penugasan menyebut berkas S029__r3_dok_lk_2.txt dan S029__r3_dok_lk_3.txt yang tidak ada di disk; isian pemegang saham, modal disetor, tahun berdiri (akta 2019), dan rencana_sdm (10 karyawan tetap 2022) dari berkas itu tidak bisa diverifikasi dan tidak dipakai. Isian kinerja_penyaluran diperbarui dari beranda (Rp9.024.940.900.778), bukan angka lama Rp8.849.173.179.907. Laporan keuangan diambil dari PDF 2024; PDF 2025 berupa gambar tanpa teks. Pendapatan 2023 dari PDF 2023 tidak dimasukkan."
+  },
+  {
+   "kode": "S089",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {
+    "biaya": {
+     "isi": "Modal Boost: bunga sesuai jenis produk dan tenor; biaya keterlambatan 0,1% per hari dari jumlah kewajiban tertunggak; tidak ada biaya pelunasan dipercepat. Boost Payflex: biaya administrasi dan biaya surat tidak dikenakan. Denda mulai hari ke-5 keterlambatan 0,3% per hari (FAQ RIPLAY, diakses 19 Des 2026).",
+     "kutipan": "Biaya keterlambatan sebesar 0,1% per hari dari jumlah kewajiban tertunggak...Biaya administrasi tidak dikenakan",
+     "berkas": "S089__live_04.txt",
+     "url": "https://myboost.co.id/faq/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Tidak dirinci per wilayah. Penerima dana adalah warga negara Indonesia dan/atau badan usaha atau badan hukum Indonesia (FAQ RIPLAY, diakses 19 Des 2026). Kantor di Jakarta Selatan.",
+     "kutipan": "Warga Negara Indonesia dan/atau Badan Usaha/Badan Hukum Indonesia",
+     "berkas": "S089__live_04.txt",
+     "url": "https://myboost.co.id/faq/riplay",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "laporan_keuangan": [
+     "S089__live_pdf_02.txt (dokumen kebijakan whistleblowing, bukan laporan keuangan)",
+     "S089__live_pdf_01.txt (ABAC policy statement, bukan laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "S089__live_01.txt (beranda tanpa angka total disbursement pada saat unduhan)"
+    ],
+    "tahun_berdiri": [
+     "S089__live_03.txt (tentang kami, tanpa tanggal berdiri)"
+    ]
+   },
+   "catatan": "Penugasan menyebut berkas S089__lk2_01.txt dan S089__lk2_03.txt yang tidak ada di disk; isian dari berkas itu (calon pelanggan, rencana data, kinerja Rp8.245 miliar) tidak diisi ulang karena tidak bisa diperiksa dari berkas yang tersedia. Wilayah hanya memakai syarat kewarganegaraan. Bunga Modal Boost tidak dicantumkan angkanya karena halaman hanya menyebut 'sesuai jenis produk dan tenor'. Situs live_01 tidak memuat angka penyaluran saat diunduh."
+  },
+  {
+   "kode": "G013",
+   "nama_pt": "PT Perlu Fintech Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya provisi 3%; biaya administrasi Rp 50.000 per ekor sapi (dikenakan saat pencairan); bunga pinjaman 12% per tahun (tentatif mengikuti pasar, dikenakan saat pengembalian); biaya keterlambatan 0,25 per mil per hari (FAQ arsip 2 Agustus 2021).",
+     "kutipan": "Biaya Provisi : 3%...Biaya Administrasi : Rp 50.000,- per ekor sapi",
+     "berkas": "G013__faq.txt",
+     "url": "https://web.archive.org/web/20210802194003/https://iternak.id/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Menyasar peternak di pelosok Nusantara dan masyarakat Indonesia pada umumnya; tidak dirinci provinsi atau kota (beranda arsip 1 Agustus 2021).",
+     "kutipan": "terutama bagi yang berada di pelosok Nusantara",
+     "berkas": "G013_pt_perlu_fintech_indonesia.txt",
+     "url": "https://web.archive.org/web/20210801145103/https://iternak.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Berdiri sejak tahun 2017 (halaman tentang kami arsip 2 Agustus 2021).",
+     "kutipan": "PT Perlu Fintech Indonesia (“iTernak”) yang berdiri sejak tahun 2017",
+     "berkas": "G013__about_us.txt",
+     "url": "https://web.archive.org/web/20210802194810/https://iternak.id/about-us",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Total pembiayaan tersalurkan Rp8.658.300.000 (beranda arsip 1 Agustus 2021).",
+     "kutipan": "Total Pembiayaan Tersalurkan...Rp.8,658,300,000",
+     "berkas": "G013_pt_perlu_fintech_indonesia.txt",
+     "url": "https://web.archive.org/web/20210801145103/https://iternak.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "iTernak (PT Perlu Fintech Indonesia, S-257/NB.213/2018 tanggal 6 April 2018) tercatat terakhir di daftar OJK edisi 29 Juni 2021 dan tidak lagi tercantum sejak edisi 27 Juli 2021. Penelusuran tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "No longer on the OJK list since the edition of 27 July 2021...We found no OJK announcement that gives the reason",
+     "berkas": "G013__p2_newall.txt",
+     "url": "https://newall.network/en/check-lender/perlufintechindonesia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "G013__about_us.txt, G013__contact_us.txt, G013__faq.txt (tidak ada nama pemegang saham)"
+    ],
+    "laporan_keuangan": [
+     "G013__page_syarat_ketentuan.txt, G013__page_kebijakan_privacy.txt (tidak ada laporan keuangan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G013__faq.txt (label 'Anggota dari:' tanpa nama asosiasi tertulis)"
+    ]
+   },
+   "catatan": "Penugasan menyebut 'alasan keluar' dan tidak ada alasan pada sumber yang tersedia. Isian biaya memakai FAQ arsip 2021 (berbeda dengan halaman pembiayaan yang tidak tersimpan angkanya). Situs iternak.id tidak bisa dibuka langsung pada 19 Des 2026 karena sudah tidak aktif; semua sumber adalah arsip Wayback 2021 atau pihak ketiga. Riwayat dari Newall (pihak ketiga) yang merujuk dokumen OJK 29 Juni 2021 yang tidak diunduh."
+  },
+  {
+   "kode": "S081",
+   "nama_pt": "PT Stanford Teknologi Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Bunga dan biaya keterlambatan maksimal 0,3% per hari sesuai ketentuan OJK dan AFPI; total bunga dan denda keterlambatan tidak melebihi 100% pokok pinjaman; PPN 11%. Biaya tanda tangan elektronik belum termasuk dalam simulasi (RIPLAY diakses 19 Des 2026).",
+     "kutipan": "Bunga dan biaya keterlambatan di PinjamDuit ditetapkan sesuai dengan ketentuan OJK dan AFPI, yaitu maksimal 0,3% per hari...PPN sebesar 11% sesuai ketentuan yang berlaku",
+     "berkas": "S081__live_07.txt",
+     "url": "https://pinjamduit.co.id/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Ditujukan untuk pengguna yang berdomisili di dalam wilayah Republik Indonesia; layanan dapat dibatasi pada wilayah tertentu (syarat dan ketentuan, diakses 19 Des 2026).",
+     "kutipan": "yang berdomisili di dalam wilayah Republik Indonesia",
+     "berkas": "S081__live_08.txt",
+     "url": "https://pinjamduit.co.id/syarat-dan-ketentuan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tahun_berdiri",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S081__live_01.txt (beranda memuat '20 JUTA ORANG Total Pengguna', bukan nilai penyaluran)",
+     "S081__live_07.txt (RIPLAY memuat kualitas dana, bukan nilai penyaluran)"
+    ],
+    "laporan_keuangan": [
+     "S081__live_10.txt (statistik penanganan pengaduan, bukan laporan keuangan)"
+    ],
+    "tahun_berdiri": [
+     "S081__about_html.txt, S081__aboutus_html.txt (arsip 2019 'about', tanpa tanggal berdiri)"
+    ]
+   },
+   "catatan": "Penugasan menyebut berkas S081__lk2_01.txt yang tidak ada di disk; isian dari berkas itu (pendaftaran data, kontak cs@stanfordtek.com) tidak diisi ulang. Kontak pengaduan saat ini memakai cs@pinjamduit.co.id (RIPLAY 2026), berbeda dari cs@stanfordtek.com pada berkas lama. Satu kutipan syarat (live_08) memuat spasi yang terpisah pada kata 'unt uk' sehingga hanya bagian 'yang berdomisili...' yang dikutip."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-108
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pengguna untuk kebutuhan keuangan mendesak hingga kebutuhan usaha.
+
+Calon pelanggan awal: Pemilik KTP dan nomor HP yang ingin pinjaman cepat cair.
+
+Produk: Pinjaman dengan KTP, limit hingga Rp100.000.000.
+
+Layanan: Pinjaman daring 24 jam untuk kebutuhan mendesak hingga usaha.
+
+Saluran: Aplikasi [platform] di Google Play dan App Store.
+
+Wilayah: Layanan untuk seluruh masyarakat di Indonesia (aplikasi daring Google Play dan App Store).
+
+Jenis pendanaan: Campuran: kebutuhan mendesak dan usaha.
+
+Sumber pendapatan: Bunga harian rendah mulai dari 0,03%.
+
+Struktur biaya: Laporan keuangan audit 2023: beban pemasaran Rp200.764.429.536, beban umum dan administrasi Rp25.059.825.951, jumlah beban operasi Rp224.623.955.076 (pendapatan Rp322.328.189.022; beban pokok pendapatan Rp75.535.517.191). Tahun 2022: beban pemasaran Rp41.018.263.954 dan beban umum dan administrasi Rp18.508.133.637, jumlah beban operasi Rp59.570.780.696.
+
+Tenor dan plafon: Plafon hingga Rp100.000.000 dengan KTP; tenor tidak tercantum pada sumber.
+
+Penanganan gagal bayar: [kalimat tentang status regulator disamarkan] Risiko gagal bayar ditanggung [nama].
+
+Perlindungan data: Mengklaim sertifikasi perlindungan manajemen keamanan informasi ISO/IEC 27001:2022.
+
+SDM: Direktur Utama Achmad Indrawan, Direktur Operasional Minerva Agustiani, Komisaris Nova Novianti (situs resmi Des 2026).
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh Rp8.000.000.000 (80.000 saham, nilai nominal Rp100.000; modal dasar 120.000 saham), dari laporan keuangan tahun buku 2022 (angka sama untuk 2021).
+

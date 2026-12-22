@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-041
+
+Deskripsi singkat: [platform] memposisikan diri sebagai pionir fintech property dan invoice financing.
+
+Segmen pelanggan: Pembiayaan properti dan real estat (proptech/fintech): kebutuhan properti seperti DP, sewa, renovasi, serta pembiayaan produktif/proyek berbentuk PT/CV.
+
+Calon pelanggan awal: Sudah ada peminjam yang membutuhkan pembiayaan dan sudah diakurasi oleh [platform] (beranda).
+
+Produk: Produk yang tercantum di judul situs: property financing dan invoice financing.
+
+Layanan: [platform] memverifikasi dan menilai kelayakan peminjam, menawarkan kepada Pendana, dan mencairkan dana ke pemilik properti atau vendor yang berhak.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Layanan pembiayaan sewa [produk] ditujukan untuk kebutuhan sewa rumah atau kantor di wilayah Jabodetabek.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Provisi 3% dipotong dari pencairan ([produk] dan [produk]).
+
+Struktur biaya: Biaya layanan 1x sudah termasuk dalam paket pembiayaan, ditambah biaya Rp10.000 untuk pencairan ke rekening.
+
+Tenor dan plafon: Simulasi [platform] [platform] menyediakan pilihan tenor 1 sampai 6 bulan.
+
+Penanganan gagal bayar: Peminjam dan penerima dana diverifikasi dan lulus kredit skor, ada penjamin dan uang jaminan; pendana dapat mendiversifikasi risiko.
+
+Perlindungan data: Pengkinian data pengguna untuk kepatuhan anti pencucian uang dan pencegahan [platform] terorisme serta keamanan transaksi (artikel 20 Jan 2025).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

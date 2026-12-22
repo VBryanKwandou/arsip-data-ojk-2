@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-075
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan] Halaman diakses 19 Des 2026.
+
+Segmen pelanggan: Sasaran: peminjam individu dan pemberi dana institusi. Halaman menampilkan 329.302 total peminjam individu sejak berdiri dan 12 pemberi dana institusi (diakses 19 Des 2026).
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: Pinjaman digital melalui aplikasi dengan limit tertinggi 80.000.000 Rupiah.
+
+Layanan: Pengajuan dan persetujuan secara digital; setelah persetujuan dana langsung ditransfer ke akun peminjam (halaman diakses 19 Des 2026).
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Plafon tertinggi 80.000.000 Rupiah; tenor tidak disebut pada halaman yang tersimpan.
+
+Penanganan gagal bayar: Penyelesaian dan penagihan kepada pemberi dan penerima dana bila terjadi wanprestasi; seluruh risiko [platform] ditanggung pemberi dana. Asuransi tidak disebut.
+
+Perlindungan data: Data pribadi pengguna hanya diakses, disimpan, dan diproses setelah persetujuan pengguna; akses gawai terbatas pada kamera, lokasi, dan mikrofon.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

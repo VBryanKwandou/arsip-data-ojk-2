@@ -1,0 +1,651 @@
+{
+ "batch": "P2_4",
+ "entitas": [
+  {
+   "kode": "G028",
+   "label": "gagal",
+   "nama_pt": "PT Karapoto Teknologi Finansial",
+   "aplikasi": "",
+   "situs": "",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "modal_disetor",
+    "pendaftaran_pse"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G009",
+   "label": "gagal",
+   "nama_pt": "PT Berkah Finteck Syariah",
+   "aplikasi": "Finteck Syariah",
+   "situs": "www.finteksyariah.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G023",
+   "label": "gagal",
+   "nama_pt": "PT Digital Yinshan Technology",
+   "aplikasi": "LadangModal",
+   "situs": "www.ladangmodal.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "layanan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "saluran",
+    "segmen",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S075",
+   "label": "sukses",
+   "nama_pt": "PT Kredit Pintar Indonesia",
+   "aplikasi": "Kredit Pintar",
+   "situs": "https://www.kreditpintar.com/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "layanan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G007",
+   "label": "gagal",
+   "nama_pt": "PT Ringan Teknologi Indonesia",
+   "aplikasi": "Ringan",
+   "situs": "www.ringan.co.idww.ringan.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "biaya",
+    "rencana_data"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S065",
+   "label": "sukses",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "aplikasi": "Modal Nasional",
+   "situs": "www.modalnasional.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi_izin",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Warga berusia 21 tahun ke atas yang berpenghasilan tetap dan memiliki tempat tinggal (persyaratan pengajuan di Google Play).",
+     "kutipan": "For Age: 21 Years and Over...Have a steady income...Have a place to live",
+     "berkas_lama": "S065__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk_lengkap",
+     "isi": "Pinjaman tanpa agunan: Google Play (Feb 2026) menyebut dana IDR 500,000 - IDR 20,000,000, tenor 91-120 hari, bunga maksimum APR 21.9%; RIPLAY di situs menyebut limit hingga Rp. 100.000.000.",
+     "kutipan": "1. Funds from IDR 500,000 - IDR 20,000,000...3.Time limit 91-120 days...4.Loan interest rate：maximum APR 21.9%",
+     "berkas_lama": "S065__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Alamat pengembang di Google Play: Komplek Green Lake City Rukan Crown Blok F No. 19C, Kel. Petir, Kec. Cipondoh, Kota Tangerang, Banten 15148.",
+     "kutipan": "Komplek Green Lake City Rukan Crown Blok F No. 19C",
+     "berkas_lama": "S065__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Email resmi cs@modalnasional.co.id dan call center 02131196770 (balasan pengembang di Google Play); formulir Hubungi Kami dibalas dalam 24 jam hari kerja.",
+     "kutipan": "mohon menghubungi kami melalui email resmi cs@modalnasional.co.id / call center : 02131196770",
+     "berkas_lama": "S065__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S051",
+   "label": "sukses",
+   "nama_pt": "PT Sol Mitra Fintec",
+   "aplikasi": "Invoila",
+   "situs": "http://invoila.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S017",
+   "label": "sukses",
+   "nama_pt": "PT Abadi Sejahtera Finansindo",
+   "aplikasi": "Singa",
+   "situs": "https://singa.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Sejak berdiri: 11,2 juta pengguna, penyaluran Rp8,8 triliun, 1,1 juta penerima dana, 185 pemberi dana; tahun berjalan: 2,2 juta pengguna, Rp2,4 triliun, 348 ribu penerima dana, 138 pemberi dana (halaman diakses 7 Des 2026).",
+     "kutipan": "",
+     "berkas_lama": "S017__live_04.txt",
+     "url_lama": "",
+     "pola": [
+      "^11,2 Juta$",
+      "^8,8 Triliun$",
+      "^1,1 Juta$",
+      "^185$",
+      "^2,4 Triliun$",
+      "^348 Ribu$",
+      "^138$"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "S014",
+   "label": "sukses",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "aplikasi": "Modalku",
+   "situs": "https://modalku.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 96,06% (TKB Total 97,31%, TKB0 87,65%, TKB30 89,08%, TKB60 90,97%), situs diakses 7 Des 2026.",
+     "kutipan": "TKB Total ... 97,31% ... TKB0 ... 87,65% ... TKB90 ... 96,06%",
+     "berkas_lama": "S014__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "laporan_keuangan_2025",
+     "isi": "Per 31 Des 2025 (jutaan Rupiah): aset lancar 40.068, aset tidak lancar 11.681, jumlah aset 51.749; liabilitas jangka pendek 5.004, jangka panjang 7.335; ekuitas 39.410; pendapatan 26.437; rugi komprehensif tahun berjalan (18.763); opini wajar tanpa pengecualian.",
+     "kutipan": "40.068jt ... 11.681jt ... 5.004jt ... 7.335jt ... 39.410jt ... 26.437jt ... (18.763jt)",
+     "berkas_lama": "S014__lk2_01.txt",
+     "url_lama": "https://drive.google.com/file/d/1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0/view",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Beban operasional 2025 Rp46.074 juta (rugi usaha Rp19.637 juta).",
+     "kutipan": "Beban Operasional ... (46.074jt)",
+     "berkas_lama": "S014__lk2_01.txt",
+     "url_lama": "https://drive.google.com/file/d/1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0/view",
+     "pola": []
+    },
+    {
+     "isian": "auditor_opini",
+     "isi": "Opini audit 2025: wajar tanpa pengecualian (unqualified); nama KAP tidak tercantum pada ringkasan.",
+     "kutipan": "OPINI AUDIT 2025 ... (Unqualified)",
+     "berkas_lama": "S014__lk2_01.txt",
+     "url_lama": "https://drive.google.com/file/d/1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0/view",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G003",
+   "label": "gagal",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "aplikasi": "TaniFund",
+   "situs": "www.tanifund.com",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_lengkap",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 = 59.59% pada arsip halaman 24 Sep 2022.",
+     "kutipan": "TKB90 = 59.59%",
+     "berkas_lama": "G003__terms_of_service_for_user_complaints.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S018",
+   "label": "sukses",
+   "nama_pt": "PT Fintech Bina Bangsa",
+   "aplikasi": "EDUFUND",
+   "situs": "www.edufund.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S010",
+   "label": "sukses",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "aplikasi": "Danamas",
+   "situs": "https://p2p.danamas.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "biaya_lengkap",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Per 6 Desember 2026: pinjaman terealisasi (kumulatif) Rp11.913.476.073.040 dari 81.876.191 pinjaman; pemodal terdaftar 372.666; jumlah peminjam 23.331.267; peminjam aktif 130; outstanding Rp73.482.819.709; pinjaman tahun berjalan Rp69.992.435.110.",
+     "kutipan": "Rp11.913.476.073.040 ... Pemodal Terdaftar ... Jumlah Peminjam Aktif",
+     "berkas_lama": "S010__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 96,80% (dan pinjaman lancar 90,74%) tampil di situs resmi, diakses 7 Desember 2026.",
+     "kutipan": "TKB90: 96,80% ... Lancar: 90,74%",
+     "berkas_lama": "S010__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  }
+ ]
+}

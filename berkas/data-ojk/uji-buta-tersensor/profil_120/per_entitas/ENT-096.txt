@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-096
+
+Deskripsi singkat: PT [platform] Digital, merek [platform], adalah perusahaan teknologi finansial yang menjalankan kegiatan usaha LPBBTI melalui platform.
+
+Segmen pelanggan: Penerima dana (peminjam) pada aplikasi [platform].
+
+Calon pelanggan awal: Calon penerima dana: WNI berusia 18-60 tahun yang memiliki pekerjaan/penghasilan (RIPLAY pinjaman tunai dan angsuran tunai).
+
+Produk: Layanan [platform] berupa penyediaan platform untuk mempertemukan pemberi dana dengan penerima dana.
+
+Layanan: Setelah mendaftar, pengguna mengajukan jangka waktu dan batas pinjaman.
+
+Saluran: Layanan diakses melalui aplikasi di Play Store dan App Store.
+
+Wilayah: Syarat dan ketentuan mendefinisikan Wilayah Operasi sebagai setiap wilayah di seluruh dunia tempat [platform] dapat diakses, dengan merujuk hukum Republik Indonesia.
+
+Jenis pendanaan: Konsumen: pinjaman tunai.
+
+Sumber pendapatan: Bunga yang dibayar peminjam dinyatakan maksimal 0,3%.
+
+Struktur biaya: Bunga pinjaman tunai maksimal 0,3% per hari; angsuran tunai mulai dari 0,2% per hari sampai maksimal 0,3% per hari. Denda keterlambatan maksimal 0,3% per hari dari pokok yang tertunggak (RIPLAY versi 2.0, tanggal efektif 2 Juni 2026).
+
+Tenor dan plafon: [platform] diberikan dengan jangka waktu tertentu sesuai perjanjian; angka tenor dan plafon tidak tercantum di sumber.
+
+Penanganan gagal bayar: [platform] bekerja sama dengan [nama] untuk menjamin 100% dana pokok pemberi dana jika terjadi gagal bayar.
+
+Perlindungan data: [platform] berhak meminta, memperoleh, mengumpulkan, menyimpan, mengelola dan menggunakan data pribadi pengguna selama menggunakan layanan.
+
+SDM: Chief Executive Officer Kokko V. Cattaka; Chief Technology Officer Zainal Arifin; Chief Financial Officer Steven Hamonangan; Komisaris Ferdinand L.Tobing (halaman Tentang Kami, diakses 19 Des 2026).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-007
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Karyawan dan pekerja.
+
+Calon pelanggan awal: Karyawan dan pelaku UMKM untuk penambahan modal usaha.
+
+Produk: Jumlah pinjaman awal Rp300.000 dan maksimal Rp3.000.000 (produk [platform]).
+
+Layanan: Pengajuan pinjaman melalui aplikasi dengan mudah dan cepat.
+
+Saluran: Aplikasi [platform].
+
+Wilayah: Seluruh Indonesia.
+
+Jenis pendanaan: Campuran: pinjaman karyawan dan penambahan modal usaha UMKM.
+
+Sumber pendapatan: Provisi sebesar 0,05% pada simulasi produk.
+
+Struktur biaya: Laporan laba rugi (kolom pertama, diasumsikan tahun 2023) mencatat beban usaha sebesar Rp43.007.521.507.
+
+Tenor dan plafon: Jumlah pinjaman awal Rp300.000 dan maksimal Rp3.000.000; tenor tidak tercantum pada sumber.
+
+Penanganan gagal bayar: Penyelenggara dapat melakukan pemeriksaan data, pemeriksaan referensi, dan verifikasi berdasarkan data yang diberikan.
+
+Perlindungan data: Melindungi kerahasiaan dan keamanan seluruh data pribadi pengguna.
+
+SDM: [nama] menjabat sebagai Direktur Utama PT [platform] Indonesia.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 127.650 saham (nominal Rp100.000; modal dasar 300.000 saham) = Rp12.765.000.000 pada 31 Desember 2025 dan 2024.
+

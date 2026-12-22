@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-119
+
+Deskripsi singkat: Layanan pinjaman berbasis teknologi bernama [platform], didirikan 2018 di bawah PT [platform] Teknologi.
+
+Segmen pelanggan: Pemohon pinjaman yang berusia 21 sampai 55 tahun.
+
+Calon pelanggan awal: Calon peminjam: masyarakat yang belum terlayani perbankan, khususnya individu yang belum memiliki rekening ([platform] konsumtif tanpa agunan lewat aplikasi).
+
+Produk: Pinjaman uang dengan pilihan jumlah dan jangka waktu.
+
+Layanan: Dana pinjaman dikirim ke rekening bank yang didaftarkan lewat akun [platform].
+
+Saluran: Pendaftaran dan login lewat aplikasi [platform].
+
+Wilayah: Layanan pinjam meminjam uang untuk seluruh wilayah Indonesia.
+
+Jenis pendanaan: Konsumen.
+
+Sumber pendapatan: Bunga dan biaya pinjaman dirinci setelah verifikasi; besaran tidak disebut di sumber.
+
+Struktur biaya: Laporan laba rugi 2024 (dalam jutaan rupiah): pendapatan 100.319; beban pokok dan beban operasional (99.740); laba usaha 578; laba bersih tahun berjalan 1.279. Rincian per pos beban tidak tersedia.
+
+Tenor dan plafon: Jumlah dan jangka waktu pinjaman dipilih pemohon; angka tidak disebut di sumber.
+
+Penanganan gagal bayar: Penagihan pinjaman dari penerima pinjaman berdasarkan perjanjian pinjaman.
+
+Perlindungan data: Data pribadi diminta, dikumpulkan, disimpan, dan digunakan selama pengguna memakai layanan.
+
+SDM: Direktur Utama Andrian Jahjamalik.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

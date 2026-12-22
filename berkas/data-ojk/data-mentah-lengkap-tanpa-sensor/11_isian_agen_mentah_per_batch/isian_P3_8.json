@@ -1,0 +1,966 @@
+{
+ "batch": "P3_8",
+ "entitas": [
+  {
+   "kode": "G022",
+   "nama_pt": "PT Finlink Technology Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep G022 'segmen|sasaran|target|pengguna|usaha' pada 5 berkas sumber entitas: tidak ada baris yang memuat segmen",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "calon_pelanggan_awal": [
+     "periksa.py grep G022 'syarat|persyaratan|calon|minimal|usia|KTP|penghasilan' pada 5 berkas sumber entitas: tidak ada baris yang memuat calon_pelanggan_awal",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "produk": [
+     "periksa.py grep G022 'produk|pinjaman|pembiayaan|pendanaan' pada 5 berkas sumber entitas: tidak ada baris yang memuat produk",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "layanan": [
+     "periksa.py grep G022 'layanan|fitur' pada 5 berkas sumber entitas: tidak ada baris yang memuat layanan",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "wilayah": [
+     "periksa.py grep G022 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 5 berkas sumber entitas: tidak ada baris yang memuat wilayah",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "pendapatan": [
+     "periksa.py grep G022 'pendapatan|bunga|biaya layanan|bagi hasil' pada 5 berkas sumber entitas: tidak ada baris yang memuat pendapatan",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "biaya": [
+     "periksa.py grep G022 'biaya|bunga|admin|provisi|denda' pada 5 berkas sumber entitas: tidak ada baris yang memuat biaya",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "tenor_dan_plafon": [
+     "periksa.py grep G022 'tenor|plafon|limit|maksimal' pada 5 berkas sumber entitas: tidak ada baris yang memuat tenor_dan_plafon",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep G022 'gagal bayar|penagihan|asuransi|denda' pada 5 berkas sumber entitas: tidak ada baris yang memuat rencana_gagal_bayar",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "rencana_data": [
+     "periksa.py grep G022 'data pribadi|privasi|keamanan' pada 5 berkas sumber entitas: tidak ada baris yang memuat rencana_data",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep G022 'karyawan|direksi|komisaris|direktur' pada 5 berkas sumber entitas: tidak ada baris yang memuat rencana_sdm",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep G022 'didirikan|berdiri|tahun 20' pada 5 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "alamat_kantor": [
+     "periksa.py grep G022 'alamat|kantor pusat' pada 5 berkas sumber entitas: tidak ada baris yang memuat alamat_kantor",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G022 'pemegang saham|kepemilikan saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G022 'modal disetor|modal dasar|modal saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G022 'penyaluran|outstanding|total pendanaan' pada 5 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "tkb90": [
+     "periksa.py grep G022 'TKB ?90' pada 5 berkas sumber entitas: tidak ada baris yang memuat tkb90",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G022 'ISO|sertifikasi|PSE' pada 5 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G022 'AFPI|asosiasi' pada 5 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G022 'mitra|bekerja sama|kerja sama' pada 5 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep G022 'pengaduan|hubungi|telepon|email' pada 5 berkas sumber entitas: tidak ada baris yang memuat kontak_pengaduan",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G022 'laporan keuangan|total aset|laba' pada 5 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "G022__p2_ojk_daftar_6apr2021.txt (baris 532-534: Rupiah One, PT Finlink Technology Indonesia; hanya nama dan situs)",
+     "G022__p2_newall_status.txt (status Terdaftar 2018, tanpa info produk)",
+     "https://web.archive.org/web/20210923195653/https://rupiahone.co.id/ (arsip 2021: situs berita game dan teknologi, bukan layanan pinjaman)",
+     "G022__privacy_policy.txt (kebijakan privasi situs berita game dan teknologi)",
+     "G022__p2_cnbc_dicabut_2021.txt (berita pencabutan 7 layanan, tanpa nama Rupiah One)"
+    ]
+   },
+   "catatan": "Domain rupiahone.co.id di arsip 2021 menampilkan situs berita game dan teknologi (Rupiahone.co.id - Situs Berita Teknologi Terupdate). Situs ini tidak dipakai sebagai sumber layanan pinjaman. Tidak ada sumber layanan pinjaman Rupiah One yang tersimpan, sehingga semua isian operasional dan tambahan kosong."
+  },
+  {
+   "kode": "G002",
+   "nama_pt": "PT Danafix Online Indonesia",
+   "fakta": {
+    "layanan": {
+     "isi": "Produk utama pada informasi laporan tahunan 2020 situs DanaFix adalah pinjaman dana tunai.",
+     "kutipan": "INFORMASI UTAMA PRODUK PINJAMAN DANA TUNAI YANG ADA DI DanaFix",
+     "berkas": "G002__annualreport2020.txt",
+     "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Area jangkauan produk pinjaman DanaFix mencakup seluruh wilayah Indonesia (arsip 2020).",
+     "kutipan": "Area jangkauan: mencakup seluruh wilayah Indonesia",
+     "berkas": "G002__annualreport2020.txt",
+     "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Kisaran pinjaman Rp500.000 sampai Rp15.000.000 dengan periode pinjaman 91 hari sampai 180 hari (arsip 2020).",
+     "kutipan": "Kisaran pinjaman: 500.000 - 15.000.000; Periode pinjaman: 91 hari - 180 hari",
+     "berkas": "G002__annualreport2020.txt",
+     "url": "https://web.archive.org/web/20210927041207/https://danafix.id/annualreport2020",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Contoh perhitungan pada arsip blog DanaFix: bunga 15% dikali 3 bulan untuk pinjaman IDR 500.000 menghasilkan total bayar IDR 727.000.",
+     "kutipan": "Jika Anda meminjam 15% dari bunga pinjaman selama 3 bulan untuk meminjam IDR 500.000, maka Anda harus membayar IDR 500.000 * (1 + 15% * 3) = IDR 727.000",
+     "berkas": "G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+     "url": "https://web.archive.org/web/20200920034831/https://danafix.id/blog/temukan-solusi-pinjaman-di-danafix",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat lengkap DanaFix pada arsip blog: Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jakarta Selatan 12950.",
+     "kutipan": "Alamat lengkap: Menara Dea, Tower 2, Lantai 2, Suite 202, Kawasan Mega Kuningan, Jl Mega Kuningan Barat Kav E4.3 No 1-2. Kuningan Timur, Setiabudi, Jakarta Selatan, DKI Jakarta 12950",
+     "berkas": "G002__blog_temukan_solusi_pinjaman_di_danafix.txt",
+     "url": "https://web.archive.org/web/20200920034831/https://danafix.id/blog/temukan-solusi-pinjaman-di-danafix",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Keluhan layanan DanaFix diajukan lewat surat elektronik ke alamat yang tertulis di syarat dan ketentuan, atau melalui pos langsung ke alamat perusahaan (alamat email disamarkan pada arsip).",
+     "kutipan": "Semua keluhan tentang layanan oleh Danafix diajukan ke Danafix via surat elektronik",
+     "berkas": "G002__application_terms_and_conditions.txt",
+     "url": "https://web.archive.org/web/20200920032157/https://danafix.id/application/terms-and-conditions",
+     "jenis_sumber": "situs_resmi"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Berita TimesIndonesia (arsip) menyebut Danafix berada di urutan ke-81 dan urutan ke-22 pada situs AFPI; ini kutipan media, bukan sertifikat keanggotaan.",
+     "kutipan": "Danafix berada di urutan ke-81 dan urutan ke-22 pada website AFPI",
+     "berkas": "G002__p2_uji_de1caa26.txt",
+     "url": "https://timesindonesia.co.id/ekonomi/227994/hadirkan-pinjaman-berbasis-online-danafix-telah-terdaftar-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep G002 'segmen|sasaran|target|pengguna|usaha' pada 12 berkas sumber entitas: tidak ada baris yang memuat segmen",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep G002 'didirikan|berdiri|tahun 20' pada 12 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G002 'pemegang saham|kepemilikan saham' pada 12 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G002 'modal disetor|modal dasar|modal saham' pada 12 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G002 'penyaluran|outstanding|total pendanaan' pada 12 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "tkb90": [
+     "periksa.py grep G002 'TKB ?90' pada 12 berkas sumber entitas: tidak ada baris yang memuat tkb90",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G002 'ISO|sertifikasi|PSE' pada 12 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G002 'mitra|bekerja sama|kerja sama' pada 12 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G002 'laporan keuangan|total aset|laba' pada 12 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ],
+    "riwayat_perusahaan": [
+     "periksa.py grep G002 'dicabut|berakhir|Direktori' pada 12 berkas sumber entitas: tidak ada baris yang memuat riwayat_perusahaan",
+     "G002__p2_uji_2554533b.txt (Jobstreet: profil perusahaan, tanpa angka resmi)",
+     "G002__p2_uji_9ff6bec8.txt (media infobanknews, cek isi pencabutan izin)",
+     "G002__annualreport2020.txt (halaman produk, bukan laporan keuangan)"
+    ]
+   },
+   "catatan": "Izin dicabut OJK 2023 (status_ojk). Arsip situs yang tersimpan sampai 2023-05. Halaman annualreport2020 berisi informasi produk, bukan laporan keuangan. Email pengaduan pada arsip tersamarkan sehingga tidak dikutip."
+  },
+  {
+   "kode": "S050",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "fakta": {
+    "tkb90": {
+     "isi": "TKB90 Pinjam Gampang tercantum 100% pada halaman utama.",
+     "kutipan": "TKB90 = 100% Halaman Utama",
+     "berkas": "S050__live_01.txt",
+     "url": "https://www.kreditplusteknologi.id/#/index",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Biaya di depan terdiri dari biaya E-KYC, tanda tangan digital, SMS, dan pengecekan kredit scoring (nominal tidak tertulis).",
+     "kutipan": "Biaya depan terdiri dari Biaya E-KYC, Digital Signature, SMS, dan Pengecheckan Kredit Scoring",
+     "berkas": "S050__live_01.txt",
+     "url": "https://www.kreditplusteknologi.id/#/index",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "periksa.py grep S050 'syarat|persyaratan|calon|minimal|usia|KTP|penghasilan' pada 3 berkas sumber entitas: tidak ada baris yang memuat calon_pelanggan_awal",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "wilayah": [
+     "periksa.py grep S050 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 3 berkas sumber entitas: tidak ada baris yang memuat wilayah",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep S050 'karyawan|direksi|komisaris|direktur' pada 3 berkas sumber entitas: tidak ada baris yang memuat rencana_sdm",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S050 'didirikan|berdiri|tahun 20' pada 3 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S050 'pemegang saham|kepemilikan saham' pada 3 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S050 'modal disetor|modal dasar|modal saham' pada 3 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S050 'ISO|sertifikasi|PSE' pada 3 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S050 'AFPI|asosiasi' pada 3 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S050 'mitra|bekerja sama|kerja sama' pada 3 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S050 'laporan keuangan|total aset|laba' pada 3 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "S050__tambahan_1.txt (arsip 2018 beranda): tidak memuat data kosong",
+     "grep S050 (wilayah, karyawan, calon, tahun berdiri): satu-satunya hit wilayah adalah acara sosialisasi POJK 13/2018 di Sumatera, bukan wilayah layanan; tidak ada baris karyawan atau tahun berdiri yang menjawab isian"
+    ]
+   },
+   "catatan": "Pinjam Gampang beroperasi dengan nama dan logo PT Kredit Plus Teknologi; halaman peringatan pada berkas menyebut produk tiruan, tidak dipakai sebagai sumber. Tidak ada laporan keuangan tersimpan."
+  },
+  {
+   "kode": "S001",
+   "nama_pt": "PT Artha Permata Makmur",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PT Artha Permata Makmur (CASHCEPAT) adalah badan hukum yang didirikan berdasarkan hukum Republik Indonesia dan diawasi OJK.",
+     "kutipan": "PT Artha Permata Makmur (CASHCEPAT) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
+     "berkas": "S001__live_01.txt",
+     "url": "https://cashcepat.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Rentang tenor pinjaman 91 sampai 180 hari menurut halaman aplikasi Cashcepat.",
+     "kutipan": "Range Tenor : 91-180 hari",
+     "berkas": "S001__p2_uji_03d1c4e8.txt",
+     "url": "https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&hl=id",
+     "jenis_sumber": "toko_aplikasi"
+    },
+    "biaya": {
+     "isi": "Contoh pada halaman aplikasi: pinjaman Rp2.000.000 tenor 120 hari dengan total bunga Rp192.000 (29,2% dibagi 365 dikali 120).",
+     "kutipan": "Total bunga yang harus dibayar: Rp2.000.000*(29.2%/365)*120 = Rp192.000",
+     "berkas": "S001__p2_uji_03d1c4e8.txt",
+     "url": "https://play.google.com/store/apps/details?id=com.ecreditpal.cashloan.indo&hl=id",
+     "jenis_sumber": "toko_aplikasi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Data penerima dana dialihkan ke PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology untuk penagihan tagihan pinjaman. Risiko gagal bayar ditanggung pemberi dana.",
+     "kutipan": "PT Mitra Koleksi Mandiri, PT Luar Biasa Teknologi, dan PT Xing Hao Technology untuk kepentingan penagihan tagihan pinjaman",
+     "berkas": "S001__live_01.txt",
+     "url": "https://cashcepat.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep S001 'karyawan|direksi|komisaris|direktur' pada 10 berkas sumber entitas: tidak ada baris yang memuat rencana_sdm",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S001 'didirikan|berdiri|tahun 20' pada 10 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S001 'pemegang saham|kepemilikan saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S001 'modal disetor|modal dasar|modal saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S001 'penyaluran|outstanding|total pendanaan' pada 10 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S001 'laporan keuangan|total aset|laba' pada 10 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
+     "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
+     "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan"
+    ]
+   },
+   "catatan": "Halaman aplikasi Play Store dan App Store dipakai sebagai toko_aplikasi. Tidak ada laporan keuangan tersimpan untuk entitas ini. Rencana SDM tidak tercantum sebagai teks."
+  },
+  {
+   "kode": "G019",
+   "nama_pt": "PT Maslahat Indonesia Mandiri",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Tercatat di Direktori OJK 7 Agustus 2019 sampai 30 Maret 2021 dengan tanda terdaftar S-441/NB.213/2019; tidak tercantum lagi per 6 April 2021 (rekap Direktori pada berkas penugasan).",
+     "kutipan": "Tercatat di Direktori OJK: 2019-08-07 s.d. 2021-03-30; tidak tercantum lagi per 2021-04-06",
+     "berkas": "G019_pt_maslahat_indonesia_mandiri.txt",
+     "url": "",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep G019 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 6 berkas sumber entitas: tidak ada baris yang memuat wilayah",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "biaya": [
+     "periksa.py grep G019 'biaya|bunga|admin|provisi|denda' pada 6 berkas sumber entitas: tidak ada baris yang memuat biaya",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G019 'pemegang saham|kepemilikan saham' pada 6 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G019 'modal disetor|modal dasar|modal saham' pada 6 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G019 'penyaluran|outstanding|total pendanaan' pada 6 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G019 'ISO|sertifikasi|PSE' pada 6 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G019 'AFPI|asosiasi' pada 6 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G019 'mitra|bekerja sama|kerja sama' pada 6 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G019 'laporan keuangan|total aset|laba' pada 6 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+     "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+     "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan"
+    ]
+   },
+   "catatan": "Riwayat hanya berasal dari rekap Direktori OJK yang disiapkan pemberi tugas (berkas G019_pt, url arsip situs). PDF Direktori tidak tersimpan sebagai berkas terpisah. Angka Nilai Pembiayaan Tersalurkan pada arsip beranda (Rp. 6 Miliar dan 635) tidak punya urutan label yang pasti, sehingga tidak dikutip."
+  },
+  {
+   "kode": "S011",
+   "nama_pt": "PT Gradana Teknoruci Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "TKB90 Gradana tercantum 95,87% pada halaman beranda.",
+     "kutipan": "TKB90 95.87% TKB90: 95.87%",
+     "berkas": "S011__live_01.txt",
+     "url": "https://gradana.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep S011 'karyawan|direksi|komisaris|direktur' pada 5 berkas sumber entitas: tidak ada baris yang memuat rencana_sdm",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S011 'didirikan|berdiri|tahun 20' pada 5 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S011 'pemegang saham|kepemilikan saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S011 'modal disetor|modal dasar|modal saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S011 'penyaluran|outstanding|total pendanaan' pada 5 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S011 'ISO|sertifikasi|PSE' pada 5 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S011 'mitra|bekerja sama|kerja sama' pada 5 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S011 'laporan keuangan|total aset|laba' pada 5 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "S011__live_02.txt, S011__live_03.txt (artikel, Grasewa): tidak memuat rencana SDM",
+     "S011__live_04.txt (beri pinjaman): tidak memuat rencana SDM",
+     "grep S011 karyawan/direktur/komisaris: tidak ada baris relevan"
+    ]
+   },
+   "catatan": "Tahun data TKB90 tidak tertulis pada beranda. Tidak ada laporan keuangan, pemegang saham, atau modal tersimpan untuk entitas ini."
+  },
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {
+    "segmen": {
+     "isi": "Layanan untuk pelaku usaha yang mengajukan modal usaha secara online (halaman cara pengajuan).",
+     "kutipan": "CARA PENGAJUAN MODAL USAHA",
+     "berkas": "S079__p2_cara_pinjam.txt",
+     "url": "https://pinjammodal.id/cara-meminjam",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "tenor_dan_plafon",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "periksa.py grep S079 'syarat|persyaratan|calon|minimal|usia|KTP|penghasilan' pada 8 berkas sumber entitas: tidak ada baris yang memuat calon_pelanggan_awal",
+     "S079__p2_biaya.txt, S079__p2_lk.txt, S079__p2_struktur.txt: tidak memuat wilayah, tenor, atau plafon",
+     "S079__syarat_ketentuan.txt (arsip 2021): tidak memuat daftar wilayah atau calon peminjam dengan angka",
+     "S079__p2_lk2025_pdf.txt (laporan keuangan 2025): tidak memuat asosiasi"
+    ],
+    "wilayah": [
+     "periksa.py grep S079 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 8 berkas sumber entitas: tidak ada baris yang memuat wilayah",
+     "S079__p2_biaya.txt, S079__p2_lk.txt, S079__p2_struktur.txt: tidak memuat wilayah, tenor, atau plafon",
+     "S079__syarat_ketentuan.txt (arsip 2021): tidak memuat daftar wilayah atau calon peminjam dengan angka",
+     "S079__p2_lk2025_pdf.txt (laporan keuangan 2025): tidak memuat asosiasi"
+    ],
+    "tenor_dan_plafon": [
+     "periksa.py grep S079 'tenor|plafon|limit|maksimal' pada 8 berkas sumber entitas: tidak ada baris yang memuat tenor_dan_plafon",
+     "S079__p2_biaya.txt, S079__p2_lk.txt, S079__p2_struktur.txt: tidak memuat wilayah, tenor, atau plafon",
+     "S079__syarat_ketentuan.txt (arsip 2021): tidak memuat daftar wilayah atau calon peminjam dengan angka",
+     "S079__p2_lk2025_pdf.txt (laporan keuangan 2025): tidak memuat asosiasi"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S079 'AFPI|asosiasi' pada 8 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "S079__p2_biaya.txt, S079__p2_lk.txt, S079__p2_struktur.txt: tidak memuat wilayah, tenor, atau plafon",
+     "S079__syarat_ketentuan.txt (arsip 2021): tidak memuat daftar wilayah atau calon peminjam dengan angka",
+     "S079__p2_lk2025_pdf.txt (laporan keuangan 2025): tidak memuat asosiasi"
+    ]
+   },
+   "catatan": "Kutipan keanggotaan AFPI tidak ditemukan. Di halaman cara pinjam tertulis pelaporan transaksi ke AFPI untuk Pusat Data Fintech Lending, itu kewajiban pelaporan, bukan keanggotaan, sehingga tidak dipakai. Plafon pada halaman biaya hanya rumus umum tanpa angka."
+  },
+  {
+   "kode": "S025",
+   "nama_pt": "PT Ammana Fintek Syariah",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "periksa.py grep S025 'didirikan|berdiri|tahun 20' pada 5 berkas sumber entitas: tidak ada baris yang memuat tahun_berdiri",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S025 'pemegang saham|kepemilikan saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S025 'modal disetor|modal dasar|modal saham' pada 5 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S025 'penyaluran|outstanding|total pendanaan' pada 5 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "tkb90": [
+     "periksa.py grep S025 'TKB ?90' pada 5 berkas sumber entitas: tidak ada baris yang memuat tkb90",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S025 'ISO|sertifikasi|PSE' pada 5 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S025 'mitra|bekerja sama|kerja sama' pada 5 berkas sumber entitas: tidak ada baris yang memuat mitra_kerja_sama",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S025 'laporan keuangan|total aset|laba' pada 5 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "S025__live_01.txt (beranda: nilai TKB 90 dan outstanding pembiayaan tampil 0, tidak dipakai)",
+     "S025__riplay.txt (RIPLAY arsip 2025, tidak memuat pemegang saham atau modal)",
+     "S025__privacy_policy.txt (kebijakan privasi, tidak memuat data perusahaan)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (rumus TKB90 tanpa nilai perusahaan)"
+    ]
+   },
+   "catatan": "Halaman beranda menampilkan outstanding dan TKB 90 bernilai 0, sehingga tidak dikutip sebagai kinerja. Laporan keuangan tahunan tidak tersimpan (halaman hanya menyebut tautan laporan). Isian tambahan belum ada di berkas tersimpan."
+  },
+  {
+   "kode": "G013",
+   "nama_pt": "PT Perlu Fintech Indonesia",
+   "fakta": {
+    "kontak_pengaduan": {
+     "isi": "Halaman Hubungi Kami (arsip 2021) mencantumkan alamat dan telepon PT. Perlu Fintech Indonesia untuk pertanyaan, saran, dan kritik atas layanan.",
+     "kutipan": "Taip Square Jl. H. Taip No. 11 Kedaung, Pamulang, Tangerang Selatan - Banten 15415 (021-22744372)",
+     "berkas": "G013__contact_us.txt",
+     "url": "https://web.archive.org/web/20210802192125/https://iternak.id/contact-us",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "periksa.py grep G013 'pemegang saham|kepemilikan saham' pada 8 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G013 'modal disetor|modal dasar|modal saham' pada 8 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ],
+    "tkb90": [
+     "periksa.py grep G013 'TKB ?90' pada 8 berkas sumber entitas: tidak ada baris yang memuat tkb90",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G013 'ISO|sertifikasi|PSE' pada 8 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G013 'AFPI|asosiasi' pada 8 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G013 'laporan keuangan|total aset|laba' pada 8 berkas sumber entitas: tidak ada baris yang memuat laporan_keuangan",
+     "G013__p2_newall.txt (newall.network, direktori pihak ketiga): tidak memuat pemegang saham, modal, atau sertifikasi",
+     "G013__about_us.txt, G013__faq.txt, G013__pembiayaan.txt: tidak memuat TKB90 atau asosiasi",
+     "G013__page_kebijakan_privacy.txt, G013__page_syarat_ketentuan.txt: tidak memuat laporan keuangan"
+    ]
+   },
+   "catatan": "Email kontak pada arsip tersamarkan sehingga tidak dikutip. Halaman hubungi kami tidak menyebut pengaduan secara eksplisit, isi dirumuskan sesuai teks halaman."
+  },
+  {
+   "kode": "S045",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Total pendanaan sejak didirikan IDR 22.031.734.636.800 dan total outstanding pendanaan IDR 411.288.602.714 (halaman statistik penyaluran, tahun data tidak tertulis).",
+     "kutipan": "Total Pendanaan Sejak Didirikan IDR 22.031.734.636.800 ... Total Outstanding Pendanaan IDR 411.288.602.714",
+     "berkas": "S045__live_02.txt",
+     "url": "https://finplus.co.id/about.html",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laba rugi tahun 2025 (dalam jutaan Rupiah): pendapatan 100.319 dan laba bersih tahun berjalan 1.279. Posisi keuangan 31 Desember 2024: jumlah aset 51.118 dan jumlah ekuitas 6.295.",
+     "kutipan": "Pendapatan 100.319 ... Laba Bersih Tahun Berjalan 1.279 ... Jumlah Aset 51.118 ... Jumlah Ekuitas 6.295",
+     "berkas": "S045__live_02.txt",
+     "url": "https://finplus.co.id/about.html",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "periksa.py grep S045 'pemegang saham|kepemilikan saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+     "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+     "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+     "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S045 'modal disetor|modal dasar|modal saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+     "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+     "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S045 'ISO|sertifikasi|PSE' pada 10 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+     "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+     "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S045 'AFPI|asosiasi' pada 10 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+     "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+     "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+     "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham"
+    ]
+   },
+   "catatan": "Angka laporan keuangan dari halaman tentang kami (live_02), dalam jutaan Rupiah. Posisi keuangan 2025 lengkap tidak tampil pada halaman sehingga hanya posisi 2024 yang dikutip. Statistik penyaluran tidak menyebut tahun buku."
+  },
+  {
+   "kode": "S020",
+   "nama_pt": "PT Info Tekno Siaga",
+   "fakta": {
+    "kontak_pengaduan": {
+     "isi": "Kantor Pengaduan Adapundi berada di Jl. Letjen Suprapto No. 3, Kelurahan Cempaka Putih Barat, Jakarta Pusat 10520 (halaman beranda).",
+     "kutipan": "Kantor Pengaduan Jl. Letjen Suprapto No. 3, RT.004/RW.001, Kel. Cempaka Putih Barat, Kec. Cempaka Putih, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10520",
+     "berkas": "S020__live_01.txt",
+     "url": "https://www.adapundi.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Beranda menyatakan Adapundi berkolaborasi dengan mitra institusi terkemuka, tanpa menyebut nama mitra.",
+     "kutipan": "Kami berkolaborasi dengan mitra institusi terkemuka untuk menyajikan solusi pendanaan yang andal",
+     "berkas": "S020__live_01.txt",
+     "url": "https://www.adapundi.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Pernyataan Keuangan 2025 PT Info Tekno Siaga (hasil OCR, periksa ulang dengan PDF; Rupiah): jumlah aset 31 Desember 2025 Rp208.351.260.215; jumlah ekuitas Rp81.236.477.039; pendapatan 2025 Rp1.070.263.321.112; laba tahun berjalan 2025 Rp24.218.709.680. Kolom kedua memuat angka 2024.",
+     "kutipan": "JUMLAH ASET 208.351.260.215 139.668.243.788 ... JUMLAH EKUITAS 81.236.477.039 57.071.129.499 ... Pendapatan 1.070.263.321.112 ... Laba tahun berjalan 24.218.709.680",
+     "berkas": "S020__live_pdf_01_ocr.txt",
+     "url": "https://adapundi-public-prod.adapundi.com/adapundi/file/Pernyataan-Keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa.py grep S020 'TKB ?90' pada 27 berkas sumber entitas: tidak ada baris yang memuat tkb90",
+     "S020__live_07.txt (RIPLAY), S020__live_pdf_07.txt (RIPLAY PDF): tidak memuat TKB 90",
+     "grep -l TKB pada seluruh berkas S020 (sumber_halaman): tidak ada file yang memuat TKB 90",
+     "S020__live_pdf_01.txt (teks PDF non-OCR terpecah per baris): tidak dipakai, dipakai versi OCR S020__live_pdf_01_ocr.txt"
+    ]
+   },
+   "catatan": "Laporan keuangan dikutip dari OCR (Windows OCR) Pernyataan Keuangan 2025, sumber PDF tersimpan di dokumen_resmi. Angka OCR bisa keliru, karena itu isi diberi catatan. Kontak telepon pengaduan tidak dikutip karena hanya ada di berkas entitas tanpa baris sumber."
+  },
+  {
+   "kode": "S044",
+   "nama_pt": "PT Pohon Dana Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan per 31 Desember 2025 (dalam jutaan Rupiah): total aset 22.856; ekuitas 19.524; pendapatan 24.251; jumlah laba komprehensif tahun berjalan 9.893. Halaman juga memuat opini audit 2025.",
+     "kutipan": "Total Aset 22.856 ... Total Liabilitas & Ekuitas 22.856 ... Pendapatan 24.251 ... JUMLAH LABA KOMPREHENSIF TAHUN BERJALAN 9.893",
+     "berkas": "S044__live_02.txt",
+     "url": "https://www.pohondana.id/about",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "periksa.py grep S044 'modal disetor|modal dasar|modal saham' pada 15 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+     "S044__live_01.txt, S044__live_03.txt, S044__live_04.txt (beranda, kontak, RIPLAY): tidak memuat modal disetor atau sertifikasi",
+     "S044__live_02.txt (tentang kami): hanya laporan posisi dan laba rugi 2025, tanpa rincian modal disetor"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S044 'ISO|sertifikasi|PSE' pada 15 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+     "S044__live_01.txt, S044__live_03.txt, S044__live_04.txt (beranda, kontak, RIPLAY): tidak memuat modal disetor atau sertifikasi",
+     "S044__live_02.txt (tentang kami): hanya laporan posisi dan laba rugi 2025, tanpa rincian modal disetor"
+    ]
+   },
+   "catatan": "Angka laporan keuangan dari halaman tentang kami (live_02), tahun 2025, dinyatakan dalam jutaan Rupiah. Modal disetor dan sertifikasi tidak ditemukan di berkas yang tersimpan."
+  }
+ ]
+}

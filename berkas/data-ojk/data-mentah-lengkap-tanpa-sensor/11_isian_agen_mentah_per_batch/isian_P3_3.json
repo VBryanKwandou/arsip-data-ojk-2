@@ -1,0 +1,966 @@
+{
+ "batch": "P3_3",
+ "entitas": [
+  {
+   "kode": "G018",
+   "nama_pt": "PT Semesta Gerakan Persada",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Kontan (Selasa, 13 Agustus 2019) melaporkan SGP Indonesia mengembalikan tanda daftar yang diberikan OJK, sehingga tidak lagi tercatat sebagai fintech P2P lending terdaftar. Menurut OJK semua kewajiban sudah diselesaikan dan tidak ada gugatan hukum, serta dana lender yang disalurkan sudah dikembalikan semua.",
+     "kutipan": "Selasa, 13 Agustus 2019 ... mengembalikan tanda daftar yang sudah diberikan Otoritas Jasa Keuangan (OJK) ... Semua kewajiban sudah diselesaikan dan tidak ada gugatan hukum ... semua dana dari pemberi pinjaman atau lender yang sudah disalurkan oleh SGP kepada peminjam atau borrower sudah dikembalikan semua",
+     "berkas": "G018__p2_kontan_cabut.txt",
+     "url": "https://keuangan.kontan.co.id/news/sgp-indonesia-terdepak-dari-daftar-p2p-lending-terdaftar-berikut-penjelasan-ojk",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "segmen": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "calon_pelanggan_awal": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "produk": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "layanan": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "wilayah": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "pendapatan": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "biaya": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "tenor_dan_plafon": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "rencana_gagal_bayar": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "rencana_data": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "rencana_sdm": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "tahun_berdiri": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "alamat_kantor": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "pemegang_saham": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "modal_disetor_aktual": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "kinerja_penyaluran": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "tkb90": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "sertifikasi": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "mitra_kerja_sama": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "kontak_pengaduan": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ],
+    "laporan_keuangan": [
+     "G018__live_01.txt (situs sekarang memuat profil PT Sentra Global Proteksindo, produk fire protection; bukan penyelenggara P2P, tidak dipakai)",
+     "G018__p2_wb_20190607_wayback_2019_beranda.txt (halaman hosting, tanpa profil perusahaan)",
+     "arsip.py daftar sgpindonesia.co.id: 1 tangkapan (20190301025846, beranda), tidak diambil karena beranda sama",
+     "G018__p2_newall_status.txt (hanya status daftar OJK, tanpa profil)",
+     "cari.py \"PT Semesta Gerakan Persada SGPIndonesia\": keluaran kosong (tidak ada hasil terbaca)"
+    ]
+   },
+   "catatan": "Situs sgpindonesia.co.id yang hidup sekarang memuat profil PT Sentra Global Proteksindo (fire protection), bukan penyelenggara P2P, sehingga tidak dipakai untuk isian apa pun. Arsip Wayback 2019 hanya halaman hosting. Riwayat diambil dari Kontan (media) dan status daftar dari newall.network (direktori pihak ketiga); tidak ada dokumen OJK yang tersimpan untuk entitas ini. Entitas gagal: tahun_berdiri dan alamat tidak tersedia di sumber yang tersimpan."
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "wilayah": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "pendapatan": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "biaya": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "rencana_sdm": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "tahun_berdiri": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "pemegang_saham": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "modal_disetor_aktual": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "tkb90": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "sertifikasi": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "keanggotaan_asosiasi": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "mitra_kerja_sama": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ],
+    "laporan_keuangan": [
+     "S066__live_01.txt (beranda bantufazz.id: badan hukum tertulis PT Kami Inovasi Fintek, bukan PT Dana Kini Indonesia; tidak dipakai)",
+     "S066__p2_faq.txt (FAQ bantufazz.id, jawaban tidak terbaca dan operator sama dengan beranda)",
+     "arsip.py daftar bantufazz.id: 0 tangkapan Wayback"
+    ]
+   },
+   "catatan": "Operator yang tertulis di situs bantufazz.id adalah PT Kami Inovasi Fintek dengan nomor reg KEP-46/D.05/2020. Nomor izin itu sama dengan izin yang tercantum di Direktori untuk PT Dana Kini Indonesia, tetapi nama badan hukumnya berbeda. Karena itu seluruh angka dan profil dari situs ini (misalnya nilai akumulasi pendanaan 2,81T+ dan 329.302 peminjam) tidak dipakai. Perlu verifikasi kepemilikan sebelum situs ini dipakai."
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {
+    "layanan": {
+     "isi": "Halaman Tentang Kami (arsip Wayback 17 Agustus 2019) menyebut Avantee menyediakan produk pembiayaan dengan skema peer to peer lending dan penggalangan pendanaan secara crowdfunding, dengan dasar pembiayaan berupa tagihan, kontrak, dan proyek milik nasabah peminjam.",
+     "kutipan": "menyediakan produk pembiayaan dengan skema Peer to Peer Lending dan penggalangan pendanaan secara Crowdfunding ... Dasar pembiayaan adalah Tagihan, Kontrak, dan Proyek yang dimiliki oleh nasabah peminjam",
+     "berkas": "S039__p2_wb_20190817_tentang_2019.txt",
+     "url": "https://web.archive.org/web/20190817205353/https://avantee.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Halaman Tentang Kami arsip 2019 menyebut Roy Armand Afandi sebagai Komisaris dengan pengalaman di atas 25 tahun di perbankan nasional, dan Dewan Direksi diisi oleh Firman Wiranata dan Minto Lim. Jumlah karyawan tidak tercantum; data ini berasal dari 2019.",
+     "kutipan": "Roy Armand Afandi yang menjabat sebagai Komisaris memiliki pengalaman diatas 25 tahun di perbankan nasional ... Dewan Direksi diisi oleh Firman Wiranata dan Minto Lim",
+     "berkas": "S039__p2_wb_20190817_tentang_2019.txt",
+     "url": "https://web.archive.org/web/20190817205353/https://avantee.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "pendapatan": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "tahun_berdiri": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "pemegang_saham": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "modal_disetor_aktual": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "kinerja_penyaluran": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "tkb90": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "sertifikasi": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "mitra_kerja_sama": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ],
+    "laporan_keuangan": [
+     "S039__p2_wb_20190817_tentang_2019.txt (arsip 2019 halaman tentang kami)",
+     "S039__p2_wb_20210919_lap_2021.txt (arsip halaman Laporan Keuangan 2021, hanya judul dan alamat, tanpa angka)",
+     "S039_pt_grha_dana_bersama.txt (halaman depan avantee.co.id: angka simulasi Rp 0 dan istilah TKB0-TKB90 tanpa nilai perusahaan)",
+     "S039__blog_* (artikel blog, tidak memuat data profil perusahaan)",
+     "arsip.py daftar avantee.co.id: 19 tangkapan, hanya blog, /laporan (2021) dan /tentang-kami (2019); tidak ada PDF laporan keuangan"
+    ]
+   },
+   "catatan": "Isian rencana_sdm dan layanan berasal dari arsip 2019; kepengurusan sekarang belum diverifikasi. Arsip /laporan 2021 tidak memuat angka laporan keuangan."
+  },
+  {
+   "kode": "G014",
+   "nama_pt": "PT Satrio Jaya Persada",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Newall Network (direktori pihak ketiga) mencatat Tree+ (PT Satrio Jaya Persada) terdaftar dengan surat S-449/NB.213/2019 tanggal 7 Agustus 2019, terakhir tercantum dalam edisi 27 Juli 2021, dan tidak lagi tercantum sejak edisi 25 Agustus 2021. Newall tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "No longer on the OJK list since the edition of 25 August 2021 ... Last listed in the edition of 27 July 2021 ... First listed, registered under letter S-449/NB.213/2019 dated 7 August 2019",
+     "berkas": "G014__p2_newall.txt",
+     "url": "https://newall.network/en/check-lender/satriojayapersada/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "tenor_dan_plafon": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "rencana_sdm": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "tahun_berdiri": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "pemegang_saham": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "modal_disetor_aktual": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "kinerja_penyaluran": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "tkb90": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "sertifikasi": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "mitra_kerja_sama": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ],
+    "laporan_keuangan": [
+     "G014__about_us.txt (arsip 2021 untuk situs treeplus.id: halaman blog \"TreePlus.id didirikan pada tanggal 08 Maret 2021\", bukan profil penyelenggara; tidak dipakai)",
+     "G014__contact.txt, G014__contact_html.txt, G014__live_01.txt, G014__privacy_policy.txt (tidak memuat isian ini untuk PT Satrio Jaya Persada)",
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt (arsip 2019, tidak memuat angka atau profil)",
+     "G014__p2_ojk_pdf_22des2020.txt (daftar OJK 22 Desember 2020, hanya nama, nomor surat, dan jenis; tidak memuat data keuangan)",
+     "arsip.py daftar treeplus.id: 1 tangkapan (2021, about-us)"
+    ]
+   },
+   "catatan": "Daftar OJK 22 Desember 2020 (G014__p2_ojk_pdf_22des2020.txt) memuat \"110. Tree+\" dengan PT Satrio Jaya Persada dan S-449/NB.213/2019 tanggal 7 Agustus 2019, sebagai konfirmasi dokumen OJK; kutipan itu belum dipakai karena baris tabel tidak terpisah rapi. Situs treeplus.id yang tersimpan dari 2021 berisi blog pihak lain, bukan profil penyelenggara."
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Footer situs ETHIS (halaman laporan keuangan, akses 19 Desember 2026) mencantumkan alamat PT. Ethis Fintek Indonesia di Rukan Puri Mansion blok B no. 7, Jalan Outer Ring West, Kembangan, Jakarta Barat.",
+     "kutipan": "Rukan Puri Mansion blok B no. 7 Jalan Outer Ring West Kembangan",
+     "berkas": "S027__live_06.txt",
+     "url": "https://ethis.co.id/laporan-keuangan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Beranda situs ETHIS (akses 19 Desember 2026) menampilkan TKB90 = 32.23% dan TKB60 = 98.23%. Angka tanpa tanggal rujukan tertulis.",
+     "kutipan": "TKB90 = 32.23% TKB60 = 98.23%",
+     "berkas": "S027__live_01.txt",
+     "url": "https://ethis.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "biaya": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "tahun_berdiri": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "modal_disetor_aktual": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "sertifikasi": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "mitra_kerja_sama": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ],
+    "laporan_keuangan": [
+     "S027_pt_ethis_fintek_indonesia.txt (grep: hanya kata wilayah/biaya umum, tanpa angka pendapatan atau biaya perusahaan)",
+     "S027__live_06.txt (laporan-keuangan: daftar judul laporan audit 2019-2025 tanpa angka; tautan PDF tidak tersimpan)",
+     "S027__live_04.txt (profil: nama pemegang saham tanpa persentase)",
+     "arsip.py daftar ethis.co.id: 51 tangkapan, hanya gambar header laporan-keuangan dan blog; tidak ada PDF laporan keuangan"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan ETHIS mencantumkan laporan audit 2019 sampai 2025, tetapi isi PDF tidak tersimpan sehingga angka laporan keuangan tidak bisa dikutip. Nilai TKB90 pada beranda tampak jauh di bawah TKB90 di entitas lain; nilai dicatat apa adanya sebagai tampilan situs."
+  },
+  {
+   "kode": "S070",
+   "nama_pt": "PT Kreditku Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "rencana_sdm": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "pemegang_saham": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "modal_disetor_aktual": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "tkb90": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "sertifikasi": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "mitra_kerja_sama": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ],
+    "laporan_keuangan": [
+     "S070__live_01.txt sampai S070__live_04.txt (kantor pusat Jakarta Barat dan kantor cabang administrasi Tangerang tercantum sebagai alamat kantor, bukan wilayah layanan)",
+     "S070__live_03.txt (syarat dan ketentuan, tanpa data karyawan atau wilayah layanan)",
+     "S070_pt_kreditku_teknologi_indonesia.txt (ringkasan dataset, tanpa isian ini)",
+     "arsip.py daftar kredinesia.id: 0 tangkapan Wayback"
+    ]
+   },
+   "catatan": "Situs kredinesia.id tidak punya arsip Wayback. Frasa \"sertifikasi ISO\" di beranda merujuk rekening escrow, bukan sertifikasi perusahaan, sehingga tidak dipakai. Kantor cabang Tangerang bukan wilayah layanan dan tidak dipakai sebagai wilayah."
+  },
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {},
+   "masih_kosong": [
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "pemegang_saham": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "modal_disetor_aktual": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "sertifikasi": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "mitra_kerja_sama": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "kontak_pengaduan": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ],
+    "laporan_keuangan": [
+     "S026__live_01.txt dan S026__p2_p2_laporan_keuangan.txt (halaman verifikasi Cloudflare, isi tidak terbaca)",
+     "S026__p2_wb_20220606_lk2021.txt (halaman laporan keuangan 2021 arsip, tanpa angka; tautan PDF tidak tersimpan)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (simulasi biaya tanpa angka)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (artikel, tidak memuat biaya atau profil)",
+     "arsip.py daftar alamisharia.co.id: banyak blog dan FAQ, tidak ada PDF laporan keuangan"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan 2021 di arsip hanya memuat judul dan menu, tanpa angka. Halaman arsip 2021 untuk \"Laporan Keuangan\" sudah diambil; PDF-nya tidak tercatat di Wayback yang tersimpan. Situs live diblokir Cloudflare saat diambil."
+  },
+  {
+   "kode": "S080",
+   "nama_pt": "PT Berdayakan Usaha Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Ringkasan laporan keuangan audit tahun buku 2022 (dalam jutaan rupiah) pada laporan posisi keuangan dan laba rugi: total aset 49.973, pendapatan 58.418, laba bersih tahun berjalan 5.533. Opini audit 2022 wajar tanpa pengecualian.",
+     "kutipan": "Pada tanggal 31 Desember 2022 ... Total Aset 49,973 ... Pendapatan 58,418 ... Laba (Rugi) Bersih Tahun Berjalan 5,533 ... Wajar tanpa pengecualian",
+     "berkas": "S080__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20230529182858/https://batumbu.id/wp-content/uploads/2023/05/20230502-AUDITED-FS-DEC-22-1.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_data",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
+     "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
+     "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
+     "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
+     "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data"
+    ],
+    "rencana_data": [
+     "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
+     "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
+     "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
+     "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
+     "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data"
+    ],
+    "modal_disetor_aktual": [
+     "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
+     "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
+     "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
+     "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
+     "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data"
+    ],
+    "sertifikasi": [
+     "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
+     "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
+     "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
+     "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
+     "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data"
+    ],
+    "keanggotaan_asosiasi": [
+     "S080__p2_live_tentang_kami.txt (profil: visi UMKM, tanpa wilayah layanan)",
+     "S080__faq_items_* (FAQ: TKB90 = 100%, tanpa wilayah atau data)",
+     "S080__r3_dok_riplay_4.txt dan S080__r3_dok_riplay_5.txt (RIPLAY: grep kata wilayah dan data pribadi tidak menemukan isian ini)",
+     "S080__r3_dok_lk_2.txt (laporan keuangan 2021 ringkas, tanpa isian ini)",
+     "arsip.py daftar batumbu.id: 19 tangkapan, tanpa halaman wilayah atau data"
+    ]
+   },
+   "catatan": "Laporan keuangan 2022 diambil dari arsip PDF audited FS yang tersimpan sebagai teks ringkas. Laporan 2021 (S080__r3_dok_lk_2.txt) juga tersedia dengan opini wajar tanpa pengecualian dan pendapatan 21.377 (jutaan rupiah); tidak dipakai sebagai isian utama."
+  },
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit tahun buku 2024 (dengan pembanding 2023) yang dipublikasikan UKU: pendapatan Rp107.349.042.101; laba bersih tahun berjalan Rp3.277.396.818; jumlah aset Rp30.718.953.882; jumlah ekuitas Rp29.692.353.243. Modal ditempatkan dan disetor penuh Rp59.000.000.000 (59.000 lembar saham).",
+     "kutipan": "Pendapatan 2.j,15 107.349.042.101 ... Laba bersih tahun berjalan 3.277.396.818 ... Jumlah aset 30.718.953.882 ... Jumlah ekuitas 29.692.353.243 ... Modal ditempatkan dan disetor penuh ... 2.a.d,14 59.000.000.000",
+     "berkas": "S055__live_pdf_02.txt",
+     "url": "https://pub-file.ukuindo.com/202505/Laporan%20Keuangan%20PT%20Teknologi%20Merlin%20Sejahtera%202024_Audited.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham pengendali menurut halaman Tentang UKU: Liu Yi 85% (50.125 lembar saham) dan Steven Adrianus 15% (8.875 lembar saham).",
+     "kutipan": "Liu Yi merupakan Pemegang Saham Pengendali PT Teknologi Merlin Sejahtera dengan kepemilikan sebesar 85% ... Steven Adrianus adalah Pemegang Saham Pengendali PT Teknologi Merlin Sejahtera dengan kepemilikan sebesar 15%",
+     "berkas": "S055__live_03.txt",
+     "url": "https://ukuindo.com/tentanguku",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut halaman Pendanaan situs UKU (tanggal tampilan 17 Desember 2026): akumulasi pendanaan sejak UKU berdiri tertulis 11.1 T, dan akumulasi pendanaan selama 2026 tertulis 792 M. Angka tertulis apa adanya di situs, satuan T dan M mengikuti penulisan situs.",
+     "kutipan": "11.1 T Akumulasi Pendanaan Sejak UKU Berdiri ... 792 M Akumulasi Pendanaan Selama 2026",
+     "berkas": "S055__live_02.txt",
+     "url": "https://ukuindo.com/pendanaan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S055__live_01.txt, S055__live_02.txt, S055__live_03.txt (hanya alamat kantor Jakarta Barat, tidak ada keterangan wilayah layanan)",
+     "S055__kontakkami.txt (alamat kantor Jakarta Barat dan Kota Malang, tidak ada keterangan wilayah layanan)",
+     "S055__live_07.txt (riplay, belum ada keterangan wilayah layanan yang ditemukan lewat grep)"
+    ],
+    "tahun_berdiri": [
+     "S055__aboutus_news_html.txt (arsip 2019, hanya menyebut kegiatan 30 April 2019, bukan tahun berdiri)",
+     "S055__live_02.txt, S055__live_03.txt (tidak ada tahun berdiri; hanya \"sejak UKU berdiri\")",
+     "S055__live_pdf_01.txt (laporan keuangan 2023, tidak memuat tanggal pendirian)",
+     "S055__live_pdf_02.txt (laporan keuangan 2024, tidak memuat tanggal pendirian)"
+    ],
+    "tkb90": [
+     "S055__live_05.txt (ukuindo.com/tkb, hanya rumus TKB tanpa angka perusahaan)",
+     "S055__live_02.txt memuat \"3.08%\" dengan label \"Tingkat Kualitas Pendanaan Macet\" per 17 Desember 2026. Ini metrik kualitas macet, bukan TKB90 yang dimaksud isian ini, sehingga tidak disalin sebagai tkb90"
+    ]
+   },
+   "catatan": "Laporan keuangan 2023 (S055__live_pdf_01.txt) memuat opini auditor \"Opini wajar dengan pengecualian\" karena belum menerapkan Standar Akuntansi Keuangan Entitas Tanpa Akuntabilitas Publik Bab 23 tentang \"Imbalan Kerja\"; angka 2023 ikut tercatat sebagai pembanding di laporan 2024. Situs ukuindo.com dan alamat kantor sesuai dengan isian sudah ada."
+  },
+  {
+   "kode": "S081",
+   "nama_pt": "PT Stanford Teknologi Indonesia",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Halaman Tentang Kami arsip 2019 menyebut komposisi pemegang saham berdasarkan Akta Pernyataan Keputusan Para Pemegang Saham Nomor 28 tanggal 20 Maret 2018, dan mencantumkan Jun Zhang sebagai pemegang saham utama. Persentase tidak tercantum di teks.",
+     "kutipan": "Berdasarkan Akta Pernyataan Keputusan Para Pemegang Saham PT Stanford Teknologi Indonesia Nomor 28 Tanggal 20 Maret 2018 ... Pemegang saham utama",
+     "berkas": "S081__aboutus_html.txt",
+     "url": "https://web.archive.org/web/20191215125552/https://www.pinjamduit.co.id/aboutUs.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda PinjamDuit (akses 19 Desember 2026) menampilkan total pinjaman akumulatif sejak berdiri Rp 21 triliun dan total pinjaman tahun berjalan Rp 2,21 triliun, dengan tanda bintang tanpa tanggal rujukan tertulis.",
+     "kutipan": "Rp 21 TRILIUN Total Pinjaman Akumulatif Sejak Berdiri ... Rp 2,21 TRILIUN Total Pinjaman Tahun Berjalan",
+     "berkas": "S081__live_01.txt",
+     "url": "https://pinjamduit.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S081__live_01.txt sampai S081__live_11.txt (beranda, tentang, RIPLAY, syarat, kebijakan; tidak memuat tahun berdiri atau modal disetor)",
+     "S081__aboutus_html.txt dan S081__about_html.txt (arsip 2019: akta pemegang saham 20 Maret 2018, tanpa tahun berdiri)",
+     "S081__p2_wb_20231004_lk2022_viewer.txt (arsip viewer PDF.js untuk Laporan Keuangan 2022, hanya antarmuka tanpa angka)",
+     "arsip.py daftar pinjamduit.co.id: 8 tangkapan; LK 2020 dan 2021 tidak diambil"
+    ],
+    "modal_disetor_aktual": [
+     "S081__live_01.txt sampai S081__live_11.txt (beranda, tentang, RIPLAY, syarat, kebijakan; tidak memuat tahun berdiri atau modal disetor)",
+     "S081__aboutus_html.txt dan S081__about_html.txt (arsip 2019: akta pemegang saham 20 Maret 2018, tanpa tahun berdiri)",
+     "S081__p2_wb_20231004_lk2022_viewer.txt (arsip viewer PDF.js untuk Laporan Keuangan 2022, hanya antarmuka tanpa angka)",
+     "arsip.py daftar pinjamduit.co.id: 8 tangkapan; LK 2020 dan 2021 tidak diambil"
+    ],
+    "tkb90": [
+     "S081__live_01.txt sampai S081__live_11.txt (beranda, tentang, RIPLAY, syarat, kebijakan; tidak memuat tahun berdiri atau modal disetor)",
+     "S081__aboutus_html.txt dan S081__about_html.txt (arsip 2019: akta pemegang saham 20 Maret 2018, tanpa tahun berdiri)",
+     "S081__p2_wb_20231004_lk2022_viewer.txt (arsip viewer PDF.js untuk Laporan Keuangan 2022, hanya antarmuka tanpa angka)",
+     "arsip.py daftar pinjamduit.co.id: 8 tangkapan; LK 2020 dan 2021 tidak diambil"
+    ],
+    "laporan_keuangan": [
+     "S081__live_01.txt sampai S081__live_11.txt (beranda, tentang, RIPLAY, syarat, kebijakan; tidak memuat tahun berdiri atau modal disetor)",
+     "S081__aboutus_html.txt dan S081__about_html.txt (arsip 2019: akta pemegang saham 20 Maret 2018, tanpa tahun berdiri)",
+     "S081__p2_wb_20231004_lk2022_viewer.txt (arsip viewer PDF.js untuk Laporan Keuangan 2022, hanya antarmuka tanpa angka)",
+     "arsip.py daftar pinjamduit.co.id: 8 tangkapan; LK 2020 dan 2021 tidak diambil"
+    ]
+   },
+   "catatan": "Nilai pemegang saham berasal dari arsip 2019 dan belum diverifikasi kepemilikan sekarang. Angka beranda tidak memiliki tanggal rujukan; statistik kualitas dana (Lancar 62,87% dst.) bukan TKB90 dan tidak dipakai sebagai tkb90."
+  },
+  {
+   "kode": "S036",
+   "nama_pt": "PT Modal Rakyat Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S036__live_01.txt sampai S036__live_10.txt (beranda, pendanaan, tim, FAQ; grep wilayah tidak menemukan isian)",
+     "S036__live_pdf_01.txt (RIPLAY: tidak memuat wilayah atau modal disetor)",
+     "S036__blog_* dan S036__tambahan_* (artikel blog pihak situs, tidak memuat data perusahaan)",
+     "arsip.py daftar modalrakyat.id: 51 tangkapan, semua blog; tidak ada laporan keuangan"
+    ],
+    "modal_disetor_aktual": [
+     "S036__live_01.txt sampai S036__live_10.txt (beranda, pendanaan, tim, FAQ; grep wilayah tidak menemukan isian)",
+     "S036__live_pdf_01.txt (RIPLAY: tidak memuat wilayah atau modal disetor)",
+     "S036__blog_* dan S036__tambahan_* (artikel blog pihak situs, tidak memuat data perusahaan)",
+     "arsip.py daftar modalrakyat.id: 51 tangkapan, semua blog; tidak ada laporan keuangan"
+    ],
+    "tkb90": [
+     "S036__live_01.txt sampai S036__live_10.txt (beranda, pendanaan, tim, FAQ; grep wilayah tidak menemukan isian)",
+     "S036__live_pdf_01.txt (RIPLAY: tidak memuat wilayah atau modal disetor)",
+     "S036__blog_* dan S036__tambahan_* (artikel blog pihak situs, tidak memuat data perusahaan)",
+     "arsip.py daftar modalrakyat.id: 51 tangkapan, semua blog; tidak ada laporan keuangan"
+    ],
+    "laporan_keuangan": [
+     "S036__live_01.txt sampai S036__live_10.txt (beranda, pendanaan, tim, FAQ; grep wilayah tidak menemukan isian)",
+     "S036__live_pdf_01.txt (RIPLAY: tidak memuat wilayah atau modal disetor)",
+     "S036__blog_* dan S036__tambahan_* (artikel blog pihak situs, tidak memuat data perusahaan)",
+     "arsip.py daftar modalrakyat.id: 51 tangkapan, semua blog; tidak ada laporan keuangan"
+    ]
+   },
+   "catatan": "Halaman tim menyebut Wafa Taftazani sebagai Komisaris Utama dan Christian Hanggra sebagai Direktur Utama. Daftar pemegang saham memakai nama perusahaan, bukan orang per orang."
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Ringkasan laporan posisi dan laba rugi PT PUA (Plus Ultra Abadi) per 31 Desember 2024, dalam ribuan rupiah: pendapatan 209.831.763; laba bersih tahun berjalan 338.844; jumlah aset 38.974.267; ekuitas 12.503.208.",
+     "kutipan": "Pendapatan 209.831.763 ... Laba Bersih Tahun Berjalan 338.844 ... Jumlah Aset 38.974.267 ... Ekuitas 12.503.208",
+     "berkas": "S031__p2_wb_20250701_bs_pl_2024.txt",
+     "url": "https://web.archive.org/web/20250701175358/https://www.uatas.id/webOfficial/assets/txt/PT%20PUA%20-%20BS%20PL%20Summary%202024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S031__live_05.txt (penjelasan cara membaca TKB0-TKB90, tanpa angka perusahaan)",
+     "S031__live_01.txt dan S031__p2_beranda.txt (TKB0, TKB30, TKB60, TKB90 tertulis \"--%\", artinya belum ada data)",
+     "arsip.py daftar uatas.id: 14 tangkapan; tidak ada halaman TKB dengan angka"
+    ]
+   },
+   "catatan": "Ringkasan 2024 dipakai karena paling baru. Laporan audit 2023 (S031__r3_dok_lk_1.txt) memuat pendapatan 2023 sebesar 119.140.059.522 dan laba bersih 267.115.834 (rupiah penuh); tidak dipakai sebagai isian utama. Nama singkatan PUA pada berkas diasumsikan PT Plus Ultra Abadi sesuai judul laporan audit."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-036
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pengguna yang membutuhkan dana tunai cepat untuk kebutuhan mendesak atau biaya pengobatan tak terduga.
+
+Calon pelanggan awal: Pengguna yang ingin mengatur pengeluaran rutin belanja bulanan atau tagihan listrik dan air dengan bunga rendah.
+
+Produk: Produk SPinjam: pinjaman daring dengan bunga rendah.
+
+Layanan: Layanan pinjaman dana tunai di aplikasi Shopee dan ShopeePay.
+
+Saluran: [nama] atau ShopeePay untuk melihat informasi tagihan SPinjam.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konsumen (dana tunai untuk kebutuhan pribadi dan mendesak).
+
+Sumber pendapatan: Bunga SPinjam mulai dari 0,06% per hari dengan tenor 2 sampai 24 bulan.
+
+Struktur biaya: Laporan laba rugi tahun buku 2025 (jutaan rupiah, 2025 vs 2024): pendapatan usaha 611.292 vs 405.618; beban penjualan 519.426 vs 274.331; beban umum dan administrasi 102.835 vs 66.912; jumlah beban usaha 622.261 vs 341.243; rugi usaha 10.969 pada 2025.
+
+Tenor dan plafon: Pilihan tenor 2, 3, 6, 12, atau 24 bulan; plafon tidak tercantum pada sumber.
+
+Penanganan gagal bayar: [nama] gagal membayar, dapat dilakukan penagihan oleh penyelenggara, pemberi dana, atau pihak lain.
+
+Perlindungan data: Penyelenggara dapat mengakses, memperoleh, menyimpan, dan menggunakan data pribadi pengguna setelah mendapat persetujuan.
+
+SDM: Tim kami (halaman tentang kami, 19 Des 2026): Jonathan C. (Direktur Utama), Bonaventura I., Chindras R., Maya M. (Direktur), dan Hadi B. (Komisaris).
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 25.000.000 saham (nilai nominal Rp100 per saham) senilai 2.500 juta rupiah (Rp2,5 miliar) pada 31 Desember 2025 dan 2024; laporan disajikan dalam jutaan rupiah.
+

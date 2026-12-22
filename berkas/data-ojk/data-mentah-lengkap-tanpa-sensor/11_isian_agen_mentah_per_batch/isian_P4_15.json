@@ -1,0 +1,969 @@
+{
+ "batch": "P4_15",
+ "entitas": [
+  {
+   "kode": "G027",
+   "nama_pt": "PT Amanah Karyananta Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"UMKM|segmen|konsumen|ritel\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "produk": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"produk|pinjaman|pembiayaan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "layanan": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"layanan|pinjaman\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "wilayah": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"pendapatan|penjualan bersih\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "biaya": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"biaya|bunga|admin\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"tenor|plafon|jangka waktu\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"gagal bayar|wanprestasi|penagihan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"data|keamanan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"didirikan|berdiri|tahun\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"alamat|Jl\\.|Jalan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"pemegang saham|shareholder\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"penyaluran|outstanding\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"pengaduan|kontak\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"laporan keuangan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G027__live_01.txt, G027__p2_cbqa_iso.txt, G027__p2_infobelpro.txt, G027__p2_newall_riwayat.txt, G027__p2_ojk_daftar_2020.txt, G027__p2_putusan_ma.txt, G027__tambahan_1.txt, G027__tambahan_2.txt, G027_pt_amanah_karyananta_nusantara.txt",
+     "periksa.py grep G027 \"putusan|pailit|PKPU\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Domain mopinjam.id pada arsip 2026 (S027 live) menampilkan halaman parkir penyedia domain (Hostinger 'Registered at'), bukan situs perusahaan; tidak dipakai. Newall Network (direktori pihak ketiga) hanya memuat riwayat daftar OJK. Pencarian putusan pailit/PKPU tidak menemukan hasil. infobelpro hasil unduh berisi halaman umum tanpa data perusahaan."
+  },
+  {
+   "kode": "X015",
+   "nama_pt": "PT Digital Quantum Tek",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"UMKM|segmen|konsumen|ritel\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "produk": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"produk|pinjaman|pembiayaan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "layanan": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"layanan|pinjaman\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"pendapatan|penjualan bersih\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "biaya": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"biaya|bunga|admin\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"tenor|plafon|jangka waktu\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"gagal bayar|wanprestasi|penagihan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"data|keamanan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"didirikan|berdiri|tahun\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"alamat|Jl\\.|Jalan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"pemegang saham|shareholder\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"penyaluran|outstanding\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"pengaduan|kontak\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"laporan keuangan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X015__p2_ojk_14okt2020.txt, X015__p2_putusan_ma.txt, X015_pt_digital_quantum_tek.txt",
+     "periksa.py grep X015 \"putusan|pailit|PKPU\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas sumber hanya daftar OJK per 14 Okt 2020 (tanpa profil perusahaan). Tidak ada situs perusahaan yang tersimpan selain halaman OJK; isian dibiarkan kosong."
+  },
+  {
+   "kode": "X027",
+   "nama_pt": "PT Minitech Finance Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"pendapatan|penjualan bersih\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "biaya": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"biaya|bunga|admin\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"gagal bayar|wanprestasi|penagihan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"didirikan|berdiri|tahun\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"pemegang saham|shareholder\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"penyaluran|outstanding\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"laporan keuangan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027_pt_minitech_finance_indonesia.txt",
+     "periksa.py grep X027 \"putusan|pailit|PKPU\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas situs arsip (aboutus, borrow, kebijakan privasi, syarat ketentuan) tidak memuat angka pendapatan, biaya, atau direksi. Isian dibiarkan kosong."
+  },
+  {
+   "kode": "X030",
+   "nama_pt": "PT Oke Ptop Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Didirikan 2019 dengan Akta Pendirian No. 16 tanggal 15 Februari 2019 yang dibuat oleh P. Suandi Halim, SH; perubahan terakhir Akta Nomor 02 tanggal 07 Desember 2020 oleh Notaris Syahril, SH, M.Kn. (LK 2020 audited).",
+     "kutipan": "No. 16 Tanggal 15 Februari 2019 yang dibuat oleh P. ... Perubahan terakhir Tanggal 07 Desember 2020 Nomor 02 yang dibuat oleh Notaris Syahril",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Menurut LK 2020 (audited): Direktur Utama Riski Firdaus; Direktur Han Jong Moon; Direktur Kim Nam Kyung; Komisaris Utama Jung Ho Sung; Komisaris Marcellina.",
+     "kutipan": "Direktur Utama : Tn. Riski Firdaus ... Komisaris Utama : Tn. Jung Ho Sung",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pendapatan": {
+     "isi": "Jumlah penjualan bersih tahun 2020 sebesar Rp885.868.400 (catatan 13 Pendapatan, LK 2020 audited); tahun 2019 tidak tercatat nilai.",
+     "kutipan": "Jumlah Penjualan Bersih 885.868.400",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "rencana_sdm",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"UMKM|segmen|konsumen|ritel\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "layanan": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"layanan|pinjaman\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"penyaluran|outstanding\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_ojk_8sep2021.txt, X030__p2_putusan_ma.txt, X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt, X030__p2_wb_20210921_beranda.txt, X030_pt_oke_ptop_indonesia.txt",
+     "periksa.py grep X030 \"putusan|pailit|PKPU\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Laporan keuangan 2020 (arsip Wayback 2021-07-28) dipakai sebagai sumber utama. Beranda arsip 2021-09-21 tidak memuat wilayah atau segmen yang eksplisit. TKB90 hanya memuat rumus, tanpa angka."
+  },
+  {
+   "kode": "X008",
+   "nama_pt": "PT Bole Cicil Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"didirikan|berdiri|tahun\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"alamat|Jl\\.|Jalan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"pemegang saham|shareholder\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"penyaluran|outstanding\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"laporan keuangan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X008__p2_putusan_ma.txt, X008__p2_riwayat_newall.txt, X008__privacy.txt, X008_pt_bole_cicil_indonesia.txt",
+     "periksa.py grep X008 \"putusan|pailit|PKPU\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas sumber terdiri dari riwayat newall dan salinan kebijakan privasi/perjanjian (arsip 2019). Isian inti sudah lengkap; isian tambahan tidak ditemukan di berkas."
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman profil ETHIS: Hendarin Sukarmadji sebagai Komisaris Utama; Ronald Yusuf Wijaya sebagai Direktur Utama (CEO ETHIS Indonesia).",
+     "kutipan": "Hendarin Sukarmadji merupakan Komisaris Utama ETHIS ... Ronald Yusuf Wijaya merupakan Co-Founder ETHIS Group sekaligus CEO ETHIS Indonesia",
+     "berkas": "S027__live_04.txt",
+     "url": "https://ethis.co.id/profile",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"pendapatan|penjualan bersih\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "biaya": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"biaya|bunga|admin\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"didirikan|berdiri|tahun\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"laporan keuangan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt, S027__en_kebijakan_privasi.txt, S027__live_01.txt, S027__live_02.txt, S027__live_03.txt, S027__live_04.txt, S027__live_05.txt, S027__live_06.txt, S027__live_07.txt, S027__live_08.txt, S027__live_09.txt, S027__live_10.txt ...",
+     "periksa.py grep S027 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Halaman profil dan laporan keuangan ETHIS tersimpan; angka pendapatan dan biaya tidak ditemukan dalam berkas yang sudah ada."
+  },
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Didirikan berdasarkan Akta Notaris No. 04 tanggal 15 September 2017 di hadapan Herna Gunawan, S.H., M.Kn. (Kabupaten Tangerang); disahkan Menkumham dengan SK AHU-0043022.AH.01.01.Tahun 2017 tanggal 29 September 2017 (LK 2025).",
+     "kutipan": "didirikan berdasarkan Akta Notaris No. 04 tanggal 15 September 2017 dibuat di hadapan Herna Gunawan, S.H., M.Kn. ... AHU-0043022.AH.01.01.Tahun 2017",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "tenor_dan_plafon",
+    "keanggotaan_asosiasi",
+    "direksi_komisaris"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
+     "periksa.py grep S079 \"pelanggan|pengguna|UMKM|mahasiswa\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "wilayah": [
+     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
+     "periksa.py grep S079 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
+     "periksa.py grep S079 \"tenor|plafon|jangka waktu\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
+     "periksa.py grep S079 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
+     "periksa.py grep S079 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Sumber utama LK 2025 (PDF). Calon pelanggan awal, wilayah, dan tenor/plafon belum ditemukan kutipan persis."
+  },
+  {
+   "kode": "S080",
+   "nama_pt": "PT Berdayakan Usaha Indonesia",
+   "fakta": {
+    "produk": {
+     "isi": "Halaman Produk Batumbu 'Pembiayaan Modal Kerja': Batumbu menyediakan pembiayaan modal kerja hingga Rp2 miliar.",
+     "kutipan": "Kami menyediakan pembiayaan modal kerja hingga Rp2 miliar",
+     "berkas": "S080__p2_produk_modal_kerja.txt",
+     "url": "https://batumbu.id/id/produk-kami/modal-kerja",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Halaman Pembiayaan Modal Kerja Batumbu mencantumkan akses pembiayaan hingga Rp2 miliar (plafon). Tenor tidak tercantum di halaman ini.",
+     "kutipan": "Akses Pembiayaan Hingga Rp2 Miliar",
+     "berkas": "S080__p2_produk_modal_kerja.txt",
+     "url": "https://batumbu.id/id/produk-kami/modal-kerja",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Batumbu mencantumkan Manggi Taruna Habir sebagai Komisaris Utama dan Reza Perazi Armadi sebagai Presiden Direktur.",
+     "kutipan": "Manggi Taruna Habir Komisaris Utama ... Reza Perazi Armadi Presiden Direktur*",
+     "berkas": "S080__p2_live_tentang_kami.txt",
+     "url": "https://batumbu.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_data",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"data|keamanan\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt, S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt, S080__id_produk_kami_pembiayaan_supplier.txt, S080__p2_live_tentang_kami.txt, S080__p2_produk_modal_kerja.txt, S080__r3_dok_lk_1.txt, S080__r3_dok_lk_2.txt, S080__r3_dok_lk_3.txt, S080__r3_dok_riplay_4.txt, S080__r3_dok_riplay_5.txt, S080__r3_dok_riplay_5_ocr.txt, S080_pt_berdayakan_usaha_indonesia.txt",
+     "periksa.py grep S080 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Halaman Tentang Kami dipakai untuk direksi. Wilayah dan rencana data belum ditemukan."
+  },
+  {
+   "kode": "S075",
+   "nama_pt": "PT Kredit Pintar Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "Halaman About Us Kredit Pintar mencantumkan TKB90 100%, TKB0 97,11%, TKB30 97,98%, TKB60 98,92% (periode angka tidak tertulis di halaman).",
+     "kutipan": "TKB90: 100% TKB0: 97.11% TKB30: 97.98% TKB60: 98.92%",
+     "berkas": "S075__live_03.txt",
+     "url": "https://www.kreditpintar.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"karyawan|SDM|tenaga kerja\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"ISO|sertifikasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S075__education_10_hal_yang_wajib_diketahui_tentang_inve.txt, S075__education_4_cara_membangun_brand_produk_paling_efe.txt, S075__education_5_cara_memilih_produk_skincare_untuk_kul.txt, S075__live_01.txt, S075__live_02.txt, S075__live_03.txt, S075__live_04.txt, S075__live_05.txt, S075__live_06.txt, S075__live_07.txt, S075__live_08.txt, S075__live_09.txt ...",
+     "periksa.py grep S075 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas situs dan LK 2023-2025 (PDF/OCR) tersimpan; rencana SDM belum ditemukan. Akta pendirian No.46 (28 Agustus 2017) pada halaman about-us ternyata milik PT Karya Widura Utama (entitas lain dalam daftar grup), sehingga TIDAK dipakai untuk PT Kredit Pintar Indonesia."
+  },
+  {
+   "kode": "S077",
+   "nama_pt": "PT Idana Solusi Sejahtera",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"wilayah|seluruh Indonesia|provinsi|kota\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"disetor|modal\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S077__live_01.txt, S077__live_02.txt, S077__live_03.txt, S077__live_04.txt, S077__live_05.txt, S077__live_06.txt, S077__live_07.txt, S077__live_08.txt, S077__live_09.txt, S077__live_pdf_01.txt, S077__live_pdf_02.txt, S077__tambahan_1.txt ...",
+     "periksa.py grep S077 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Halaman situs Cairin dan LK 2024/2025 (PDF) tersimpan; wilayah belum ditemukan kutipan persis."
+  },
+  {
+   "kode": "S074",
+   "nama_pt": "PT Lumbung Dana Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami RpDana: Rico Rustombi (Pendiri, Komisaris Utama & Pemegang Saham); Yoga Mahesa (Presiden Direktur); Victor Laoh (Direktur).",
+     "kutipan": "Rico Rustombi Pendiri, Komisaris Utama & Pemegang Saham ... Yoga Mahesa Presiden Direktur",
+     "berkas": "S074__live_04.txt",
+     "url": "https://rpdana.co.id/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tkb90",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "berkas diperiksa: S074__live_01.txt, S074__live_02.txt, S074__live_03.txt, S074__live_04.txt, S074__live_05.txt, S074__live_06.txt, S074__live_pdf_01.txt, S074__live_pdf_01_ocr.txt, S074__live_pdf_02.txt, S074__live_pdf_02_ocr.txt, S074__live_pdf_03.txt, S074__live_pdf_04.txt ...",
+     "periksa.py grep S074 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S074__live_01.txt, S074__live_02.txt, S074__live_03.txt, S074__live_04.txt, S074__live_05.txt, S074__live_06.txt, S074__live_pdf_01.txt, S074__live_pdf_01_ocr.txt, S074__live_pdf_02.txt, S074__live_pdf_02_ocr.txt, S074__live_pdf_03.txt, S074__live_pdf_04.txt ...",
+     "periksa.py grep S074 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S074__live_01.txt, S074__live_02.txt, S074__live_03.txt, S074__live_04.txt, S074__live_05.txt, S074__live_06.txt, S074__live_pdf_01.txt, S074__live_pdf_01_ocr.txt, S074__live_pdf_02.txt, S074__live_pdf_02_ocr.txt, S074__live_pdf_03.txt, S074__live_pdf_04.txt ...",
+     "periksa.py grep S074 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Isian inti lengkap di berkas yang ada; isian tambahan tidak ditemukan."
+  },
+  {
+   "kode": "S003",
+   "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "berkas diperiksa: S003__about_us.txt, S003__aboutus.txt, S003__live_01.txt, S003__live_02.txt, S003__live_03.txt, S003__live_04.txt, S003__live_05.txt, S003__live_06.txt, S003__live_07.txt, S003__live_08.txt, S003__live_09.txt, S003__live_pdf_01.txt ...",
+     "periksa.py grep S003 \"TKB ?90\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S003__about_us.txt, S003__aboutus.txt, S003__live_01.txt, S003__live_02.txt, S003__live_03.txt, S003__live_04.txt, S003__live_05.txt, S003__live_06.txt, S003__live_07.txt, S003__live_08.txt, S003__live_09.txt, S003__live_pdf_01.txt ...",
+     "periksa.py grep S003 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S003__about_us.txt, S003__aboutus.txt, S003__live_01.txt, S003__live_02.txt, S003__live_03.txt, S003__live_04.txt, S003__live_05.txt, S003__live_06.txt, S003__live_07.txt, S003__live_08.txt, S003__live_09.txt, S003__live_pdf_01.txt ...",
+     "periksa.py grep S003 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
+     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
+    ]
+   },
+   "catatan": "Isian inti lengkap; isian tambahan (TKB90, direksi, akta) tidak ditemukan kutipan persis di berkas yang ada."
+  }
+ ]
+}

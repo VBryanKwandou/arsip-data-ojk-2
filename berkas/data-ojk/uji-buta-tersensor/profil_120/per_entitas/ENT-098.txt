@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-098
+
+Deskripsi singkat: [platform] hadir sebagai salah satu pemain yang memanfaatkan teknologi untuk berinovasi dalam sektor finansial.
+
+Segmen pelanggan: Produk pinjaman mikro yang menyasar masyarakat di seluruh pelosok Indonesia.
+
+Calon pelanggan awal: Syarat pengguna: berusia 18 tahun, WNI, nomor telepon tetap dan aktif, pekerjaan/penghasilan tetap, memiliki rekening bank.
+
+Produk: Produk pinjaman multiguna tanpa agunan.
+
+Layanan: Layanan pinjaman digital tanpa agunan (multiguna) untuk kebutuhan sehari-hari hingga modal usaha produktif.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Ditujukan untuk pengguna yang berdomisili di dalam wilayah Republik Indonesia; layanan dapat dibatasi pada wilayah tertentu (syarat dan ketentuan, diakses 19 Des 2026).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga maksimal 0,3% per hari, PPN 11%, biaya tanda tangan elektronik (TTE); denda keterlambatan juga maksimal 0,3% per hari dan total bunga plus denda tidak melebihi 100% pokok.
+
+Struktur biaya: [kalimat tentang status regulator disamarkan] Biaya tanda tangan elektronik belum termasuk dalam simulasi (RIPLAY diakses 19 Des 2026).
+
+Tenor dan plafon: Limit [platform] Rp100.000 sampai Rp100.000.000; tenor 150 hari sampai 180 hari.
+
+Penanganan gagal bayar: [kalimat tentang status regulator disamarkan]
+
+Perlindungan data: Menyatakan kepatuhan pada UU PDP No. 27 Tahun 2022 tentang Perlindungan Data Pribadi demi keamanan dan kepercayaan pengguna.
+
+SDM: Direksi terdiri dari dua anggota, salah satunya Direktur Utama (keputusan RUPS 12 Maret [platform]).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

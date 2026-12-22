@@ -1,0 +1,834 @@
+{
+ "batch": "P4_3",
+ "entitas": [
+  {
+   "kode": "X016",
+   "nama_pt": "PT Digital Synergy Technology",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Profil Preqin (direktori pihak ketiga, bukan dokumen resmi) mencantumkan Established 2017 dan lokasi Jakarta untuk PT Digital Synergy Technology.",
+     "kutipan": "Established 2017",
+     "berkas": "X016__p2_preqin.txt",
+     "url": "https://www.preqin.com/data/profile/asset/pt-digital-synergy-technology/300883",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "calon_pelanggan_awal": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "produk": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "layanan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "saluran": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "wilayah": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "jenis_pendanaan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "pendapatan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "biaya": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "tenor_dan_plafon": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "rencana_gagal_bayar": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "rencana_data": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "rencana_sdm": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "alamat_kantor": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "pemegang_saham": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "cari: \"PT Digital Synergy Technology\" Rupiah Plus pinjaman (hanya halaman komunitas dan EMIS, tidak dipakai)",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "tkb90": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "sertifikasi": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "kontak_pengaduan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "akta_pendirian": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber X016 diperiksa (5 berkas: X016__p2_ch_profil.txt, X016__p2_infobelpro.txt, X016__p2_newall_ojk.txt, X016__p2_preqin.txt, X016__p2_sini.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: cari.py \"PT Digital Synergy Technology\" laporan keuangan dan pailit (hasil: EMIS, Preqin, sini.id, infobelpro, sikatabis; tidak ada LK atau putusan). Unduhan: sini.id (AHU-AH.01.03-0006673 dan TDPSE, tanpa LK), infobelpro, preqin, rupiahplus.com (arsip 0 tangkapan)."
+    ]
+   },
+   "catatan": "Hanya Newall (daftar OJK, edisi terakhir 8 April 2019) dan halaman Companies House yang kena verifikasi Cloudflare (tanpa isi). Pencarian web hanya menemukan halaman komunitas pihak ketiga (sikatabis) dan EMIS (berbayar); tidak dipakai karena bukan dokumen resmi."
+  },
+  {
+   "kode": "G029",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Direktori alamat pihak ketiga alamatperusahaan.my.id mencantumkan alamat PT Investdana Fintek Nusantara di Kencana Tower, Jl. Meruya Ilir No 88, Kembangan, Jakarta Barat.",
+     "kutipan": "KENCANA TOWER LT.7 SUITE F , BUSINESS PARK KEBON JERUK , JL MERUYA ILIR NO 88",
+     "berkas": "G029__p2_alamat_perusahaan.txt",
+     "url": "https://www.alamatperusahaan.my.id/jakarta/pt-investdana-fintek-nusantara/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "produk": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "wilayah": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "pendapatan": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "biaya": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "tenor_dan_plafon": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "rencana_gagal_bayar": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "rencana_data": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "rencana_sdm": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "pemegang_saham": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "tkb90": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "sertifikasi": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "kontak_pengaduan": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "akta_pendirian": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber G029 diperiksa (7 berkas: G029__p2_alamat_perusahaan.txt, G029__p2_bareksa_ojk.txt, G029__p2_detik_ojk.txt, G029__p2_jobindo.txt, G029__p2_kontan_154.txt, G029__p2_newall_investdana.txt, G029__tambahan_1.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan newall_investdana, alamat_perusahaan, jobindo, kontan_154, arsip ikredo.id/about 2019 (kosong), ikredo.id/faqs 2022 (kosong). Pencarian laporan keuangan menghasilkan profil direktori, tanpa LK."
+    ]
+   },
+   "catatan": "Sumber lengkap hanya artikel Bareksa dan Detik (berita) serta arsip FAQ ikredo.id yang kosong (79 byte). Tahun berdiri dan asosiasi sudah ada di isian, tidak ditimpa."
+  },
+  {
+   "kode": "X039",
+   "nama_pt": "PT Sinergi Mitra finansial",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Kredible (arsip Wayback 6 Agustus 2020) mencantumkan Vincent Tandanu sebagai Co-Founder & CEO, Karman Tandanu sebagai Komisaris Utama, dan Dewi Sentosa sebagai Komisaris. Syarat dan ketentuan arsip yang sama menyebut Kredible adalah PT Sinergi Mitra Finansial.",
+     "kutipan": "Vincent Tandanu Co-Founder & CEO ... Karman Tandanu Komisaris Utama ... Dewi Sentosa Komisaris",
+     "berkas": "X039__tentang_kami_tim_kredible.txt",
+     "url": "https://web.archive.org/web/20200806014830/https://www.kredible.co.id/tentang-kami/tim-kredible",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Halaman Hubungi Kami Kredible (arsip Wayback 6 Agustus 2020) mencantumkan alamat Plaza 89 Lt. 12, Jl. H.R Rasuna Said, Jakarta Selatan.",
+     "kutipan": "Plaza 89 Lt. 12 #19-20 Jl. H.R Rasuna Said Kav. X.7 No.6, Karet Kuningan, Setia Budi, Jakarta Selatan 12940",
+     "berkas": "X039__p2_wb_20200806_hubungi_kami.txt",
+     "url": "https://web.archive.org/web/20200806015025/https://www.kredible.co.id/tentang-kami/hubungi-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "wilayah": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "pendapatan": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "biaya": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "tenor_dan_plafon": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "rencana_gagal_bayar": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "tahun_berdiri": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "pemegang_saham": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "tkb90": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "sertifikasi": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "akta_pendirian": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber X039 diperiksa (13 berkas: X039__cara_kerja_karir.txt, X039__p2_cnbc_45_cabut_2021.txt, X039__p2_cnbc_daftar_2021.txt, X039__p2_putusan_ma.txt, X039__p2_wb_20200806_hubungi_kami.txt, X039__p2_wb_20200920_faq_2020.txt, X039__p2_wb_20200921_tentang_kami_2.txt, X039__p2_wb_20210118_about_us_2021.txt, X039__syarat_dan_ketentuan.txt, X039__tentang_kami_blog_140_investasi_di_jaman_now.txt, X039__tentang_kami_blog_143_cara_memaksimalkan_smartphon.txt, X039__tentang_kami_blog_147_cara_membuat_laporan_keuanga.txt, X039__tentang_kami_tim_kredible.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback tentang-kami-2 2020, hubungi-kami 2020, faq 2020, about-us 2021 (versi Kredible Singapura, ditolak). Putusan MA: Direktori Putusan memakai captcha, tidak dikutip."
+    ]
+   },
+   "catatan": "Identitas perusahaan dicek dari syarat dan ketentuan arsip 6 Agustus 2020 (PT Sinergi Mitra Finansial). Data direksi berasal dari halaman tim arsip 2020, bukan data terkini."
+  },
+  {
+   "kode": "S004",
+   "nama_pt": "PT Duha Madani Syariah",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Halaman Margin/Biaya Duha Syariah (arsip Wayback 23 Des 2018) mencantumkan margin pembiayaan maksimal flat 2% per bulan dan tidak ada biaya administrasi, pendaftaran, atau keterlambatan. Ini margin yang dibebankan kepada penerima pembiayaan; angka pendapatan perusahaan tidak disebut.",
+     "kutipan": "Margin Pembiayaan : Flat 2% per bulan (Maksimal)",
+     "berkas": "S004__margin_biaya.txt",
+     "url": "https://web.archive.org/web/20181223043641/http://www.duhasyariah.com:80/margin-biaya",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Halaman Kontak Kami Duha Syariah (arsip Wayback 22 Des 2018) mencantumkan alamat di SCBD, Jl. Jend. Sudirman Kav. 52-53, Jakarta.",
+     "kutipan": "Office 8 Lt.31 SCBD Lot 28 Jl. Jend.Sudirman Kav.52-53",
+     "berkas": "S004__p2_wb_20181222_kontak_2018.txt",
+     "url": "https://web.archive.org/web/20181222151542/http://www.duhasyariah.com:80/kontak-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tenor_dan_plafon": [
+     "berkas S004 diperiksa: syarat dan ketentuan dan uji_e999fd67 hanya menyebut plafon tanpa angka tenor; limit Rp 20.000.000 hanya ada di salinan dataset entitas tanpa URL, ditolak"
+    ],
+    "rencana_sdm": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "tahun_berdiri": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "pemegang_saham": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ],
+    "akta_pendirian": [
+     "berkas sumber S004 diperiksa (9 berkas: S004__kebijakan_privasi.txt, S004__margin_biaya.txt, S004__p2_uji_e999fd67.txt, S004__p2_wb_20181220_tentang_kami_2018.txt, S004__p2_wb_20181222_faq_2018.txt, S004__p2_wb_20181222_kontak_2018.txt, S004__p2_wb_20181222_privasi_2018.txt, S004__resiko_pendanaan.txt, S004__syarat_ketentuan.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip duhasyariah.com (6 tangkapan): unduhan tentang-kami 2018, kontak 2018, faq 2018, kebijakan privasi 2018."
+    ]
+   },
+   "catatan": "Margin dari halaman arsip 2018; kebijakan saat ini mungkin berbeda. Tidak ada direksi atau akta di berkas sumber."
+  },
+  {
+   "kode": "X003",
+   "nama_pt": "PT Artha Simo Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "tenor_dan_plafon": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "rencana_sdm": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "tahun_berdiri": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "pemegang_saham": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "tkb90": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "sertifikasi": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "akta_pendirian": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber X003 diperiksa (3 berkas: X003__p2_daftar_ojk_10jan2021.txt, X003__p2_riwayat_newall.txt, X003__p2_wb_20190131_beranda_2019.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip cankul.com dan cankul.co.id 0 tangkapan (jalan buntu)."
+    ]
+   },
+   "catatan": "Berkas sumber (daftar OJK 10 Jan 2021, riwayat Newall, beranda Wayback 2019) tidak memuat tenor, plafon, atau pengurus."
+  },
+  {
+   "kode": "X023",
+   "nama_pt": "PT Kapital Boost Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Kapital Boost (arsip Wayback 17 Sep 2019) mencantumkan Ronald Wijaya sebagai Direktur Utama dan Erly Witoyo sebagai Komisaris.",
+     "kutipan": "Ronald Wijaya Direktur Utama ... Erly Witoyo Komisaris",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "pemegang_saham": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "sertifikasi": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "akta_pendirian": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber X023 diperiksa (12 berkas: X023__blog_cara_mengatur_keuangan_untuk_usaha_kecil_mene.txt, X023__blog_kebijakan_ojk_untuk_fintech_pinjaman_online.txt, X023__blog_keuntungan_dari_investasi_syariah.txt, X023__lp_syarat_dan_ketentuan.txt, X023__p2_media_kumparan.txt, X023__p2_riwayat_newall.txt, X023__p2_wb_20190917_faq_2019.txt, X023__p2_wb_20190917_kontak_kami_2019.txt, X023__p2_wb_20190917_tentang_kami_2019.txt, X023__p2_wb_20191210_pembiayaan_syariah_2019.txt, X023__p2_wb_20240913_syarat_2024.txt, X023__p2_wb_20240913_tentang_kami_2024.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback kontak-kami 2019, faq 2019, lp/tentang-kami 2024, lp/syarat-dan-ketentuan 2024. Kebijakan aduan PDF 2022 gagal diambil."
+    ]
+   },
+   "catatan": "Identitas PT Kapital Boost Indonesia dari halaman Tentang Kami dan catatan kaki situs 2019 (kata 'PT Kapital Boost Indonesia' ada di berkas X023_pt_kapital_boost_indonesia.txt). Data pengurus arsip 2019."
+  },
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Lahan Sikam (sejarah perusahaan, arsip Wayback 12 Apr 2024) menyebut berdiri sejak 17 Februari 2018 berdasarkan Akta Pendirian No. 01 yang dibuat di hadapan Notaris Merlia Diaz Endika, SH., M.Kn. Nomor pengesahan Menteri Hukum tidak tercantum.",
+     "kutipan": "Berdiri sejak 17 Februari 2018 (berdasarkan Akta Pendirian No. 01 yang dibuat dihadapan Notaris Merlia Diaz Endika SH., M.Kn )",
+     "berkas": "S035__p2_wb_20240412_sejarah.txt",
+     "url": "https://web.archive.org/web/20240412150126/https://lahansikam.co.id/sejarah",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "direksi_komisaris"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas S035 diperiksa: bagi hasil di syarat dan ketentuan (6.2 dan 6.3) adalah keuntungan Pendana, bukan pendapatan perusahaan; ditolak"
+    ],
+    "pemegang_saham": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "kinerja_penyaluran": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "sertifikasi": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "mitra_kerja_sama": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber S035 diperiksa (12 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Laporan keuangan audit PDF (2019-2024) gagal diambil: Wayback dan langsung mengembalikan teks kosong."
+    ]
+   },
+   "catatan": "Sumber ISO 27001 dan keanggotaan AFPI hanya ada di salinan dataset entitas tanpa URL sumber, sehingga tidak dipakai. Pendapatan: bagi hasil di syarat dan ketentuan adalah keuntungan Pendana, bukan pendapatan perusahaan."
+  },
+  {
+   "kode": "S065",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Modal Nasional (arsip Wayback 27 Jan 2023) menyebut Even sebagai Direktur Utama PT Solusi Teknologi Finansial dengan saham 72%, dan Frekartini J P. sebagai Direktur dengan saham 25%.",
+     "kutipan": "Even seorang Direktur Utama di PT. Solusi Teknologi Finansial sekaligus pemegang saham terbesar 72% ... Frekartini J P. seorang Direktur di PT. Solusi Teknologi Finansial sekaligus pemegang saham sebanyak 25%",
+     "berkas": "S065__p2_wb_20230127_about_us_2023.txt",
+     "url": "https://web.archive.org/web/20230127101739/https://www.modalnasional.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ],
+    "tahun_berdiri": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ],
+    "akta_pendirian": [
+     "berkas sumber S065 diperiksa (10 berkas: S065__live_01.txt, S065__live_02.txt, S065__live_03.txt, S065__live_04.txt, S065__live_05.txt, S065__live_06.txt, S065__p2_wb_20190301_tentang_2019.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20230127_faq_2023.txt, S065__riplay.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about-us 2023, faq 2023, tentang 2019."
+    ]
+   },
+   "catatan": "Pengumuman Direksi (27 Okt 2023) memuat perubahan pemegang saham tetapi tidak menyebut nama direksi maupun rencana SDM."
+  },
+  {
+   "kode": "X013",
+   "nama_pt": "PT Digilend Mobile Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "pemegang_saham": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "direksi_komisaris": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "akta_pendirian": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ],
+    "putusan_pengadilan": [
+     "berkas sumber X013 diperiksa (6 berkas: X013__contact.txt, X013__p2_daftar_ojk_10jan2021.txt, X013__p2_riwayat_newall.txt, X013__p2_wb_20191214_faq_2019.txt, X013__p2_wb_20191214_faq_2019_ulang.txt, X013__p2_wb_20250331_about_2025.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2025 dan faq 2019 (arsip). Halaman about 2025 memuat TKB90 96.36 (bukan isian kosong)."
+    ]
+   },
+   "catatan": "Isian inti sudah lengkap. Nama direksi (Achmad Riyandi, Otto Satrya Djauhari) hanya ada di salinan dataset entitas tanpa URL sumber, sehingga tidak dipakai. Berkas contact.txt berisi halaman spam (farcast.id) dan diabaikan."
+  },
+  {
+   "kode": "S081",
+   "nama_pt": "PT Stanford Teknologi Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami PinjamDuit (arsip Wayback 22 Agu 2019) mencantumkan Jun Zhang sebagai Direktur Utama, Billy Jhon Aziz sebagai Direktur, dan Hendri sebagai Komisaris, dengan dasar RUPS 12 Maret 2019.",
+     "kutipan": "Direktur Utama Jun Zhang Direktur Billy Jhon Aziz ... Hendri Komisaris",
+     "berkas": "S081__about_html.txt",
+     "url": "https://web.archive.org/web/20190822073116/https://www.pinjamduit.co.id/about.html",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas sumber S081 diperiksa (18 berkas: S081__about_html.txt, S081__aboutus_html.txt, S081__live_01.txt, S081__live_02.txt, S081__live_03.txt, S081__live_04.txt, S081__live_05.txt, S081__live_06.txt, S081__live_07.txt, S081__live_08.txt, S081__live_09.txt, S081__live_10.txt, S081__live_11.txt, S081__p2_wb_20191215_aboutus_2019.txt, S081__p2_wb_20210731_about_lk_2021.txt, S081__p2_wb_20210731_lk_2020_viewer.txt, S081__p2_wb_20220810_lk_2021_viewer.txt, S081__p2_wb_20231004_lk2022_viewer.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2021 (akta pernyataan 26 Feb 2020 bukan akta pendirian), aboutUs 2019, LK 2020 dan LK 2021 (viewer PDF.js, tanpa isi angka). about 2025 gagal."
+    ],
+    "modal_disetor_aktual": [
+     "berkas sumber S081 diperiksa (18 berkas: S081__about_html.txt, S081__aboutus_html.txt, S081__live_01.txt, S081__live_02.txt, S081__live_03.txt, S081__live_04.txt, S081__live_05.txt, S081__live_06.txt, S081__live_07.txt, S081__live_08.txt, S081__live_09.txt, S081__live_10.txt, S081__live_11.txt, S081__p2_wb_20191215_aboutus_2019.txt, S081__p2_wb_20210731_about_lk_2021.txt, S081__p2_wb_20210731_lk_2020_viewer.txt, S081__p2_wb_20220810_lk_2021_viewer.txt, S081__p2_wb_20231004_lk2022_viewer.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2021 (akta pernyataan 26 Feb 2020 bukan akta pendirian), aboutUs 2019, LK 2020 dan LK 2021 (viewer PDF.js, tanpa isi angka). about 2025 gagal."
+    ],
+    "tkb90": [
+     "berkas sumber S081 diperiksa (18 berkas: S081__about_html.txt, S081__aboutus_html.txt, S081__live_01.txt, S081__live_02.txt, S081__live_03.txt, S081__live_04.txt, S081__live_05.txt, S081__live_06.txt, S081__live_07.txt, S081__live_08.txt, S081__live_09.txt, S081__live_10.txt, S081__live_11.txt, S081__p2_wb_20191215_aboutus_2019.txt, S081__p2_wb_20210731_about_lk_2021.txt, S081__p2_wb_20210731_lk_2020_viewer.txt, S081__p2_wb_20220810_lk_2021_viewer.txt, S081__p2_wb_20231004_lk2022_viewer.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2021 (akta pernyataan 26 Feb 2020 bukan akta pendirian), aboutUs 2019, LK 2020 dan LK 2021 (viewer PDF.js, tanpa isi angka). about 2025 gagal."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber S081 diperiksa (18 berkas: S081__about_html.txt, S081__aboutus_html.txt, S081__live_01.txt, S081__live_02.txt, S081__live_03.txt, S081__live_04.txt, S081__live_05.txt, S081__live_06.txt, S081__live_07.txt, S081__live_08.txt, S081__live_09.txt, S081__live_10.txt, S081__live_11.txt, S081__p2_wb_20191215_aboutus_2019.txt, S081__p2_wb_20210731_about_lk_2021.txt, S081__p2_wb_20210731_lk_2020_viewer.txt, S081__p2_wb_20220810_lk_2021_viewer.txt, S081__p2_wb_20231004_lk2022_viewer.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2021 (akta pernyataan 26 Feb 2020 bukan akta pendirian), aboutUs 2019, LK 2020 dan LK 2021 (viewer PDF.js, tanpa isi angka). about 2025 gagal."
+    ],
+    "akta_pendirian": [
+     "berkas sumber S081 diperiksa (18 berkas: S081__about_html.txt, S081__aboutus_html.txt, S081__live_01.txt, S081__live_02.txt, S081__live_03.txt, S081__live_04.txt, S081__live_05.txt, S081__live_06.txt, S081__live_07.txt, S081__live_08.txt, S081__live_09.txt, S081__live_10.txt, S081__live_11.txt, S081__p2_wb_20191215_aboutus_2019.txt, S081__p2_wb_20210731_about_lk_2021.txt, S081__p2_wb_20210731_lk_2020_viewer.txt, S081__p2_wb_20220810_lk_2021_viewer.txt, S081__p2_wb_20231004_lk2022_viewer.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: unduhan Wayback about 2021 (akta pernyataan 26 Feb 2020 bukan akta pendirian), aboutUs 2019, LK 2020 dan LK 2021 (viewer PDF.js, tanpa isi angka). about 2025 gagal."
+    ]
+   },
+   "catatan": "Akta pernyataan pemegang saham 20 Maret 2018 (nomor 28) bukan akta pendirian sehingga tidak dipakai. Laporan keuangan 2022 hanya tersimpan sebagai pembungkus PDF.js tanpa isi angka."
+  },
+  {
+   "kode": "S053",
+   "nama_pt": "PT Inclusive Finance Group",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Danacita (diakses 19 Des 2026) mencantumkan Alfonsus Dwianto Wibowo sebagai Direktur Utama, Naga Tan sebagai Komisaris Utama, dan Isabella Yonathan sebagai Komisaris. Halaman yang sama menyebut PT Inclusive Finance Group sebagai perusahaan yang dimaksud.",
+     "kutipan": "Alfonsus Dwianto Wibowo Direktur Utama ... Naga Tan Komisaris Utama ... Isabella Yonathan Komisaris",
+     "berkas": "S053__live_02.txt",
+     "url": "https://danacita.co.id/company/about-us/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "berkas sumber S053 diperiksa (21 berkas: S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt, S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt, S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt, S053__blog_tag_biaya_productzilla.txt, S053__live_01.txt, S053__live_02.txt, S053__live_03.txt, S053__live_04.txt, S053__live_05.txt, S053__live_06.txt, S053__live_07.txt, S053__live_08.txt, S053__live_09.txt, S053__live_10.txt, S053__live_11.txt, S053__live_12.txt, S053__live_13.txt, S053__p2_karir_live.txt, S053__p2_kontak_live.txt, S053__p2_privasi_live.txt, S053__p2_syarat_live.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip danacita.co.id 0 tangkapan (hanya halaman live). Live syarat-dan-ketentuan, kebijakan-privasi, hubungi-kami, karir mengembalikan halaman 404 'kehilangan kamu', tidak dikutip."
+    ],
+    "tkb90": [
+     "berkas sumber S053 diperiksa (21 berkas: S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt, S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt, S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt, S053__blog_tag_biaya_productzilla.txt, S053__live_01.txt, S053__live_02.txt, S053__live_03.txt, S053__live_04.txt, S053__live_05.txt, S053__live_06.txt, S053__live_07.txt, S053__live_08.txt, S053__live_09.txt, S053__live_10.txt, S053__live_11.txt, S053__live_12.txt, S053__live_13.txt, S053__p2_karir_live.txt, S053__p2_kontak_live.txt, S053__p2_privasi_live.txt, S053__p2_syarat_live.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip danacita.co.id 0 tangkapan (hanya halaman live). Live syarat-dan-ketentuan, kebijakan-privasi, hubungi-kami, karir mengembalikan halaman 404 'kehilangan kamu', tidak dikutip."
+    ],
+    "laporan_keuangan": [
+     "berkas sumber S053 diperiksa (21 berkas: S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt, S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt, S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt, S053__blog_tag_biaya_productzilla.txt, S053__live_01.txt, S053__live_02.txt, S053__live_03.txt, S053__live_04.txt, S053__live_05.txt, S053__live_06.txt, S053__live_07.txt, S053__live_08.txt, S053__live_09.txt, S053__live_10.txt, S053__live_11.txt, S053__live_12.txt, S053__live_13.txt, S053__p2_karir_live.txt, S053__p2_kontak_live.txt, S053__p2_privasi_live.txt, S053__p2_syarat_live.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip danacita.co.id 0 tangkapan (hanya halaman live). Live syarat-dan-ketentuan, kebijakan-privasi, hubungi-kami, karir mengembalikan halaman 404 'kehilangan kamu', tidak dikutip."
+    ],
+    "akta_pendirian": [
+     "berkas sumber S053 diperiksa (21 berkas: S053__blog_cicil_biaya_housing_fee_kuliah_luar_negeri_ka.txt, S053__blog_pmb_universitas_esa_unggul_2026_informasi_car.txt, S053__blog_pmb_universitas_pasundan_2026_informasi_cara_.txt, S053__blog_tag_biaya_productzilla.txt, S053__live_01.txt, S053__live_02.txt, S053__live_03.txt, S053__live_04.txt, S053__live_05.txt, S053__live_06.txt, S053__live_07.txt, S053__live_08.txt, S053__live_09.txt, S053__live_10.txt, S053__live_11.txt, S053__live_12.txt, S053__live_13.txt, S053__p2_karir_live.txt, S053__p2_kontak_live.txt, S053__p2_privasi_live.txt, S053__p2_syarat_live.txt), grep kata kunci terkait: tidak ada kutipan memadai",
+     "Putaran 2: arsip danacita.co.id 0 tangkapan (hanya halaman live). Live syarat-dan-ketentuan, kebijakan-privasi, hubungi-kami, karir mengembalikan halaman 404 'kehilangan kamu', tidak dikutip."
+    ]
+   },
+   "catatan": "Danacita adalah merek dari PT Inclusive Finance Group (dikonfirmasi halaman yang sama). Akta pendirian dan laporan keuangan perusahaan tidak tersimpan; akta yang disebut di halaman adalah milik PT Nuansa Digital Indonesia (pemegang 15%), bukan target."
+  }
+ ]
+}

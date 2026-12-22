@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-061
+
+Deskripsi singkat: Penyedia pinjaman karyawan yang bermitra dengan perusahaan rekanan untuk kebutuhan keuangan mendesak.
+
+Segmen pelanggan: Pemberi pinjaman berupa orang perseorangan, badan hukum, badan usaha, atau lembaga internasional.
+
+Calon pelanggan awal: Karyawan dari perusahaan yang bermitra dengan [platform].
+
+Produk: Pinjaman karyawan dan pembiayaan invoice.
+
+Layanan: Pemberi dana mengisi formulir preferensi, lalu platform mendanai pinjaman secara otomatis.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Persyaratan peminjam: WNI usia 18-65 tahun yang menetap di Indonesia (cakupan provinsi tidak dirinci); kantor pusat di Jakarta Selatan.
+
+Jenis pendanaan: Produktif: portofolio pinjaman difokuskan membantu pengusaha berpenghasilan rendah.
+
+Sumber pendapatan: Peminjam membayar biaya layanan fasilitas pinjaman dan biaya lain kepada [platform].
+
+Struktur biaya: Laporan laba rugi komprehensif tahun buku 2025 (jutaan rupiah): pendapatan 24.251; beban (11.176); lain-lain (3.226); jumlah laba komprehensif tahun berjalan 9.893; opini audit wajar tanpa pengecualian. Rincian beban per pos tidak tersedia.
+
+Tenor dan plafon: Jangka waktu pembayaran 1-36 bulan (RIPLAY); beranda: tenor hingga 12 bulan dan limit pinjaman hingga Rp5 miliar; simulasi tenor 1, 3, 12 bulan.
+
+Penanganan gagal bayar: Saat peminjam gagal bayar, [platform] memberi peringatan berupa surat teguran.
+
+Perlindungan data: Data pribadi dirahasiakan dan hanya dipakai untuk pemberian fasilitas pinjaman.
+
+SDM: [nama] mengacu pada pejabat dan/atau pegawai yang resmi terdaftar; jumlahnya tidak tercantum.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

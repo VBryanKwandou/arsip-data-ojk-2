@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-048
+
+Deskripsi singkat: Perusahaan tekfin berbasis peer to peer lending (P2P Lending).
+
+Segmen pelanggan: Pendana yang ingin memberikan dampak sosial.
+
+Calon pelanggan awal: Pelaku UMKM yang membutuhkan pembiayaan.
+
+Produk: Fasilitas pinjaman untuk usaha produktif dengan limit hingga Rp 2 Milyar.
+
+Layanan: Digitalisasi [platform] produktif melalui kolaborasi berbagai badan usaha.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Jangkauan UMKM di seluruh Indonesia.
+
+Jenis pendanaan: Produktif: [platform] pinjaman untuk mendukung pelaku usaha ekonomi lokal.
+
+Sumber pendapatan: Tingkat bunga peminjam 1,7% - 2,5% per bulan (flat); biaya admin 0,5% - 5% per pencairan pinjaman; total biaya tidak melebihi bunga flat 0,4% per hari (kode etik AFPI).
+
+Struktur biaya: Laporan keuangan 2025 (Rupiah; kolom 2025 dan 2024): pendapatan 1.817.570.170 (3.408.272.856); beban pokok pendapatan (409.708.667) (322.331.357); beban umum dan administrasi (2.618.346.439) (2.061.708.782); beban lain-lain (2.149.226.258) (1.311.312).
+
+Tenor dan plafon: Limit pinjaman hingga Rp 2 Milyar; tenor tidak disebut.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.
+
+Perlindungan data: Data pribadi pengguna diakses dan digunakan atas persetujuan masing-masing pengguna.
+
+SDM: [nama], Direktur Utama (pengalaman 13+ tahun); [nama], Direktur (pengalaman 15+ tahun, mantan Direktur Operasional).
+
+Modal disetor (laporan keuangan): Modal dasar, ditempatkan dan disetor penuh Rp 3.500.480.860 (1.000.000 saham Seri A, 2.260.000 Seri B, 667.730 Seri C) pada laporan keuangan 2025; tambahan modal disetor Rp 21.500.000.000; total ekuitas Rp24,48 miliar.
+

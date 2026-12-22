@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-038
+
+Deskripsi singkat: Perusahaan bukan perusahaan pembiayaan; konsepnya peer-to-peer lending dengan pinjaman diberikan langsung oleh pemberi pinjaman.
+
+Segmen pelanggan: Segmen: [platform] rantai pasok (supply chain financing) kepada supplier/vendor dan jaringan distributor/retail/outlet dengan model kemitraan.
+
+Calon pelanggan awal: Calon peminjam: supplier/vendor serta jaringan distributor/retail/outlet dalam komunitas rantai pasok.
+
+Produk: Produk [platform] yang tercantum antara lain Invoice Financing.
+
+Layanan: Layanan: P2P lending berfokus pada supply chain financing; menghubungkan peminjam individu/institusi dengan pemberi dana, bunga kompetitif dan tenor fleksibel.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: Situs [platform]: perusahaan tidak membebankan biaya apa pun kepada pengguna untuk layanan pengaduan. Tarif pinjaman tidak tercantum dalam teks yang tersimpan.
+
+Tenor dan plafon: Tenor pengembalian pinjaman beserta bunga ditentukan di deskripsi masing-masing target pinjaman; angka tidak tercantum.
+
+Penanganan gagal bayar: Data dapat diberikan kepada lembaga keuangan, biro penilai kredit, dan agen penagihan yang terikat kerahasiaan.
+
+Perlindungan data: [platform] mengupayakan sewajarnya agar setiap karyawannya tidak terlibat dalam kegiatan jual beli Data Pribadi pengguna kepada pihak mana pun.
+
+SDM: Komisaris Yoel Setiawan Iskandar; Direktur Wenny Marlina Siahaan (perbankan, fintech, manajemen risiko, ALM); Direktur Nehru Sanjaya (collection, manajemen risiko, operasional, >15 tahun).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

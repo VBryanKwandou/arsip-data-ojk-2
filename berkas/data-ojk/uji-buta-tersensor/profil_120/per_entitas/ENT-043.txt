@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-043
+
+Deskripsi singkat: Memberi kemudahan bagi pekerja dan pegawai untuk mendapatkan pinjaman.
+
+Segmen pelanggan: Pegawai tetap perusahaan mitra dengan gaji tetap.
+
+Calon pelanggan awal: Karyawan yang sedang membutuhkan pinjaman dana.
+
+Produk: Layanan [platform] dan peminjaman.
+
+Layanan: Dana pinjaman ditransfer langsung dari rekening virtual pemberi pinjaman ke rekening bank peminjam.
+
+Saluran: Pendaftaran online melalui situs [platform].[situs].
+
+Wilayah: Pengguna wajib berdomisili di wilayah Indonesia (WNI, usia 18-55 tahun).
+
+Jenis pendanaan: Konsumen: pinjaman untuk karyawan dengan angsuran dipotong dari gaji.
+
+Sumber pendapatan: Biaya penyelenggaraan (administrasi dan provisi) serta biaya asuransi dikenakan saat pengajuan pinjaman.
+
+Struktur biaya: Laporan audit 2023 (2022): pendapatan Rp23.394.624.632 (Rp5.006.210.977); beban pemasaran Rp(80.000.000) (-); beban administrasi dan umum Rp(20.379.540.001) (Rp(4.324.098.559)). Catatan: urutan kolom diasumsikan tahun berjalan di kolom pertama.
+
+Tenor dan plafon: Pinjaman maksimal 4 kali pendapatan calon peminjam dengan tenor maksimal 12 bulan.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.
+
+Perlindungan data: Data pribadi tidak diperjualbelikan kepada pihak mana pun.
+
+SDM: Didirikan oleh tim dengan latar belakang bisnis, keuangan, dan IT.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 6.000 lembar saham, nilai nominal Rp1.000.000 per saham = Rp6.000.000.000 (tahun buku 2023; tercatat sama untuk 2024, modal dasar 6.000 lembar pada laporan 2024).
+

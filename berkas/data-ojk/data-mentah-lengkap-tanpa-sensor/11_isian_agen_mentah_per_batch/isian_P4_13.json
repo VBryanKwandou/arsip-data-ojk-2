@@ -1,0 +1,697 @@
+{
+ "batch": "P4_13",
+ "entitas": [
+  {
+   "kode": "G021",
+   "nama_pt": "PT Dynamic Credit Asia",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Pengumuman OJK tentang pemberian surat tanda bukti terdaftar bagi PT Dynamic Credit Asia sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (halaman pengumuman ojk.go.id, tanpa tanggal di berkas).",
+     "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Dynamic Credit Asia sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi.",
+     "berkas": "G021__p2_ojk_stb_2019.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Dynamic-Credit-Asia-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-Berbasis-TI.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "produk": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "layanan": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "wilayah": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pendapatan": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "biaya": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_data": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tkb90": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "periksa.py grep G021 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Hanya berkas lama (newall, OJK 2017/2018/2021, arsip goena.id 2020). Tidak ada dokumen akta, direksi, atau LK. Dynamic Credit Asia gagal, tidak ada putusan yang ditemukan di berkas yang ada; putusan_pengadilan belum dicari di web pada batch ini."
+  },
+  {
+   "kode": "X040",
+   "nama_pt": "PT Smart Karya Digital",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "produk": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "layanan": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "wilayah": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pendapatan": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "biaya": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_data": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tkb90": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "periksa.py grep X040 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas hanya daftar OJK 2 Sep 2021 dan satu blog arsip finanku.com (2021). Tidak ada halaman tentang kami, LK, atau akta. Isian lain tidak terisi."
+  },
+  {
+   "kode": "X009",
+   "nama_pt": "PT Coco Digital Technology",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tkb90": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "periksa.py grep X009 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas arsip kotakkoin.id 2020 (kontak, FAQ, syarat) dan CNBC 2021 tentang pencabutan 5 pinjol. Kontak dan syarat tidak memuat wilayah, rencana gagal bayar, atau rencana SDM. Entitas X: tidak ada putusan atau LK yang dikutip."
+  },
+  {
+   "kode": "A003",
+   "nama_pt": "PT Pinduit Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "wilayah": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pendapatan": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "biaya": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_data": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas aktif pintek.id (arsip 2019 tentang kami, kebijakan privasi 2024, blog 2025). Halaman tentang kami 2019 memuat nama Komisaris dan Direksi, tetapi formatnya tidak memberi pasangan nama-jabatan yang bisa dikutip dengan minimal 15 karakter per potongan. Pemegang saham 2019 menulis 'PT Pintek Digital Indonesia', beda dengan nama PT entitas (PT Pinduit Teknologi Indonesia), sehingga ditolak."
+  },
+  {
+   "kode": "G015",
+   "nama_pt": "PT PAM Finansial Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Pada arsip Wayback 29 Juli 2021 halaman about-us Kontanku: Christoper Sumasto Tjia (Komisaris Utama), Leonardus Sutarman (Komisaris), Trisno Susanto (Direktur Utama), Bona Budhisurya (Direktur). Halaman tidak menyebut nama PT; keterkaitan lewat merek Kontanku sesuai daftar entitas.",
+     "kutipan": "Sebagai Komisaris Utama di Kontanku, Christoper Sumasto memiliki sebuah ... Sutarman yang menjabat sebagai Komisaris di Kontanku ... Bona Budhisurya yang menjabat sebagai Direktur Kontanku",
+     "berkas": "G015__about_us.txt",
+     "url": "https://web.archive.org/web/20210729054348/https://kontanku.id/about-us",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "periksa.py grep G015 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Direksi dan komisaris dikutip dari arsip about-us. Trisno Susanto (Direktur Utama) tidak dikutip karena potongan namanya kurang dari 15 karakter. Nama PT tidak tertulis pada halaman; keterkaitan lewat merek Kontanku."
+  },
+  {
+   "kode": "S070",
+   "nama_pt": "PT Kreditku Teknologi Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Kredinesia (PT Kreditku Teknologi Indonesia) didirikan dengan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018, disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01 Tahun 2018 (sumber: halaman kebijakan privasi/perlindungan data situs resmi).",
+     "kutipan": "didirikan berdasarkan Akta Pendirian Perseroan Nomor 01 tanggal 5 Maret 2018 dan telah disahkan Kementerian Hukum dan HAM dengan Nomor AHU-0015288.AH.01.01. Tahun 2018",
+     "berkas": "S070__live_04.txt",
+     "url": "https://compliance-h5.kredinesia.id/privacyProtocol",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tkb90": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep S070 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Akta pendirian dikutip dari halaman privasi situs resmi. Wilayah dan rencana SDM tidak ditemukan pada berkas live yang ada."
+  },
+  {
+   "kode": "S046",
+   "nama_pt": "PT Fintek Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "sertifikasi",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas lengkap (live, LK PDF 2020-2025 dan OCR, riplay, artikel). Kantor pusat hanya disebut tanpa alamat di potongan yang dicek. Direksi dan akta tidak ditemukan pada halaman profil live_04. Wilayah dan rencana SDM belum ditemukan."
+  },
+  {
+   "kode": "G006",
+   "nama_pt": "PT Crowde Membangun Bangsa",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "putusan_pengadilan": [
+     "periksa.py grep G006 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas OJK siaran pers pencabutan CIU PT Crowde Membangun Bangsa dan direktori 7 Nov 2025 ada, tetapi batch ini tidak menambah isian. Rencana SDM tidak ditemukan. Domain live juragan69.bayern bukan milik entitas dan tidak dipakai."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direktur Keuangan AdaKami: Valentina Juveline (disebut pada agenda 26 Agustus 2026 di halaman about situs adakami.id).",
+     "kutipan": "Ibu Valentina Juveline, Direktur Keuangan AdaKami",
+     "berkas": "S064__live_03.txt",
+     "url": "https://www.adakami.id/about/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "tkb90": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Direksi dari halaman about situs adakami.id. Pemegang saham hanya judul 'Informasi Pemegang Saham' tanpa data. Nama PT pada halaman tidak diverifikasi; keterkaitan lewat merek AdaKami."
+  },
+  {
+   "kode": "A004",
+   "nama_pt": "PT Simplefi Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "sertifikasi": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas aktif awantunai.co.id (arsip 2024). Halaman tentang kami memuat nama dan bio tim, namun pemetaan nama ke jabatan tidak jelas, sehingga tidak dikutip. Modal dan akta belum ditemukan."
+  },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Komisaris: Leonardus Soewandi Chairi. Direktur Utama: Dwi Novy Wildany (Direktur Utama PT. Fintegra Homido Indonesia). Tanggal data tidak tercantum di halaman; diambil dari halaman Tentang Perusahaan situs fintag.id.",
+     "kutipan": "Leonardus Soewandi Chairi ... Dwi Novy Wildany ... Menjabat sebagai Direktur Utama PT. Fintegra Homido Indonesia.",
+     "berkas": "S054__live_04.txt",
+     "url": "https://fintag.id/tentang-perusahaan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Akta pendirian sumber 'FINTEGRA ... akta pendirian nomor 01 tahun 2016' tidak dipakai karena halaman juga memuat holding terpisah (berdiri 2019). Pemegang saham (PT. Khatulistiwa Alam Bahari 99,9%) tidak dipakai karena pemegang saham holding dan entitas belum dipastikan. LK PDF (file 790 B) tidak memuat isi."
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa.py grep S031 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep S031 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ],
+    "akta_pendirian": [
+     "periksa.py grep S031 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
+    ]
+   },
+   "catatan": "Berkas LK audit 2022 dan 2023 (PDF dan OCR) ada, tetapi batch ini tidak mengutip akta atau direksi dari LK tersebut. Halaman jajaran direksi hanya berupa menu."
+  }
+ ]
+}

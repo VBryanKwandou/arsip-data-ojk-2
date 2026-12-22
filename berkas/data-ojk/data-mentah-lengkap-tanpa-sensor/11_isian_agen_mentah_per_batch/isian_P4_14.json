@@ -1,0 +1,670 @@
+{
+ "batch": "P4_14",
+ "entitas": [
+  {
+   "kode": "G022",
+   "nama_pt": "PT Finlink Technology Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "G022__privacy_policy.txt (arsip 2021 Rupiahone: situs ini menyajikan informasi game dan teknologi, bukan layanan pinjaman; ditolak)",
+     "G022__p2_newall_status.txt (direktori pihak ketiga, hanya status daftar OJK)",
+     "G022__p2_ojk_daftar_6apr2021.txt (hanya nama dan situs di daftar OJK)"
+    ],
+    "calon_pelanggan_awal": [
+     "G022__privacy_policy.txt (situs game/teknologi, ditolak)",
+     "periksa grep G022 pinjaman|peminjam|syarat (0 hasil relevan)"
+    ],
+    "produk": [
+     "G022__privacy_policy.txt (ditolak, bukan produk pinjaman)",
+     "G022__p2_cnbc_dicabut_2021.txt (hanya daftar 7 pinjol yang dicabut; Rupiah One tidak termasuk)"
+    ],
+    "layanan": [
+     "G022__p2_newall_status.txt (tidak ada layanan)",
+     "G022__p2_cnbc_dicabut_2021.txt (tidak menyebut layanan Rupiah One)"
+    ],
+    "wilayah": [
+     "periksa grep G022 wilayah|provinsi|seluruh Indonesia (0 hasil)"
+    ],
+    "pendapatan": [
+     "periksa grep G022 pendapatan|laba rugi (0 hasil)"
+    ],
+    "biaya": [
+     "periksa grep G022 biaya|provisi (0 hasil)"
+    ],
+    "tenor_dan_plafon": [
+     "periksa grep G022 tenor|plafon (0 hasil)"
+    ],
+    "rencana_gagal_bayar": [
+     "G022__p2_cnbc_dicabut_2021.txt (hanya alasan pencabutan umum OJK, tidak spesifik rencana)"
+    ],
+    "rencana_data": [
+     "G022__privacy_policy.txt (ditolak, bukan kebijakan layanan pinjaman)"
+    ],
+    "rencana_sdm": [
+     "periksa grep G022 karyawan|rekrut (0 hasil)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Finlink Technology Indonesia\" putusan pailit (hanya hasil lowongan kerja Glints)"
+    ],
+    "akta_pendirian": [
+     "periksa grep G022 Akta|Notaris|AHU (0 hasil)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep G022 direktur|komisaris (0 hasil)"
+    ]
+   },
+   "catatan": "Arsip rupiahone.co.id (2021) menampilkan situs game dan teknologi, sedangkan nama aplikasi Rupiah One sudah dicabut dari daftar OJK. Situs ini tidak dipakai sebagai sumber fakta layanan pinjaman. Newall.network adalah direktori pihak ketiga, dipakai hanya untuk riwayat daftar OJK (sudah ada)."
+  },
+  {
+   "kode": "X020",
+   "nama_pt": "PT Global Kapital Tech",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X020__p2_wb_20201031_beranda.txt (arsip beranda finsy.co.id 2020, tidak memuat kata pinjaman atau investasi)",
+     "X020__5_cara_mudah_melunasi_utangmu.txt, X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt (artikel blog pihak ketiga 'mykredit', bukan profil layanan; ditolak)"
+    ],
+    "calon_pelanggan_awal": [
+     "X020__p2_wb_20201031_beranda.txt (tidak ada syarat peminjam)",
+     "X020__category_investasi_reksa_dana.txt (kategori blog, ditolak)"
+    ],
+    "produk": [
+     "X020__p2_wb_20201031_beranda.txt (tidak menyebut produk pinjaman)"
+    ],
+    "layanan": [
+     "X020__p2_wb_20201031_beranda.txt (tidak ada daftar layanan)"
+    ],
+    "wilayah": [
+     "periksa grep X020 wilayah|provinsi (0 hasil relevan)"
+    ],
+    "pendapatan": [
+     "periksa grep X020 pendapatan|laba (0 hasil)"
+    ],
+    "biaya": [
+     "X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, ditolak)"
+    ],
+    "tenor_dan_plafon": [
+     "periksa grep X020 tenor|plafon (0 hasil relevan)"
+    ],
+    "rencana_gagal_bayar": [
+     "X020__p2_ojk_22jan2021.txt (daftar OJK, tanpa rencana)"
+    ],
+    "rencana_data": [
+     "periksa grep X020 data pribadi (0 hasil relevan)"
+    ],
+    "rencana_sdm": [
+     "X020__p2_ojk_22jan2021.txt (kata 'Karir' menu OJK, bukan SDM perusahaan)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Global Kapital Tech\" putusan pailit (TIDAK ADA HASIL)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep X020 direktur|komisaris (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep X020 akta|notaris (0 hasil)"
+    ]
+   },
+   "catatan": "Domain finsy.co.id yang tersimpan berisi artikel blog keuangan dan beranda tanpa profil layanan pinjaman; artikel bertanda penulis mykredit dan daftar kategori tidak dipakai. Tidak ada isian yang bisa dikutip dari sumber resmi."
+  },
+  {
+   "kode": "X011",
+   "nama_pt": "PT Danakoo Mitra Artha",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Menurut syarat dan ketentuan Danakoo (arsip 2019-12-10), pemohon pembiayaan adalah individu, badan usaha kecil, atau badan usaha menengah yang mencari fasilitas pembiayaan melalui website Danakoo.",
+     "kutipan": "Pemohon adalah individu, badan usaha kecil, atau badan usaha menengah sesuai dengan ketentuan pasal 6 Undang-Undang Nomor 20 Tahun 2008 tentang Usaha Mikro, Kecil, dan Menengah yang mencari Fasilitas Pembiayaan melalui website",
+     "berkas": "X011__application_public_landingpage_syaratketentuan.txt",
+     "url": "https://web.archive.org/web/20191210161536/https://danakoo.id/application/public/LandingPage/syaratketentuan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X011__application_public_landingpage_syaratketentuan.txt (hanya klausul 'provinsi, wilayah, kotamadya' pada pengecualian hukum; bukan wilayah layanan)",
+     "periksa grep X011 wilayah|provinsi (tidak ada wilayah layanan)"
+    ],
+    "biaya": [
+     "X011__application_public_landingpage_syaratketentuan.txt (tidak ada angka biaya)",
+     "dataset entitas X011 menyebut 'biaya transaksi yang terjangkau' tanpa sumber URL, ditolak"
+    ],
+    "rencana_sdm": [
+     "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)"
+    ],
+    "tahun_berdiri": [
+     "X011__p2_ch_profil.txt (direktori pihak ketiga companyhouse.id, hanya status Active tanpa tanggal)"
+    ],
+    "pemegang_saham": [
+     "X011__p2_ch_profil.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa grep X011 modal|disetor (0 hasil)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa grep X011 penyaluran|tersalurkan (0 hasil)"
+    ],
+    "tkb90": [
+     "periksa grep X011 TKB|tingkat keberhasilan (0 hasil)"
+    ],
+    "sertifikasi": [
+     "periksa grep X011 ISO|sertifikasi (0 hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep X011 AFPI|AFSI (0 hasil)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa grep X011 mitra (tidak ada nama mitra di sumber_halaman)"
+    ],
+    "laporan_keuangan": [
+     "periksa grep X011 neraca|laba rugi (0 hasil)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep X011 direktur|komisaris (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep X011 akta|notaris|AHU (0 hasil)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Danakoo Mitra Artha\" putusan pailit (hasil tidak relevan atau kosong)"
+    ]
+   },
+   "catatan": "Entitas keluar; isian riwayat dan pendaftaran sudah ada. Syarat pemohon dikutip dari arsip Danakoo 2019 yang berstatus situs resmi perusahaan pada saat itu. Halaman companyhouse.id adalah direktori pihak ketiga, hanya dipakai untuk status."
+  },
+  {
+   "kode": "G030",
+   "nama_pt": "PT Pendanaan Gotong Royong",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "riwayat_perusahaan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G030__live_01.txt dan G030__live_02.txt (tidak ada wilayah layanan)",
+     "periksa grep G030 wilayah|provinsi (0 hasil)"
+    ],
+    "pendapatan": [
+     "periksa grep G030 pendapatan|laba rugi (0 hasil)"
+    ],
+    "biaya": [
+     "periksa grep G030 biaya|provisi (0 hasil)"
+    ],
+    "rencana_sdm": [
+     "periksa grep G030 karyawan|rekrut (0 hasil)"
+    ],
+    "tahun_berdiri": [
+     "G030__tentang.txt (halaman blog Pinjamdisini, bukan profil perusahaan; ditolak)"
+    ],
+    "alamat_kantor": [
+     "G030__tentang.txt (blog, ditolak)"
+    ],
+    "pemegang_saham": [
+     "periksa grep G030 pemegang saham (0 hasil)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa grep G030 modal (0 hasil)"
+    ],
+    "sertifikasi": [
+     "periksa grep G030 ISO|sertifikasi (0 hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep G030 AFPI|AFSI (0 hasil)"
+    ],
+    "laporan_keuangan": [
+     "periksa grep G030 neraca|laba rugi (0 hasil)"
+    ],
+    "riwayat_perusahaan": [
+     "G030__tentang.txt (blog, ditolak)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep G030 direktur|komisaris (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep G030 akta|notaris (0 hasil)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Pendanaan Gotong Royong\" putusan pailit (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Situs www.pinjamdisini.com yang tersimpan (G030__tentang.txt) adalah blog keuangan pribadi, bukan situs resmi penyelenggara; tidak dipakai sebagai fakta. Isian sudah ada tidak ditulis ulang."
+  },
+  {
+   "kode": "G017",
+   "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G017__faq.txt (syarat WNI dan KTP, tanpa wilayah layanan)",
+     "periksa grep G017 wilayah|provinsi|seluruh Indonesia (0 hasil)"
+    ],
+    "rencana_sdm": [
+     "periksa grep G017 karyawan|rekrut|lowongan (0 hasil relevan; hanya kata 'Karyawan Swasta' pada testimoni)"
+    ],
+    "tahun_berdiri": [
+     "periksa grep G017 didirikan|tahun 20 (0 hasil)"
+    ],
+    "pemegang_saham": [
+     "periksa grep G017 pemegang saham (0 hasil)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa grep G017 modal|disetor (0 hasil)"
+    ],
+    "sertifikasi": [
+     "periksa grep G017 ISO|sertifikasi (hanya sertifikat tanah sebagai jaminan testimoni, bukan sertifikasi perusahaan; ditolak)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep G017 AFPI|AFSI (0 hasil)"
+    ],
+    "laporan_keuangan": [
+     "periksa grep G017 neraca|laba rugi (0 hasil)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep G017 direktur|komisaris (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep G017 akta|notaris (0 hasil)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Gerakan Digital Akselerasi Indonesia\" putusan pailit (belum ada hasil relevan saat laporan ini)"
+    ]
+   },
+   "catatan": "Testimoni pendanaan di G017__pendanaan.txt tidak dipakai sebagai fakta. Berkas G017__p2_ojk_30mar2021.txt adalah halaman OJK umum, tidak memuat data PT ini."
+  },
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Dewan Komisaris dan Direksi menurut halaman Tentang Kami KlikA2C (diakses 2026-12-19): R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), Angela Oetama (Operational Director).",
+     "kutipan": "Dewan Komisaris & Direksi R. Ananda Hamid Commisioner Yogi Romadhan Business Director Angela Oetama Operational Director",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tenor_dan_plafon",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S043__p2_tentang_kami.txt (tidak ada wilayah layanan; hanya alamat kantor Jakarta)",
+     "S043__p2_privasi.txt (tidak ada wilayah layanan)",
+     "S043__live_01.txt, S043__live_02.txt, S043__live_03.txt (tidak ada info; live_02/03 terkunci Cloudflare)",
+     "periksa grep S043 wilayah|provinsi|jangkauan (0 hasil)"
+    ],
+    "tenor_dan_plafon": [
+     "S043__p2_tentang_kami.txt (hanya 'Nilai Pengembalian mulai dari 12,17% flat per tahun'; tenor dan plafon tidak ada)",
+     "periksa grep S043 tenor|plafon|bulan (0 hasil relevan)"
+    ],
+    "tahun_berdiri": [
+     "S043__p2_tentang_kami.txt ('Sejak Didirikan' tanpa tahun)",
+     "S043__tambahan_1.txt (arsip 2021, tanpa tahun pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "S043__p2_tentang_kami.txt (tidak ada angka modal disetor; LK ringkas hanya total ekuitas)",
+     "periksa grep S043 modal (0 hasil)"
+    ],
+    "tkb90": [
+     "S043__p2_tentang_kami.txt (angka 89,44% 'Lancar' tanpa label TKB90; tidak dipakai)"
+    ],
+    "sertifikasi": [
+     "periksa grep S043 ISO|sertifikasi (0 hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S043__p2_tentang_kami.txt (label 'Anggota:' tanpa nama asosiasi dalam teks)"
+    ],
+    "mitra_kerja_sama": [
+     "S043__p2_tentang_kami.txt (bagian 'Mitra' berisi peran mitra umum, tanpa nama mitra)"
+    ],
+    "akta_pendirian": [
+     "periksa grep S043 akta|notaris|AHU (0 hasil)"
+    ]
+   },
+   "catatan": "Tanggal data halaman Tentang Kami tercantum 'Data per 19 Desember 2026' dan diakses 2026-12-19. Angka keuangan 2025 dari halaman tidak dicantumkan sebagai isian baru karena sudah ada di isian sudah_ada. Isian pemegang_saham sudah ada, tidak ditulis ulang."
+  },
+  {
+   "kode": "S051",
+   "nama_pt": "PT Sol Mitra Fintec",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) menyatakan didirikan tahun 2015 dan mulai beroperasi tahun 2016.",
+     "kutipan": "Didirikan tahun 2015 dan mulai beroperasi pada tahun 2016 oleh pendiri perusahaan",
+     "berkas": "S051__p2_tentang_kami.txt",
+     "url": "https://invoila.co.id/About",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) mencantumkan Stephen Liestyo (Komisaris Utama), Jenny Chandra (Komisaris), James Christian Hamdani (Direktur Utama), dan Wiria Widodo (Direktur).",
+     "kutipan": "Stephen Liestyo Komisaris Utama Jenny Chandra Komisaris James Christian Hamdani Direktur Utama Wiria Widodo Direktur",
+     "berkas": "S051__p2_tentang_kami.txt",
+     "url": "https://invoila.co.id/About",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Halaman Tentang Kami Invoila (diakses 2026-12-22) mencantumkan pemegang saham mayoritas PT Global Inter Asia.",
+     "kutipan": "Pemegang Saham Mayoritas: PT Global Inter Asia adalah sebuah perusahaan yang mengatur, mengendalikan, dan mengawasi kinerja",
+     "berkas": "S051__p2_tentang_kami.txt",
+     "url": "https://invoila.co.id/About",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S051__p2_tentang_kami.txt (berisi tim manajemen, tanpa rencana SDM)",
+     "periksa grep S051 karyawan|rekrut|lowongan (0 hasil relevan)"
+    ],
+    "modal_disetor_aktual": [
+     "S051__r3_dok_lk_1.txt (ringkasan audit 2025, tanpa modal disetor terverifikasi)"
+    ],
+    "kinerja_penyaluran": [
+     "S051__p2_tentang_kami.txt (menyebut TKP 97.87% di judul halaman tanpa angka penyaluran; tidak dipakai)",
+     "S051__faq.txt (hanya plafon, bukan total penyaluran)"
+    ],
+    "sertifikasi": [
+     "periksa grep S051 ISO|sertifikasi (0 hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep S051 AFPI|AFSI (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep S051 akta|notaris (0 hasil)"
+    ]
+   },
+   "catatan": "Halaman About Invoila diunduh ulang 2026-12-22 (ambil.py, berhasil setelah Chrome berjendela). Tidak ada akta atau modal disetor di sumber yang tersimpan."
+  },
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami TaniFund (arsip Wayback 2020-09-19) mencantumkan Ivan Arie Sustiawan sebagai Direktur dan Pamitra Wineka sebagai Komisaris.",
+     "kutipan": "Susunan Direksi Ivan Arie Sustiawan DIREKTUR ... Pamitra Wineka KOMISARIS",
+     "berkas": "G003__p2_wb_20200919_tentang_kami.txt",
+     "url": "https://web.archive.org/web/20200919030947/https://tanifund.com/about-us",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pemegang_saham": {
+     "isi": "Halaman Tentang Kami TaniFund (arsip Wayback 2020-09-19) mencantumkan pemegang saham Pamitra Wineka dan PT Tani Hub Indonesia.",
+     "kutipan": "Pemegang Saham Pamitra Wineka PT Tani Hub Indonesia",
+     "berkas": "G003__p2_wb_20200919_tentang_kami.txt",
+     "url": "https://web.archive.org/web/20200919030947/https://tanifund.com/about-us",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "G003__p2_wb_20200919_tentang_kami.txt (tanpa tahun pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa grep G003 modal|disetor (0 hasil relevan)"
+    ],
+    "sertifikasi": [
+     "periksa grep G003 ISO|sertifikasi (0 hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep G003 AFPI|AFSI (0 hasil)"
+    ],
+    "laporan_keuangan": [
+     "periksa grep G003 neraca|laba rugi (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep G003 akta|notaris (0 hasil)"
+    ],
+    "putusan_pengadilan": [
+     "ambil.py G003 https://putusan3.mahkamahagung.go.id/search.html?q=\"PT Tani Fund Madani Indonesia\" -> TERBLOKIR captcha/pemeriksaan robot; tidak dilewati",
+     "cari: \"PT Tani Fund Madani Indonesia\" putusan (hasil cari.py kembali ke mesin Bing, tidak relevan)"
+    ]
+   },
+   "catatan": "Arsip about-us TaniFund 2020 (sebelum disusupi) dipakai; halaman Wayback ini adalah situs perusahaan. Direktori Putusan MA diblokir pemeriksaan bukan robot dan tidak dilewati."
+  },
+  {
+   "kode": "S069",
+   "nama_pt": "PT Mekar InvestamaTeknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "biaya",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "S069__live_03.txt ('Suku bunga mulai dari 1,5% flat per bulan' adalah bunga pinjaman, bukan biaya; tidak dipakai)",
+     "dataset entitas S069 memuat 'Biaya Layanan 0.44% - 6.84% flat monthly' tanpa URL sumber di sumber_halaman; tidak bisa dikutip (ditolak)",
+     "periksa grep S069 biaya|admin|provisi di sumber_halaman (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa grep S069 modal|disetor (0 hasil relevan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa grep S069 AFPI|AFSI|asosiasi (0 hasil)"
+    ],
+    "laporan_keuangan": [
+     "periksa grep S069 neraca|Total Aset|laporan keuangan (0 hasil)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep S069 direktur|komisaris|direksi (0 hasil)"
+    ],
+    "akta_pendirian": [
+     "periksa grep S069 akta|notaris|AHU (0 hasil)"
+    ]
+   },
+   "catatan": "Halaman mekar.id yang tersimpan tidak memuat tata kelola. Dataset entitas berisi angka biaya layanan tetapi tidak punya sumber URL di sumber_halaman."
+  },
+  {
+   "kode": "S085",
+   "nama_pt": "PT Intekno Raya",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Catatan atas laporan keuangan 2024 PT Intekno Raya menyatakan didirikan pada tanggal 28 September 2005 berdasarkan Akta Notaris No. 20 dari Nilda, S.H., Notaris di Jakarta, dan disahkan Menteri Hukum dan HAM dalam Surat Keputusan No. C-31004 HT.01.01.TH.2005 tanggal 22 November 2005.",
+     "kutipan": "PT Intekno Raya (“Perusahaan”) didirikan pada tanggal 28 September 2005 berdasarkan Akta Notaris No. 20 dari Nilda, S.H., Notaris di Jakarta ... Surat Keputusan No. C-31004 HT.01.01.TH.2005 tanggal 22 November 2005",
+     "berkas": "S085__p2_wb_20251214_lk_2024.txt",
+     "url": "https://web.archive.org/web/20251214050054/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tkb90",
+    "direksi_komisaris",
+    "pemegang_saham"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa grep S085 TKB (hanya label tanpa angka di sumber_halaman)"
+    ],
+    "direksi_komisaris": [
+     "S085__p2_wb_20251214_lk_2024.txt (bagian 'Komisaris, Direksi dan Karyawan' tanpa nama pada hasil ekstraksi)",
+     "S085__r3_dok_lk_1_ocr.txt (judul saja)"
+    ],
+    "pemegang_saham": [
+     "S085__p2_wb_20251214_lk_2024.txt (hanya kata 'pemegang saham' pada utang pemegang saham, tanpa daftar)"
+    ]
+   },
+   "catatan": "Diperoleh dari LK 2024 arsip Wayback (ambil.py/arsip.py, 2026-12-22). Akta dan pengesahan Menteri ditulis sesuai catatan LK; nomor AHU perubahan 2024 tercatat di sumber yang sama dan tidak dipakai karena bukan akta pendirian."
+  },
+  {
+   "kode": "S063",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami DanaKredi (danakredi.com, diakses 2026-12-19) menyebut Presiden Direktur Entjik S Djafar, Komisaris Christine yang juga pemegang saham PT. Pindar Berbagi Bersama, dan Direktur Novi Lie.",
+     "kutipan": "Komisaris & Direksi Presiden Direktur Entjik S Djafar mempunyai pengalaman di dalam industri perbankan selama 27 tahun ... Christine menjabat sebagai Komisaris sekaligus pemegang saham di PT. Pindar Berbagi Bersama ... Direktur Novi Lie, berpengalaman di industri LPBBTI selama 4 tahun",
+     "berkas": "S063__live_02.txt",
+     "url": "https://danakredi.com/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Dokumen RIPLAY (PDF) milik PT Pindar Berbagi Bersama menyatakan DanaRupiah telah memperoleh sertifikat ISO 27001:2022 tentang sistem manajemen keamanan informasi.",
+     "kutipan": "DanaRupiah telah memperoleh sertifikat ISO 27001:2022 yang merupakan standardisasi",
+     "berkas": "S063__live_pdf_01.txt",
+     "url": "https://danakredi.com/wp-content/uploads/2026/05/RIPLAY-DANRUP-update-20251126.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S063__live_pdf_01.txt (tanpa tahun)",
+     "S063__live_02.txt (tahun 2017 milik Astral Technology Limited, pemegang saham, ditolak)",
+     "S063__p2_wb_20260812_lkb_2024.txt (LK PT Layanan Keuangan Berbagi, tidak ada perubahan nama ke PT Pindar; ditolak)"
+    ],
+    "akta_pendirian": [
+     "periksa grep S063 akta|notaris|AHU (0 hasil pada sumber PT Pindar)",
+     "S063__p2_wb_20260812_lkb_2024.txt (LK 2024 PT Layanan Keuangan Berbagi, nama PT berbeda, tidak terbukti sebagai nama lama; ditolak)",
+     "cari: \"PT Layanan Keuangan Berbagi\" \"PT Pindar Berbagi Bersama\" (hasil tidak relevan)"
+    ]
+   },
+   "catatan": "Unduhan ulang LKB 2024 (Wayback 2026-08-12) memakai nama PT LAYANAN KEUANGAN BERBAGI dan tidak memuat nama PT Pindar Berbagi Bersama atau dasar perubahan nama, sehingga tetap ditolak sesuai aturan."
+  },
+  {
+   "kode": "S020",
+   "nama_pt": "PT Info Tekno Siaga",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa grep S020 TKB|tingkat keberhasilan (0 hasil)"
+    ],
+    "direksi_komisaris": [
+     "periksa grep S020 Direktur|Komisaris|Presiden Direktur (0 hasil relevan di sumber_halaman)"
+    ],
+    "akta_pendirian": [
+     "periksa grep S020 Akta|Notaris|AHU (0 hasil)"
+    ]
+   },
+   "catatan": "Sertifikasi ISO/IEC 27001:2022 dan keanggotaan AFPI sudah ada di isian sudah_ada, tidak ditulis ulang. Berkas S020__blog_cara_hitung_biaya_listrik.txt adalah artikel blog, tidak dipakai sebagai fakta perusahaan."
+  }
+ ]
+}

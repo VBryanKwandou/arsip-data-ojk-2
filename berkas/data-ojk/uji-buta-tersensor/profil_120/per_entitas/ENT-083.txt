@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-083
+
+Deskripsi singkat: [platform] menyediakan layanan keuangan berbasis teknologi untuk memenuhi kebutuhan pengguna.
+
+Segmen pelanggan: Konsumen yang membutuhkan pinjaman cepat untuk berbagai keperluan.
+
+Calon pelanggan awal: Tidak dibatasi pekerjaan, pendapatan, atau kondisi lain; syarat yang tertulis: berumur 20 tahun ke atas, memiliki pendapatan dan nomor ponsel yang tetap (halaman arsip 4 Mar 2021).
+
+Produk: Produk Pinjaman Cepat: proses lima menit dan pencairan dua puluh menit.
+
+Layanan: Pengajuan dilakukan lewat aplikasi di Google Play Store tanpa datang langsung ke tempat.
+
+Saluran: Layanan pelanggan lewat telepon 021-40000-797 pada jam kerja.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konsumen yang membutuhkan pinjaman cepat.
+
+Sumber pendapatan: Penerima pinjaman dikenai bunga 0,8% per hari (beranda arsip 5 Feb 2021). Halaman tidak menyatakan secara eksplisit bahwa bunga adalah sumber pendapatan perusahaan.
+
+Struktur biaya: Bunga pinjaman 0,8% per hari (beranda arsip 5 Feb 2021). Biaya administrasi dan denda tidak dirinci pada halaman yang tersimpan.
+
+Tenor dan plafon: Pilihan jumlah pinjaman Rp 250.000 sampai Rp 1.000.000, jangka waktu 14 atau 28 hari (halaman arsip 4 Mar 2021).
+
+Penanganan gagal bayar: Risiko gagal bayar ditanggung pemberi pinjaman.
+
+Perlindungan data: Sistem manajemen keamanan informasi mengacu pada ISO 27001.
+
+SDM: Tim teknis disebut profesional oleh platform.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

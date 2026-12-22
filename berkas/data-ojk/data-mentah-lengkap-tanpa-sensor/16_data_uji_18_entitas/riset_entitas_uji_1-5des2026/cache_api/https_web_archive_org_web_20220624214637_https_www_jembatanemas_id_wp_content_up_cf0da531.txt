@@ -1,0 +1,786 @@
+URL: https://web.archive.org/web/20220624214637/https://www.jembatanemas.id/wp-content/uploads/2021/06/LK-PT-Akur-Dana-Abadi-2020.pdf
+
+PT AKUR DANA ABADI
+
+Laporan Keuangan dan
+Laporan Auditor Independen
+31 Desember 2020 dan 2019
+                                                       DAFTAR ISI  Halaman
+
+Surat Pernyataan Direksi                                                1
+Laporan Auditor Independen                                              2
+Laporan Posisi Keuangan                                                 3
+Laporan Laba Rugi dan Penghasilan Komprehensif Lain                     4
+Laporan Perubahan Ekuitas                                            5 - 16
+Laporan Arus Kas
+Catatan atas Laporan Keuangan
+                                PT AKUR DANA ABADI
+                           LAPORAN POSISI KEUANGAN
+
+                             31 Desember 2020 dan 2019
+                 (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+ASET                                  Catatan      2020                             2019
+
+Aset Lancar                               3        878.813.911                      547.511.791
+                                          4          37.932.289                       32.250.000
+  Kas dan setara kas                    10a          95.841.186                       39.746.000
+  Biaya dibayar di muka
+  Pajak dibayar di muka                 10d     1.012.587.386                       619.507.791
+
+  Total aset lancar                       5              892.310                          526.306
+                                          6
+Aset Tidak Lancar                                  789.379.851                      668.759.834
+                                                                  -                 162.800.000
+  Aset pajak tangguhan                                                              832.086.140
+  Aset tetap                                       789.379.851                   1.451.593.931
+                                                1.802.859.547
+      Setelah dikurangi akumulasi                                                   216.800.000
+      penyusutan tahun 2020 sebesar                371.848.320                        98.858.120
+      Rp271.057.373 dan 2019 sebesar                              -                   30.000.000
+      Rp108.924.590                                                                    6.995.692
+  Aset dalam pelaksanaan                             11.820.000
+                                                     13.017.597                     352.653.812
+  Total aset tidak lancar                          396.685.917
+                                                                                 1.000.000.000
+TOTAL ASET                                      5.000.000.000                    1.200.000.000
+                                                     45.000.000                 (1.101.059.881)
+LIABILITAS DAN EKUITAS                                                           1.098.940.119
+                                               (3.638.826.370)                   1.451.593.931
+Liabilitas Jangka Pendek                        1.406.173.630
+                                                1.802.859.547
+Utang usaha                           7
+
+Utang lain-lain                       8
+
+Biaya yang masih harus dibayar        9
+
+Utang pajak                           10b
+
+Total liabilitas jangka pendek
+
+EKUITAS
+
+Modal dasar 10.000 dan 4.000 lembar
+
+modal ditempatkan dan disetor
+
+penuh sebesar 5.000 lembar tahun
+
+2020 dan 1.000 tahun 2019 dengan
+
+nilai nominal Rp1.000.000 per
+
+saham.                                11
+
+Uang muka setoran modal               12
+
+Saldo laba
+
+Total ekuitas
+
+TOTAL LIABILITAS DAN EKUITAS
+
+                 Catatan atas laporan keuangan terlampir merupakan bagian yang
+                    tidak terpisahkan dari laporan keuangan secara keseluruhan
+
+                                                        1
+                                    PT AKUR DANA ABADI
+                                 LAPORAN LABA RUGI DAN
+                            PENGHASILAN KOMPREHENSIF LAIN
+
+                                   Untuk tahun yang berakhir
+                                    31 Desember 2020 dan 2019
+                     (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+                                       Catatan       2 0 20                           2019
+
+Pendapatan                             13           861.997.861                         49.995.553
+                                                  (539.387.090)
+Beban pokok pendapatan                 14          322.610.771                        (39.969.250)
+                                                                                       10.026.303
+Laba kotor                                      (2.862.001.354)
+                                                       5.787.918                  (1.050.448.945)
+Beban administrasi dan umum            15                                                4.037.892
+                                                     (4.529.828)
+Pendapatan keuangan                    16a                         -                  (20.245.976)
+                                                                                         2.000.000
+Beban keuangan                         16b      (2.538.132.493)
+                                                                                  (1.054.630.726)
+Pedapatan lain-lain                                      366.004
+                                                (2.537.766.489)                                      -
+Rugi usaha sebelum pajak penghasilan                                                        526.306
+                                                                   -              (1.054.104.420)
+Pajak penghasilan                               (2.537.766.489)
+                                                                                                     -
+Pajak tangguhan                        10d                                        (1.054.104.420)
+
+Rugi tahun berjalan
+
+Penghasilan komprehensif lain
+
+Rugi Komprehensif Lain Tahun Berjalan
+
+                   Catatan atas laporan keuangan terlampir merupakan bagian yang
+                      tidak terpisahkan dari laporan keuangan secara keseluruhan
+
+                                                          2
+                                                 PT AKUR DANA ABADI
+                                         LAPORAN PERUBAHAN EKUITAS
+
+                                                Untuk tahun yang berakhir
+                                                 31 Desember 2020 dan 2019
+                                  (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+                         Catatan   Modal saham        Tambahan modal        Komponen                 Saldo                 Total
+                                  ditempatkan dan            disetor       ekuitas lainnya            rugi                ekuitas
+                                                                                                                           952.518.233
+                                   disetor penuh                                                     (47.481.767)       1.200.000.000
+                                                                                                                    -
+Saldo 1 Januari 2019              1.000.000.000                        -             -                                 (1.053.578.114)
+                                                   -  1.200.000.000                  -           (1.054.104.420)        1.098.940.119
+Tambahan modal disetor   12                                                                      (1.101.586.187)        2.800.000.000
+                                                                           526.306                                           45.000.000
+Total rugi komprehensif                            -                    -  526.306                                  -
+  tahun berjalan                  1.000.000.000       1.200.000.000                                                 -  (2.537.766.489)
+                                                                                     -                                 1.406.173.630
+Saldo 31 Desember 2019   11                        -  2.800.000.000                  -           (2.538.132.493)
+                                                   -                                             (3.639.718.680)
+Tambahan modal disetor   12                               45.000.000       366.004
+                                                                           892.310
+Uang muka setoran modal
+
+Total rugi komprehensif                            -                    -
+  tahun berjalan                  1.000.000.000       4.045.000.000
+
+Saldo 31 Desember 2020   11
+
+                                  Catatan atas laporan keuangan terlampir merupakan bagian yang
+                                     tidak terpisahkan dari laporan keuangan secara keseluruhan
+
+                                                                         3
+               PT AKUR DANA ABADI
+                LAPORAN ARUS KAS
+              Untuk tahun yang berakhir
+               31 Desember 2020 dan 2019
+(Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+                                            2 0 20             2019
+
+Arus kas dari aktivitas operasi                 861.997.861       49.995.553
+Penerimaan dari pelanggan                          1.258.090        4.037.892
+Penerimaan bunga bersih
+Pembayaran kepada pemasok dan karyawan      (3.084.207.341)       31.531.218
+Pembayaran operasional lainnya                (122.720.409)    (861.355.155)
+Pembayaran pajak penghasilan                    (50.073.281)
+Arus kas bersih yang diperoleh (digunakan)                      (33.531.614)
+                                            (2.393.745.080)
+   dari (untuk) aktivitas operasi                              (809.322.106)
+
+Arus kas dari aktivitas investasi           (282.752.800)      (185.148.524)
+Perolehan aset tetap                         162.800.000        (33.210.900)
+Perolehan aset dalam pelaksanaan
+Arus kas bersih yang digunakan              (119.952.800)      (218.359.424)
+
+   untuk aktivitas investasi                    45.000.000                      -
+                                            2.800.000.000      1.200.000.000
+Arus kas dari aktivitas pendanaan
+Uang muka setoran modal                     2.845.000.000      1.200.000.000
+Tambahan modal disetor                        331.302.120        172.318.470
+Arus kas bersih yang digunakan untuk          547.511.791        375.193.321
+                                              878.813.911        547.511.791
+   dari aktivitas pendanaan
+
+Kenaikan (Penurunan) Kas dan Setara Kas
+Kas dan Setara Kas Awal Tahun
+
+Kas dan Setara Kas Akhir Tahun
+
+Catatan atas laporan keuangan terlampir merupakan bagian yang
+   tidak terpisahkan dari laporan keuangan secara keseluruhan
+
+                                       4
+                                 PT AKUR DANA ABADI
+                    CATATAN ATAS LAPORAN KEUANGAN
+            Untuk tahun yang berakhir 31 Desember 2020 dan 2019
+                 (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+1. U M U M
+
+a. Pendirian dan informasi umum
+
+PT Akur Dana Abadi ("Perusahaan") didirikan di Republik Indonesia pada tanggal
+14 Agustus 2018 berdasarkan akta pendirian nomor 04, yang dibuat dihadapan Herlina
+Latief, S.H., M.Kn., Notaris di Tangerang. Akta pendirian tersebut telah mendapatkan
+persetujuan dan pengesahan dari Kementerian Hukum dan Hak Asasi Manusia Republik
+Indonesia dengan nomor: AHU-0038816.AH.01.01 tahun 2018 tanggal 16 Agustus 2018.
+
+Anggaran dasar perusahaan telah mengalami perubahan, terakhir dengan akta pernyataan
+keputusan rapat No. 08 tanggal 7 September 2020, akta ini telah mendapat pengesahan
+dari Menteri Kehakiman dan Hak Asasi Manusia Republik Indonesia dengan surat
+keputusannya AHU-AH.01.03-0390043 tanggal 23 September 2020. Akta perubahan
+tersebut mengenai peningkatan modal dasar dan modal disetor.
+
+Sesuai dengan Pasal 3 Anggaran Dasar Perusahaan, ruang lingkup kegiatan Perusahaan
+terutama meliputi bidang pinjam meminjam uang berbasis teknologi informasi.
+
+Perusahaan berkedudukan di Senayan Business Center lantai 2. Jl. Senayan No. 39
+Jakarta Selatan, dan saat ini Perusahaan memiliki kantor operasional di Wijaya Business
+Center, Jl. Wijaya No. 11A, RT.13/RW.02, Kel. Petogogan, Kec. Kebayoran Baru, Jakarta
+Selatan 12170.
+
+b. Dewan komisaris dan direksi dan karyawan
+
+Susunan pengurus perusahaan per 31 Desember 2020 dan 2019 adalah sebagai berikut:
+
+                                    2020                            2019
+
+Dewan Komisaris:   : Solijanti Tedja
+  Komisaris Utama  : Yulvina Maulita Napitupulu : Solijanti Tedja
+  Komisaris
+                   : Robert Rompas           : Robert Rompas
+Dewan Direksi:
+  Direktur
+
+                                 5
+                                                 PT AKUR DANA ABADI
+                                     CATATAN ATAS LAPORAN KEUANGAN
+                           Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                                 (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+2. IKHTISAR KEBIJAKAN AKUNTANSI PENTING
+
+   Manajemen Perusahaan menyajikan laporan keuangan sesuai dengan standar akuntansi
+   keuangan di Indonesia yang dikeluarkan oleh Dewan Standar Akuntansi Keuangan Ikatan
+   Akuntan Indonesia ("DSAK").
+
+   Laporan keuangan disusun berdasarkan konsep akrual, kecuali untuk laporan arus kas, dan
+   dengan menggunakan konsep biaya historis, kecuali untuk beberapa akun tertentu yang diukur
+   berdasarkan pengukuran sebagaimana diuraikan dalam kebijakan akuntansi masing-masing
+   akun tersebut.
+
+   Laporan arus kas disusun dengan menggunakan metode langsung, menyajikan penerimaan
+   dan pengeluaran kas yang diklasifikasikan dalam aktivitas operasi, investasi dan pendanaan.
+
+   Mata uang penyajian yang digunakan dalam laporan keuangan adalah Rupiah yang merupakan
+   mata uang fungsional Perusahaan.
+
+   Manajemen Perusahaan bertanggung jawab atas penyusunan laporan keuangan yang telah
+   diselesaikan dan diotorisasi untuk terbit tanggal 16 April 2021.
+
+   a. Dasar penyusunan laporan keuangan
+
+         Laporan keuangan Perusahaan terdiri atas Laporan Posisi Keuangan, Laporan Laba Rugi
+         dan Penghasilan Komprehensif Lain, Laporan Perubahan Ekuitas, Laporan Arus Kas, dan
+         Catatan Atas Laporan Keuangan.
+
+         Laporan keuangan disusun berdasarkan basis akrual, dan laporan arus kas disajikan
+         dengan metode langsung, dengan mengelompokkan arus kas dalam aktivitas operasi,
+         investasi dan pendanaan.
+
+         Mata uang pelaporan yang digunakan pada laporan keuangan adalah Rupiah, yang juga
+         merupakan mata uang fungsional Perusahaan.
+
+   b. Transaksi dan saldo dalam mata uang asing
+
+         Perusahaan telah menetapkan Rupiah sebagai mata uang fungsionalnya, untuk itu
+         pembukuan Perusahaan diselenggarakan dalam mata uang Rupiah. Transaksi-transaksi
+         dalam mata uang asing dibukukan dengan menggunakan kurs pada saat terjadinya
+         transaksi. Akun aset dan kewajiban moneter dalam mata uang asing dilaporkan ke dalam
+         mata uang Rupiah dengan kurs tengah Bank Indonesia pada tanggal pelaporan. Laba atau
+         rugi kurs yang timbul akibat penjabaran pos aset dan kewajiban moneter dalam mata uang
+         asing dikreditkan atau dibebankan pada laporan laba rugi dan penghasilan komprehensif
+         lain periode berjalan.
+
+   c. Kas dan setara kas
+
+         Kas dan setara kas mencakup kas, simpanan yang sewaktu-waktu dapat dicairkan dalam
+         jangka waktu jatuh tempo tiga bulan.
+
+                                                                 6
+                                    PT AKUR DANA ABADI
+                         CATATAN ATAS LAPORAN KEUANGAN
+               Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                     (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+2. IKHTISAR KEBIJAKAN AKUNTANSI PENTING (Lanjutan)
+
+d. Biaya dibayar di muka
+
+Biaya dibayar di muka diamortisasi selama manfaat masing-masing beban dengan
+menggunakan metode garis lurus.
+
+e. Piutang dan penyisihan piutang
+
+Piutang usaha disajikan sebesar jumlah bersih setelah dikurangi dengan penyisihan
+piutang tak tertagih berdasarkan reviu individual masing-masing saldo piutang pada akhir
+tahun. Perusahaan menetapkan piutang tidak tertagih berdasarkan reviu terhadap masing-
+masing akun piutang pada akhir tahun. Piutang yang diperkirakan tidak dapat ditagih lagi
+akan dibebankan sebagai beban penghapusan piutang.
+
+f. Aset tetap
+
+Aset tetap dinyatakan sebesar biaya perolehan dikurangi akumulasi penyusutan (kecuali
+tanah tidak disusutkan) dan rugi penurunan nilai. Biaya perolehan termasuk biaya
+penggantian bagian aset tetap saat biaya tersebut terjadi, jika memenuhi kriteria
+pengakuan. Biaya perolehan juga termasuk estimasi awal biaya pembongkaran, dan
+pemindahan aset tetap, dan restorasi lokasi aset.
+
+Biaya perbaikan yang signifikan diakui ke dalam jumlah tercatat (carrying amount) aset
+tetap sebagai suatu penggantian jika memenuhi kriteria pengakuan. Semua biaya
+pemeliharaan dan perbaikan yang tidak memenuhi kriteria pengakuan diakui dalam laporan
+laba rugi pada saat terjadinya.
+
+Penyusutan dihitung dengan menggunakan metode garis lurus sesuai dengan estimasi
+masa manfaat aset sebagai berikut:
+
+                                                                                                 Tahun
+
+Peralatan dan Mesin                                                     8 tahun
+Kendaraan                                                               4 tahun
+Inventaris Kantor                                                       4 tahun
+
+Jumlah tercatat aset tetap dihentikan pengakuannya pada saat dilepaskan atau saat tidak
+ada manfaat ekonomis masa depan yang diharapkan dari penggunaan atau pelepasannya.
+Laba atau rugi yang timbul dari penghentian pengakuan aset (dihitung sebagai perbedaan
+antara jumlah neto hasil pelepasan dan jumlah tercatat dari aset) dimasukkan dalam
+laporan laba rugi dan penghasilan komprehensif lain pada tahun aset tersebut dihentikan
+pengakuannya.
+
+Biaya bunga dan biaya pinjaman lain, seperti pinjaman yang digunakan untuk mendanai
+proses pembangunan aset tertentu, dikapitalisasi sampai dengan saat proses
+pembangunan tersebut selesai. Biaya-biaya ini direklasifikasi ke akun aset tetap pada saat
+proses konstruksi atau pemasangan selesai. Penyusutan aset dimulai pada saat aset
+tersebut siap untuk digunakan, yaitu pada saat aset tersebut berada pada lokasi dan
+kondisi yang diinginkan agar aset siap digunakan sesuai dengan keinginan dan maksud
+manajemen. Harga perolehan atas aset tetap dalam pembangunan termasuk transfer
+keuntungan dan kerugian selisih kurs atas lindung nilai arus kas berkaitan dengan
+pengadaan aset tersebut.
+
+                                   7
+                                                 PT AKUR DANA ABADI
+                                     CATATAN ATAS LAPORAN KEUANGAN
+                           Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                                 (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+2. IKHTISAR KEBIJAKAN AKUNTANSI PENTING (Lanjutan)
+
+    f. Aset tetap (Lanjutan)
+
+         Bila nilai tercatat suatu aset melebihi taksiran jumlah yang dapat diperoleh kembali
+         (estimated recoverable amount), maka nilai tersebut diturunkan ke taksiran jumlah yang
+         dapat diperoleh kembali tersebut, yang ditentukan sebagai nilai tertinggi antara harga jual
+         bersih atau nilai pakai.
+
+         Pada setiap akhir tahun buku, nilai residu, umur manfaat dan metode penyusutan di-
+         evaluasi dan jika diperlukan, disesuaikan secara prospektif. Manajemen telah mengkaji
+         ulang estimasi umur ekonomis, metode penyusutan, dan nilai residu dan tidak ada
+         penyesuaian yang diperlukan.
+
+    g. Pengakuan pendapatan dan beban
+
+         Pendapatan diakui pada saat jasa diberikan kepada pelanggan, sedangkan beban diakui
+         sesuai manfaatnya pada tahun yang bersangkutan (accrual basic).
+
+    h. Penggunaan estimasi
+
+         Penyusunan laporan keuangan sesuai dengan standar akuntansi keuangan di Indonesia,
+         mengharuskan Perusahaan membuat estimasi dan asumsi yang mempengaruhi jumlah
+         aset dan kewajiban yang dilaporkan dan pengungkapan aset dan kewajiban kontijensi pada
+         tanggal laporan keuangan serta jumlah pendapatan dan beban selama periode pelaporan.
+         Realisasi dapat berbeda dengan jumlah yang diestimasi.
+
+    i. Imbalan pasca kerja
+
+         Perusahaan belum melakukan perhitungan Imbalan kerja pada tanggal 31 Desember 2020,
+         karena karyawan belum termasuk dalam kriteria dalam PSAK No. 24 "Imbalan Kerja".
+
+    j. Pajak penghasilan
+
+          Pajak penghasilan ditentukan berdasarkan laba kena pajak dalam tahun yang
+          bersangkutan. Koreksi terhadap kewajiban perpajakan diakui pada saat surat ketetapan
+          pajak diterima atau jika mengajukan keberatan, pada saat keputusan atas keberatan
+          tersebut ditetapkan.
+
+    k. Utang usaha
+
+         Utang usaha diakui sebesar jumlah yang harus dibayar pada masa yang akan datang
+         untuk barang atau jasa yang telah diterima, baik yang sudah ditagih maupun belum ditagih
+         pemasok.
+
+                                                                 8
+                                                 PT AKUR DANA ABADI
+                                     CATATAN ATAS LAPORAN KEUANGAN
+                           Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                                  (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+2. IKHTISAR KEBIJAKAN AKUNTANSI PENTING (Lanjutan)
+
+     l. Instrumen keuangan
+
+         (i) Aset keuangan
+
+               Pengakuan awal
+
+               Aset keuangan diklasifikasikan sebagai aset keuangan yang diukur pada nilai wajar
+               melalui laba atau rugi, pinjaman yang diberikan dan piutang, investasi dimiliki hingga
+               jatuh tempo, atau aset keuangan tersedia untuk dijual, mana yang sesuai.
+               Perusahaan menentukan klasifikasi aset keuangan pada saat pengakuan awal.
+
+               Semua aset keuangan pada awalnya diakui sebesar nilai wajarnya ditambah biaya
+               transaksi, kecuali dalam hal aset keuangan yang dicatat pada nilai wajar melalui laba
+               atau rugi.
+
+               Pembelian atau penjualan aset keuangan yang memerlukan pengiriman aset dalam
+               kurun waktu yang ditetapkan oleh peraturan atau kebiasaan yang berlaku di pasar
+               (perdagangan yang lazim) diakui pada tanggal perdagangan, yaitu tanggal
+               berkomitmen untuk membeli atau menjual aset tersebut.
+
+               Aset keuangan meliputi kas dan setara kas.
+
+               Pengukuran setelah pengakuan awal
+
+               Pinjaman yang diberikan dan piutang
+
+               Pinjaman yang diberikan dan piutang adalah aset keuangan non-derivatif dengan
+               pembayaran tetap atau telah ditentukan, yang tidak mempunyai kuotasi di pasar aktif.
+               Setelah pengukuran awal, aset keuangan tersebut selanjutnya diukur pada biaya
+               perolehan yang diamortisasi dengan menggunakan Suku Bunga Efektif ("SBE"),
+               dikurangi dengan penurunan nilai. Biaya perolehan diamortisasi dihitung dengan
+               memperhitungkan diskonto atau premi dan biaya akuisisi atau biaya yang merupakan
+               bagian integral dari SBE. Amortisasi SBE termasuk dalam laporan laba rugi. Kerugian
+               yang timbul dari penurunan juga diakui dalam laporan laba rugi.
+
+               Pada tanggal 31 Desember 2020 dan 2019, kas dan setara kas termasuk dalam
+               kategori ini.
+
+         (ii) Liabilitas keuangan
+
+               Pengakuan awal
+
+               Liabilitas keuangan dalam ruang lingkup PSAK No. 55 diklasifikasikan sebagai
+               liabilitas keuangan yang diukur pada nilai wajar melalui laba rugi, utang dan pinjaman,
+               atau derivatif yang ditetapkan sebagai instrumen lindung nilai dalam lindung nilai yang
+               efektif, mana yang sesuai. Perusahaan menentukan klasifikasi liabilitas keuangan
+               pada saat pengakuan awal.
+
+                                                                 9
+                                                 PT AKUR DANA ABADI
+                                     CATATAN ATAS LAPORAN KEUANGAN
+                           Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                                  (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+2. IKHTISAR KEBIJAKAN AKUNTANSI PENTING (Lanjutan)
+
+     l. Instrumen keuangan  Lanjutan
+
+         (ii) Liabilitas keuangan - Lanjutan
+
+               Pengakuan awal
+
+               Semua liabilitas keuangan pada awalnya diakui sebesar nilai wajar dan, dalam hal
+               utang dan pinjaman, termasuk biaya transaksi terkait. Liabilitas keuangan meliputi,
+               utang usaha, utang lain-lain, dan beban masih harus dibayar.
+
+         (iii) Reklasifikasi aset keuangan
+
+               Aset keuangan yang tidak lagi dimiliki untuk tujuan dijual atau dibeli kembali dalam
+               waktu dekat (dan tidak disyaratkan untuk diklasifikasikan sebagai aset yang dimiliki
+               untuk diperdagangkan pada saat pengakuan awal), dapat direklasifikasikan ke
+               pinjaman yang diberikan dan piutang jika memenuhi definisi pinjaman yang diberikan
+               dan piutang, dan memiliki intensi serta kemampuan memiliki aset keuangan untuk
+               masa mendatang yang dapat diperkirakan atau hingga jatuh tempo.
+
+         (iv) Saling hapus instrumen keuangan
+
+               Aset keuangan dan liabilitas keuangan saling hapus dan nilai netonya dilaporkan
+               dalam laporan posisi keuangan jika, dan hanya jika, terdapat hak yang berkekuatan
+               hukum untuk mengimbangi jumlah yang diakui dan ada niat untuk menyelesaikan
+               secara neto, atau untuk merealisasikan aset dan menyelesaikan liabilitas secara
+               bersamaan.
+
+         (v) Nilai wajar instrumen keuangan
+
+               Nilai wajar instrumen keuangan yang diperdagangkan di pasar aktif pada setiap
+               tanggal pelaporan ditentukan dengan mengacu pada kuotasi harga pasar atau kutipan
+               harga dealer (tawaran harga untuk posisi jangka panjang dan meminta harga untuk
+               posisi jangka pendek), tanpa pengurangan untuk biaya transaksi.
+
+         (vi) Biaya perolehan yang diamortisasi instrumen keuangan
+
+               Biaya perolehan yang diamortisasi dihitung dengan menggunakan metode SBE
+               dikurangi penyisihan penurunan nilai dan pembayaran pokok atau pengurangan.
+               Perhitungan ini memperhitungkan premi atau diskonto pada saat perolehan dan
+               termasuk biaya transaksi dan imbalan yang merupakan bagian integral dari SBE.
+
+     m. Peristiwa setelah periode pelaporan
+
+          Peristiwa setelah akhir periode pelaporan yang memberikan tambahan informasi mengenai
+          posisi keuangan Perusahaan pada tanggal pelaporan (peristiwa penyesuai), jika ada,
+          dicerminkan dalam laporan keuangan. Peristiwa setelah akhir periode pelaporan yang
+          bukan peristiwa penyesuai diungkapkan dalam catatan atas laporan keuangan, jika
+          material.
+
+                                                                10
+                                    PT AKUR DANA ABADI
+                         CATATAN ATAS LAPORAN KEUANGAN
+               Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                     (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+3. KAS DAN SETARA KAS                                2020               2019
+
+      PT Bank Rakyat Indonesia Tbk                   598.286.187                       -
+      PT Bank Negara Indonesia Tbk                   257.562.695        190.873.811
+      PT Bank Central Asia Tbk
+      PT Bank Bukopin Tbk                             22.719.029         32.994.639
+      T otal                                              246.000       323.643.341
+                                                                        547.511.791
+                                                     878.813.911
+
+     Tidak terdapat saldo kas dan bank kepada pihak berelasi.
+
+     Karena sifatnya jangka pendek, nilai wajar kas dan bank diperkirakan sama dengan nilai
+      tercatatnya. Seluruh saldo di bank merupakan mata uang dalam Rupiah.
+
+4. SEWA DIBAYAR DI MUKA
+
+                                                     2020               2019
+
+Sewa kantor                                          23.250.000         32.250.000
+Lain-lain                                             14.682.289                       -
+
+Total                                                 37.932.289         32.250.000
+
+5. ASET TETAP
+
+                      Saldo Awal              31 Desember 2020          Saldo Akhir
+                                    Penambahan Pengurangan
+                                                                          357.052.224
+Harga Perolehan       237.099.424       119.952.800                -      703.385.000
+Peralatan kantor                                                        1.060.437.224
+Mesin                 540.585.000       162.800.000                -
+
+Total                 777.684.424       282.752.800                -
+
+Akumulasi Penyusutan   41.351.465        74.209.658                -    115.561.123
+Peralatan kantor       67.573.125        87.923.125
+Mesin                 108.924.590                                  -    155.496.250
+                      668.759.834       162.132.783
+Total                                                              -    271.057.373
+
+Nilai Aset Bersih                                                       789.379.851
+
+                                    11
+                                     PT AKUR DANA ABADI
+                          CATATAN ATAS LAPORAN KEUANGAN
+                Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                      (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+5. ASET TETAP - Lanjutan    Saldo Awal                31 Desember 2019         Saldo Akhir
+                                            Penambahan Pengurangan
+      Harga Perolehan                                                           237.099.424
+      Peralatan kantor                   -      237.099.424                 -   540.585.000
+      Mesin                                                                     777.684.424
+      Total                              -      540.585.000                 -
+      Akumulasi Penyusutan                                                        41.351.465
+      Peralatan kantor                   -      777.684.424                 -     67.573.125
+      Mesin                                                                     108.924.590
+      Total                              -      41.351.465                  -   668.759.834
+      Nilai Aset Bersih
+                                         -      67.573.125                  -
+
+                                         -      108.924.590                 -
+
+                                         -
+
+6. ASET DALAM PELAKSANAAN
+
+                                                31 Desember 2020
+
+                            Saldo Awal      Penambahan       Reklasifikasi     Saldo Akhir
+                            162.800.000                                                        -
+Aset dalam                                      -            162.800.000
+   pelaksanaan
+
+                                                31 Desember 2019
+
+                            Saldo Awal      Penambahan       Reklasifikasi     Saldo Akhir
+                            722.125.000                                        162.800.000
+Aset dalam                                  33.210.900       592.535.900
+   pelaksanaan
+
+     Aset dalam pelaksanaan merupakan aset berupa server Perusahaan yang masih dalam tahap
+     pekerjaan, aset tersebut masih dalam pekerjaan. Perusahaan akan melakukan reklasifikasi ke
+     aset tetap setelah pekerjaan selesai. Untuk tanggal 31 Desember 2020, Perusahaan telah
+     melakukan reklasifikasi ke aset tetap.
+
+7. UTANG USAHA
+
+                                                             2020              2019
+
+Utang usaha pihak ketiga                                     371.848.320       216.800.000
+T otal                                                       371.848.320       216.800.000
+
+                                            12
+                                     PT AKUR DANA ABADI
+                          CATATAN ATAS LAPORAN KEUANGAN
+                Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                      (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+8. UTANG LAIN-LAIN                         2020                          2019
+      Utang lain-lain                                    -                98.858.120
+
+9. BIAYA YANG MASIH HARUS DIBAYAR
+
+Biaya yang masih harus dibayar pada tanggal 31 Desember 2020 dan 2019 masing-masing
+sebesar Rp11.820.000 dan Rp30.000.000, merupakan biaya audit dan biaya internet.
+
+10. PERPAJAKAN
+
+a. Pajak dibayar di muka                   2020                          2019
+     PPn masukan                            95.841.186                    39.746.000
+
+b. Utang pajak                                   9.329.433                      4.930.225
+     PPh pasal 21                                3.688.164                      2.065.467
+     PPh pasal 23                                13.017.597                     6.995.692
+
+c. Pajak penghasilan                       (2.538.132.493)               (1.054.630.726)
+     Rugi komersil
+                                                  7.600.000                    15.570.000
+     Koreksi positif                              3.119.000                                 -
+      Beban sumbangan
+      Beban lain-lain                                555.979                    1.100.000
+      Beban pajak                                 1.155.927                        811.280
+      Beban jasa giro                           (1.663.656)
+      Penyusutan                                                              (2.105.224)
+                                                (5.787.918)
+     Koreksi negatif                              4.979.332                   (4.037.892)
+      Pendapatan jasa giro                                                     11.338.164
+                                           (2.533.153.161)               (1.043.292.561)
+     Total
+     Rugi fiskal
+
+d. Pajak tangguhan          Saldo awal      Di kreditkan ke              31 Desember 2020
+     Penyusutan                   526.306  laporan laba rugi                            892.310
+
+                                                        366.004
+
+                                   13
+                                 PT AKUR DANA ABADI
+                      CATATAN ATAS LAPORAN KEUANGAN
+            Untuk periode yang berakhir 31 Desember 2020 dan 2019
+                  (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+10. PERPAJAKAN
+     d. Pajak tangguhan - Lanjutan
+
+                                    Saldo awal      Di kreditkan ke    31 Desember 2019
+                                                   laporan laba rugi
+
+     Penyusutan                                 -             526.306     526.306
+e. Akumulasi rugi fiskal
+
+Tahun 2018                                             (49.191.032)           (49.191.032)
+Tahun 2019                                         (1.043.292.561)        (1.043.292.561)
+Tahun 2020                                         (2.533.153.161)
+                                                                                             -
+Total                                              (3.625.636.755)        (1.092.483.593)
+
+11. MODAL SAHAM
+
+Komposisi pemilikan saham, tahun 31 Desember 2020 dan 2019 adalah sebagai berikut:
+
+        Nama pemegang saham              2020        Nilai    Persentase      Jumlah
+                                    Jumlah         nominal     pemilikan  modal disetor
+PT Akurat Satu Layanan Indonesia    saham
+Solijanti Tedja                                       Rp            %            Rp
+Total
+                                    4.950 1.000.000           99%         4.950.000.000
+                                        50 1.000.000           1%             50.000.000
+
+                                    5.000                     100%        5.000.000.000
+
+        Nama pemegang saham              2019        Nilai    Persentase      Jumlah
+                                    Jumlah         nominal     pemilikan  modal disetor
+PT Akurat Satu Layanan Indonesia    saham
+Solijanti Tedja                                       Rp            %            Rp
+Total
+                                      990          1.000.000   99%          990.000.000
+                                        10         1.000.000     1%           10.000.000
+
+                                    1.000                     100%        1.000.000.000
+
+      Berdasarkan akta Perusahaan, tanggal 7 September 2020, nomor 08, yang dibuat dihadapan
+      Herlina Latief, S.H., M.Kn., modal dasar Perusahaan sebesar Rp10.000.000.000 atau sebesar
+      5.000 lembar saham, dimana modal ditempatkan dan disetor penuh sebesar Rp5.000.000.000
+      atau sebesar 5.000 lembar saham dengan nilai nominal Rp1.000.000 per lembar.
+
+12. UANG MUKA SETORAN MODAL
+
+      Uang muka setoran modal sebesar Rp45.000.000, sampai dengan laporan diterbitkan, uang
+       muka tersebut belum diaktakan.
+
+                                    14
+                     PT AKUR DANA ABADI
+          CATATAN ATAS LAPORAN KEUANGAN
+Untuk periode yang berakhir 31 Desember 2020 dan 2019
+      (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+13. PENDAPATAN                              2020                  2019
+                                            861.997.861            49.995.553
+      Pendapatan
+                                             2020                 2019
+14. BEBAN POKOK PENDAPATAN
+                                            535.039.740            34.600.000
+      Beban iklan dan promosi                  4.347.350             5.369.250
+      Beban cetak dan spanduk
+      T otal                                539.387.090            39.969.250
+
+15. BEBAN ADMINISTRASI DAN UMUM               2020                  2019
+
+      Beban gaji dan tunjangan              1.542.208.087           230.512.669
+      Beban sewa                              285.776.678           338.040.000
+      Beban API                               250.712.030
+      Beban penyusutan                        162.132.783                            -
+      Beban profesional                       106.560.000           108.924.590
+      Beban keanggotaan                         68.534.247          111.625.000
+      Beban legalitas                           66.250.000
+      Beban perjalanan dinas                    29.155.394            30.000.000
+      Beban virtual account                     27.410.500            52.550.000
+      Beban training                            24.002.500            75.774.439
+      Beban transportasi                         6.094.462
+      Beban sumbangan                            7.600.000                           -
+      Beban perlengkapan kantor                  2.443.900            21.500.000
+      Beban perbaikan dan pemeliharaan                         -      16.684.787
+      Beban pajak                                              -      15.570.000
+      Beban lain-lain                         283.120.773
+      T otal                                                           1.040.000
+                                            2.862.001.354              5.402.300
+                                                                       1.100.000
+                                                                      41.725.160
+
+                                                                  1.050.448.945
+
+                                        15
+                     PT AKUR DANA ABADI
+          CATATAN ATAS LAPORAN KEUANGAN
+Untuk periode yang berakhir 31 Desember 2020 dan 2019
+      (Disajikan dalam rupiah, kecuali dinyatakan lain)
+
+16. PENDAPATAN BUNGA DAN BEBAN KEUANGAN  2020            2019
+
+      a. Pendapatanan keuangan              5.787.918       4.037.892
+           Pendapatan jasa giro
+                                            3.373.901     19.434.696
+      b. Beban keuangan                     1.155.927         811.280
+           Administrasi bank                4.529.828
+           Beban jasa giro                                20.245.976
+           T otal
+
+17. PERSETUJUAN ATAS LAPORAN KEUANGAN
+
+      Manajemen Perusahaan bertanggung jawab atas penyusunan laporan keuangan yang telah
+      diselesaikan dan diotorisasi untuk terbit tanggal 16 April 2021.
+
+16
+

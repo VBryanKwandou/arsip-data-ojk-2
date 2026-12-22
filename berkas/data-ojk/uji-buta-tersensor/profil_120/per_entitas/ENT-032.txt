@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-032
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: [platform] dapat dipakai untuk keperluan pribadi maupun usaha.
+
+Calon pelanggan awal: Calon pendana yang ingin mengoptimalkan aset dan dana sesuai prinsip syariah secara aman.
+
+Produk: Tiga jenis layanan pembiayaan untuk penerima dana; rinciannya [nama], [nama], dan [nama].
+
+Layanan: Pendana yang sudah memilih proyek dapat memperoleh informasi lebih rinci tentang penerima pembiayaan (Borrower).
+
+Saluran: Aplikasi [platform] Mobile tersedia untuk diunduh.
+
+Wilayah: Kantor di Jakarta Selatan ([produk] Tower).
+
+Jenis pendanaan: [nama] sebagai jenis usaha syariah.
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: [platform].id memotong PPh23 atas setiap imbal hasil yang diterima pendana tiap bulan, 15% bagi wajib pajak ber-NPWP (FAQ, arsip 15 Feb 2026). Potongan ini ditanggung pendana, bukan biaya platform.
+
+Tenor dan plafon: Contoh simulasi [platform] di FAQ [platform].id (arsip 15 Feb 2026): pokok Rp 10.000.000, imbal hasil 18% per tahun, tenor dipilih 6 bulan. Ini contoh perhitungan, bukan batas plafon.
+
+Penanganan gagal bayar: Risiko pembiayaan atau gagal bayar sepenuhnya ditanggung pendana (Lender); tidak ada lembaga yang bertanggung jawab atas risiko gagal bayar ini.
+
+Perlindungan data: Telah menerapkan ISO 9001 dan ISO 27001 sebagai standar pendukung prosedur perlindungan data pribadi pengguna.
+
+SDM: Susunan pengurus menurut halaman About (arsip 18 Nov 2025): [nama] (Founder & [nama]), [nama] (Co-Founder and Commissioner), [nama] ([nama]). Nama tidak dikutip langsung karena syarat panjang kutipan.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

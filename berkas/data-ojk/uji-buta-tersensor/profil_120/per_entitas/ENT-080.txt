@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-080
+
+Deskripsi singkat: Platform LPBBTI yang mempertemukan penerima dan pemberi dana di seluruh wilayah Indonesia.
+
+Segmen pelanggan: Pelaku UMKM.
+
+Calon pelanggan awal: Pelaku usaha yang sudah menjalani bisnisnya dan ingin mengembangkannya.
+
+Produk: [platform] produktif untuk individu maupun badan usaha.
+
+Layanan: Mempertemukan pemberi dana dengan penerima dana secara online.
+
+Saluran: Situs [platform].id.
+
+Wilayah: Seluruh wilayah Indonesia.
+
+Jenis pendanaan: Campuran: [platform] produktif dan multiguna.
+
+Sumber pendapatan: Bunga pinjaman produktif mulai 0,03% per hari dan multiguna mulai 0,06% per bulan.
+
+Struktur biaya: Biaya administrasi 0,5% dari nominal pinjaman; biaya layanan 0,5% mulai dari limit pinjaman Rp 2.500.000; denda keterlambatan 0,1% per hari dari nilai pokok tertunggak per angsuran.
+
+Tenor dan plafon: Produktif Rp500.000 sampai Rp50.000.000 untuk perorangan (Rp75 juta sampai Rp2 miliar untuk badan usaha); multiguna maksimal Rp100 juta. Tenor tidak disebut.
+
+Penanganan gagal bayar: Proteksi gagal bayar menutup 75% dari outstanding; klaim diproses saat gagal bayar mencapai hari ke-91.
+
+Perlindungan data: Data pribadi pengguna diakses dengan persetujuan pengguna.
+
+SDM: Ada tim customer support yang melayani pengguna; jumlah karyawan dan direksi tidak disebut.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

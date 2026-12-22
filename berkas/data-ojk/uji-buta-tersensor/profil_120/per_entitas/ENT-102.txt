@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-102
+
+Deskripsi singkat: [platform] adalah perusahaan peer to peer fintech lending yang menghubungkan pemberi dan penerima pinjaman dalam platform online.
+
+Segmen pelanggan: Peminjam dengan berbagai kebutuhan; jenis pinjaman tidak dibatasi.
+
+Calon pelanggan awal: Peminjam diminta memberikan rincian pribadi, termasuk foto KTP dan foto diri; pengajuan dianalisis dengan sistem credit-scoring (halaman depan situs, arsip Wayback 2021).
+
+Produk: Produk pinjaman modal kerja (produktif) dari [platform].
+
+Layanan: Layanan tersedia melalui aplikasi [platform] Mobile.
+
+Saluran: Kanal layanan pelanggan melalui WhatsApp.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Peminjam membayar bunga pinjaman dan provisi yang disebut rendah.
+
+Struktur biaya: Laporan keuangan 31 Desember 2020 (dalam jutaan Rupiah): pendapatan 928, beban 1,041, lain-lain 5, rugi komprehensif 118; aset 3,009, liabilitas 714, ekuitas 2,295. Tidak ada rincian pos beban atau modal disetor.
+
+Tenor dan plafon: Pinjaman ditetapkan minimal Rp800.000 sampai Rp10.000.000 dengan jangka waktu 3, 6, dan 12 bulan (FAQ situs, arsip Wayback 2021).
+
+Penanganan gagal bayar: Dana pemberi pinjaman diasuransikan dan data peminjam diverifikasi.
+
+Perlindungan data: Informasi pribadi disimpan secara aman dengan fitur keamanan online.
+
+SDM: Tim manajemen memuat [nama], M.M. sebagai Presiden Direktur.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

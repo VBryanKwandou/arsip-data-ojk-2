@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-106
+
+Deskripsi singkat: [platform] beroperasi di bawah naungan PT [platform] Indonesia ([produk]), perusahaan fintech yang bertujuan mempermudah akses pinjaman dengan memanfaatkan teknologi.
+
+Segmen pelanggan: Konsumen individu (masyarakat Indonesia) yang membutuhkan pinjaman kecil untuk pengeluaran diskresioner.
+
+Calon pelanggan awal: Ratusan juta masyarakat Indonesia yang aktif bergerak di bidang teknologi.
+
+Produk: Pinjaman multiguna tanpa agunan dengan nama [platform].
+
+Layanan: Aplikasi layanan pinjam-meminjam tanpa agunan yang membantu memenuhi kebutuhan dana tunai.
+
+Saluran: Aplikasi seluler yang diunduh dari Google Play Store atau Apple Store.
+
+Wilayah: Seluruh wilayah Indonesia.
+
+Jenis pendanaan: Konsumen (pinjaman untuk pengeluaran pribadi atau diskresioner).
+
+Sumber pendapatan: Bunga dan biaya dari penerima pinjaman: 0,3% flat per hari yang mencakup bunga dan biaya lainnya untuk jangka waktu sama dengan atau kurang dari 180 hari.
+
+Struktur biaya: Biaya dalam pinjaman (RIPLAY): biaya cadangan provisi, biaya suku bunga, biaya layanan, biaya mitigasi risiko, dan PPN. Manfaat ekonomi maksimal 0,3% flat per hari untuk tenor 180 hari atau kurang, dan 0,2% per hari untuk tenor lebih dari 180 hari. Denda keterlambatan maksimal 0,3% per hari untuk tenor kurang dari 6 bulan dan 0,2% per hari untuk tenor 6 bulan atau lebih.
+
+Tenor dan plafon: Plafon Rp200.000 sampai Rp200.000.000 dengan jangka waktu 1, 3, 6, 9, 12, atau 17 bulan.
+
+Penanganan gagal bayar: Jika penerima dana wanprestasi, penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana.
+
+Perlindungan data: Data dan informasi pribadi pengguna disimpan dengan aman di wilayah Republik Indonesia.
+
+SDM: [nama] menempati posisi Direktur PT [platform] Indonesia dengan pengalaman lebih dari sembilan belas tahun di perbankan dan keuangan.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

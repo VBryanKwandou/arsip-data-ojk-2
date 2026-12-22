@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-056
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Calon peminjam untuk kebutuhan pribadi, bisnis, pendidikan, atau lainnya.
+
+Calon pelanggan awal: Pengguna individu untuk kebutuhan produktif dan konsumtif; mendaftar dengan foto KTP, verifikasi wajah, data pribadi, dan rekening tabungan.
+
+Produk: Pinjaman uang online tanpa jaminan yang cair dalam 1 hari.
+
+Layanan: Persetujuan pinjaman dalam 48 jam.
+
+Saluran: Pengajuan dan pencairan melalui aplikasi [platform].
+
+Wilayah: Kantor di Jakarta Selatan (Kuningan Timur).
+
+Jenis pendanaan: Campuran: jenis pinjaman disesuaikan kebutuhan pribadi maupun bisnis.
+
+Sumber pendapatan: Peminjam membayar bunga pinjaman yang dinyatakan terjangkau.
+
+Struktur biaya: Situs menyatakan [platform] tidak mengenakan potongan biaya di awal pinjaman, menerapkan cicilan tetap 30 hari per periode, dan menyampaikan seluruh biaya secara transparan sejak awal pengajuan (halaman beranda, diakses 19 Desember 2026). Besaran biaya tidak disebut di halaman.
+
+Tenor dan plafon: Menurut testimoni pengguna, tenor bisa dipilih sendiri.
+
+Penanganan gagal bayar: [platform] memakai kecerdasan buatan dan big data dalam credit scoring untuk memetakan kemampuan membayar dan menyesuaikan limit.
+
+Perlindungan data: Data pribadi pengguna disebut terlindungi.
+
+SDM: Direktur Utama [platform] adalah [nama].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

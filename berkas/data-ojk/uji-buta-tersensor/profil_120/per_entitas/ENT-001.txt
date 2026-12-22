@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-001
+
+Deskripsi singkat: [platform] adalah aplikasi peminjaman tunai dengan layanan online dan tanpa jaminan.
+
+Segmen pelanggan: Testimoni di situs menggambarkan pengguna berpendapatan terbatas yang membutuhkan pinjaman cepat.
+
+Calon pelanggan awal: Calon penerima pinjaman: pengguna yang mendaftar untuk pinjaman multiguna dan pinjaman produktif.
+
+Produk: Produk: pinjaman multiguna dan pinjaman produktif (kebijakan privasi dan S&K).
+
+Layanan: Layanan pinjaman cepat dan aman (tagline situs), diakses melalui aplikasi dan portal web.
+
+Saluran: Layanan melalui aplikasi [platform].
+
+Wilayah: Melayani lebih dari 50 kota di Indonesia.
+
+Jenis pendanaan: Produktif: pinjaman untuk UMKM.
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: Situs menampilkan bunga mulai dari 0,3% per hari sebagai solusi keuangan yang lebih ringan.
+
+Tenor dan plafon: Simulasi pinjaman di situs memakai lama pinjaman 120 hari; limit tertulis 'tinggi' tanpa angka plafon.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung.
+
+Perlindungan data: Perusahaan menjamin kerahasiaan data pengguna aplikasi.
+
+SDM: Halaman Tentang Kami mencantumkan pengurus, antara lain [nama] (Komisaris).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

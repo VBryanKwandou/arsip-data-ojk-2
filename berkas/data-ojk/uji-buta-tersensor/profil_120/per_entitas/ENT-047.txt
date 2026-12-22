@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-047
+
+Deskripsi singkat: [platform] adalah aplikasi pinjaman uang tunai online.
+
+Segmen pelanggan: Platform ditujukan bagi Warga Negara Indonesia untuk [platform] konsumtif (perorangan).
+
+Calon pelanggan awal: Penerima dana perorangan WNI berusia 20 sampai 60 tahun, memiliki kecakapan hukum, KTP atau NPWP (jika ada), nomor telepon tetap aktif dan kontak darurat.
+
+Produk: Produk pinjaman uang tunai online.
+
+Layanan: Fasilitas [platform] yang diajukan lewat smartphone; seluruh proses peminjaman online dan tanpa survei.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: [kalimat tentang status regulator disamarkan]
+
+Struktur biaya: Penerima dana menanggung biaya transfer yang dikenakan bank (bila ada) dan dikenai biaya keterlambatan (bila ada).
+
+Tenor dan plafon: Batas pinjaman paling sedikit Rp800.000 dan paling banyak Rp25.000.000 (dapat naik sesuai ketentuan); tenor tidak disebut angka di halaman ini.
+
+Penanganan gagal bayar: Penilaian kelayakan dengan watak, kemampuan membayar kembali, modal, dan prospek ekonomi; E-KYC dan uji tuntas perorangan; rasio cicilan maksimum 30 persen sejak 2026.
+
+Perlindungan data: Data pribadi pengguna disimpan minimal 5 tahun sejak berakhirnya hubungan usaha, lalu dihapus atau dimusnahkan sesuai ketentuan.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-097
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Peminjam perorangan yang cukup memakai KTP dan nomor HP untuk pinjaman modal usaha atau dana darurat.
+
+Calon pelanggan awal: Calon peminjam cukup menyiapkan KTP dan nomor HP aktif.
+
+Produk: Pinjaman tanpa agunan untuk modal usaha atau dana darurat.
+
+Layanan: Proses pencairan 100% digital.
+
+Saluran: Aplikasi [platform] diunduh di Google Play Store.
+
+Wilayah: Perusahaan berlokasi di Indonesia.
+
+Jenis pendanaan: Campuran: pinjaman untuk modal usaha maupun dana darurat.
+
+Sumber pendapatan: Suku bunga harian mulai 0,03%.
+
+Struktur biaya: Syarat dan ketentuan [platform]: biaya layanan harian maksimal 0,2%; PPN maksimal 11% dari total bunga ditambah biaya layanan; biaya tanda tangan elektronik maksimal Rp25.000 dibebankan di muka.
+
+Tenor dan plafon: Plafon pinjaman hingga Rp25.000.000 bagi peminjam yang memakai KTP.
+
+Penanganan gagal bayar: Penilaian pengajuan dilakukan sistem secara otomatis dengan keputusan dalam hitungan menit.
+
+Perlindungan data: Situs menyatakan data pengguna aman dan terenkripsi.
+
+SDM: Presiden Direktur Entjik S Djafar (27 tahun di perbankan); Komisaris Christine, sekaligus pemegang saham, mengawasi tata kelola.
+
+Modal disetor (laporan keuangan): Modal dasar, ditempatkan dan disetor penuh 100 saham dengan nilai Rp2.500.000.000 pada 31 Desember 2025 (dan 2024), menurut laporan posisi keuangan audit.
+

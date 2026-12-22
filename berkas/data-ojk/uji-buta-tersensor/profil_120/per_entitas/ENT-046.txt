@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-046
+
+Deskripsi singkat: [platform] adalah platform yang menawarkan solusi bisnis secara digital.
+
+Segmen pelanggan: Produk [platform] dirancang khusus untuk perkembangan bisnis.
+
+Calon pelanggan awal: Calon penerima dana: UMKM dan pelaku bisnis retail; SCF untuk pembelian barang dari prinsipal/distributor.
+
+Produk: Pembiayaan rantai pasokan (supply chain financing) hingga Rp2.000.000.000 untuk perpanjangan pembayaran selama 30 hari.
+
+Layanan: Layanan: Modal [platform] (Supply Chain Financing, Invoice Financing, [nama]) dan [platform] Payflex (konsumtif tanpa agunan).
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Tidak dirinci per wilayah. Penerima dana adalah warga negara Indonesia dan/atau badan usaha atau badan hukum Indonesia (FAQ RIPLAY, diakses 19 Des 2026). Kantor di Jakarta Selatan.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Pendapatan dari penerima dana: bunga hingga 0,75% flat per 7 hari (SCF dan IF), term loan minimum 1,5% flat per bulan; Payflex 6,5%-9% flat per bulan; denda keterlambatan Modal [platform] 0,1% per hari.
+
+Struktur biaya: Modal [platform]: bunga sesuai jenis produk dan tenor; biaya keterlambatan 0,1% per hari dari jumlah kewajiban tertunggak; tidak ada biaya pelunasan dipercepat. [platform] Payflex: biaya administrasi dan biaya surat tidak dikenakan. Denda mulai hari ke-5 keterlambatan 0,3% per hari (FAQ RIPLAY, diakses 19 Des 2026).
+
+Tenor dan plafon: Jangka waktu pembiayaan 1 hingga 3 bulan, bergantung pada hasil penilaian risiko masing-masing calon penerima pinjaman.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.
+
+Perlindungan data: Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna.
+
+SDM: Direktur Albert Satrio Prayudi (>10 tahun manajemen risiko perbankan/fintech); Komisaris Utama Sheyantha Abeykoon; Komisaris Viperi Limiardi.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

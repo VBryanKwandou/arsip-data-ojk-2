@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-004
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: [platform] diberikan ke proyek properti atau UMKM yang sedang penggalangan dana.
+
+Calon pelanggan awal: Calon pengguna berupa individu atau badan usaha, baik sebagai peminjam maupun pemberi pinjaman.
+
+Produk: Pembiayaan usaha produktif, seperti UMKM atau properti, dengan jaminan collateral asset.
+
+Layanan: Pembiayaan usaha produktif (UMKM atau properti) dengan jaminan.
+
+Saluran: Layanan diakses melalui web.
+
+Wilayah: Kantor operasional dan pengaduan berada di Jakarta Selatan.
+
+Jenis pendanaan: [nama] sebagai jenis usaha syariah.
+
+Sumber pendapatan: Pendapatan platform dari penerima [platform]: biaya platform (ujrah) 1,2% (tenor 1 bulan) sampai 5,6% (tenor 5 bulan atau lebih) dari nominal [platform], dibayar di muka per pencairan, ditambah biaya notaris estimasi Rp 1.000.000 untuk [platform] pertama; pemberi dana memperoleh estimasi imbal hasil 18% p.a.
+
+Struktur biaya: Laporan audit tahun buku 2025 (2024): pendapatan usaha Rp4.520.409.013 (Rp14.857.011.020); beban pengembangan produk dan teknologi Rp388.514.775 (Rp270.299.465); beban administrasi dan umum Rp5.414.718.714 (Rp6.037.993.721); beban pemasaran Rp58.949.188 (Rp554.506.126); laba usaha Rp(1.341.773.664) (Rp7.994.211.708).
+
+Tenor dan plafon: Contoh ilustrasi [platform] Rp 100 juta dengan tenor 6 bulan.
+
+Penanganan gagal bayar: [platform] hanya diberikan kepada borrower yang lolos mitigasi risiko yang sangat ketat oleh ahli.
+
+Perlindungan data: [kalimat tentang status regulator disamarkan]
+
+SDM: Direktur Utama Dikry Paren; Komisaris Utama Fardhi Taqin; Komisaris Zulhanief Matsani; Dewan Pengawas Syariah Hendro Wibowo dan [nama].
+
+Modal disetor (laporan keuangan): Modal saham Rp9.834.200.000 per 31 Desember 2025 (sama dengan 2024; modal belum diaktakan nihil), dari laporan audit tahun buku 2025.
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-033
+
+Deskripsi singkat: Penyelenggara layanan [platform] bersama berbasis teknologi informasi (LPBBTI).
+
+Segmen pelanggan: Segmen: generasi muda yang produktif (misi perusahaan), pinjaman tanpa agunan lewat aplikasi.
+
+Calon pelanggan awal: Testimoni pengguna di situs: pemilik toko/usaha kecil membutuhkan dana tambahan belanja dagangan (indikasi calon peminjam, bukan pernyataan resmi perusahaan).
+
+Produk: Produk: aplikasi [platform] (sebelumnya [platform]) berisi pinjaman tanpa agunan, bunga rendah, tenor panjang, cicilan ringan.
+
+Layanan: Layanan untuk mempertemukan [nama] dengan [nama].
+
+Saluran: Platform [platform].
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Sumber pendapatan PT [platform] pada laporan laba rugi 2023 (PDF [nama] 2023): administrasi transaksi platform.
+
+Struktur biaya: Struktur beban pada laporan laba rugi 2023 (PDF [nama] 2023) terdiri atas beban pokok penjualan (cost of income) dan beban usaha berupa administrasi dan umum. Angka per pos tidak dipakai karena tata letak tabel PDF rusak.
+
+Tenor dan plafon: Tenor dan cicilan dapat disesuaikan dengan kemampuan peminjam; angka tenor/plafon tidak dicantumkan pada halaman.
+
+Penanganan gagal bayar: Alur: pendaftaran, penilaian kredit oleh sistem atas data yang diberikan, persetujuan, pelunasan lewat aplikasi.
+
+Perlindungan data: Data pengguna dilindungi sesuai persyaratan ISO; halaman antifraud memuat imbauan perlindungan data pribadi.
+
+SDM: Direksi: Kuseryansyah (Direktur Utama), Yeni (Direktur Bisnis), [nama] (Direktur IT dan Operasional), [nama] (Direktur Keuangan).
+
+Modal disetor (laporan keuangan): Laporan keuangan 2023 PT [platform] mencatat modal saham nominal Rp1.000.000 per saham, dengan 10.000 saham ditempatkan dan disetor penuh. Tabel perubahan ekuitas menampilkan angka 10.000.000.000 pada kolom modal disetor, sehingga modal disetor sekitar Rp10 miliar. Angka ini dibaca dari PDF berlayout rusak dan belum diverifikasi ulang.
+

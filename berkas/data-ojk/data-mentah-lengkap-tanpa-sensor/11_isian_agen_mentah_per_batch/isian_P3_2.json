@@ -1,0 +1,897 @@
+{
+ "batch": "P3_2",
+ "entitas": [
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S040__p2_live_beranda.txt, S040__p2_faq.txt, S040__p2_syarat.txt, S040__p2_privasi.txt, S040__p2_rakb.txt, S040__p2_tentang_kami.txt, S040__p2_riplay_umum.txt, S040__p2_lk_audited_2025.txt (tidak ada TKB90 atau tingkat keberhasilan bayar)",
+     "https://www.indodana.id/laporan-keuangan (tersimpan; tidak memuat TKB90)",
+     "cari: \"PT Indodana Multi Finance AFPI TKB90\" (hasil di cari_S040_afpi.txt): hanya 'indodana TKB90 P2P (2023)' dari duwitmu.com (direktori pihak ketiga, tidak diunduh dan tidak dipakai; angka TKB90 dari situs resmi tidak ditemukan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S040__p2_live_beranda.txt, S040__p2_faq.txt, S040__p2_tentang_kami.txt, S040__p2_rakb.txt (tidak ada penyebutan AFPI atau keanggotaan asosiasi; kata 'asosiasi' di privasi dan syarat hanya konteks umum)",
+     "cari: \"PT Indodana Multi Finance AFPI TKB90\" (hasil di cari_S040_afpi.txt): pada 5 hasil teratas tidak ada halaman AFPI yang memuat keanggotaan"
+    ],
+    "deskripsi_singkat": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "segmen": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "calon_pelanggan_awal": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "produk": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "layanan": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "wilayah": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "pendapatan": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "biaya": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "tenor_dan_plafon": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "rencana_gagal_bayar": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "rencana_data": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "rencana_sdm": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "tahun_berdiri": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "alamat_kantor": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "pemegang_saham": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "modal_disetor_aktual": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "kinerja_penyaluran": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "sertifikasi": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "mitra_kerja_sama": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "kontak_pengaduan": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ],
+    "laporan_keuangan": [
+     "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    ]
+   },
+   "catatan": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id). | Nama PT di daftar (PT Artha Dana Teknologi) tidak cocok dengan dokumen resmi: situs dan laporan keuangan audited 2025 menyebut PT Indodana Multi Finance (sebelumnya PT Triprima Multifinance). Isian diambil dari dokumen PT Indodana Multi Finance. Situs di daftar (indodanafintech.id) tidak ada di berkas; berkas memakai indodana.id dan indodanafinance.com. Usia di beranda (18-70 tahun, syarat PayLater) berbeda dengan RIPLAY (minimal 18 tahun; Cashloan 20-65 tahun). Isian sertifikasi hanya klaim RAKB, bukan sertifikat. Laporan keuangan audited dibaca sebagian. Sumber bermasalah: domain di daftar tidak sesuai.",
+   "fakta": {},
+   "fakta_ditolak_entitas_berbeda": {
+    "deskripsi_singkat": {
+     "isi": "Indodana Finance adalah platform pembiayaan milik PT Indodana Multi Finance (sebelumnya bernama PT Triprima Multifinance) yang menyediakan Indodana PayLater dan layanan co-branding.",
+     "kutipan": "Indodana Finance adalah platform pembiayaan yang disediakan oleh PT Indodana Multi Finance (sebelumnya bernama PT Triprima Multifinance).",
+     "berkas": "S040__p2_tentang_kami.txt",
+     "url": "https://www.indodana.id/tentang-kami",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "segmen": {
+     "isi": "UMKM (pembiayaan bagi UMKM untuk memperluas akses keuangan) dan masyarakat yang selama ini belum terjangkau industri perbankan tradisional, menurut RAKB IMF 2025.",
+     "kutipan": "Pada pilar ekonomi inklusif, Perseroan mendorong pembiayaan bagi UMKM guna memperluas akses keuangan. ... Menggunakan teknologi untuk membantu Indonesia mencapai inklusi keuangan",
+     "berkas": "S040__p2_rakb.txt",
+     "url": "https://www.indodana.id/rakb",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Warga negara Indonesia, berusia minimal 18 tahun, memiliki E-KTP yang valid, memiliki penghasilan, dan berdomisili di Indonesia (syarat RIPLAY Umum).",
+     "kutipan": "Berusia minimal 18 tahun ... Memiliki E-KTP yang valid ... Berdomisili di Indonesia",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "produk": {
+     "isi": "Menurut RIPLAY Umum: Pay Later (pembelian barang atau jasa secara angsuran tanpa agunan, online dan offline), Jamin BPKB (pinjaman tunai dengan agunan), Pembiayaan Motor Listrik, dan Cashloan (dana tunai konsumtif dan produktif).",
+     "kutipan": "Pembelian Barang/Jasa secara Angsuran tanpa Agunan (Online) ... Pinjaman Tunai dengan Agunan ... Dana Tunai bertujuan Konsumtif",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "layanan": {
+     "isi": "Selain PayLater cicilan, layanan lain berupa cicilan tanpa kartu kredit, kredit HP, kredit laptop, kredit tablet, kredit smartwatch, dan cicilan motor listrik.",
+     "kutipan": "Selain menyediakan layanan PayLater cicilan, kamu juga bisa menikmati berbagai layanan lainnya seperti:",
+     "berkas": "S040__p2_live_beranda.txt",
+     "url": "https://www.indodana.id/",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "wilayah": {
+     "isi": "Layanan diberikan di wilayah Negara Republik Indonesia (syarat dan ketentuan).",
+     "kutipan": "Platform bertujuan untuk memberikan Layanan di wilayah Negara Republik Indonesia",
+     "berkas": "S040__p2_syarat.txt",
+     "url": "https://www.indodana.id/syarat-dan-ketentuan",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "pendapatan": {
+     "isi": "Pendapatan dari suku bunga (0% sampai 4,50% untuk PayLater) dan biaya layanan (0% sampai 5% dari nilai transaksi, minimum Rp1.000 per transaksi), menurut RIPLAY Umum.",
+     "kutipan": "Suku Bunga: 0% – 4,50% ... Biaya Layanan: 0% – 5% dari nilai transaksi dengan minimum Biaya Layanan",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "biaya": {
+     "isi": "Biaya bagi pengguna menurut RIPLAY Umum: biaya layanan 0% sampai 5% dari nilai transaksi (PayLater); biaya provisi 8% sampai 11% untuk periode 3 bulan pada Cashloan; denda keterlambatan 0,2% per hari tagihan lewat jatuh tempo pada Cashloan.",
+     "kutipan": "Biaya Layanan: 0% – 5% dari nilai transaksi dengan minimum Biaya Layanan ... 8% - 11% untuk periode 3 bulan",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "tenor_dan_plafon": {
+     "isi": "Jangka waktu pembiayaan PayLater 30 hari, 3, 6, 12, 18, dan 24 bulan; pokok pembiayaan Jamin BPKB sampai dengan Rp300 juta. Plafon PayLater tidak dicantumkan dalam angka.",
+     "kutipan": "30 Hari, 3 Bulan, 6 Bulan, 12 Bulan, 18 Bulan dan 24 Bulan ... Sampai dengan 300 Juta",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Denda keterlambatan 10% dari jumlah tagihan yang lewat jatuh tempo, terhitung sejak hari ke-1 (PayLater). Risiko reputasi: keterlambatan tercatat di SLIK OJK (Cashloan). Penagihan dan mitigasi lain ada di syarat dan ketentuan.",
+     "kutipan": "10% dari jumlah tagihan yang melewati jatuh tempo terhitung dari keterlambatan hari ke-1. ... Risiko reputasi berupa tercatatnya riwayat Pembiayaan pada Sistem Layanan Informasi",
+     "berkas": "S040__p2_riplay_umum.txt",
+     "url": "https://cdn.indodanafinance.co.id/tmf-assets/assets/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20(RIPLAY)%20Umum%20-%20Indodana%20Finance.pdf",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "rencana_data": {
+     "isi": "Tata kelola digital: sistem manajemen risiko dan keamanan data disebut berbasis ISO 27001 (pernyataan RAKB IMF 2025, belum ada sertifikat yang ditampilkan).",
+     "kutipan": "Digital Governance: Sistem Manajemen Risiko & Keamanan Data Berbasis ISO 27001",
+     "berkas": "S040__p2_rakb.txt",
+     "url": "https://www.indodana.id/rakb",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "rencana_sdm": {
+     "isi": "Direksi: Mira Wibowo (Direktur Utama), Iwan Dewanto (Direktur IT & Operations), Mirna Florita (Direktur Compliance & HR). Dewan Komisaris: Andhy Koesnandar (Komisaris Utama), A. Santoso (Komisaris Independen). Jumlah karyawan tidak ditemukan.",
+     "kutipan": "Andhy Koesnandar ... Komisaris Independen ... Direktur IT & Operations",
+     "berkas": "S040__p2_tentang_kami.txt",
+     "url": "https://www.indodana.id/tentang-kami",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan 10 Mei 1994 dengan nama PT Triprima Multifinance, akta notaris Elza Gazali SH nomor 10 (Laporan Keuangan 2025, catatan 1a).",
+     "kutipan": "notarial deed Elza Gazali SH number 10 on 10 May ... 1994 with the name PT Triprima Multifinance.",
+     "berkas": "S040__p2_lk_audited_2025.txt",
+     "url": "https://storage.googleapis.com/tmf-public-asset-prod/tmf-assets/assets/Laporan%20Keuangan%20Audited%20IMF%20Tahun%202025.pdf",
+     "jenis_sumber": "laporan_keuangan",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "alamat_kantor": {
+     "isi": "Kantor Pusat: Plaza Bank Index Lantai T, Jalan M.H. Thamrin Nomor 57, Gondangdia, Kecamatan Menteng, Jakarta Pusat 10350. Kantor operasional: Jl. Tomang Raya No.38, Palmerah, Jakarta Barat 11430.",
+     "kutipan": "Plaza Bank Index Lantai T, Jalan M.H. Thamrin Nomor 57, Gondangdia, Kec. Menteng, Jakarta Pusat 10350",
+     "berkas": "S040__p2_tentang_kami.txt",
+     "url": "https://www.indodana.id/tentang-kami",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "pemegang_saham": {
+     "isi": "Tabel modal saham dalam catatan laporan keuangan audited 2025 (pihak berelasi) mencantumkan PT Dwi Cermat Indonesia dengan 99,90% dari modal disetor. Pemegang saham lain tidak tercantum dalam potongan ini.",
+     "kutipan": "PT Dwi Cermat Indonesia ... Persentase terhadap modal disetor",
+     "berkas": "S040__p2_lk_audited_2025.txt",
+     "url": "https://storage.googleapis.com/tmf-public-asset-prod/tmf-assets/assets/Laporan%20Keuangan%20Audited%20IMF%20Tahun%202025.pdf",
+     "jenis_sumber": "laporan_keuangan",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "modal_disetor_aktual": {
+     "isi": "Setelah penambahan modal berdasarkan akta pernyataan keputusan pemegang saham tanggal 12 Desember 2025 No. 18, modal ditempatkan dan disetor menjadi 350.000 saham nominal Rp1.000.000, atau Rp350.000.000.000 (sebelumnya Rp250.000.000.000).",
+     "kutipan": "menjadi 350.000 saham nominal Rp 1.000.000 per ... saham atau Rp 350.000.000.000",
+     "berkas": "S040__p2_lk_audited_2025.txt",
+     "url": "https://storage.googleapis.com/tmf-public-asset-prod/tmf-assets/assets/Laporan%20Keuangan%20Audited%20IMF%20Tahun%202025.pdf",
+     "jenis_sumber": "laporan_keuangan",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut RAKB IMF 2025, perusahaan telah menyalurkan pembiayaan Rp765 miliar ke sektor usaha Mikro/UMKM/UKM, setara 98,99% dari total piutang pembiayaan produktif.",
+     "kutipan": "telah menyalurkan pembiayaan sebesar Rp765 miliar ke sektor usaha Mikro/UMKM/UKM",
+     "berkas": "S040__p2_rakb.txt",
+     "url": "https://www.indodana.id/rakb",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "sertifikasi": {
+     "isi": "Tidak ada sertifikat ISO 27001 yang ditampilkan. RAKB IMF 2025 menyebut sistem manajemen risiko dan keamanan data 'berbasis ISO 27001' (pernyataan perusahaan).",
+     "kutipan": "Digital Governance: Sistem Manajemen Risiko & Keamanan Data Berbasis ISO 27001",
+     "berkas": "S040__p2_rakb.txt",
+     "url": "https://www.indodana.id/rakb",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "mitra_kerja_sama": {
+     "isi": "Layanan co-branding dengan BliBli dan Tiket PayLater (tiket.com), menurut halaman Tentang Kami.",
+     "kutipan": "layanan co-branding seperti BliBli dan Tiket PayLater",
+     "berkas": "S040__p2_tentang_kami.txt",
+     "url": "https://www.indodana.id/tentang-kami",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "kontak_pengaduan": {
+     "isi": "Pertanyaan, keluhan, atau saran lewat email resmi cs@indodanafinance.com; telepon (021) 4059 5888; WhatsApp 0888 1300 888; jam kerja setiap hari 08:00-20:00 WIB.",
+     "kutipan": "Ajukan pertanyaan, keluhan atau saran kamu melalui alamat email resmi Customer Service Indodana Finance di cs@indodanafinance.com.",
+     "berkas": "S040__p2_live_beranda.txt",
+     "url": "https://www.indodana.id/",
+     "jenis_sumber": "situs_resmi",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun buku 31 Desember 2025 (PT Indodana Multi Finance): laba bersih tahun 2025 Rp149.983.511.352. Angka aset dan ekuitas dari neraca tidak terbaca di berkas; total aset Rp2,83 triliun (2025, audited) hanya tercantum di RAKB.",
+     "kutipan": "FOR THE YEAR ENDED 31 DECEMBER 2025 ... 149.983.511.352",
+     "berkas": "S040__p2_lk_audited_2025.txt",
+     "url": "https://storage.googleapis.com/tmf-public-asset-prod/tmf-assets/assets/Laporan%20Keuangan%20Audited%20IMF%20Tahun%202025.pdf",
+     "jenis_sumber": "laporan_keuangan",
+     "alasan_tolak": "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Teknologi (penyelenggara LPBBTI Indodana Fintech, KEP-15/D.05/2020, situs indodanafintech.id)."
+    }
+   }
+  },
+  {
+   "kode": "G004",
+   "nama_pt": "PT Akur Dana Abadi",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Alamat di situs Jembatan Emas (arsip 29 Nov 2020): Senayan Business Center, Jl. Senayan No. 39, Kota Jakarta Selatan, DKI Jakarta 12180.",
+     "kutipan": "Senayan Business Center ... Jl. Senayan No. 39 ... DKI Jakarta 12180",
+     "berkas": "G004__mekanisme_layanan_pengaduan_pengguna.txt",
+     "url": "https://web.archive.org/web/20201129125020/https://www.jembatanemas.id/mekanisme-layanan-pengaduan-pengguna/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Layanan pengaduan Jembatan Emas: telepon 021 22772689 (tampilan situs arsip 29 Nov 2020).",
+     "kutipan": "Jembatan Emas Pertanyaan? Hubungi kami 021 22772689",
+     "berkas": "G004__mekanisme_layanan_pengaduan_pengguna.txt",
+     "url": "https://web.archive.org/web/20201129125020/https://www.jembatanemas.id/mekanisme-layanan-pengaduan-pengguna/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 Jembatan Emas 90,05 pada tampilan situs arsip 10 Jun 2023. Arsip 29 Nov 2020 menampilkan TKB90 95,71%.",
+     "kutipan": "TKB 90,05 TKB90 adalah ukuran tingkat keberhasilan penyelenggara fintech-peer-to-peer (P2P) lending",
+     "berkas": "G004__tentang_kami_2.txt",
+     "url": "https://web.archive.org/web/20230610150430/https://www.jembatanemas.id/tentang-kami-2/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Setelah layanan berhenti pada 30 September 2023, hak dan kewajiban pembayaran pengguna sebelum tanggal itu tetap berjalan sampai jangka waktunya selesai, termasuk penagihan (collection) yang belum selesai (pengumuman perusahaan, dikutip Kompas 8 Des 2023).",
+     "kutipan": "Namun begitu, hak dan kewajiban pembayaran pengguna yang terjadi sebelum 30 September 2023 akan tetap bejalan dan diselesaikan sesuai jangka waktu yang berlaku. ... Hal tersebut termasuk kegiatan penagihan (collection) yang belum terselesaikan.",
+     "berkas": "G004__p2_berita_kompas_tutup.txt",
+     "url": "https://money.kompas.com/read/2023/12/08/100000826/tak-bisa-tambah-modal-ke-ojk-pinjol-jembatan-emas-resmi-tutup",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "laporan_keuangan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pendapatan",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "G004__ketentuan_penggunaan_jembatan_emas.txt, G004__tentang_kami_2.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_uji_9c75fc3e.txt (tidak ada keterangan pendapatan perusahaan)",
+     "G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt (dokumen OJK tentang pencabutan dan pengembalian izin; tidak memuat pendapatan)"
+    ],
+    "biaya": [
+     "G004__ketentuan_penggunaan_jembatan_emas.txt (hanya 'tingkat bunga pinjaman dan biaya lainnya' tanpa angka), G004__p2_uji_e83310a7.txt dan G004__privacy_policy_mobile_app.txt (tidak ada struktur biaya)",
+     "grep 'biaya|denda|tenor|plafon|Rp' di seluruh berkas G004: tidak ada struktur biaya pinjaman untuk pengguna"
+    ],
+    "tenor_dan_plafon": [
+     "grep 'tenor|jangka waktu|plafon|maksimal' di seluruh berkas G004: tidak ada tenor atau plafon",
+     "G004__ketentuan_penggunaan_jembatan_emas.txt, G004__p2_uji_78616c70.txt (kontan, insight.kontan.co.id: artikel umum tentang pinjaman fintech ke sektor produktif, tanpa data Jembatan Emas)"
+    ],
+    "tahun_berdiri": [
+     "G004__tentang_kami_2.txt (arsip 2023): 'platform peer to peer lending online milik PT Akur Dana Abadi' tanpa tahun pendirian; grep 'didirikan|berdiri|tahun 20' di G004: tidak ada tahun pendirian",
+     "G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt: tidak memuat tahun pendirian"
+    ],
+    "modal_disetor_aktual": [
+     "G004__p2_berita_kompas_tutup.txt (judul 'Tak Bisa Tambah Modal ke OJK'): tanpa angka modal disetor",
+     "G004__p2_ojk_pengumuman_cabut.txt (tidak memuat angka modal disetor)"
+    ],
+    "kinerja_penyaluran": [
+     "grep 'disalurkan|tersalurkan|penyaluran|miliar' di seluruh berkas G004: tidak ada angka penyaluran Jembatan Emas (hanya angka Kompas tentang kegiatan lain)"
+    ],
+    "sertifikasi": [
+     "G004__p2_berita_kompas_tutup.txt baris 'Penghargaan dan sertifikat:' adalah elemen halaman, tidak berisi sertifikat perusahaan; grep 'ISO' di G004: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "G004__mekanisme_layanan_pengaduan_pengguna.txt memuat label 'Anggota Terdaftar dari' tanpa nama asosiasi dalam teks; grep 'AFPI|asosiasi' di G004: tidak ada nama asosiasi"
+    ],
+    "mitra_kerja_sama": [
+     "grep 'mitra|kerja sama' di seluruh berkas G004: hanya kalimat umum dan iklan lain, tidak ada mitra Jembatan Emas"
+    ],
+    "laporan_keuangan": [
+     "G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_berita_kompas_tutup.txt: tidak memuat laporan keuangan",
+     "arsip.py daftar jembatanemas.id \"laporan|keuangan|financial|audit|\\.pdf|tentang\" (hasil: 0 tangkapan, arsip_G004_lk.txt)",
+     "cari: \"PT Akur Dana Abadi laporan keuangan Jembatan Emas\" (cari_G004_lk.txt): hanya unggahan Scribd 'LK PT Akur Dana Abadi 2020' dan 2022 yang bukan sumber resmi, tidak diunduh"
+    ]
+   },
+   "catatan": "Entitas gagal (kode G): situs jembatanemas.id tidak aktif, sehingga sumber utama adalah arsip Wayback 2020 dan 2023. TKB90 dari dua arsip berbeda (95,71% pada 2020; 90,05% pada 2023). Berhenti beroperasi 30 September 2023 dan izin dikembalikan (riwayat sudah ada di daftar, tidak dikerjakan ulang). Alamat dan telepon dari arsip 2020. Sumber bermasalah: situs mati dan tidak ada laporan keuangan."
+  },
+  {
+   "kode": "S006",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Laporan keuangan per 31 Desember 2025 (dalam ribuan rupiah) mencatat pendapatan Rp184.058.805 ribu (sekitar Rp184 miliar). Rincian sumber pendapatan tidak tersedia.",
+     "kutipan": "Pendapatan Rp184.058.805",
+     "berkas": "S006__p2_about.txt",
+     "url": "https://www.ovofinansial.com/about",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "biaya": {
+     "isi": "Beban operasional tahun 2025 tercatat -Rp109.198.532 (dalam ribuan rupiah, sekitar Rp109 miliar) pada laporan keuangan per 31 Desember 2025.",
+     "kutipan": "Beban Operasional -Rp109.198.532",
+     "berkas": "S006__p2_about.txt",
+     "url": "https://www.ovofinansial.com/about",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pembiayaan UMKM Taralite (berita Bareksa 2020): sampai dengan Rp500 juta, proses 2 sampai 5 hari kerja, tenor sampai dengan 12 bulan. Data ini 2020 dan belum tentu berlaku sekarang.",
+     "kutipan": "sampai dengan Rp500 juta dengan status pengajuan yang diproses dalam 2 hari hingga 5 hari kerja dan tenornya sampai dengan 12 bulan",
+     "berkas": "S006__p2_uji_f99b1378.txt",
+     "url": "https://www.bareksa.com/berita/berita-ekonomi-terkini/2020-06-04/taralite-p2p-lending-grup-ovo-kantongi-lisensi-ojk/amp",
+     "jenis_sumber": "media"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor Pusat: South Quarter, Tower B, Lantai 20, Unit G & H, Jl. R.A. Kartini Kav. 8, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430.",
+     "kutipan": "South Quarter, Tower B, Lantai 20, Unit G & H, Jl. R.A. Kartini Kav. 8, Kel. Cilandak Barat, Kec. Cilandak, Jakarta Selatan 12430",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham menurut halaman Tentang Kami: PT Bumi Cakrawala Perkasa dan PT Visionet Internasional Inovasi, keduanya perseroan terbatas berdomisili di Indonesia. Persentase kepemilikan tidak tercantum.",
+     "kutipan": "PT BUMI CAKRAWALA PERKASA, suatu perseroan terbatas yang berdiri dan berdomisili di Indonesia ... PT VISIONET INTERNASIONAL INOVASI, suatu perseroan terbatas yang berdiri dan berdomisili di Indonesia.",
+     "berkas": "S006__p2_about.txt",
+     "url": "https://www.ovofinansial.com/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Klaim situs resmi: telah membantu ratusan ribu penerima pinjaman. Angka nominal penyaluran tidak tercantum di situs ini.",
+     "kutipan": "Kami telah membantu ratusan ribu penerima pinjaman dalam kebutuhan finansialnya",
+     "berkas": "S006__p2_about.txt",
+     "url": "https://www.ovofinansial.com/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "TKB90 OVO Finansial 96,38% per 10 November 2025, menurut Kontan yang mengutip situs resmi perusahaan.",
+     "kutipan": "Berdasarkan situs resmi perusahaan, OVO Finansial mencatatkan Tingkat Keberhasilan Bayar atau TKB90 sebesar 96,38% per 10 November 2025.",
+     "berkas": "S006__p2_uji_fa5b2d89.txt",
+     "url": "https://keuangan.kontan.co.id/news/ovo-finansial-manfaatkan-data-qris-untuk-perkuat-proses-credit-scoring",
+     "jenis_sumber": "media"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Pinjaman OVO Finansial dapat digunakan melalui platform mitra Grab, menurut situs resmi.",
+     "kutipan": "dapat digunakan melalui platform mitra kami, yaitu Grab",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Email customer@ovofinansial.com dan telepon 021-403-20000 (Senin sampai Jumat, 08.00 sampai 17.00); kantor layanan pengaduan konsumen di Gedung Poins Lantai 3A, Jalan R.A Kartini No.1 Lebak Bulus, Jakarta Selatan 12440.",
+     "kutipan": "email ke customer@ovofinansial.com, dan telepon ke 021-403-20000",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan per 31 Desember 2025 (dalam ribuan rupiah): jumlah aset Rp177.378.917; laba komprehensif Rp75.822.506; opini audit 2025 wajar tanpa pengecualian (Unqualified).",
+     "kutipan": "Jumlah Aset Rp177.378.917 ... Laba Komprehensif Rp75.822.506 ... Wajar tanpa pengecualian (Unqualified)",
+     "berkas": "S006__p2_about.txt",
+     "url": "https://www.ovofinansial.com/about",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "tahun_berdiri"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S006__p2_about.txt, S006__p2_beranda.txt, S006__p2_syarat_pdf.txt, S006__p2_prosedur_pengaduan.txt, S006__p2_uji_f99b1378.txt, S006__p2_uji_fa5b2d89.txt (tidak ada tahun pendirian; hanya 'berdiri dan berdomisili di Indonesia' untuk pemegang saham)",
+     "cari: \"PT Indonusa Bara Sejahtera didirikan tahun\" (hasil di cari_S006_tahun.txt; tidak ada halaman yang diunduh dan dikutip)"
+    ],
+    "modal_disetor_aktual": [
+     "S006__p2_about.txt (laporan posisi keuangan hanya memuat aset, liabilitas, dan ekuitas; modal disetor tidak tercantum)",
+     "S006__p2_beranda.txt, S006__p2_syarat_pdf.txt, S006__p2_prosedur_pengaduan.txt, S006__p2_uji_f99b1378.txt, S006__p2_uji_fa5b2d89.txt (tidak ada angka modal disetor)"
+    ],
+    "sertifikasi": [
+     "S006__p2_about.txt, S006__p2_beranda.txt, S006__p2_syarat_pdf.txt, S006__p2_prosedur_pengaduan.txt (tidak ada ISO atau sertifikat lain; hanya izin OJK KEP-19/D.05/2020 yang sudah ada di daftar)",
+     "https://www.ovofinansial.com/omu/landing/borrower#faq-na3ua (belum diunduh; tautan dari HTML beranda)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S006__p2_about.txt, S006__p2_beranda.txt, S006__p2_syarat_pdf.txt, S006__p2_prosedur_pengaduan.txt (tidak ada penyebutan keanggotaan AFPI)",
+     "S006__p2_uji_fa5b2d89.txt: judul berita 'OVO Finansial dan AFPI Bantu Akselerasi Bisnis UMKM Lewat Akses Pendanaan' hanya menyebut kerja sama, bukan keanggotaan; tidak dipakai",
+     "cari: \"OVO Finansial AFPI anggota asosiasi\" (hasil di cari_S006_afpi.txt); https://www.afpi.or.id/ (S006__p2_afpi_beranda.txt) sedang pemeliharaan, dan staging.afpi.or.id/public/Member.html tidak dapat dibuka (timeout)"
+    ]
+   },
+   "catatan": "Situs resmi ovofinansial.com dan dokumen laporan menyebut operator PT Indonusa Bara Sejahtera, sesuai daftar. Halaman /laporan-keuangan, /riplay, dan /produk di domain tidak ada (HTTP error saat diunduh). Tautan lain di HTML beranda (/about, prosedur pengaduan PDF) sudah diunduh. Tenor dan plafon hanya dari berita 2020 (Taralite), bukan dari RIPLAY. Pemegang saham tanpa persentase. Riwayat tahun berdiri tidak ditemukan. Sumber bermasalah: halaman laporan dan RIPLAY di domain tidak tersedia."
+  },
+  {
+   "kode": "G017",
+   "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Kantor PT Gerakan Digital Akselerasi Indonesia (Pinjam KAN) menurut halaman kontak arsip 2019: Menara Mandiri 2, Lantai 16, Jl. Jend. Sudirman kav.54-55.",
+     "kutipan": "Menara Mandiri 2, Lantai 16 Jl. Jend. Sudirman kav.54-55",
+     "berkas": "G017__contact_html.txt",
+     "url": "https://web.archive.org/web/20191208011100/http://pinjamkan.co.id/contact.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Email info@pinjamkan.co.id; pengaduan lewat telepon dan email, layanan Senin sampai Jumat 09.00 sampai 17.00 WIB (halaman kontak arsip 2019).",
+     "kutipan": "Email: info@pinjamkan.co.id",
+     "berkas": "G017__contact_html.txt",
+     "url": "https://web.archive.org/web/20191208011100/http://pinjamkan.co.id/contact.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Tampilan situs arsip 14 Agustus 2020: total akumulasi pinjaman sejak berdiri Rp1.697.970.000; total outstanding pinjaman Rp387.400.000 (tanpa tanggal rujukan).",
+     "kutipan": "Rp 1.697.970.000 Total Akumulasi Pinjaman Sejak Berdiri",
+     "berkas": "G017__tentang_kami.txt",
+     "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Tampilan situs arsip 14 Agustus 2020 mencantumkan TKB 90 : 100%. Angka ini klaim situs pada arsip, belum diverifikasi dengan data OJK.",
+     "kutipan": "Log In Lender Borrower TKB 90 : 100%",
+     "berkas": "G017__tentang_kami.txt",
+     "url": "https://web.archive.org/web/20200814130838/https://pinjamkan.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Pinjaman disalurkan melalui agen-agen dari mitra (nama mitra tidak disebut), menurut FAQ arsip 14 Agustus 2020.",
+     "kutipan": "melalui agen-agen dari mitra kami",
+     "berkas": "G017__faq.txt",
+     "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "rencana_sdm",
+    "sertifikasi",
+    "tahun_berdiri",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G017__faq.txt, G017__tentang_kami.txt, G017__pendanaan.txt, G017__lender.txt, G017__team_html.txt, G017__contact_html.txt (tidak ada cakupan wilayah; hanya alamat kantor Jakarta Selatan)",
+     "grep 'wilayah|kota|provinsi|seluruh' di seluruh berkas G017: tidak ada cakupan wilayah"
+    ],
+    "rencana_sdm": [
+     "G017__team_html.txt (arsip 2019): halaman 'Tim' tidak memuat nama, jabatan, atau jumlah karyawan dalam teks",
+     "grep 'direktur|komisaris|CEO|pendiri|karyawan' di seluruh berkas G017: tidak ada"
+    ],
+    "tahun_berdiri": [
+     "G017__tentang_kami.txt hanya 'Total Akumulasi Pinjaman Sejak Berdiri' tanpa tahun; grep '20[01][0-9]' di G017: tidak ada tahun pendirian perusahaan (hanya tanggal pada pengumuman OJK)",
+     "G017__p2_ojk_30mar2021.txt (tidak memuat tahun pendirian)"
+    ],
+    "pemegang_saham": [
+     "G017 semua berkas (tentang_kami, team_html, contact_html, faq, pendanaan, lender): tidak ada pemegang saham",
+     "G017__p2_ojk_30mar2021.txt (direktori OJK per 30 Maret 2021): hanya status pembatalan, tanpa pemegang saham"
+    ],
+    "modal_disetor_aktual": [
+     "G017 semua berkas: tidak ada angka modal disetor; modal_disetor sudah ada di daftar"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' di G017: hanya 'jaminan sertifikat tanah' (produk) dan tidak ada sertifikasi perusahaan"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|asosiasi' di seluruh berkas G017: tidak ada"
+    ],
+    "laporan_keuangan": [
+     "G017 semua berkas: tidak ada laporan keuangan atau tautan laporan",
+     "G017__p2_ojk_30mar2021.txt (direktori OJK 30 Maret 2021): hanya status pembatalan Surat Tanda Bukti Terdaftar; tidak ada laporan keuangan"
+    ]
+   },
+   "catatan": "Entitas gagal (kode G). Situs pinjamkan.co.id hanya tersedia sebagai arsip Wayback 2019 sampai 2020. Angka TKB 90 : 100% dan total pinjaman adalah klaim situs arsip, belum diverifikasi. Riwayat pembatalan tanda terdaftar sudah ada di daftar. Sumber bermasalah: situs mati dan tidak ada laporan keuangan."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Dompet Kilat didirikan pada tahun 2016 oleh para pakar di industri keuangan (halaman Tentang Kami).",
+     "kutipan": "Dompet Kilat didirikan pada tahun 2016 oleh para pakar di industri keuangan.",
+     "berkas": "S078__p2_tentang_kami.txt",
+     "url": "https://dompetkilat.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Direksi: Sunu Widyatmoko (Co-Founder dan CEO menurut liputan media di situs) dan Sandrine Azhar. Dewan Komisaris: Endra Masagung dan Arif Medianto. Jumlah karyawan tidak ditemukan.",
+     "kutipan": "Sunu Widyatmoko Direksi ... Endra Masagung Dewan Komisaris",
+     "berkas": "S078__p2_tentang_kami.txt",
+     "url": "https://dompetkilat.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Arsip situs Dompet Kilat (2019) menyatakan telah tersertifikasi ISO 27001. Sertifikat itu sendiri tidak ditampilkan dalam berkas.",
+     "kutipan": "telah tersertifikasi ISO 27001",
+     "berkas": "S078__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20191119023931/https://www.dompetkilat.co.id/p2plending.html",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S078__live_01.txt, S078__p2_beranda.txt, S078__p2_tentang_kami.txt, S078__p2_laporan_keuangan.txt (tidak ada keterangan pendapatan perusahaan)",
+     "S078__tambahan_1.txt (arsip 2019): 'bunga sebesar 18% tiap tahunnya' hanya imbal hasil untuk pendana, bukan pendapatan perusahaan; tidak dikutip"
+    ],
+    "biaya": [
+     "S078__live_01.txt, S078__p2_beranda.txt (hanya 'Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan'; tidak ada struktur biaya pinjaman atau pendanaan)",
+     "S078__p2_laporan_keuangan.txt (halaman Page Not Found)"
+    ],
+    "pemegang_saham": [
+     "S078__p2_tentang_kami.txt, S078__live_01.txt, S078__p2_beranda.txt (tidak ada pemegang saham)",
+     "S078__tambahan_1.txt, S078__tambahan_2.txt, S078__tambahan_3.txt (arsip 2019 dan 2021; tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S078__p2_tentang_kami.txt, S078__live_01.txt, S078__p2_beranda.txt (tidak ada angka modal disetor)",
+     "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, tersimpan S078__p2_laporan_keuangan.txt); arsip.py daftar dompetkilat.co.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, arsip_S078_lk.txt)"
+    ],
+    "tkb90": [
+     "S078__tambahan_1.txt (arsip 2019) hanya memuat '100% TKB' dan 'Tingkat Keberhasilan Pengembalian 100%' sebagai klaim pemasaran, bukan angka TKB90; tidak dikutip",
+     "S078__live_01.txt, S078__p2_beranda.txt, S078__p2_tentang_kami.txt (tidak ada TKB90)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S078 semua berkas (live_01, p2_beranda, p2_tentang_kami, p2_laporan_keuangan, tambahan_1..3): tidak ada penyebutan AFPI",
+     "cari: \"Dompet Kilat PT Indo Fin Tek AFPI anggota\" (lihat cari_S078_afpi.txt)"
+    ],
+    "laporan_keuangan": [
+     "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, tersimpan S078__p2_laporan_keuangan.txt; tidak dipakai)",
+     "arsip.py daftar dompetkilat.co.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, arsip_S078_lk.txt)"
+    ]
+   },
+   "catatan": "Halaman laporan-keuangan di situs memberi Page Not Found. Teks 'Lancar = 31.60%' muncul di header halaman tanpa keterangan dan tidak dipakai. Tahun berdiri 2016 dari situs resmi; sertifikasi ISO 27001 hanya dari arsip 2019 dan belum ada sertifikat. Sumber bermasalah: laporan keuangan tidak tersedia."
+  },
+  {
+   "kode": "G010",
+   "nama_pt": "PT Dana Aguna Nusantara",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Pengumuman OJK PENG-1/PM.02/2023: OJK memberikan izin usaha Penyelenggara Penawaran Efek melalui Layanan Urun Dana Berbasis Teknologi Informasi kepada PT Dana Aguna Nusantara (KEP-15/D.04/2023), berlaku sejak ditetapkan pada 15 Februari 2023. Ini izin urun dana (securities crowdfunding), bukan izin pinjaman P2P. Dokumen ini tidak memuat riwayat izin P2P.",
+     "kutipan": "Dengan ini diumumkan bahwa Otoritas Jasa Keuangan telah memberikan izin usaha ... Pada tanggal 15 Februari 2023",
+     "berkas": "G010__p2_ojk_izin_urun_dana_2023.txt",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/documents/peng-1%20pm.02%202023%20pt%20dana%20aguna%20nusantara.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "tkb90": {
+     "isi": "TKB90 88,21% dengan NPL90 11,79% pada kebijakan privasi aplikasi Danamart (arsip 5 Agustus 2020).",
+     "kutipan": "NPL90 : 11.79 % TKB90 : 88.21 %",
+     "berkas": "G010__app_kebijakan_privasi.txt",
+     "url": "https://web.archive.org/web/20200805192414/https://danamart.id/app/kebijakan_privasi",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "laporan_keuangan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G010__live_01.txt (beranda) dan G010__live_03.txt (tentang kami): tidak ada cakupan wilayah layanan; beranda hanya menyebut contoh proyek di Medan (proyek, bukan cakupan)",
+     "grep 'wilayah|kota|provinsi|seluruh' di seluruh berkas G010: tidak ada cakupan wilayah"
+    ],
+    "biaya": [
+     "G010__app_kebijakan_privasi.txt (arsip 2020), G010__live_07.txt (FAQ), G010__live_08.txt (prosedur pengaduan): tidak ada struktur biaya atau biaya pinjaman untuk pengguna",
+     "grep 'biaya|admin|provisi|tenor' di G010: tidak ada biaya pinjaman P2P"
+    ],
+    "tahun_berdiri": [
+     "grep 'didirikan|berdiri|tahun 20' di G010: hanya pada artikel blog, tidak ada tahun pendirian perusahaan",
+     "G010__p2_ojk_izin_urun_dana_2023.txt: tidak memuat tahun pendirian"
+    ],
+    "pemegang_saham": [
+     "G010 semua berkas (live_01..09, app_kebijakan_privasi, blog, p2_ojk_izin_urun_dana_2023): tidak ada pemegang saham",
+     "cari: \"PT Dana Aguna Nusantara DANAMART OJK pinjaman online\" (cari_G010_riwayat.txt): tidak ada halaman yang memuat pemegang saham"
+    ],
+    "modal_disetor_aktual": [
+     "G010 semua berkas: tidak ada angka modal disetor",
+     "cari: \"PT Dana Aguna Nusantara dicabut tanda terdaftar OJK\" (cari_G010_dicabut.txt): tidak ada angka modal"
+    ],
+    "laporan_keuangan": [
+     "G010 semua berkas: tidak ada laporan keuangan atau tautannya",
+     "cari: \"PT Dana Aguna Nusantara DANAMART OJK pinjaman online\" dan \"... dicabut tanda terdaftar OJK\" (cari_G010_riwayat.txt, cari_G010_dicabut.txt): tidak ada laporan keuangan resmi"
+    ]
+   },
+   "catatan": "Situs danamart.id saat ini mengiklankan securities crowdfunding dengan izin KEP-15/D.04/2023, bukan layanan P2P, sehingga isian P2P (biaya, wilayah) tidak dapat diambil dari situs tersebut. TKB90 88,21% hanya dari arsip 2020. Riwayat tanda terdaftar P2P 2018 sampai 2021 berasal dari daftar pemberi tugas dan belum dapat dibuktikan dengan dokumen OJK di berkas; tidak dikutip. Sumber bermasalah: perubahan jenis izin, dan laporan keuangan tidak tersedia."
+  },
+  {
+   "kode": "S017",
+   "nama_pt": "PT Abadi Sejahtera Finansindo",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya menurut RIPLAY Singa Fintech 2026: biaya administrasi dipotong di muka saat pencairan (pokok pinjaman dikurangi biaya jasa dan pajak); denda keterlambatan maksimal 0,3% per hari dari jumlah tertunggak; biaya insidental pelunasan dipercepat 12% sampai 20%, dengan diskon pelunasan sebelum jatuh tempo.",
+     "kutipan": "Dipotong di muka pada saat pencairan pendanaan (Pokok Pinjaman - Biaya Jasa + Pajak) ... Maksimal 0,3% per hari dari jumlah tertunggak ... 12% s.d 20%. Tersedia diskon pelunasan",
+     "berkas": "S017__live_pdf_01.txt",
+     "url": "https://www.singa.id/wp-content/uploads/2026/10/Doc_Singa_Fintech_RIPLAY_UMUM.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor Pusat (Head Office): Foresta Business Loft 5 Unit 30, Lengkong Kulon, Tangerang, Banten. Kantor operasional: Foresta Business Loft 3 Unit 7, Lengkong Kulon, Tangerang, Banten (halaman Tentang Kami).",
+     "kutipan": "Foresta Business Loft 5 Unit 30, Lengkong Kulon, Tangerang, Banten, Indonesia",
+     "berkas": "S017__live_04.txt",
+     "url": "https://www.singa.id/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "laporan_keuangan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "rencana_sdm",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S017__live_04.txt (tentang kami): hanya tertulis 'Memperkenalkan eksekutif manajemen PT Abadi Sejahtera Finansindo'; nama, jabatan, dan jumlah karyawan tidak tertulis di teks",
+     "grep 'direktur|komisaris|CEO|karyawan|pegawai' di seluruh berkas S017: tidak ada nama jabatan atau jumlah karyawan"
+    ],
+    "pemegang_saham": [
+     "S017__live_04.txt, S017__live_13.txt, S017__live_pdf_01.txt, S017__p2_laporan_keuangan.txt: tidak ada pemegang saham",
+     "cari: \"PT Abadi Sejahtera Finansindo pemegang saham modal disetor\" (hasil kosong, cari_S017_saham.txt kosong)"
+    ],
+    "modal_disetor_aktual": [
+     "S017__p2_laporan_keuangan.txt (halaman tidak ada, 404), S017__live_04.txt (tidak ada angka modal disetor)",
+     "arsip.py daftar singa.id \"laporan|keuangan|financial|audit|\\.pdf\" (191 tangkapan, tidak ada tangkapan laporan keuangan atau PDF; lihat arsip_S017_lk.txt)"
+    ],
+    "tkb90": [
+     "S017__live_10.txt dan S017__live_11.txt (artikel edukasi 'Apa Itu TKB90?' tanpa angka perusahaan), S017__7_cara_bijak_gunakan_dana_pinjaman_fokus_produktif.txt (artikel)",
+     "grep 'TKB|tingkat keberhasilan' di seluruh berkas S017: hanya artikel edukasi, tidak ada angka TKB90 Singa Fintech"
+    ],
+    "laporan_keuangan": [
+     "https://www.singa.id/laporan-keuangan/ (halaman 'This page doesn't seem to exist', tersimpan S017__p2_laporan_keuangan.txt; tidak dipakai sebagai sumber)",
+     "S017__live_04.txt (tautan 'Laporan Keuangan Singa' tanpa URL berkas di teks)",
+     "arsip.py daftar singa.id \"laporan|keuangan|financial|audit|\\.pdf\" (lihat arsip_S017_lk.txt): tidak ada tangkapan laporan keuangan"
+    ]
+   },
+   "catatan": "Isian yang sudah ada di daftar (tahun berdiri, keanggotaan AFPI, sertifikasi ISO 27001, kinerja penyaluran, kontak pengaduan, mitra) tidak dikerjakan ulang. Halaman laporan keuangan singa.id memberi 404. Keterangan 'Didirikan pada 2018' dan lain-lain ada di tentang kami. Sumber bermasalah: laporan keuangan tidak tersedia di situs atau arsip Wayback. Pemegang saham dan modal disetor belum dapat dibuktikan."
+  },
+  {
+   "kode": "S021",
+   "nama_pt": "PT Esta Kapital Fintek",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Menurut beranda situs resmi: 167.599 pengusaha mikro telah dibiayai, dan total pembiayaan yang telah disalurkan 654,23 M (satuan M tidak dirinci di situs).",
+     "kutipan": "167599 Pengusaha Mikro Yang Telah Dibiayai ... 654.23 M Total Pembiayaan Yang Telah Disalurkan",
+     "berkas": "S021__live_01.txt",
+     "url": "https://www.estakapital.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S021__live_01.txt, S021__live_04.txt, S021__live_02.txt, S021__live_05.txt, S021__live_06.txt, S021__faq_*.txt, S021__kebijakan_privasi.txt (tidak ada angka modal disetor)",
+     "grep 'modal' di seluruh berkas S021: hanya kebijakan privasi dan tentang kami tanpa angka modal disetor"
+    ],
+    "tkb90": [
+     "S021__live_01.txt (beranda): tertulis '37.84 %' dengan label 'Tingkat Keberhasilan < 90' dan 'Kualitas Pendanaan'; label ini tidak menyebut TKB90 secara eksplisit dan tidak dipakai sebagai TKB90",
+     "grep 'TKB' di seluruh berkas S021: tidak ada"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' di seluruh berkas S021: tidak ada sertifikat ISO atau sertifikat lain (hanya 'izin usaha' dan 'POJK No 40 Tahun 2024')",
+     "S021__live_04.txt (tentang kami) dan S021__live_01.txt (beranda) tidak memuat sertifikasi"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|asosiasi' di seluruh berkas S021: tidak ada penyebutan keanggotaan (hanya 'asosiasi' pada kebijakan privasi, konteks umum)"
+    ],
+    "mitra_kerja_sama": [
+     "S021__live_01.txt (beranda): judul 'MITRA KAMI' tanpa nama mitra dalam teks",
+     "S021__live_04.txt (tentang kami): hanya menyebut 'bekerjasama dengan perusahaan lokal yang memiliki ekosistem UMKM' tanpa nama; S021__live_02.txt (FAQ) tidak memuat nama mitra"
+    ],
+    "laporan_keuangan": [
+     "S021__live_04.txt (tentang kami): tertulis 'LAPORAN KEUANGAN ESTAKAPITAL 2023, 2024 & 2025' tanpa tautan berkas di teks",
+     "https://www.estakapital.co.id/laporan-keuangan (kosong, 28 karakter; tidak disimpan sebagai sumber)",
+     "arsip.py daftar estakapital.co.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, arsip_S021_lk.txt)"
+    ]
+   },
+   "catatan": "Isian tahun berdiri, alamat, pemegang saham (tabel 87,70% PT Esta Kapital Investama, 10% PT Esta Dana Ventura, dst.), kontak, dan lain-lain sudah ada di daftar dan tidak dikerjakan ulang. Halaman laporan keuangan tidak ditemukan. Angka 37,84% pada beranda tidak jelas maknanya, jadi tidak dipakai sebagai TKB90. Sumber bermasalah: laporan keuangan dan tautannya tidak tersedia."
+  },
+  {
+   "kode": "S049",
+   "nama_pt": "PT Mapan Global Reksa",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Pendapatan tahun 2025 menurut laporan keuangan audited 31 Desember 2025 (dalam ribuan rupiah): Rp2.239.857.739 ribu (sekitar Rp2,24 triliun).",
+     "kutipan": "Pendapatan 2.239.857.739",
+     "berkas": "S049__live_pdf_03.txt",
+     "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "rencana_sdm": {
+     "isi": "Direktur Utama: Marcella Chandra Wijayanti (surat pernyataan laporan keuangan 2025, tertanggal 19 April 2026). Direksi dan komisaris lain, serta jumlah karyawan, tidak ditemukan di berkas.",
+     "kutipan": "Marcella Chandra Wijayanti ... Jabatan Direktur Utama",
+     "berkas": "S049__live_pdf_03_ocr.txt",
+     "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tkb90": {
+     "isi": "TKB90 Findaya 94,63% pada tampilan situs arsip 20 September 2021 (angka lain 94,44% pada arsip kebijakan privasi lain). Tidak ada angka TKB90 pada situs yang diunduh terbaru.",
+     "kutipan": "Findaya TKB90: 94.63%",
+     "berkas": "S049__syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20210920180659/https://www.findaya.co.id/syarat-ketentuan/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahunan 2025 audited (31 Desember 2025, dalam ribuan rupiah): jumlah aset Rp1.602.660.216 ribu (sekitar Rp1,6 triliun).",
+     "kutipan": "Laporan keuangan tanggal 31 Desember 2025 ... JUMLAH ASET 1.602.660.216",
+     "berkas": "S049__live_pdf_03.txt",
+     "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S049__live_01.txt, S049__live_02.txt, S049__live_03.txt (keterbukaan), S049__live_04.txt (kontak): tidak ada angka penyaluran pinjaman",
+     "grep 'penyaluran|tersalurkan|disalurkan' di seluruh berkas S049: hanya kalimat visi tanpa angka"
+    ]
+   },
+   "catatan": "Entitas sukses. Isian lain sudah ada di daftar (tentang kami, AFPI, ISO 27001, dan lainnya) tidak dikerjakan ulang. Angka TKB90 dari arsip 2021, bukan dari situs terbaru. Laporan keuangan 2025 dibaca dari PDF; keterangan 'pendapatan' dan total aset diambil dari laporan audited. Sumber bermasalah: TKB90 terbaru tidak ditemukan di situs yang diunduh."
+  },
+  {
+   "kode": "S083",
+   "nama_pt": "PT Doeku Peduli Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "tahun_berdiri"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S083__live_01.txt, S083__live_02.txt, S083__live_03.txt (tentang kami), S083__live_04.txt (FAQ), S083__faq.txt: tidak ada tahun pendirian",
+     "grep 'didirikan|berdiri|20[01][0-9]' di seluruh berkas S083: tidak ada tahun pendirian perusahaan (hanya tanggal izin KEP-82/D.05/2021 pada halaman lain)"
+    ],
+    "modal_disetor_aktual": [
+     "S083__live_01.txt, S083__live_03.txt, S083__p2_laporan_keuangan.txt (halaman laporan keuangan tanpa tautan PDF): tidak ada angka modal disetor",
+     "arsip.py daftar kreditok.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, arsip_S083_lk.txt)"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' di seluruh berkas S083: tidak ada sertifikasi perusahaan (hanya 'Berizin dan diawasi oleh' OJK)",
+     "S083__live_07.txt (mekanisme pengaduan) menyebut 'Jendela (AFPI)' sebagai aplikasi pengaduan, bukan sertifikasi perusahaan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S083__live_03.txt, S083__p2_laporan_keuangan.txt: label 'Anggota Terdaftar Dari' tanpa nama asosiasi dalam teks (logo tidak terbaca)",
+     "grep 'AFPI|asosiasi' di seluruh berkas S083: hanya 'Jendela (AFPI)' sebagai aplikasi pengaduan dan 'asosiasi' pada syarat umum, bukan keanggotaan"
+    ],
+    "mitra_kerja_sama": [
+     "S083__live_06.txt (kebijakan privasi): 'Pihak yang bekerja sama dengan Kami' dan 'provider' tanpa nama mitra; grep 'mitra|kerja sama|partner' di S083: tidak ada nama mitra"
+    ],
+    "laporan_keuangan": [
+     "S083__live_03.txt (tentang kami): tertulis 'Laporan Keuangan 2025', '2024', '2023' tanpa tautan berkas di teks",
+     "https://kreditok.id/laporan-keuangan/ (tersimpan S083__p2_laporan_keuangan.txt): tidak ada tautan PDF dalam halaman yang tersimpan",
+     "arsip.py daftar kreditok.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, arsip_S083_lk.txt)"
+    ]
+   },
+   "catatan": "Isian lain pada entitas ini sudah ada di daftar (termasuk pemegang saham, kinerja penyaluran, dan TKB90) dan tidak dikerjakan ulang. Halaman laporan keuangan tidak memuat tautan PDF yang dapat diunduh. Sumber bermasalah: laporan keuangan 2023-2025 disebut situs tetapi tidak dapat diambil."
+  },
+  {
+   "kode": "S019",
+   "nama_pt": "PT Indosaku Digital Teknologi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan per 31 Desember 2025 (rupiah): jumlah aset Rp31.059.522.084; laba (rugi) bersih tahun berjalan 2025 Rp3.226.827.931.",
+     "kutipan": "JUMLAH ASET 31.059.522.084 ... TAHUN BERJALAN 3.226.827.931",
+     "berkas": "S019__live_pdf_02.txt",
+     "url": "https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20Indosaku%202025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh 100.000 lembar saham, sebesar Rp10.000.000.000 (laporan keuangan 2025, per 31 Desember 2025 dan 2024).",
+     "kutipan": "penuh 100.000 lembar saham. 17 10.000.000.000",
+     "berkas": "S019__live_pdf_02.txt",
+     "url": "https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20Indosaku%202025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "pemegang_saham",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S019__live_03.txt (tentang kami): heading 'PEMEGANG SAHAM' tanpa nama atau persentase dalam teks",
+     "S019__live_pdf_02.txt dan S019__live_pdf_01.txt (laporan keuangan 2025 dan TB 2024): tidak ada nama atau persentase pemegang saham dalam teks yang terbaca (grep 'pemegang saham|%|Persentase' hanya menemukan judul)"
+    ],
+    "tkb90": [
+     "grep 'TKB|tingkat keberhasilan' di seluruh berkas S019 (live, arsip, PDF): tidak ada angka TKB90"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|asosiasi' di seluruh berkas S019: tidak ada keanggotaan (hanya 'asosiasi penyedia industri' pada kebijakan privasi, konteks umum)"
+    ]
+   },
+   "catatan": "Isian lain pada entitas ini sudah ada di daftar dan tidak dikerjakan ulang. Laporan keuangan 2025 dibaca dari PDF (kolom 31 Desember 2025 berada di posisi pertama). Modal ditempatkan dan disetor 10 miliar dari laporan keuangan, bukan syarat aturan. Pemegang saham tidak terbaca di berkas."
+  },
+  {
+   "kode": "S073",
+   "nama_pt": "PT Dana Pinjaman Inklusif",
+   "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Laporan keuangan 2022 (PinjamanGo): perusahaan memiliki program perlindungan risiko untuk memastikan pengembalian pokok pendanaan dan bekerja sama dengan salah satu provider asuransi (nama provider tidak disebut).",
+     "kutipan": "bekerja sama dengan salah satu provider asuransi",
+     "berkas": "S073__live_pdf_03.txt",
+     "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S073__live_pdf_03.txt (laporan keuangan 2022): 'Layanan pelanggan Perusahaan telah memiliki sertifikasi AFPI' dan 'Tim penagihan kami telah bersertifikasi AFPI'. Ini menyebut sertifikasi staf layanan dan penagihan, bukan keanggotaan perusahaan, sehingga tidak dipakai sebagai keanggotaan",
+     "S073__live_01.txt, S073__live_02.txt, S073__live_03.txt, S073__live_04.txt, S073__live_05.txt, S073__live_06.txt, S073__live_07.txt (situs resmi): tidak ada penyebutan keanggotaan AFPI",
+     "grep 'anggota|member|membership' di seluruh berkas S073: tidak ada keanggotaan asosiasi perusahaan"
+    ]
+   },
+   "catatan": "Laporan keuangan 2022 dan 2025 tersedia sebagai berkas PDF, tetapi isian laporan_keuangan sudah ada di daftar sehingga tidak dikerjakan ulang. Provider asuransi tidak disebut namanya. Isian keanggotaan AFPI tetap kosong karena bukti yang ada hanya sertifikasi staf."
+  }
+ ]
+}

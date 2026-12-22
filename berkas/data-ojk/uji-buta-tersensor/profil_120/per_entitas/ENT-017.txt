@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-017
+
+Deskripsi singkat: [platform] merupakan penyelenggara layanan jasa keuangan yang mempertemukan Pemberi Pinjaman dengan Penerima Pinjaman.
+
+Segmen pelanggan: Layanan untuk pelaku usaha yang mengajukan modal usaha secara online (halaman cara pengajuan).
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: Menu produk memuat [platform] Inventory, [platform] Usaha, dan [platform] Toko.
+
+Layanan: Platform menyediakan escrow account di bank atas nama [platform] sebagai titipan untuk penerimaan dan pengeluaran dana pengguna.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Jumlah pendapatan 2025 Rp10.830.661.580 (laporan keuangan audit untuk tahun yang berakhir 31 Desember 2025).
+
+Struktur biaya: Biaya admin 2%-3% per transaksi; bunga 2%-4% flat per bulan tergantung risk assessment dan jangka waktu; denda harian sebesar 0,5% x angsuran saat gagal bayar (halaman Biaya).
+
+Tenor dan plafon: (tidak ada data publik)
+
+Penanganan gagal bayar: Jika peminjam terlambat membayar, [platform] berhak melakukan kunjungan atau komunikasi dengan tim penagihan.
+
+Perlindungan data: [kalimat tentang status regulator disamarkan]
+
+SDM: Per 31 Des 2025 dan 2024: Presiden Komisaris Francis Lay Sioe Ho; Komisaris Sudjono; Presiden Direktur Tjiu Herman Handoko; Direktur Ichwan Peryana dan [nama] (laporan keuangan audit 2025).
+
+Modal disetor (laporan keuangan): Saham disetor penuh 90.000 saham tahun 2025 dengan nilai nominal Rp1.000.000 per saham (laporan keuangan audit 2025).
+

@@ -1,0 +1,680 @@
+{
+ "batch": "P3_7",
+ "entitas": [
+  {
+   "kode": "G021",
+   "nama_pt": "PT Dynamic Credit Asia",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep G021 'segmen|sasaran|UMKM|mahasiswa|pekerja|produktif|konsumtif' (12 baris, semuanya dari halaman OJK G021__p2_ojk_batal_2018.txt dan direktori, bukan segmen Goena)"
+    ],
+    "calon_pelanggan_awal": [
+     "periksa.py grep G021 'persyaratan|syarat pengajuan|berusia|usia [0-9]|WNI|KTP' (0 baris)"
+    ],
+    "produk": [
+     "G021_pt_dynamic_credit_asia.txt baris 15 dan G021__tambahan_1.txt: hanya judul halaman 'Goena | Loan Application' tanpa uraian produk",
+     "arsip.py ambil G021 20221115111726 https://goena.id/S-3422/NB.111/201731 surat_2022 (hasil: KOSONG/terlalu pendek, 24 karakter)"
+    ],
+    "layanan": [
+     "periksa.py grep G021 'layanan|Layanan|LAYANAN' (34 baris, dari menu dan halaman OJK; tidak ada rincian layanan Goena)"
+    ],
+    "wilayah": [
+     "periksa.py grep G021 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan' (0 baris)"
+    ],
+    "pendapatan": [
+     "periksa.py grep G021 'pendapatan|Pendapatan|PENDAPATAN|margin|fee platform|biaya layanan' (0 baris)"
+    ],
+    "biaya": [
+     "G021__p2_newall_riwayat.txt baris 62: hanya 'Kalkulator bunga pinjol' (menu), tanpa struktur biaya",
+     "periksa.py grep G021 'biaya|Biaya|BIAYA|denda|administrasi' (37 baris, kebanyakan kata 'Pembiayaan' pada halaman OJK)"
+    ],
+    "tenor_dan_plafon": [
+     "periksa.py grep G021 'tenor|Tenor|TENOR|plafon|Plafon|limit|Limit' (0 baris)"
+    ],
+    "rencana_gagal_bayar": [
+     "periksa.py grep G021 'gagal bayar|penagihan|collection|SLIK|asuransi|restrukturisasi' (52 baris; hanya kalimat umum dari halaman OJK dan newall, bukan rencana Goena)"
+    ],
+    "rencana_data": [
+     "periksa.py grep G021 'data pribadi|Data Pribadi|Pelindungan Data' (0 baris)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep G021 'karyawan|Direksi|Komisaris|pegawai|Karier|career' (6 baris, hanya menu OJK)"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep G021 'didirikan|Didirikan|berdiri|tahun 20' (0 baris untuk pendirian; newall mencatat edisi OJK pertama 25 Januari 2018, bukan tahun berdiri)"
+    ],
+    "alamat_kantor": [
+     "G021__p2_newall_riwayat.txt baris 18: 'Alamat di edisi lama http://dynamiccredit.co.id (sampai edisi 13 Desember 2019)' adalah alamat situs lama, bukan alamat kantor",
+     "periksa.py grep G021 'alamat|Alamat' (hanya menu OJK 'Daftar Alamat Kantor' dan kolom situs di newall)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G021 'pemegang saham|Pemegang Saham|shareholder' (0 baris)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G021 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G021 'Total Pinjaman|Penyaluran|penyaluran|Outstanding|Akumulasi' (0 baris)"
+    ],
+    "tkb90": [
+     "periksa.py grep G021 'TKB ?90|tkb90' (0 baris)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G021 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (4 baris, hanya halaman OJK dan newall, bukan sertifikasi Goena)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G021 'AFPI|Afpi|Asosiasi|asosiasi' (0 baris)"
+    ],
+    "mitra_kerja_sama": [
+     "G021__p2_newall_riwayat.txt baris 7 dan 66: hanya menu 'Kolaborasi' pada situs Newall, bukan mitra Goena",
+     "periksa.py grep G021 '[Mm]itra|[Kk]erja sama|[Bb]ekerja sama' (1 baris, tidak menyebut mitra Goena)"
+    ],
+    "kontak_pengaduan": [
+     "periksa.py grep G021 '[Pp]engaduan|[Kk]ontak' (15 baris, menu 'Pengaduan Konsumen' dan 'Kontak' pada halaman OJK dan newall; tidak ada kontak Goena)"
+    ],
+    "laporan_keuangan": [
+     "arsip.py daftar goena.id 'laporan|keuangan|financial|audit|\\.pdf' (14 tangkapan, tidak ada laporan keuangan)",
+     "cari.py 'PT Dynamic Credit Asia goena pinjaman' (hasil di cari_g021.txt pada folder tugas\\skrip_agen\\P3_7: newall, OJK, dan direktori pihak ketiga; tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Entitas gagal (label gagal, tanda terdaftar berakhir sebelum izin usaha). Sumber yang tersimpan hanya riwayat di daftar OJK (newall), dua halaman OJK tentang pembatalan dan direktori, serta satu arsip halaman Goena tahun 2020 yang hampir kosong. Riwayat resmi sudah diisi pemberi tugas dan tidak diulang. Pencarian web menemukan OJK 2017 dan direktori pihak ketiga, tetapi keduanya tidak memuat isian profil yang dibutuhkan."
+  },
+  {
+   "kode": "G028",
+   "nama_pt": "PT Karapoto Teknologi Finansial",
+   "fakta": {
+    "segmen": {
+     "isi": "Halaman pendaftaran peminjam Karapoto (arsip Wayback 9 Juli 2018) membagi pinjaman menjadi empat kelas ukuran: micro (10 juta sampai 50 juta), small (50 juta sampai 100 juta), medium (100 juta sampai 1 miliar), dan big (1 miliar sampai 2 miliar). Halaman tidak menyebut sektor usaha, sehingga ini hanya petunjuk sasaran berdasarkan ukuran pinjaman.",
+     "kutipan": "MICRO LOAN Pinjaman minimal 10jt dengan maksimal 50jt ... SMALL LOAN Pinjaman minimal 50jt dengan maksimal 100jt ... BIG LOAN Pinjaman minimal 1M dengan maksimal 2M",
+     "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+     "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "G028__p2_wb_20180709_daftar_peminjam.txt (arsip 9 Juli 2018): hanya ajakan 'Ajukan pinjaman Anda sekarang' tanpa syarat atau profil peminjam",
+     "periksa.py grep G028 'persyaratan|syarat pengajuan|berusia|usia [0-9]|WNI|KTP' (0 baris)"
+    ],
+    "jenis_pendanaan": [
+     "periksa.py grep G028 'syariah|Syariah|konvensional|Konvensional|produktif|Produktif' (hanya menu dan daftar OJK di G028__p2_ojk_batalkan_5.txt, bukan jenis produk Karapoto)",
+     "G028__p2_wb_20180709_daftar_peminjam.txt: tidak menyebut akad syariah atau konvensional"
+    ],
+    "pendapatan": [
+     "periksa.py grep G028 'pendapatan|Pendapatan|PENDAPATAN|margin|fee platform|biaya layanan' (0 baris)",
+     "G028__p2_wb_20180709_daftar_peminjam.txt: hanya disclaimer 'tingkat bunga pinjaman dan biaya-biaya lainnya', tanpa struktur pendapatan"
+    ],
+    "biaya": [
+     "G028__p2_wb_20180709_daftar_peminjam.txt: hanya disclaimer umum tentang biaya-biaya lainnya, tanpa rincian biaya",
+     "periksa.py grep G028 'biaya|Biaya|administrasi|denda|Denda' (19 baris: hampir semua kata 'Pembiayaan' pada halaman OJK G028__p2_ojk_batalkan_5.txt; satu disclaimer di G028__p2_wb_20180709_daftar_peminjam.txt baris 46)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep G028 'karyawan|Karyawan|Direksi|direksi|Komisaris|komisaris|pegawai|Karier|career' (0 baris)"
+    ],
+    "tahun_berdiri": [
+     "G028__p2_wb_20180709_daftar_peminjam.txt: hanya '© 2018 PT. Karapoto Teknologi Finansial' (tahun hak cipta, bukan tahun pendirian)",
+     "periksa.py grep G028 'didirikan|Didirikan|berdiri|Tahun 20' (0 baris)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep G028 'pemegang saham|Pemegang Saham' (0 baris)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G028 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep G028 'Total Pinjaman|Penyaluran|penyaluran|Outstanding' (0 baris)"
+    ],
+    "tkb90": [
+     "periksa.py grep G028 'TKB ?90|tkb90' (0 baris)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G028 'ISO|Sertifikasi|sertifikasi' (hanya 'Lembaga Sertifikasi Profesi' pada halaman OJK G028__p2_ojk_batalkan_5.txt baris 142 dan 414, bukan sertifikasi perusahaan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G028 'AFPI|Afpi|Asosiasi|asosiasi' (0 baris)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep G028 'mitra|Mitra|kerja sama|bekerja sama' (0 baris)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G028 'Laporan Keuangan|laporan keuangan|Financial Statement' (0 baris)",
+     "arsip.py daftar karapoto.co.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)"
+    ]
+   },
+   "catatan": "Entitas gagal. Situs karapoto.co.id hanya tersimpan sebagai satu arsip halaman pendaftaran peminjam (2018) dan halaman OJK tentang pembatalan lima penyelenggara; sumber tidak memuat profil perusahaan, produk, atau laporan keuangan. Halaman OJK (G028__p2_ojk_batalkan_5.txt) berisi pembatalan tanda terdaftar yang sudah ada sebagai riwayat_perusahaan dan tidak diulang."
+  },
+  {
+   "kode": "S008",
+   "nama_pt": "PT Klikcair Magga Jaya",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Situs profil perusahaan menyebut KlikCair (PT. Klikcair Magga Jaya) sebagai perusahaan Tekfin P2P lending yang didirikan di Jakarta pada tahun 2018.",
+     "kutipan": "adalah perusahaan Teknologi Finansial (Tekfin) Peer to Peer (P2P) Lending yang didirikan di Jakarta pada tahun 2018",
+     "berkas": "S008__live_04.txt",
+     "url": "https://klikcair.com/profil-perusahaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Menu situs resmi memuat Pinjaman KlikNano, KlikCair Bisnis, dan Pendanaan (sisi pemberi dana).",
+     "kutipan": "Pinjaman KlikNano KlikCair Bisnis Pendanaan Tentang Kami",
+     "berkas": "S008__live_05.txt",
+     "url": "https://klikcair.com/kinerja-perusahaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Menurut halaman RIPLAY KlikCair, biaya layanan dan bunga pinjaman ditetapkan sesuai ketentuan OJK dengan batas maksimum 0,275% per hari untuk pendanaan produktif dan 0,3% per hari untuk pendanaan multiguna.",
+     "kutipan": "biaya layanan dan bunga pinjaman di KlikCair ditetapkan berdasarkan klasifikasi pendanaan, yaitu dengan batas maksimum sebesar 0,275% per hari untuk pendanaan produktif dan 0,3% per hari untuk pendanaan multiguna",
+     "berkas": "S008__live_12.txt",
+     "url": "https://klikcair.com/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Halaman pendanaan menyatakan pendanaan dilindungi oleh asuransi (mitigasi di sisi pemberi dana). Tidak ada rincian penagihan untuk gagal bayar pada berkas ini.",
+     "kutipan": "Pendanaan dilindungi oleh asuransi",
+     "berkas": "S008__live_03.txt",
+     "url": "https://klikcair.com/pendanaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Kebijakan privasi KlikCair menyatakan komitmen mematuhi UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi dan menyimpan data pribadi paling tidak 5 tahun sejak pengguna berhenti memakai portal.",
+     "kutipan": "Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi ... Data Pribadi Anda kami simpan paling tidak sampai dengan 5 tahun sejak Anda berakhir menjadi pengguna Portal kami",
+     "berkas": "S008__kebijakan_privasi_android.txt",
+     "url": "https://web.archive.org/web/20260208021733/https://klikcair.com/kebijakan-privasi/android",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Halaman beranda menampilkan kinerja per 14 Desember 2026: total pinjaman sejak berdiri 473M+, total borrower 36.190, total pinjaman tahun berjalan 50M+, dan total outstanding berjalan 25M+. Halaman kinerja-perusahaan pada tanggal akses menampilkan Rp0 untuk semua angka (konflik, lihat catatan).",
+     "kutipan": "Diperbaharui Per Tanggal: 14 Desember 2026 473M+ TOTAL PINJAMAN SEJAK BERDIRI ... 50M+ TOTAL PINJAMAN TAHUN BERJALAN ... 25M+ TOTAL OUTSTANDING BERJALAN",
+     "berkas": "S008__live_01.txt",
+     "url": "https://klikcair.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Situs resmi mencantumkan TKB90 sebesar 98.51% (tanpa tanggal tertulis pada berkas beranda).",
+     "kutipan": "TKB90 = 98.51% Solusi pendanaan legal dan transparan",
+     "berkas": "S008__live_01.txt",
+     "url": "https://klikcair.com/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S008__live_01.txt sampai S008__live_12.txt dan kebijakan privasi (tidak ada kata wilayah layanan atau daftar kota)",
+     "S008__p2_uji_5f78d70d.txt baris 134 hanya menyebut 'Pembaruan data alamat Provinsi, Kota/Kabupaten, dan Kecamatan' di formulir (bukan wilayah layanan)",
+     "periksa.py grep S008 'wilayah|Wilayah|seluruh Indonesia|Jabodetabek|Provinsi' (hasil: 3 baris, tidak relevan)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S008 'modal disetor|Modal Disetor|modal ditempatkan|disetor penuh' (0 baris)",
+     "S008_pt_klikcair_magga_jaya.txt (profil entitas, tanpa angka modal disetor)"
+    ],
+    "laporan_keuangan": [
+     "S008__p2_uji_599875b5.txt (halaman kinerja-perusahaan menaut PDF cms.klikcair.id/uploads/financial_reports/m9tdgyqw75pjfql5ok7hnxatq.pdf; hasil: 404 'This page could not be found')",
+     "S008__live_05.txt baris 65-73 (halaman kinerja-perusahaan): menu 'Laporan Keuangan 2025', '2024', '2023' tampil tanpa isi PDF yang tersimpan; semua angka kinerja di halaman itu Rp0",
+     "periksa.py grep S008 'Laporan Keuangan|laporan keuangan|LAPORAN KEUANGAN' (3 baris, semuanya menu di S008__live_05.txt)"
+    ]
+   },
+   "catatan": "Konflik sumber: halaman kinerja-perusahaan (S008__live_05.txt) menampilkan Rp0 dan 0 untuk semua angka, sedangkan beranda (S008__live_01.txt) menampilkan 473M+ per 14 Desember 2026; angka beranda dikutip, dan konflik ditulis di isi. TKB90 pada S008_pt_klikcair_magga_jaya.txt tertulis 98.57%, berbeda dari 98.51% di beranda; yang dikutip adalah beranda. Laporan keuangan tidak tersedia: PDF yang ditautkan berstatus 404."
+  },
+  {
+   "kode": "S005",
+   "nama_pt": "PT Indonesia Fintopia Technology",
+   "fakta": {
+    "produk": {
+     "isi": "Halaman borrow Easycash menawarkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta; simulator menampilkan lama pinjaman 3 bulan (di atas 90 hari) sampai 12 bulan.",
+     "kutipan": "Dapatkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta. ... Lama Pinjaman 3 Bulan 3 Bulan (> 90 hari) 12 Bulan",
+     "berkas": "S005__live_03.txt",
+     "url": "https://www.easycash.id/borrow",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Beranda Easycash (diakses 19 Desember 2026) menampilkan TKB90 sebesar 97,86%.",
+     "kutipan": "TKB90:97,86% Beranda Pinjaman Pendanaan",
+     "berkas": "S005__live_01.txt",
+     "url": "https://www.easycash.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "periksa.py grep S005 'segmen|sasaran|UMKM|mahasiswa|pekerja|produktif|konsumtif' (tidak ada kalimat yang menyebut segmen sasaran)",
+     "S005__live_03.txt (halaman borrow): hanya ajakan umum dan syarat KTP, tanpa rincian segmen sasaran"
+    ],
+    "wilayah": [
+     "periksa.py grep S005 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan' (hanya alamat kantor 'Provinsi DKI Jakarta' di S005__live_01.txt baris 98, bukan wilayah layanan)"
+    ],
+    "pendapatan": [
+     "S005__live_01.txt baris 58-59 dan S005__live_03.txt baris 60: 'Bunga rendah' dan 'Bunga pinjaman wajar' (klaim pemasaran, tanpa struktur pendapatan)",
+     "periksa.py grep S005 'pendapatan|Pendapatan|margin|fee platform|biaya layanan' (tidak ada struktur pendapatan perusahaan)"
+    ],
+    "biaya": [
+     "S005__live_03.txt baris 39-40: 'Biaya Transparan' dan 'Easycash menjamin tak ada biaya tersembunyi' tanpa rincian komponen biaya",
+     "S005__live_07.txt baris 30 dan 61 merujuk RIPLAY Easycash untuk rincian biaya, tetapi RIPLAY tidak tersimpan di sumber_halaman (periksa.py grep S005 'RIPLAY' hanya tautan dan judul)"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S005 'didirikan|Didirikan|berdiri|Sejak 20' (hanya 'Total akumulasi ... sejak berdiri' tanpa tahun, dan testimoni 'Sejak 2020' dari pengguna)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S005 'pemegang saham|Pemegang Saham|shareholder' (0 baris)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S005 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S005 'Laporan Keuangan|laporan keuangan' (0 baris; tidak ada berkas laporan keuangan di sumber_halaman)",
+     "arsip.py daftar easycash.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (38 tangkapan di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)",
+     "S005__p2_wb_20230131_lk_halaman.txt (arsip Wayback 31 Januari 2023, halaman financial-report): hanya daftar judul 'Audited Annual Financial Report PT Indonesia Fintopia Technology 2020.pdf' dan '2021.pdf' tanpa angka",
+     "arsip.py ambil S005 20260117013704 https://easycash.id/pdf-review/audited-financial-statement-easycash-2020 lk_2020 (hasil: KOSONG/terlalu pendek, 8 karakter)"
+    ]
+   },
+   "catatan": "Easycash (PT Indonesia Fintopia Technology) tidak memiliki laporan keuangan dan RIPLAY yang tersimpan sebagai txt maupun PDF pada entitas ini. Angka TKB90 97,86% diambil dari beranda; halaman lain di sumber juga menampilkan angka yang sama."
+  },
+  {
+   "kode": "G012",
+   "nama_pt": "PT Anantara Digital Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Halaman about Modal Antara (arsip Wayback 19 Juli 2019) memuat ketentuan pinjaman yang mewajibkan peminjam membayar setiap biaya lain-lain dari pengaturan fasilitas pinjaman kepada PT. Anantara Digital Indonesia. Nilai biaya tidak disebutkan pada berkas.",
+     "kutipan": "Peminjam memahami, dan setuju untuk mematuhi untuk membayar setiap pengaturan fasilitas Pinjaman, biaya lain-lain kepada PT. Anantara Digital Indonesia",
+     "berkas": "G012__menu_page_about.txt",
+     "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep G012 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan|Jabodetabek' (3 baris, hanya definisi hukum 'wilayah, kotamadya, kabupaten' di G012__menu_page_about.txt, bukan wilayah layanan)"
+    ],
+    "tahun_berdiri": [
+     "G012__menu_page_about.txt baris 256: 'Perusahaan yang didirikan berdasarkan Hukum Indonesia' tanpa tahun pendirian",
+     "periksa.py grep G012 'didirikan|Didirikan|berdiri|tahun 20' (4 baris, tidak ada tahun pendirian perusahaan)"
+    ],
+    "pemegang_saham": [
+     "G012__menu_page_about.txt baris 30, 177, 213: 'pemegang saham' hanya dalam kalimat umum tentang manfaat dan kebijakan privasi, tanpa nama atau persentase",
+     "periksa.py grep G012 'pemegang saham|Pemegang Saham' (11 baris, semuanya kalimat umum)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G012 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "G012__menu_page_about.txt baris 29: 'Membantu penyaluran modal dari para pemodal' (kalimat deskriptif tanpa angka)",
+     "periksa.py grep G012 'Total Pinjaman|Penyaluran|penyaluran|Outstanding|Akumulasi' (9 baris, tanpa angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G012 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G012 'AFPI|Afpi|Asosiasi|asosiasi' (0 baris)"
+    ],
+    "mitra_kerja_sama": [
+     "G012__menu_page_about.txt baris 44: 'Ajukan sekarang juga perusahaan anda agar menjadi mitra kami' (ajakan bermitra, bukan daftar mitra kerja sama)",
+     "periksa.py grep G012 '[Mm]itra|[Kk]erja sama|[Bb]ekerja sama' (4 baris, tanpa nama mitra)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep G012 'Laporan Keuangan|laporan keuangan|Financial Statement' (0 baris)",
+     "arsip.py daftar modalantara.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)"
+    ]
+   },
+   "catatan": "Entitas gagal. Sumber yang tersimpan hanya halaman menu Wayback 2019-2020 (tentang, FAQ, syarat, privasi), satu laman live, dan satu halaman pihak ketiga Newall (G012__p2_newall_dir.txt, tidak dikutip karena berisi daftar direktori pihak ketiga); tidak ada laporan keuangan atau RIPLAY perusahaan ini. Isian biaya hanya berupa kewajiban membayar biaya lain-lain tanpa nilai."
+  },
+  {
+   "kode": "S016",
+   "nama_pt": "PT Finansia Aira Teknologi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan Keuangan 2025 (posisi per 31 Desember 2025, PT Finansia Aira Teknologi, dalam rupiah): pendapatan 7,153,378,681; laba bersih tahun berjalan 2,222,355,976; jumlah aset 14,370,232,021; jumlah liabilitas 203,752,025; jumlah ekuitas 14,166,479,996; opini audit 2025 'Wajar Dengan Pengecualian'.",
+     "kutipan": "Pendapatan 7,153,378,681 ... Laba Bersih Tahun Berjalan 2,222,355,976 ... Jumlah Aset 14,370,232,021 ... Opini Audit 2025 : Wajar Dengan Pengecualian",
+     "berkas": "S016__live_pdf_01.txt",
+     "url": "https://www.ivoji.id/download/pdf/laporan_keuangan_ivoji_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tkb90": {
+     "isi": "Halaman kontak Ivoji (arsip Wayback 26 Maret 2025) mencantumkan TKB60 94,49% dan TKB90 98,05%.",
+     "kutipan": "TKB60 : 94.49% TKB90 : 98.05%",
+     "berkas": "S016__kontak.txt",
+     "url": "https://web.archive.org/web/20250326113530/https://ivoji.id/kontak",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep S016 'karyawan|Karyawan|Direksi|direksi|Komisaris|komisaris|pegawai|Karier|karier|career|Career' (hasil: 4 baris, hanya daftar jabatan tanpa jumlah karyawan atau rencana SDM)",
+     "S016__live_02.txt baris 40-45 (hanya label 'Direksi', 'Dewan Komisaris', 'Pemegang Saham' tanpa nama)"
+    ],
+    "pemegang_saham": [
+     "S016__live_02.txt baris 45 hanya memuat label 'Pemegang Saham' tanpa nama atau persentase",
+     "periksa.py grep S016 'Pemegang Saham|pemegang saham|Shareholder' (hasil: 1 baris, label saja)"
+    ],
+    "modal_disetor_aktual": [
+     "S016__live_pdf_01.txt (Laporan Keuangan 2025): hanya ringkasan posisi dan laba rugi, tanpa rincian modal disetor",
+     "S016__live_pdf_02.txt (Laporan Keuangan 2024): tidak ada rincian modal disetor",
+     "periksa.py grep S016 'modal disetor|Modal Disetor|modal ditempatkan|disetor penuh' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S016 'Total Pinjaman|TOTAL PINJAMAN|Penyaluran|penyaluran|Outstanding|OUTSTANDING' (0 baris di semua berkas S016)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S016 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S016 'AFPI|Afpi|Asosiasi|asosiasi' (hanya kata 'diawasi' di S016__live_05.txt baris 14, bukan keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S016 '[Mm]itra [A-Z]|bekerja sama|Bekerja Sama' (hanya klausul privasi 'pihak lain yang bekerja sama', bukan daftar mitra)",
+     "S016__live_02.txt baris 46 hanya memuat label 'Bekerjasama dengan' tanpa nama mitra"
+    ]
+   },
+   "catatan": "Laporan keuangan dibaca dari PDF 2025 yang diekstrak sebagai pasangan label-nilai; pasangan dicocokkan dari urutan baris yang konsisten (laba usaha 1.977.026.478 + lain-lain 245.329.498 = laba bersih 2.222.355.976). Data 2024 ada di S016__live_pdf_02.txt (rugi bersih tahun berjalan (1,068,040,880)) dan tidak dikutip agar satu tahun buku saja. Sertifikasi, keanggotaan asosiasi, dan mitra tidak ditemukan di sumber yang tersimpan."
+  },
+  {
+   "kode": "S076",
+   "nama_pt": "PT Aktivaku Investama Teknologi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun buku 2020 (PT Aktivaku Investama Teknologi, Rupiah, arsip Wayback 4 November 2021): jumlah aset 983.728.914 per 31 Desember 2020; jumlah ekuitas 273.161.818; rugi tahun berjalan (5.163.893.170). Data terbaru dari Laporan 2021 atau 2024 tidak tersedia di berkas.",
+     "kutipan": "JUMLAH ASET 983.728.914 ... JUMLAH EKUITAS 273.161.818 ... RUGI TAHUN BERJALAN (5.163.893.170)",
+     "berkas": "S076__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Catatan modal dalam laporan keuangan FY2020: nilai nominal Rp1.000.000 per saham, modal dasar 35.000 saham, dan modal ditempatkan dan disetor penuh 10.051 saham pada 2020 (8.850 saham pada 2019), dengan nilai 10.051.000.000 pada 2020.",
+     "kutipan": "Rp1.000.000 per Saham Modal Dasar - 35.000 Saham Modal Ditempatkan dan Disetor Penuh - 2020: 10.051 Saham",
+     "berkas": "S076__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20211104141932/https://aktivaku.com/doc/Audited_FS_Aktivaku_FY2020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "biaya": {
+     "isi": "Beranda aktivaku.com menampilkan contoh bunga proyek 1,167% per bulan (pinjaman Rp1.000.000.000) dan menyatakan penyelenggara tidak mengenakan biaya apa pun kepada pengguna atas pelayanan pengaduan.",
+     "kutipan": "Bunga 1.167% Per Bulan ... Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan",
+     "berkas": "S076__live_01.txt",
+     "url": "https://aktivaku.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda aktivaku.com menampilkan total akumulasi pinjaman sejak berdiri Rp 931.79 Miliar dan total akumulasi pinjaman sepanjang tahun berjalan Rp 61.31 Miliar (tanggal pembaruan tidak tertulis pada berkas).",
+     "kutipan": "Rp 931.79 Miliar Total Akumulasi Pinjaman Sejak Berdiri ... Rp 61.31 Miliar Total Akumulasi Pinjaman Sepanjang Tahun Berjalan",
+     "berkas": "S076__live_01.txt",
+     "url": "https://aktivaku.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Halaman AktivaFlow (arsip Wayback 14 Mei 2026) menampilkan TKB90 81,02% dan Tkb 60 96,45%. Halaman arsip yang sama juga memuat TKB90 83,59%, sehingga angka ini kemungkinan per produk, bukan tingkat perusahaan.",
+     "kutipan": "TKB90 81.02% Tkb 60 96.45%",
+     "berkas": "S076__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20260514005306/https://aktivaku.com/aktivaflow/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S076__r3_dok_lk_2_ocr.txt baris 106: hanya judul 'Pemegang Saham, Komisaris dan Direksi' tanpa nama",
+     "periksa.py grep S076 'Pemegang|PEMEGANG|pemegang saham' (2 baris: klausul jaminan di S076__live_07.txt baris 80 dan judul OCR)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S076 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris di semua berkas S076)"
+    ],
+    "mitra_kerja_sama": [
+     "S076__live_01.txt baris 222 memuat heading 'Mitra Kami' tanpa nama mitra pada teks (logo)",
+     "periksa.py grep S076 'Mitra|mitra|bekerja sama|Bekerja Sama' (hasil: kalimat deskripsi produk, bukan daftar mitra kerja sama)"
+    ]
+   },
+   "catatan": "Laporan keuangan yang tersedia hanya tahun buku 2020 (berkas arsip). Pendapatan usaha 2020 (1.648.245.487) tidak dikutip karena nomor catatan 12 berada di antara label dan nilai. Angka TKB90 pada halaman AktivaFlow arsip memiliki dua nilai (81,02% dan 83,59%); keduanya tidak diklaim sebagai tingkat perusahaan. Kolom biaya menggunakan bunga contoh satu proyek, bukan struktur biaya umum."
+  },
+  {
+   "kode": "S046",
+   "nama_pt": "PT Fintek Digital Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun 2025 (PT Fintek Digital Indonesia, Rupiah): jumlah aset 33.186.806.686; jumlah ekuitas 24.655.588.304; jumlah pendapatan usaha 139.879.319.185. Angka diambil dari kolom pertama tabel (diasumsikan 31 Desember 2025, urutan kolom perlu diverifikasi).",
+     "kutipan": "Jumlah Aset 33.186.806.686 ... Jumlah Ekuitas 24.655.588.304 ... Jumlah Pendapatan Usaha 139.879.319.185",
+     "berkas": "S046__live_pdf_07.txt",
+     "url": "https://kredito.id/official-web/xls/2025%20-%20Publikasi%20FS%20Audited%20-%20PT%20Fintek%20Digital%20Indonesia.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "periksa.py grep S046 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan|Jabodetabek' (0 baris)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep S046 'karyawan|Karyawan|Direksi|direksi|Komisaris|komisaris|pegawai|Karier|karier|career|Career' (30 baris): hanya daftar pengurus dan jabatan, tanpa rencana atau jumlah karyawan",
+     "S046__r3_dok_lk_3.txt baris 25 dan S046__live_pdf_02_ocr.txt baris 69 hanya judul 'Pemegang Saham, Dewan Komisaris, dan Direksi' tanpa daftar nama"
+    ],
+    "tahun_berdiri": [
+     "S046__live_01.txt baris 132 dan berkas S046 lain: 'didirikan berdasarkan hukum negara Republik Indonesia' tanpa tahun pendirian",
+     "periksa.py grep S046 'didirikan|berdiri|Tahun Berdiri' (19 baris, tidak ada tahun pendirian)"
+    ],
+    "pemegang_saham": [
+     "S046__r3_dok_lk_3.txt baris 25 dan S046__live_pdf_02_ocr.txt baris 69: hanya judul bagian tanpa nama pemegang saham",
+     "S046__live_pdf_07.txt baris 229-238 (catatan modal): jumlah saham tanpa nama pemegang saham"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S046 'ISO|Tersertifikasi|sertifikasi|Sertifikasi' (2 baris: sertifikat elektronik untuk PSrE, bukan sertifikasi perusahaan)"
+    ]
+   },
+   "catatan": "Sumber laporan keuangan berbentuk teks hasil ekstrak PDF dengan label dan nilai terpisah baris. Urutan kolom pertama dibaca sebagai tahun 2025, sehingga perlu verifikasi manual. Dana RIPLAY Kredito 2026 (S046__live_pdf_01.txt) tidak dipakai karena tidak menambah isian kosong."
+  },
+  {
+   "kode": "S082",
+   "nama_pt": "PT Kuaikuai Tech Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "Halaman laporan publikasi Pinjam Yuk (arsip Wayback 9 Agustus 2025) mencantumkan TKB 90 sebesar 100%, TKB 60 81%, TKB 30 70%, dan TKB 0 57%, dengan keterangan update 02 Desember 2024.",
+     "kutipan": "TKB 90: 100% TKB 60: 81% TKB 30: 70% TKB 0: 57% Update: 02 Desember 2024",
+     "berkas": "S082__laporanpublikasi.txt",
+     "url": "https://web.archive.org/web/20250809050854/https://www.pinjamyuk.co.id/laporanpublikasi/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "periksa.py grep S082 'pendapatan|Pendapatan|PENDAPATAN|margin|fee platform|biaya layanan' (6 baris: hanya kalimat pelanggan 'Dengan pendapatan saya yang terbatas' di S082__live_01.txt baris 37 dan klausul privasi)",
+     "S082__laporanpublikasi.txt: halaman laporan keuangan hanya memuat judul, tanpa angka pendapatan"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S082 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S082 'Total Pinjaman|TOTAL|Penyaluran|penyaluran|Akumulasi|Outstanding' (0 baris, tidak ada angka penyaluran kumulatif di semua berkas S082)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S082 '[Mm]itra|bekerja sama' (hanya klausul 'pihak ... mitra' pada S082__index_privacypolicy.txt baris 197, bukan daftar mitra kerja sama)"
+    ],
+    "laporan_keuangan": [
+     "S082__laporanpublikasi.txt: judul 'Laporan Keuangan PT Kuaikuai Tech Indonesia – 2024' tanpa tautan PDF yang tersimpan",
+     "periksa.py grep S082 'Laporan Keuangan|laporan keuangan|LAPORAN KEUANGAN' (16 baris: menu dan judul, tanpa angka)",
+     "arsip.py daftar pinjamyuk.co.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)"
+    ]
+   },
+   "catatan": "Halaman laporan publikasi memuat judul laporan 2023 dan 2024 tanpa angka. Angka TKB berasal dari arsip Wayback Agustus 2025 dan diberi tanggal update tertulis di sumber."
+  },
+  {
+   "kode": "S048",
+   "nama_pt": "PT Kreasi Anak Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun 2025 (PT Kreasi Anak Indonesia, Rupiah): jumlah aset 25.101.343.740; jumlah ekuitas 24.483.039.043 (kolom 2025, bukan 2024).",
+     "kutipan": "JUMLAH ASET 25.101.343.740 ... Jumlah Ekuitas 24.483.039.043",
+     "berkas": "S048__live_pdf_02.txt",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S048__live_04.txt baris 23-26 (halaman tentang-kami): hanya label 'Pemegang Saham' tanpa nama atau persentase",
+     "periksa.py grep S048 'pemegang saham|Pemegang Saham|PEMEGANG SAHAM|shareholder' (2 baris, label saja)"
+    ],
+    "kinerja_penyaluran": [
+     "S048__live_01.txt baris 70-78: 'Akumulasi Pinjaman Sejak Berdiri' dan 'Akumulasi Pinjaman Pada Tahun Berjalan' bernilai 'Rp. NaN' (widget rusak, tidak bisa dikutip)",
+     "S048__live_01.txt baris 80-90: 'Outstanding Pendanaan yang Tersalurkan Posisi Akhir' dengan angka 0 pendana (bukan nilai penyaluran)"
+    ],
+    "tkb90": [
+     "periksa.py grep S048 'TKB ?90|TKB 90|tkb90' (0 baris bermakna; semua berkas S048 diperiksa)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S048 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris; hanya nama KAP HLB Hadori pada laporan audit)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S048__live_01.txt baris 157, S048__live_02.txt baris 107, S048__live_03.txt baris 114: 'Anggota Terdaftar Dari:' diikuti logo tanpa nama asosiasi pada teks",
+     "S048__live_10.txt baris 74: menyebut kode etik 'Asosiasi Fintech Pendanaan Bersama Indonesia' tanpa pernyataan keanggotaan"
+    ]
+   },
+   "catatan": "Halaman S048__live_04.txt menyebut tambahan modal disetor Rp21,5 miliar dan total ekuitas Rp24,48 miliar, konsisten dengan laporan keuangan 2025. Isian modal_disetor_aktual dan lainnya sudah ada dan tidak diulang. RIPLAY Umum (S048__live_pdf_01.txt) memuat plafon Rp3.000.000 - Rp100.000.000, tenor 30 hari, dan biaya administrasi 2% dari pokok, tetapi isian tersebut sudah ada (tenor_dan_plafon_lengkap, biaya) sehingga tidak diulang."
+  },
+  {
+   "kode": "S014",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "periksa.py grep S014 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris di semua berkas S014)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S014 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris sertifikasi perusahaan di semua berkas S014)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S014__live_13.txt baris 162 dan S014__live_14.txt baris 137: 'Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' hanya dalam daftar pihak penerima data pada klausul privasi, bukan pernyataan keanggotaan",
+     "periksa.py grep S014 'AFPI|Afpi|Asosiasi' (hanya klausul privasi dan kode etik, tanpa pernyataan keanggotaan)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py grep S014 'Laporan Keuangan|laporan keuangan' (19 baris: menu dan judul di S014__live_01.txt sampai S014__live_15.txt, serta kalimat produk 'modal laporan keuangan & penjualan'; tidak ada angka)",
+     "arsip.py daftar modalku.co.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)"
+    ]
+   },
+   "catatan": "Modalku tidak memiliki isian kosong inti; isian tambahan yang tersisa hanya empat. Angka TKB90 97,09% pada S014__live_01.txt (beranda) sudah ada sebagai tkb90 dan tidak diulang. Laporan keuangan perusahaan tidak tersimpan sebagai txt maupun PDF."
+  },
+  {
+   "kode": "S053",
+   "nama_pt": "PT Inclusive Finance Group",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "periksa.py grep S053 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris di semua berkas S053)"
+    ],
+    "tkb90": [
+     "periksa.py grep S053 'TKB ?90|TKB 90|tkb90' (0 baris di semua berkas S053, termasuk halaman beranda S053__live_01.txt)"
+    ],
+    "laporan_keuangan": [
+     "S053__live_12.txt (sumber https://danacita.co.id/laporan-keuangan/): halaman hanya menyebut 'Laporan Keuangan Audit untuk Tahun yang Berakhir 31 Desember 2025' tanpa angka pokok; berkas PDF laporan tidak tersimpan",
+     "periksa.py grep S053 'Laporan Keuangan|laporan keuangan' (hanya menu dan tautan di beranda dan artikel blog)",
+     "arsip.py daftar danacita.co.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan Danacita menyatakan adanya laporan audit 2025, tetapi tidak memuat angka dan PDF-nya tidak tersimpan di sumber_halaman. Isian laporan_keuangan dibiarkan kosong agar tidak ada angka yang ditebak. Semua isian profil lain sudah ada di daftar penugasan."
+  }
+ ]
+}

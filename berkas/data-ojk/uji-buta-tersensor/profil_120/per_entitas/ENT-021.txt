@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-021
+
+Deskripsi singkat: [platform] mengusung filosofi melindungi kesehatan kredit nasabah.
+
+Segmen pelanggan: Individu (konsumen) untuk kebutuhan produktif maupun konsumtif; Google Play menyebut dana darurat, modal usaha UMKM, pendidikan, medis, renovasi.
+
+Calon pelanggan awal: WNI usia 18-60 tahun (60 pada saat jatuh tempo), memiliki KTP berlaku, akun bank sesuai KTP, berdomisili di Indonesia.
+
+Produk: [platform]: pinjaman dana tunai tanpa agunan dalam Rupiah.
+
+Layanan: Aplikasi layanan [platform] berbasis teknologi informasi tanpa agunan melalui aplikasi seluler; pengajuan, persetujuan, tanda tangan perjanjian, pencairan ke rekening.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Pengguna berdomisili di Indonesia.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Biaya dalam pinjaman: biaya jasa pemberi dana, jasa layanan, jasa pembayaran (masuk ke bunga dan manfaat ekonomi) dan denda keterlambatan; manfaat ekonomi maksimal 0.3% flat per hari; denda maksimal 0.3% per hari dan tidak melebihi 100% pokok.
+
+Struktur biaya: Manfaat ekonomi yang dibebankan maksimal 0,3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan.
+
+Tenor dan plafon: [nama] 300.000 hingga Rp 5.000.000; tenor 2, 3, 6 hingga 12 bulan (RIPLAY). Google Play (arsip Agu 2026): Rp 300.000 - Rp 80.000.000, tenor 91-360 hari, maks APR 36% per tahun.
+
+Penanganan gagal bayar: Penilaian kredit memakai analisis data besar dan rekomendasi berbasis perilaku risiko untuk mempercepat persetujuan pengajuan.
+
+Perlindungan data: Rules engine [platform] menyatakan tidak ada informasi nasabah yang diperoleh pihak ketiga.
+
+SDM: Direksi: [nama] (Presiden Direktur), [nama] (Direktur); Dewan Komisaris: [nama] (Presiden Komisaris), [nama] (Komisaris).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

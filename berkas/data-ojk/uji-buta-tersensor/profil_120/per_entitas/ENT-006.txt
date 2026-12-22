@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-006
+
+Deskripsi singkat: PT [platform] adalah perusahaan fintech di bidang pembiayaan konsumen (consumer finance) dengan aplikasi [platform].
+
+Segmen pelanggan: Konsumen perorangan pengguna pinjaman tunai.
+
+Calon pelanggan awal: Pengguna terdaftar WNI berusia 18 sampai 60 tahun, memiliki nomor HP aktif dan tetap, KTP, pekerjaan atau penghasilan tetap, dan rekening bank atas nama sendiri.
+
+Produk: Produk utama [produk] adalah layanan pinjaman uang tunai.
+
+Layanan: Pinjaman multiguna tanpa jaminan untuk memenuhi kebutuhan mendesak melalui aplikasi [platform].
+
+Saluran: Pengajuan dilakukan lewat aplikasi: pilih nominal dan tenor, lalu lengkapi data diri.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konsumen: pembiayaan konsumen (consumer finance).
+
+Sumber pendapatan: Bunga pinjaman yang dibebankan kepada peminjam, maksimal 0,3 persen per hari untuk tenor 6 bulan ke bawah atau 0,2 persen per hari untuk tenor lebih dari 6 bulan, ditambah PPN 11 persen. Sumber pendapatan lain tidak disebut.
+
+Struktur biaya: [kalimat tentang status regulator disamarkan]
+
+Tenor dan plafon: Limit pinjaman dapat dipilih mulai Rp 500.000 sampai Rp 100.000.000; pembayaran dengan tenor 30 hari sampai 360 hari.
+
+Penanganan gagal bayar: [platform] menyampaikan prosedur penyelesaian dan penagihan kepada pemberi dan penerima dana bila terjadi wanprestasi [platform] oleh penerima dana.
+
+Perlindungan data: [platform] hanya mengakses, menyimpan, dan memproses data pribadi pengguna setelah mendapat persetujuan pengguna.
+
+SDM: Daftar direksi dan komisaris (halaman arsip 2022): Presiden Komisaris Syam Agus Chandra; Presiden Direktur Charles Chow Chun Hoong; direktur [nama] Gunawan dan [nama] karyawan tidak disebut.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

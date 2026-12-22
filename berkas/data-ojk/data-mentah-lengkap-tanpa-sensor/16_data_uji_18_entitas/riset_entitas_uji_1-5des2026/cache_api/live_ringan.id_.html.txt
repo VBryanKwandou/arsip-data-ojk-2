@@ -1,0 +1,2279 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Ringan.iD | Portal Berita Ringan | Viral | Terkini | Terupdate</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="description" content="Welcome to the best portal berita online yang ringan dibaca untuk kaulamuda indonesia, Woow ! Ringan.iD hadir untuk pembaca generasi Millennial." />
+<meta name="keywords" content="berita viral, berita terupdate, berita ringan, ringan, portal berita, berita terkini" />
+<meta property="fb:app_id" content="" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Ringan" />
+<meta property="og:title" content="Ringan.iD | Portal Berita Ringan | Viral | Terkini | Terupdate" />
+<meta property="og:description" content="Welcome to the best portal berita online yang ringan dibaca untuk kaulamuda indonesia, Woow ! Ringan.iD hadir untuk pembaca generasi Millennial." />
+<meta property="og:url" content="https://ringan.id" />
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://ringan.id/upload/logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="Ringan" />
+<meta name="twitter:title" content="Ringan.iD | Portal Berita Ringan | Viral | Terkini | Terupdate" />
+<meta name="twitter:url" content="https://ringan.id" />
+<meta name="twitter:description" content="Welcome to the best portal berita online yang ringan dibaca untuk kaulamuda indonesia, Woow ! Ringan.iD hadir untuk pembaca generasi Millennial." />
+<meta name="twitter:image" content="https://ringan.id/upload/logo.png" />
+<link rel="shortcut icon" href="https://ringan.id/upload/favicon.png" />
+
+    <link
+    href="https://fonts.googleapis.com/css?family=Lato:400,500,600,700&amp;subset=latin,latin-ext"
+    rel='stylesheet' type='text/css' />
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+<link type="text/css" rel="stylesheet" href="https://ringan.id/assets/css/plugins.css?v=4.9.10" />
+<link type="text/css" rel="stylesheet" href="https://ringan.id/assets/css/application.css?v=4.9.10" />
+
+    <style>
+body {font-family: Lato, Helvetica, Arial, sans-serif;}
+    .header__appbar {  border-top: 3px solid #377cce!important;}
+</style>
+
+    <link rel="amphtml" href="https://ringan.id/amp">
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8961203638929237"
+     crossorigin="anonymous"></script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1B3R1KHGF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1B3R1KHGF1');
+</script>
+
+<meta name="google-adsense-account" content="ca-pub-3139192059366937">
+</head>
+<body class="">
+<header class="header">
+    <div class="header__searchbar">
+        <div class="header__searchbar__container">
+            <form action="https://ringan.id/search" method="get">
+                <input class="header__searchbar__container__input" id="search" type="search" required="" name="q"
+                    placeholder="Search:" autocomplete="off">
+                <label class="header__searchbar__container__close material-button material-button--icon ripple"
+                    for="search"><i class="material-icons">&#xE5CD;</i></label>
+            </form>
+        </div>
+    </div>
+    <div class="header__appbar">
+        <div class="container">
+            <div class="header__appbar--left">
+                <div class="header__appbar--left__nav visible-mobile">
+                    <i class="material-icons">menu</i>
+                </div>
+                <div class="header__appbar--left__logo">
+                    <a href="https://ringan.id">
+     <img class="site-logo" src="https://ringan.id/upload/logo.png" alt="Ringan">
+</a>
+                </div>
+                <div class="header__appbar--left__menu hide-mobile">
+                    <ul class="level_root header__appbar--left__menu__list">
+    <li data-id="11" class="menu_item header__appbar--left__menu__list__item ">
+                <a href="https://ringan.id/" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "><i class="material-icons"><span class="material-icons"> home </span></i></span>
+    <span class="menu-title ">Beranda</span>
+    </a>
+    </li>
+    <li data-id="1" class="menu_item header__appbar--left__menu__list__item ">
+                <a href="https://ringan.id/news" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "><i class="material-icons">local_fire_department</i></span>
+    <span class="menu-title ">News</span>
+    </a>
+    </li>
+    <li data-id="3" class="menu_item header__appbar--left__menu__list__item ">
+                <a href="https://ringan.id/lists" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "><i class="material-icons">auto_awesome</i></span>
+    <span class="menu-title ">Viral</span>
+    </a>
+    </li>
+    <li data-id="9" class="menu_item header__appbar--left__menu__list__item ">
+                <a href="https://ringan.id/videos" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "><i class="material-icons">play_circle_outline</i></span>
+    <span class="menu-title ">Videos</span>
+    </a>
+    </li>
+    </ul>
+
+                </div>
+            </div>
+            <div class="header__appbar--right">
+                               <div class="header__appbar--right__notice">
+                    <div class="create-links hor">
+        <a class="header__appbar--right__settings__button  has-dropdown button button-create hide-mobile" href="https://ringan.id/create" >Create</a>
+        <a class="header__appbar--right__settings__button material-button material-button--icon ripple visible-mobile" href="https://ringan.id/create" ><i class="material-icons">&#xE148;</i></a>
+    </div>
+                </div>
+                <div class="header__appbar--right__settings">
+        <a class="header__appbar--right__settings__button material-button material-button--icon ripple"  href="https://ringan.id/login" rel="get:Loginform">
+            <i class="material-icons">&#xE853;</i>
+        </a>
+    </div>
+            </div>
+        </div>
+    </div>
+</header>
+<div class="drawer">
+    <div class="drawer__header clearfix">
+        <div class="drawer__header__logo">
+            <a href="https://ringan.id">
+     <img class="site-logo" src="https://ringan.id/upload/logo.png" alt="Ringan">
+</a>
+        </div>
+        <span class="drawer__header__close"><i class="material-icons">&#xE408;</i></span>
+    </div>
+
+    <ul class="drawer__menu clearfix">
+        <li class="drawer__menu__item drawer__menu__item--active">
+            <a class="drawer__menu__item__link" href="https://ringan.id">
+                <span class="drawer__menu__item__icon"><i class="material-icons">&#xE88A;</i></span>
+                <span class="drawer__menu__item__title">Home</span>
+            </a>
+        </li>
+
+        <li data-id="12" class="menu_item drawer__menu__item clearfix ">
+                <a href="https://ringan.id/" class="menu-link drawer__menu__item__link ripple"
+                target="_self">
+        <span class="menu-icon drawer__menu__item__icon"><i class="material-icons"><span class="material-icons"> home </span></i></span>
+    <span class="menu-title drawer__menu__item__title">Home</span>
+    </a>
+    </li>
+    <li data-id="2" class="menu_item drawer__menu__item clearfix ">
+                <a href="https://ringan.id/news" class="menu-link drawer__menu__item__link ripple"
+                target="_self">
+        <span class="menu-icon drawer__menu__item__icon"><i class="material-icons">local_fire_department</i></span>
+    <span class="menu-title drawer__menu__item__title">News</span>
+    </a>
+    </li>
+    <li data-id="4" class="menu_item drawer__menu__item clearfix ">
+                <a href="https://ringan.id/lists" class="menu-link drawer__menu__item__link ripple"
+                target="_self">
+        <span class="menu-icon drawer__menu__item__icon"><i class="material-icons">auto_awesome</i></span>
+    <span class="menu-title drawer__menu__item__title">Viral</span>
+    </a>
+    </li>
+    <li data-id="10" class="menu_item drawer__menu__item clearfix ">
+                <a href="https://ringan.id/videos" class="menu-link drawer__menu__item__link ripple"
+                target="_self">
+        <span class="menu-icon drawer__menu__item__icon"><i class="material-icons">play_circle_outline</i></span>
+    <span class="menu-title drawer__menu__item__title">Videos</span>
+    </a>
+    </li>
+
+
+        <li class=" drawer__menu__item--border">
+           <div class="reaction-emojis">
+                <a href="https://ringan.id/reactions/awesome" title="AWESOME!">
+        <img alt="AWESOME!" src="https://ringan.id/assets/images/reactions/awesome.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/nice" title="NICE">
+        <img alt="NICE" src="https://ringan.id/assets/images/reactions/nice.png" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/loved" title="LOVED">
+        <img alt="LOVED" src="https://ringan.id/assets/images/reactions/loved.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/loL" title="LOL">
+        <img alt="LOL" src="https://ringan.id/assets/images/reactions/lol.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/funny" title="FUNNY">
+        <img alt="FUNNY" src="https://ringan.id/assets/images/reactions/funny.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/fail" title="FAIL!">
+        <img alt="FAIL!" src="https://ringan.id/assets/images/reactions/fail.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/omg" title="OMG!">
+        <img alt="OMG!" src="https://ringan.id/assets/images/reactions/wow.gif" width="42" height="42">
+    </a>
+        <a href="https://ringan.id/reactions/ew" title="EW!">
+        <img alt="EW!" src="https://ringan.id/assets/images/reactions/cry.gif" width="42" height="42">
+    </a>
+        </div>
+        </li>
+    </ul>
+
+    <div class="footer-left">
+        <div class="footer-menu clearfix">
+            <ul class="level_root ">
+    <li data-id="13" class="menu_item footer-menu__item ">
+                <a href="https://ringan.id/pages/free-backlink" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Backlink Gratis</span>
+    </a>
+    </li>
+    <li data-id="14" class="menu_item footer-menu__item ">
+                <a href="https://ringan.id/pages/about" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Tentang</span>
+    </a>
+    </li>
+    <li data-id="15" class="menu_item footer-menu__item ">
+                <a href="https://ringan.id/pages/ads" class="menu-link  ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Advertising</span>
+    </a>
+    </li>
+    <li data-id="16" class="menu_item footer-menu__item ">
+                <a href="https://shinyinterior.com/" class="menu-link  ripple"
+                target="_blank">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Desain Interior Lippo Cikarang</span>
+    </a>
+    </li>
+    </ul>
+        </div>
+        <div class="footer-copyright clearfix">
+            Copyright © 2026 Ringan. All rights reserved.
+        </div>
+    </div>
+</div>
+
+<div class="buzz-container">
+    <section class="headline headline-style-1 hide-phone">
+    <div class="global-container container">
+                <article class="headline__blocks  headline__blocks--large  ">
+            <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2026-10/19/glad2glow-skincare-dan-makeup-untuk-sehari-hari_1792394419-b.jpg)"></div>
+            <a class="headline__blocks__link" href="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari" title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"></a>
+            <header class="headline__blocks__header">
+                <h2 class="headline__blocks__header__title  headline__blocks__header__title--large  ">Glad2Glow: Skincare dan Makeup untuk Sehari-hari</h2>
+                <ul class="headline__blocks__header__other">
+                    <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                    <li class="headline__blocks__header__other__date"><i class="material-icons"></i> <time datetime="2026-10-19T14:20:19+07:00">1 month ago</time></li>
+                </ul>
+            </header>
+        </article>
+                <article class="headline__blocks  headline__blocks--tall ">
+            <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-09/27/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi-ini-rekomendasi-terbaik-untuk-anda_1758988359-b.jpg)"></div>
+            <a class="headline__blocks__link" href="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda" title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!"></a>
+            <header class="headline__blocks__header">
+                <h2 class="headline__blocks__header__title  headline__blocks__header__title--tall ">Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!</h2>
+                <ul class="headline__blocks__header__other">
+                    <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                    <li class="headline__blocks__header__other__date"><i class="material-icons"></i> <time datetime="2025-09-27T15:52:39+07:00">1 year ago</time></li>
+                </ul>
+            </header>
+        </article>
+                <article class="headline__blocks  headline__blocks--small ">
+            <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-06/16/jurassic-world-rebirth-2025_1750044598-b.jpg)"></div>
+            <a class="headline__blocks__link" href="https://ringan.id/tv-movies/jurassic-world-rebirth-2025" title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"></a>
+            <header class="headline__blocks__header">
+                <h2 class="headline__blocks__header__title  headline__blocks__header__title--small ">Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus</h2>
+                <ul class="headline__blocks__header__other">
+                    <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                    <li class="headline__blocks__header__other__date"><i class="material-icons"></i> <time datetime="2025-06-16T03:29:58+07:00">1 year ago</time></li>
+                </ul>
+            </header>
+        </article>
+                <article class="headline__blocks  headline__blocks--small ">
+            <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-06/15/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih_1750004184-b.jpg)"></div>
+            <a class="headline__blocks__link" href="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih" title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"></a>
+            <header class="headline__blocks__header">
+                <h2 class="headline__blocks__header__title  headline__blocks__header__title--small ">Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis</h2>
+                <ul class="headline__blocks__header__other">
+                    <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                    <li class="headline__blocks__header__other__date"><i class="material-icons"></i> <time datetime="2025-06-15T16:16:24+07:00">1 year ago</time></li>
+                </ul>
+            </header>
+        </article>
+                <div class="clear"></div>
+    </div>
+</section>
+<section class="headline visible-phone">
+    <div class="slider" id="headline-slider" data-pagination="true" data-navigation="false">
+        <div class="slider__list">
+                        <article class="slider__item headline__blocks headline__blocks--phone">
+                <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2026-10/19/glad2glow-skincare-dan-makeup-untuk-sehari-hari_1792394419-b.jpg)"></div>
+                <a class="headline__blocks__link" href="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari" title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"></a>
+                <header class="headline__blocks__header">
+                    <h2 class="headline__blocks__header__title headline__blocks__header__title--phone">Glad2Glow: Skincare dan Makeup untuk Sehari-hari</h2>
+                    <ul class="headline__blocks__header__other">
+                        <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                        <li class="headline__blocks__header__other__date"><i class="material-icons">&#xE192;</i> <time datetime="2026-10-19T14:20:19+07:00">1 month ago</time></li>
+                    </ul>
+                </header>
+            </article>
+                        <article class="slider__item headline__blocks headline__blocks--phone">
+                <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-09/27/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi-ini-rekomendasi-terbaik-untuk-anda_1758988359-b.jpg)"></div>
+                <a class="headline__blocks__link" href="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda" title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!"></a>
+                <header class="headline__blocks__header">
+                    <h2 class="headline__blocks__header__title headline__blocks__header__title--phone">Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!</h2>
+                    <ul class="headline__blocks__header__other">
+                        <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                        <li class="headline__blocks__header__other__date"><i class="material-icons">&#xE192;</i> <time datetime="2025-09-27T15:52:39+07:00">1 year ago</time></li>
+                    </ul>
+                </header>
+            </article>
+                        <article class="slider__item headline__blocks headline__blocks--phone">
+                <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-06/16/jurassic-world-rebirth-2025_1750044598-b.jpg)"></div>
+                <a class="headline__blocks__link" href="https://ringan.id/tv-movies/jurassic-world-rebirth-2025" title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"></a>
+                <header class="headline__blocks__header">
+                    <h2 class="headline__blocks__header__title headline__blocks__header__title--phone">Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus</h2>
+                    <ul class="headline__blocks__header__other">
+                        <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                        <li class="headline__blocks__header__other__date"><i class="material-icons">&#xE192;</i> <time datetime="2025-06-16T03:29:58+07:00">1 year ago</time></li>
+                    </ul>
+                </header>
+            </article>
+                        <article class="slider__item headline__blocks headline__blocks--phone">
+                <div class="headline__blocks__image" style="background-image: url(https://ringan.id/upload/media/posts/2025-06/15/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih_1750004184-b.jpg)"></div>
+                <a class="headline__blocks__link" href="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih" title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"></a>
+                <header class="headline__blocks__header">
+                    <h2 class="headline__blocks__header__title headline__blocks__header__title--phone">Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis</h2>
+                    <ul class="headline__blocks__header__other">
+                        <li class="headline__blocks__header__other__author">Ringan.iD</li>
+                        <li class="headline__blocks__header__other__date"><i class="material-icons">&#xE192;</i> <time datetime="2025-06-15T16:16:24+07:00">1 year ago</time></li>
+                    </ul>
+                </header>
+            </article>
+                    </div>
+    </div>
+</section>
+
+    <div class="clearfix"> </div>
+    <div class="ads clearfix" >
+                   <div class="show-web visible-mobile">
+                <a href="https://ringan.id/pages/ads"><img title="ads" src="https://ringan.id/upload/ads/1200x90.jpg" alt="ads" width="1195" height="90"></a>
+           </div>
+            </div>
+    <div class="clearfix"> </div>
+
+    <div class="global-container container">
+        <div class="content">
+            <div class="content-timeline">
+                <div class="colheader sea">
+                    <h3 class="header-title">Latest Lists
+                    </h3>
+                </div>
+
+                                <div class="content-timeline__list">
+                    <div class="content-timeline__item is-active auto_load">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari" title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2026-10/19/glad2glow-skincare-dan-makeup-untuk-sehari-hari_1792394419-s.jpg" class="lazyload"
+                                alt="Glad2Glow: Skincare dan Makeup untuk Sehari-hari" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--1382"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--1382  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="1382"
+                                        data-post-url="https://ringan.id/post-share" data-title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"
+                                        data-sef="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="1382"
+                                        data-post-url="https://ringan.id/post-share" data-title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"
+                                        data-sef="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="1382"
+                                        data-post-url="https://ringan.id/post-share" data-title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"
+                                        data-sef="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="1382"
+                                        data-post-url="https://ringan.id/post-share" data-title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari"
+                                        data-sef="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/beauty/glad2glow--skincare-dan-makeup-untuk-sehari-hari" title="Glad2Glow: Skincare dan Makeup untuk Sehari-hari">
+                            <h3 class="content-timeline__detail__title">Glad2Glow: Skincare dan Makeup untuk Sehari-hari</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Kenalan dengan Glad2Glow, dari skincare hingga makeup untuk sehari-hari. Ca...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                19 Oct, 02:22 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+                        <div class="content-timeline__item is-active auto_load">
+                    
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi" title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2026-10/01/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi_1790847933-s.jpg" class="lazyload"
+                                alt="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--1380"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--1380  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="1380"
+                                        data-post-url="https://ringan.id/post-share" data-title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi"
+                                        data-sef="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="1380"
+                                        data-post-url="https://ringan.id/post-share" data-title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi"
+                                        data-sef="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="1380"
+                                        data-post-url="https://ringan.id/post-share" data-title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi"
+                                        data-sef="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="1380"
+                                        data-post-url="https://ringan.id/post-share" data-title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi"
+                                        data-sef="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/vendor/5-cara-efektif-menjaga-efisiensi-sistem-ac-gedung-dan-komersial-agar-tetap-hemat-energi" title="5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi">
+                            <h3 class="content-timeline__detail__title">5 Cara Efektif Menjaga Efisiensi Sistem AC Gedung dan Komersial Agar Tetap Hemat Energi</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Di era bisnis yang kompetitif saat ini, pengeluaran operasional menjadi sal...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                1 Oct, 04:45 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang" title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2026-07/30/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang_1785405903-s.jpg" class="lazyload"
+                                alt="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--1377"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--1377  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="1377"
+                                        data-post-url="https://ringan.id/post-share" data-title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang"
+                                        data-sef="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="1377"
+                                        data-post-url="https://ringan.id/post-share" data-title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang"
+                                        data-sef="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="1377"
+                                        data-post-url="https://ringan.id/post-share" data-title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang"
+                                        data-sef="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="1377"
+                                        data-post-url="https://ringan.id/post-share" data-title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang"
+                                        data-sef="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/properti/tanah-kavling-di-bogor-sebagai-pilihan-hunian-bernuansa-alam-dan-investasi-jangka-panjang" title="Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang">
+                            <h3 class="content-timeline__detail__title">Tanah Kavling di Bogor sebagai Pilihan Hunian Bernuansa Alam dan Investasi Jangka Panjang</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Mencari tempat tinggal yang nyaman di sekitar Jabodetabek tidak selalu haru...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                30 Jul, 05:05 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan" title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-10/16/temukan-keajaiban-implora-caffe-matte-lip-cream-perpaduan-sempurna-antara-kecantikan-dan-kenyamanan_1760604549-s.jpg" class="lazyload"
+                                alt="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--473"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--473  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="473"
+                                        data-post-url="https://ringan.id/post-share" data-title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan"
+                                        data-sef="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="473"
+                                        data-post-url="https://ringan.id/post-share" data-title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan"
+                                        data-sef="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="473"
+                                        data-post-url="https://ringan.id/post-share" data-title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan"
+                                        data-sef="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="473"
+                                        data-post-url="https://ringan.id/post-share" data-title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan"
+                                        data-sef="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/beauty/temukan-keajaiban-implora-caffe-matte-lip-cream--perpaduan-sempurna-antara-kecantikan-dan-kenyamanan" title="Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan">
+                            <h3 class="content-timeline__detail__title">Temukan Keajaiban Implora Caffe Matte Lip Cream: Perpaduan Sempurna Antara Kecantikan dan Kenyamanan</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Saat berbicara tentang produk kecantikan, menemukan produk yang menawarkan...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                16 Oct, 08:49 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda" title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-10/13/toko-vinyl-terlengkap-panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda_1760323338-s.jpg" class="lazyload"
+                                alt="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--472"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--472  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="472"
+                                        data-post-url="https://ringan.id/post-share" data-title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda"
+                                        data-sef="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="472"
+                                        data-post-url="https://ringan.id/post-share" data-title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda"
+                                        data-sef="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="472"
+                                        data-post-url="https://ringan.id/post-share" data-title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda"
+                                        data-sef="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="472"
+                                        data-post-url="https://ringan.id/post-share" data-title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda"
+                                        data-sef="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/vendor/toko-vinyl-terlengkap--panduan-akhir-memilih-jenis-lantai-vinyl-terbaik-untuk-rumah-anda" title="Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda">
+                            <h3 class="content-timeline__detail__title">Toko Vinyl Terlengkap: Panduan Akhir Memilih Jenis Lantai Vinyl Terbaik untuk Rumah Anda</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Bingung memilih jenis lantai vinyl di toko vinyl? Baca panduan lengkap ini!...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                13 Oct, 02:42 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+            <div class="colheader rosy">
+            <h3 class="header-title">Most Recent Videos</h3>
+        </div>
+
+        <div class="sidebar-block  clearfix">
+            <ol class="sidebar-mosts sidebar-mosts--readed column_list tree_column">
+                                    <li class="sidebar-mosts__item ">
+                        <a class="sidebar-mosts__item__link" href="https://ringan.id/video-gadget/wihh-confirmed--tanggal-rilis-iphone-17-air---iphone-17-pro--apple-september-event-2025"
+                            title="WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025">
+                            <figure class="sidebar-mosts__item__body">
+                                <div class="sidebar-mosts__item__image">
+                                    <img class="sidebar-mosts__item__image__item lazyload"
+                                        src="https://ringan.id/assets/images/preloader.gif"
+                                        data-src="https://ringan.id/upload/media/posts/2025-08/27/wihh-confirmed-tanggal-rilis-iphone-17-air-iphone-17-pro-apple-september-event-2025_1756265232-s.jpg"
+                                        alt="WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025">
+                                </div>
+                                <figcaption class="sidebar-mosts__item__caption">
+                                    <h3 class="sidebar-mosts__item__title">WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025</h3>
+                                </figcaption>
+                                <div class="content-timeline__detail--bottom">
+                                    <div class="content-timeline__detail__date share_counts hide-phone">
+                                        <span class="facebook"><i
+                                                class="buzz-icon buzz-facebook"></i>0</span>
+                                        <span class="twitter"><i
+                                                class="buzz-icon buzz-twitter"></i>0</span>
+                                        <span class="whatsapp"><i
+                                                class="buzz-icon buzz-whatsapp"></i>0</span>
+                                    </div>
+                                </div>
+                            </figure>
+                        </a>
+                    </li>
+                                    <li class="sidebar-mosts__item ">
+                        <a class="sidebar-mosts__item__link" href="https://ringan.id/video-viral/the-hanjawong-villas-tanah-kavling-murah-sudah-sertifikat-shm-di-bogor-timur"
+                            title="The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur">
+                            <figure class="sidebar-mosts__item__body">
+                                <div class="sidebar-mosts__item__image">
+                                    <img class="sidebar-mosts__item__image__item lazyload"
+                                        src="https://ringan.id/assets/images/preloader.gif"
+                                        data-src="https://ringan.id/upload/media/posts/2025-06/15/the-hanjawong-villas-tanah-kavling-murah-sudah-sertifikat-shm-di-bogor-timur_1750004913-s.jpg"
+                                        alt="The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur">
+                                </div>
+                                <figcaption class="sidebar-mosts__item__caption">
+                                    <h3 class="sidebar-mosts__item__title">The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur</h3>
+                                </figcaption>
+                                <div class="content-timeline__detail--bottom">
+                                    <div class="content-timeline__detail__date share_counts hide-phone">
+                                        <span class="facebook"><i
+                                                class="buzz-icon buzz-facebook"></i>0</span>
+                                        <span class="twitter"><i
+                                                class="buzz-icon buzz-twitter"></i>0</span>
+                                        <span class="whatsapp"><i
+                                                class="buzz-icon buzz-whatsapp"></i>0</span>
+                                    </div>
+                                </div>
+                            </figure>
+                        </a>
+                    </li>
+                                    <li class="sidebar-mosts__item ">
+                        <a class="sidebar-mosts__item__link" href="https://ringan.id/video-sport/motogp-tm--red-bull-grand-prix-of-the-americas---motogp-main-race"
+                            title="[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race">
+                            <figure class="sidebar-mosts__item__body">
+                                <div class="sidebar-mosts__item__image">
+                                    <img class="sidebar-mosts__item__image__item lazyload"
+                                        src="https://ringan.id/assets/images/preloader.gif"
+                                        data-src="https://ringan.id/upload/media/posts/2025-04/03/motogp-tm-red-bull-grand-prix-of-the-americas-motogp-main-race_1743656332-s.jpg"
+                                        alt="[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race">
+                                </div>
+                                <figcaption class="sidebar-mosts__item__caption">
+                                    <h3 class="sidebar-mosts__item__title">[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race</h3>
+                                </figcaption>
+                                <div class="content-timeline__detail--bottom">
+                                    <div class="content-timeline__detail__date share_counts hide-phone">
+                                        <span class="facebook"><i
+                                                class="buzz-icon buzz-facebook"></i>0</span>
+                                        <span class="twitter"><i
+                                                class="buzz-icon buzz-twitter"></i>0</span>
+                                        <span class="whatsapp"><i
+                                                class="buzz-icon buzz-whatsapp"></i>0</span>
+                                    </div>
+                                </div>
+                            </figure>
+                        </a>
+                    </li>
+                            </ol>
+        </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda" title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-07/28/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda_1753685212-s.jpg" class="lazyload"
+                                alt="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--466"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--466  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="466"
+                                        data-post-url="https://ringan.id/post-share" data-title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda"
+                                        data-sef="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="466"
+                                        data-post-url="https://ringan.id/post-share" data-title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda"
+                                        data-sef="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="466"
+                                        data-post-url="https://ringan.id/post-share" data-title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda"
+                                        data-sef="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="466"
+                                        data-post-url="https://ringan.id/post-share" data-title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda"
+                                        data-sef="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/vendor/sewa-rigging-sewa-lighting-untuk-event-solusi-terbaik-untuk-menyukseskan-acara-anda" title="Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda">
+                            <h3 class="content-timeline__detail__title">Sewa Rigging &amp; Sewa Lighting untuk Event: Solusi Terbaik untuk Menyukseskan Acara Anda</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Apakah Anda sedang merencanakan acara besar dan membutuhkan sistem rigging...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                28 Jul, 06:46 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/tv-movies/jurassic-world-rebirth-2025" title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-06/16/jurassic-world-rebirth-2025_1750044598-s.jpg" class="lazyload"
+                                alt="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--465"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--465  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="465"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"
+                                        data-sef="https://ringan.id/tv-movies/jurassic-world-rebirth-2025">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="465"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"
+                                        data-sef="https://ringan.id/tv-movies/jurassic-world-rebirth-2025">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="465"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"
+                                        data-sef="https://ringan.id/tv-movies/jurassic-world-rebirth-2025">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="465"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus"
+                                        data-sef="https://ringan.id/tv-movies/jurassic-world-rebirth-2025">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/tv-movies/jurassic-world-rebirth-2025" title="Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus">
+                            <h3 class="content-timeline__detail__title">Jurassic World Rebirth 2025: Kebangkitan Baru Dunia Dinosaurus</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Jurassic World Rebirth adalah film fiksi ilmiah aksi asal Amerika Serikat y...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                16 Jun, 03:31 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih" title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-06/15/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih_1750004184-s.jpg" class="lazyload"
+                                alt="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--463"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--463  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="463"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"
+                                        data-sef="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="463"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"
+                                        data-sef="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="463"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"
+                                        data-sef="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="463"
+                                        data-post-url="https://ringan.id/post-share" data-title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis"
+                                        data-sef="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/tv-movies/grave-of-the-fireflies-tidak-cocok-ditonton-saat-sedih" title="Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis">
+                            <h3 class="content-timeline__detail__title">Jangan Tonton Saat Sedih! Mengapa Grave of the Fireflies Bisa Menghancurkan Emosimu — Ditinjau dari Sisi Psikologis</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Anime Grave of the Fireflies bukan pilihan tepat saat kamu sedang sedih. Te...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                15 Jun, 04:42 PM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah" title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-06/11/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah_1749612604-s.jpg" class="lazyload"
+                                alt="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--462"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--462  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="462"
+                                        data-post-url="https://ringan.id/post-share" data-title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?"
+                                        data-sef="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="462"
+                                        data-post-url="https://ringan.id/post-share" data-title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?"
+                                        data-sef="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="462"
+                                        data-post-url="https://ringan.id/post-share" data-title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?"
+                                        data-sef="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="462"
+                                        data-post-url="https://ringan.id/post-share" data-title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?"
+                                        data-sef="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/properti/mengapa-sewa-apartement-cikarang-cocok-untuk-pasangan-muda-yang-baru-menikah" title="Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?">
+                            <h3 class="content-timeline__detail__title">Mengapa Sewa Apartement Cikarang Cocok untuk Pasangan Muda yang Baru Menikah?</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Temukan alasan mengapa sewa apartement di Cikarang menjadi pilihan ideal ba...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                11 Jun, 03:31 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+            <div class="content-timeline__item is-active auto_load">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <div class="content-timeline--right">
+            <div class="content-timeline__link clearfix">
+                <div class="content-timeline__media">
+                    <figure class="content-timeline__media__image">
+                        <a class="clearfix" href="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama" title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!">
+                            <img src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-05/29/6-drakor-terbaik-sepanjang-masa-wajib-ditonton-pecinta-k-drama_1748500636-s.jpg" class="lazyload"
+                                alt="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!" width="262" height="147">
+                        </a>
+                    </figure>
+                </div>
+                <div class="content-timeline__detail">
+                    <div class="content-timeline__detail__container">
+                        <div class="content-timeline__detail__social-media hide-phone">
+                            <span class="has-dropdown" data-target="share-dropdown--458"
+                                data-align="right-bottom"><i class="material-icons">&#xE5D4;</i></span>
+                            <div class="share-dropdown share-dropdown--458  dropdown-container">
+                                <ul>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="facebook" data-type="news" data-id="458"
+                                        data-post-url="https://ringan.id/post-share" data-title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!"
+                                        data-sef="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama">
+                                        <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                                        <span class="share-dropdown__title">Facebook</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="twitter" data-type="news" data-id="458"
+                                        data-post-url="https://ringan.id/post-share" data-title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!"
+                                        data-sef="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama">
+                                        <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                                        <span class="share-dropdown__title">Twitter</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button as-ripple"
+                                        data-share-type="whatsapp" data-type="news" data-id="458"
+                                        data-post-url="https://ringan.id/post-share" data-title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!"
+                                        data-sef="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama">
+                                        <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                                        <span class="share-dropdown__title">Whatsapp</span>
+                                    </li>
+                                    <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                                        data-share-type="mail" data-type="news" data-id="458"
+                                        data-post-url="https://ringan.id/post-share" data-title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!"
+                                        data-sef="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama">
+                                        <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                                        <span class="share-dropdown__title">Email</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <a href="https://ringan.id/tv-movies/6-drakor-terbaik-sepanjang-masa--wajib-ditonton-pecinta-k-drama" title="6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!">
+                            <h3 class="content-timeline__detail__title">6 Drakor Terbaik Sepanjang Masa: Wajib Ditonton Pecinta K-Drama!</h3>
+                        </a>
+                        <div class="content-timeline__detail--top hide-mobile">
+                            <p class="content-timeline__detail__desc">Bagi pecinta drakor, jangan lewatkan 6 drama Korea terbaik sepanjang masa i...</p>
+                        </div>
+                        <div class="content-timeline__detail--bottom">
+                            <div class="content-timeline__detail__date share_counts ">
+                                <span class="facebook">
+                                    <div class="buzz-icon buzz-facebook"></div>
+                                    0
+                                </span>
+                                <span class="twitter">
+                                    <div class="buzz-icon buzz-twitter"></div>
+                                    0
+                                </span>
+                                <span class="whatsapp">
+                                    <div class="buzz-icon buzz-whatsapp"></div>
+                                    0
+                                </span>
+                            </div>
+
+                            <div class="content-timeline__detail__date share_counts ">
+                                29 May, 06:38 AM
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+                        </div>
+                                <div class="content-timeline__more">
+                    <i class="content-timeline__more__icon material-icons">&#xE5D5;</i>
+                    <span class="content-timeline__more__text">Load More</span>
+                </div>
+                <div class="content-spinner">
+                    <svg class="spinner-container" width="45px" height="45px" viewBox="0 0 52 52">
+                        <circle class="path" cx="26px" cy="26px" r="20px" fill="none" stroke-width="4px"></circle>
+                    </svg>
+                </div>
+            </div>
+            <div class="content-timeline_right auto_load">
+                <div class="colheader formula">
+                    <h3 class="header-title">Latest News
+                    </h3>
+                </div>
+                                <div class="sidebar-block clearfix">
+                    <ol class="sidebar-mosts sidebar-mosts--readed content-timeline_right__list timeline_right">
+                        <li class="sidebar-mosts__item">
+                    
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/news/island-of-gods-tattoo-convention-2026--panggung-internasional-seni-rajah-di-jantung-bali" title="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2026-11/16/island-of-gods-tattoo-convention-2026-panggung-internasional-seni-rajah-di-jantung-bali_1794842237-s.jpg" alt="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                16 Nov, 10:17 PM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--1383"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--1383  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="1383"
+                            data-post-url="https://ringan.id/post-share" data-title="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali"
+                            data-sef="https://ringan.id/news/island-of-gods-tattoo-convention-2026--panggung-internasional-seni-rajah-di-jantung-bali">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="1383"
+                            data-post-url="https://ringan.id/post-share" data-title="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali"
+                            data-sef="https://ringan.id/news/island-of-gods-tattoo-convention-2026--panggung-internasional-seni-rajah-di-jantung-bali">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="1383"
+                            data-post-url="https://ringan.id/post-share" data-title="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali"
+                            data-sef="https://ringan.id/news/island-of-gods-tattoo-convention-2026--panggung-internasional-seni-rajah-di-jantung-bali">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="1383" data-post-url="https://ringan.id/post-share"
+                            data-title="Island of Gods Tattoo Convention 2026: Panggung Internasional Seni Rajah di Jantung Bali" data-sef="https://ringan.id/news/island-of-gods-tattoo-convention-2026--panggung-internasional-seni-rajah-di-jantung-bali">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+            <li class="sidebar-mosts__item ">
+                    </li>
+        <li class="sidebar-mosts__item">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/travel/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips" title="Don’t Dive in Nusa Penida Before Knowing These Safety Tips">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2026-10/15/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips_1792034377-s.jpg" alt="Don’t Dive in Nusa Penida Before Knowing These Safety Tips">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">Don’t Dive in Nusa Penida Before Knowing These Safety Tips</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                19 Oct, 02:23 PM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--1381"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--1381  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="1381"
+                            data-post-url="https://ringan.id/post-share" data-title="Don’t Dive in Nusa Penida Before Knowing These Safety Tips"
+                            data-sef="https://ringan.id/travel/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="1381"
+                            data-post-url="https://ringan.id/post-share" data-title="Don’t Dive in Nusa Penida Before Knowing These Safety Tips"
+                            data-sef="https://ringan.id/travel/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="1381"
+                            data-post-url="https://ringan.id/post-share" data-title="Don’t Dive in Nusa Penida Before Knowing These Safety Tips"
+                            data-sef="https://ringan.id/travel/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="1381" data-post-url="https://ringan.id/post-share"
+                            data-title="Don’t Dive in Nusa Penida Before Knowing These Safety Tips" data-sef="https://ringan.id/travel/don-t-dive-in-nusa-penida-before-knowing-these-safety-tips">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+        <li class="sidebar-mosts__item">
+                    
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/bisnis/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan" title="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2026-09/28/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan_1790588551-s.jpg" alt="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                28 Sep, 04:42 PM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--1379"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--1379  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="1379"
+                            data-post-url="https://ringan.id/post-share" data-title="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan"
+                            data-sef="https://ringan.id/bisnis/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="1379"
+                            data-post-url="https://ringan.id/post-share" data-title="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan"
+                            data-sef="https://ringan.id/bisnis/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="1379"
+                            data-post-url="https://ringan.id/post-share" data-title="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan"
+                            data-sef="https://ringan.id/bisnis/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="1379" data-post-url="https://ringan.id/post-share"
+                            data-title="Bagaimana Bunga Menjadi Bagian dari Perjalanan Sebuah Hubungan" data-sef="https://ringan.id/bisnis/bagaimana-bunga-menjadi-bagian-dari-perjalanan-sebuah-hubungan">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+        <li class="sidebar-mosts__item">
+                    
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/bisnis/solusi-mitra-ekspedisi-untuk-jasa-pindahan" title="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2026-02/23/mitra-ekspedisi-untuk-jasa-pindahan-solusi-efisien-aman-dan-profesional_1771825728-s.jpg" alt="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                23 Feb, 12:48 PM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--475"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--475  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="475"
+                            data-post-url="https://ringan.id/post-share" data-title="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional"
+                            data-sef="https://ringan.id/bisnis/solusi-mitra-ekspedisi-untuk-jasa-pindahan">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="475"
+                            data-post-url="https://ringan.id/post-share" data-title="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional"
+                            data-sef="https://ringan.id/bisnis/solusi-mitra-ekspedisi-untuk-jasa-pindahan">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="475"
+                            data-post-url="https://ringan.id/post-share" data-title="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional"
+                            data-sef="https://ringan.id/bisnis/solusi-mitra-ekspedisi-untuk-jasa-pindahan">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="475" data-post-url="https://ringan.id/post-share"
+                            data-title="Mitra Ekspedisi untuk Jasa Pindahan: Solusi Efisien, Aman, dan Profesional" data-sef="https://ringan.id/bisnis/solusi-mitra-ekspedisi-untuk-jasa-pindahan">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+        <li class="sidebar-mosts__item">
+                    
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/news/pt-tissan-maklon-kosmetik--produksi-tepat-waktu-untuk-brand-anda" title="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2025-11/08/pt-tissan-maklon-kosmetik-produksi-tepat-waktu-untuk-brand-anda_1762601073-s.jpg" alt="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                8 Nov, 11:24 AM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--474"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--474  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="474"
+                            data-post-url="https://ringan.id/post-share" data-title="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda"
+                            data-sef="https://ringan.id/news/pt-tissan-maklon-kosmetik--produksi-tepat-waktu-untuk-brand-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="474"
+                            data-post-url="https://ringan.id/post-share" data-title="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda"
+                            data-sef="https://ringan.id/news/pt-tissan-maklon-kosmetik--produksi-tepat-waktu-untuk-brand-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="474"
+                            data-post-url="https://ringan.id/post-share" data-title="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda"
+                            data-sef="https://ringan.id/news/pt-tissan-maklon-kosmetik--produksi-tepat-waktu-untuk-brand-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="474" data-post-url="https://ringan.id/post-share"
+                            data-title="PT Tissan Maklon Kosmetik: Produksi Tepat Waktu untuk Brand Anda" data-sef="https://ringan.id/news/pt-tissan-maklon-kosmetik--produksi-tepat-waktu-untuk-brand-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+        <li class="sidebar-mosts__item">
+                    <div class="badge featured">
+                <div class="badge-img"></div>
+            </div>
+                <a class="sidebar-mosts__item__link" href="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda" title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!">
+            <figure class="sidebar-mosts__item__body">
+                <div class="sidebar-mosts__item__image">
+                    <img class="sidebar-mosts__item__image__item lazyload"
+                        src="https://ringan.id/assets/images/preloader.gif"
+                        data-src="https://ringan.id/upload/media/posts/2025-09/27/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi-ini-rekomendasi-terbaik-untuk-anda_1758988359-s.jpg" alt="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!">
+                </div>
+                <figcaption class="sidebar-mosts__item__caption">
+                    <h3 class="sidebar-mosts__item__title">Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!</h3>
+                </figcaption>
+            </figure>
+        </a>
+        <div class="content-timeline__detail--bottom">
+            <div class="content-timeline__detail__date share_counts hide-phone">
+                <span class="facebook">
+                    <div class="buzz-icon buzz-facebook"></div>
+                    0
+                </span>
+                <span class="twitter">
+                    <div class="buzz-icon buzz-twitter"></div>
+                    0
+                </span>
+                <span class="whatsapp">
+                    <div class="buzz-icon buzz-whatsapp"></div>
+                    0
+                </span>
+            </div>
+
+            <div class="content-timeline__detail__date  hide-phone">
+                27 Sep, 04:00 PM
+            </div>
+
+            <div class="content-timeline__detail__social-media">
+                <span class="has-dropdown" data-target="share-dropdown--471"
+                    data-align="left-bottom"><i class="material-icons"></i></span>
+                <div class="share-dropdown share-dropdown--471  dropdown-container">
+                    <ul>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="facebook" data-type="news" data-id="471"
+                            data-post-url="https://ringan.id/post-share" data-title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!"
+                            data-sef="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--facebook"></span>
+                            <span class="share-dropdown__title">Facebook</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="twitter" data-type="news" data-id="471"
+                            data-post-url="https://ringan.id/post-share" data-title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!"
+                            data-sef="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--twitter"></span>
+                            <span class="share-dropdown__title">Twitter</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple"
+                            data-share-type="whatsapp" data-type="news" data-id="471"
+                            data-post-url="https://ringan.id/post-share" data-title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!"
+                            data-sef="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--whatsapp"></span>
+                            <span class="share-dropdown__title">Whatsapp</span>
+                        </li>
+                        <li class="dropdown-container__item ripple buzz-share-button has-ripple" data-share-type="mail"
+                            data-type="news" data-id="471" data-post-url="https://ringan.id/post-share"
+                            data-title="Mencari Bengkel Kaki-Kaki Mobil Terdekat di Bekasi? Ini Rekomendasi Terbaik untuk Anda!" data-sef="https://ringan.id/otomotif/mencari-bengkel-kaki-kaki-mobil-terdekat-di-bekasi--ini-rekomendasi-terbaik-untuk-anda">
+                            <span class="share-dropdown__icon share-dropdown__icon--mail"></span>
+                            <span class="share-dropdown__title">Email</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </li>
+                        </ol>
+                </div>
+                                <div class="clear"></div>
+                <div class="content-timeline_right__more">
+                    <i class="content-timeline__more__icon material-icons">&#xE5D5;</i>
+                    <span class="content-timeline__more__text">Load More</span>
+                </div>
+                <div class="content-spinner_right clearfix">
+                    <svg class="spinner-container" width="45px" height="45px" viewBox="0 0 52 52">
+                        <circle class="path" cx="26px" cy="26px" r="20px" fill="none" stroke-width="4px"></circle>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar hide-mobile">
+            <div class="sidebar--fixed">
+                <div class="sidebar-block">
+        <div class="colheader trend">
+            <h3 class="header-title">
+                Latest Videos
+            </h3>
+        </div>
+        <ol class="sidebar-trend">
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/video-gadget/wihh-confirmed--tanggal-rilis-iphone-17-air---iphone-17-pro--apple-september-event-2025" title="WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-08/27/wihh-confirmed-tanggal-rilis-iphone-17-air-iphone-17-pro-apple-september-event-2025_1756265232-s.jpg" alt="WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">WIHH CONFIRMED!🔥 Tanggal Rilis iPhone 17 Air &amp;amp; iPhone 17 Pro! - Apple September Event 2025</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/video-viral/the-hanjawong-villas-tanah-kavling-murah-sudah-sertifikat-shm-di-bogor-timur" title="The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-06/15/the-hanjawong-villas-tanah-kavling-murah-sudah-sertifikat-shm-di-bogor-timur_1750004913-s.jpg" alt="The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">The Hanjawong Villas Tanah Kavling Murah Sudah Sertifikat SHM di Bogor Timur</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/video-sport/motogp-tm--red-bull-grand-prix-of-the-americas---motogp-main-race" title="[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-04/03/motogp-tm-red-bull-grand-prix-of-the-americas-motogp-main-race_1743656332-s.jpg" alt="[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">[MotoGP™] Red Bull Grand Prix of The Americas | MotoGP Main Race</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/video-gadget/ios-18-4-resmi-di-rilis--ada-banyak-fitur-baru-dan-perbaikan--wajib-nonton" title="iOS 18.4 Resmi di Rilis! Ada Banyak Fitur Baru dan Perbaikan! Wajib Nonton!">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-04/03/ios-18-4-resmi-di-rilis-ada-banyak-fitur-baru-dan-perbaikan-wajib-nonton_1743656206-s.jpg" alt="iOS 18.4 Resmi di Rilis! Ada Banyak Fitur Baru dan Perbaikan! Wajib Nonton!"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">iOS 18.4 Resmi di Rilis! Ada Banyak Fitur Baru dan Perbaikan! Wajib Nonton!</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/video-viral/kebakaran-la-meluas--rumah-paris-hilton-hingga-mandy-moore-ikut-terbakar" title="Kebakaran LA Meluas, Rumah Paris Hilton hingga Mandy Moore Ikut Terbakar!">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-01/10/kebakaran-la-meluas-rumah-paris-hilton-hingga-mandy-moore-ikut-terbakar_1736494617-s.jpg" alt="Kebakaran LA Meluas, Rumah Paris Hilton hingga Mandy Moore Ikut Terbakar!"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">Kebakaran LA Meluas, Rumah Paris Hilton hingga Mandy Moore Ikut Terbakar!</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/music-video/unforgettable-auditions-that-broke-the-internet-in-2024---tiktok-viral" title="UNFORGETTABLE Auditions That BROKE The Internet In 2024! (Tiktok VIRAL!)">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2025-01/10/unforgettable-auditions-that-broke-the-internet-in-2024-tiktok-viral_1736494707-s.jpg" alt="UNFORGETTABLE Auditions That BROKE The Internet In 2024! (Tiktok VIRAL!)"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">UNFORGETTABLE Auditions That BROKE The Internet In 2024! (Tiktok VIRAL!)</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/news-video/gibran-turun-tangan-ormas-protes-festival-kuliner-non-halal-" title="GIBRAN Turun Tangan ORMAS Protes Festival Kuliner Non Halal !">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2024-07/15/gibran-turun-tangan-ormas-protes-festival-kuliner-non-halal_1721046957-s.jpg" alt="GIBRAN Turun Tangan ORMAS Protes Festival Kuliner Non Halal !"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">GIBRAN Turun Tangan ORMAS Protes Festival Kuliner Non Halal !</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/music-video/angga-candra-sekecewa-itu---official-music-video---lirik-" title="Angga Candra - Sekecewa Itu ( Official Music Video &amp;amp; Lirik )">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2024-06/18/angga-candra-sekecewa-itu-official-music-video-lirik_1718685684-s.jpg" alt="Angga Candra - Sekecewa Itu ( Official Music Video &amp;amp; Lirik )"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">Angga Candra - Sekecewa Itu ( Official Music Video &amp;amp; Lirik )</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/movies-video/ipar-adalah-maut-official-trailer-2" title="Ipar Adalah Maut - Official Trailer 2">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2024-06/18/ipar-adalah-maut-official-trailer-2_1718685360-s.jpg" alt="Ipar Adalah Maut - Official Trailer 2"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">Ipar Adalah Maut - Official Trailer 2</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-trend__item">
+                    <a class="sidebar-trend__item__link" href="https://ringan.id/movies-video/boboiboy-galaxy-windara---official-trailer" title="BoBoiBoy Galaxy Windara | OFFICIAL TRAILER">
+                        <figure class="sidebar-trend__item__body">
+                            <img class="sidebar-trend__item__image lazyload"
+                                src="https://ringan.id/assets/images/preloader.gif"
+                                data-src="https://ringan.id/upload/media/posts/2024-06/18/boboiboy-galaxy-windara-official-trailer_1718685158-s.jpg" alt="BoBoiBoy Galaxy Windara | OFFICIAL TRAILER"
+                                width="300" height="169">
+                            <figcaption class="sidebar-trend__item__caption">
+                                <div class="sidebar-trend__item--bottom">
+                                    <span class="sidebar-trend__item__icon"><i
+                                            class="material-icons">&#xE037;</i></span>
+                                    <h3 class="sidebar-trend__item__title">BoBoiBoy Galaxy Windara | OFFICIAL TRAILER</h3>
+                                </div>
+                            </figcaption>
+                        </figure>
+                    </a>
+                </li>
+                    </ol>
+    </div>
+
+                                <div class="sidebar-block clearfix">
+        <div class="colheader rosy">
+            <h3 class="header-title">Today&#039;s Top <span>Posts</span></h3>
+        </div>
+        <br>
+        <ol class="sidebar-mosts sidebar-mosts--readed">
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/news/5-redenen-voor-een-bierspa-die-je-huid-en-humeur-gezond-houdt" title="5 redenen voor een bierspa die je huid en humeur gezond houdt">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2022-11/14/5-redenen-voor-een-bierspa-die-je-huid-en-humeur-gezond-houdt_1668419740-s.jpg" alt="5 redenen voor een bierspa die je huid en humeur gezond houdt"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">4</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">5 redenen voor een bierspa die je huid en humeur gezond houdt</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/social-media/mengapa-view-tiktok-sangat-penting-untuk-membangun-brand-anda" title="Mengapa View TikTok Sangat Penting untuk Membangun Brand Anda">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2025-01/15/mengapa-view-tiktok-sangat-penting-untuk-membangun-brand-anda_1736928575-s.jpg" alt="Mengapa View TikTok Sangat Penting untuk Membangun Brand Anda"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Mengapa View TikTok Sangat Penting untuk Membangun Brand Anda</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/movies-video/boboiboy-galaxy-windara---official-trailer" title="BoBoiBoy Galaxy Windara | OFFICIAL TRAILER">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2024-06/18/boboiboy-galaxy-windara-official-trailer_1718685158-s.jpg" alt="BoBoiBoy Galaxy Windara | OFFICIAL TRAILER"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">BoBoiBoy Galaxy Windara | OFFICIAL TRAILER</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/finance/bank-permata-akan-membagikan-dividen-rp9045-miliar" title="Bank Permata akan membagikan dividen Rp904,5 miliar">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2024-04/03/bank-permata-akan-membagikan-dividen-rp9045-miliar_1712152504-s.jpg" alt="Bank Permata akan membagikan dividen Rp904,5 miliar"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Bank Permata akan membagikan dividen Rp904,5 miliar</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/finance/jasuindo-tiga-perkasa-meraup-laba-rp266-miliar-di-2023-naik-57-persen" title="Jasuindo Tiga Perkasa meraup laba Rp266 miliar di 2023, naik 57 persen">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2024-04/03/jasuindo-tiga-perkasa-meraup-laba-rp266-miliar-di-2023-naik-57-persen_1712152503-s.jpg" alt="Jasuindo Tiga Perkasa meraup laba Rp266 miliar di 2023, naik 57 persen"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Jasuindo Tiga Perkasa meraup laba Rp266 miliar di 2023, naik 57 persen</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/video-sport/turkmenistan-0-vs-2-indonesia-highlight-afc-u23-asian-cup-qatar-2024-qualifiers" title="TURKMENISTAN 0 VS 2 INDONESIA| HIGHLIGHT AFC U23 ASIAN CUP QATAR 2024 QUALIFIERS">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2023-09/13/turkmenistan-0-vs-2-indonesia-highlight-afc-u23-asian-cup-qatar-2024-qualifiers_1694593160-s.jpg" alt="TURKMENISTAN 0 VS 2 INDONESIA| HIGHLIGHT AFC U23 ASIAN CUP QATAR 2024 QUALIFIERS"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">TURKMENISTAN 0 VS 2 INDONESIA| HIGHLIGHT AFC U23 ASIAN CUP QATAR 2024 QUALIFIERS</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/news/kpk-akan-panggil-andi-arief-demokrat-persilakan-tapi-minta-agar-tak-menga-ada" title="KPK Akan Panggil Andi Arief, Demokrat Persilakan tapi Minta agar Tak Menga-ada">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2022-03/29/kpk-akan-panggil-andi-arief-demokrat-persilakan-tapi-minta-agar-tak-menga-ada_1648489485-s.jpg" alt="KPK Akan Panggil Andi Arief, Demokrat Persilakan tapi Minta agar Tak Menga-ada"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">KPK Akan Panggil Andi Arief, Demokrat Persilakan tapi Minta agar Tak Menga-ada</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/news/soal-guru-jelaskan-penyimpangan-kaum-sodom-ke-muridnya-pengamat-sebut-pendidikan-seks-di-sekolah-sangat-perlu" title="Soal Guru Jelaskan Penyimpangan Kaum Sodom ke Muridnya, Pengamat Sebut Pendidikan Seks di Sekolah Sangat Perlu">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2022-03/27/soal-guru-jelaskan-penyimpangan-kaum-sodom-ke-muridnya-pengamat-sebut-pendidikan-seks-di-sekolah-sangat-perlu_1648394596-s.jpg" alt="Soal Guru Jelaskan Penyimpangan Kaum Sodom ke Muridnya, Pengamat Sebut Pendidikan Seks di Sekolah Sangat Perlu"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Soal Guru Jelaskan Penyimpangan Kaum Sodom ke Muridnya, Pengamat Sebut Pendidikan Seks di Sekolah Sangat Perlu</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/news/mulai-1-april-2022-ngebut-di-jalan-tol-bakal-kena-tilang-catat-batas-kecepatannya" title="Mulai 1 April 2022 Ngebut di Jalan Tol Bakal Kena Tilang, Catat Batas Kecepatannya">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2022-03/27/mulai-1-april-2022-ngebut-di-jalan-tol-bakal-kena-tilang-catat-batas-kecepatannya_1648394138-s.jpg" alt="Mulai 1 April 2022 Ngebut di Jalan Tol Bakal Kena Tilang, Catat Batas Kecepatannya"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Mulai 1 April 2022 Ngebut di Jalan Tol Bakal Kena Tilang, Catat Batas Kecepatannya</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                            <li class="sidebar-mosts__item ">
+                    <a class="sidebar-mosts__item__link" href="https://ringan.id/news/mobil-f1-milik-schumacher-dijual-tembus-rp-70-4-miliar" title="Mobil F1 Milik Schumacher Dijual, Tembus Rp 70,4 Miliar">
+                        <figure class="sidebar-mosts__item__body">
+                            <div class="sidebar-mosts__item__image">
+                                <img class="sidebar-mosts__item__image__item lazyload"
+                                    src="https://ringan.id/assets/images/preloader.gif"
+                                    data-src="https://ringan.id/upload/media/posts/2022-03/05/mobil-f1-milik-schumacher-dijual-tembus-rp-70-4-miliar_1646466234-s.jpg" alt="Mobil F1 Milik Schumacher Dijual, Tembus Rp 70,4 Miliar"
+                                    width="300" height="169">
+                            </div>
+                            <figcaption class="sidebar-mosts__item__caption">
+                                <div class="sidebar-mosts__item__view">
+                                    <span
+                                        class="sidebar-mosts__item__view__count">3</span>
+                                    <span class="sidebar-mosts__item__view__icon"><i
+                                            class="material-icons">&#xE8E5;</i></span>
+                                </div>
+                                <h3 class="sidebar-mosts__item__title">Mobil F1 Milik Schumacher Dijual, Tembus Rp 70,4 Miliar</h3>
+                            </figcaption>
+
+                        </figure>
+                    </a>
+                </li>
+                    </ol>
+    </div>
+                
+                <div class="sidebar-block clearfix">
+        <div class="colheader sea">
+            <h3 class="header-title">Connect With Community</h3>
+        </div>
+        <div class="social_links">
+                            <a href="#" class="social-facebook" target="_blank" rel="nofollow">
+                                        <img width="24px" height="24px" src="https://ringan.id/assets/images/social_icons/facebook.svg" alt="Follow Us on Facebook" />
+                    <span>Follow Us on Facebook</span>
+                </a>
+                            <a href="#" class="social-twitter" target="_blank" rel="nofollow">
+                                        <img width="24px" height="24px" src="https://ringan.id/assets/images/social_icons/x.svg" alt="Follow Us on X" />
+                    <span>Follow Us on X</span>
+                </a>
+                            <a href="#" class="social-youtube" target="_blank" rel="nofollow">
+                                        <img width="24px" height="24px" src="https://ringan.id/assets/images/social_icons/youtube.svg" alt="Subscribe Us on Youtube" />
+                    <span>Subscribe Us on Youtube</span>
+                </a>
+                            <a href="#" class="social-instagram" target="_blank" rel="nofollow">
+                                        <img width="24px" height="24px" src="https://ringan.id/assets/images/social_icons/instagram.svg" alt="Follow Us on Instagram" />
+                    <span>Follow Us on Instagram</span>
+                </a>
+                            <a href="#" class="social-tiktok" target="_blank" rel="nofollow">
+                                        <img width="24px" height="24px" src="https://ringan.id/assets/images/social_icons/tiktok.svg" alt="Follow Us on Tiktok" />
+                    <span>Follow Us on Tiktok</span>
+                </a>
+                    </div>
+    </div>
+
+                <div class="clearfix"> </div>
+    <div class="ads clearfix" >
+                   <div class="show-web visible-mobile">
+                <a href="https://panel.seedbacklink.com/aff/PQNTW"><img title="Seedbacklink" src="https://id.seedbacklink.com/wp-content/uploads/2023/11/Badge-Seedbacklink_Artboard-1-webp-version.webp" alt="Seedbacklink" width="30%" height="auto"></a>
+           </div>
+            </div>
+    <div class="clearfix"> </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<span class="back-to-top hide-mobile"><i class="material-icons">&#xE316;</i></span>
+<div class="clear"></div>
+<footer class="footer-bottom category-dropdown_sec sec_cat3 clearfix clearfix">
+    <div class="container">
+        <img class="footer-site-logo" src="https://ringan.id/upload/flogo.png" width="60px" alt="">
+        <div class="footer-left">
+            <div class="footer-menu clearfix">
+    <ul class="level_root ">
+    <li data-id="13" class="menu_item  ">
+                <a href="https://ringan.id/pages/free-backlink" class="menu-link footer-menu__item ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Backlink Gratis</span>
+    </a>
+    </li>
+    <li data-id="14" class="menu_item  ">
+                <a href="https://ringan.id/pages/about" class="menu-link footer-menu__item ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Tentang</span>
+    </a>
+    </li>
+    <li data-id="15" class="menu_item  ">
+                <a href="https://ringan.id/pages/ads" class="menu-link footer-menu__item ripple"
+                target="_self">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Advertising</span>
+    </a>
+    </li>
+    <li data-id="16" class="menu_item  ">
+                <a href="https://shinyinterior.com/" class="menu-link footer-menu__item ripple"
+                target="_blank">
+        <span class="menu-icon "></span>
+    <span class="menu-title ">Desain Interior Lippo Cikarang</span>
+    </a>
+    </li>
+    </ul>
+
+</div>
+            <div class="footer-copyright clearfix">
+    Copyright © 2026 Ringan. All rights reserved.
+</div>
+        </div>
+
+            </div>
+</footer>
+
+<script>
+    var buzzy_base_url ="https://ringan.id";
+    var buzzy_language ="id_ID";
+    var buzzy_facebook_app ="";
+</script>
+<script src="https://ringan.id/assets/js/manifest.js?v=4.9.10"></script>
+<script src="https://ringan.id/assets/js/vendor.js?v=4.9.10"></script>
+<script src="https://ringan.id/assets/js/app.min.js?v=4.9.10"></script>
+
+
+<div id="auth-modal" class="modal auth-modal"></div>
+
+<div id="fb-root"></div>
+
+<div class="hide">
+    <input name="_requesttoken" id="requesttoken" type="hidden" value="E0V1Z3K0tTZJQDND3GMoI0qjQILbhmNw2sZzVJ5A" />
+</div>
+
+
+</body>
+</html>
+
+

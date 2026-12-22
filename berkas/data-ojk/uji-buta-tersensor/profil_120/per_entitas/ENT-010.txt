@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-010
+
+Deskripsi singkat: Platform peer-to-peer financing syariah yang mempertemukan UKM dengan pemberi pembiayaan.
+
+Segmen pelanggan: UKM (usaha kecil dan menengah) penerima pembiayaan produktif.
+
+Calon pelanggan awal: Calon penerima pembiayaan: UKM dengan total penjualan per tahun minimal Rp2,5 miliar dan dokumen legal lengkap (halaman tentang [platform]).
+
+Produk: Invoice Financing, salah satu produk pembiayaan [platform] yang memakai dua jenis akad.
+
+Layanan: Mempertemukan pendana dengan penerima pembiayaan dalam proyek pembiayaan syariah yang adil dan transparan.
+
+Saluran: Aplikasi [platform] Mobile yang sudah hadir di App Store.
+
+Wilayah: Kriteria lokasi penerima pembiayaan: berlokasi di Jakarta dan sekitarnya (halaman tentang [platform]).
+
+Jenis pendanaan: syariah (pembiayaan produktif UKM)
+
+Sumber pendapatan: Ada biaya layanan yang dihitung untuk pendana individu; rincian angkanya tidak tercantum dalam kutipan.
+
+Struktur biaya: FAQ Apa itu [nama] (arsip Wayback 16 Januari 2026) di situs [platform]: biaya layanan dikenakan kepada Pendana atas jasa penggunaan platform untuk memperoleh imbal hasil. Nilai persentase tidak tercantum di teks.
+
+Tenor dan plafon: Jumlah minimum invoice financing mulai dari Rp50 juta.
+
+Penanganan gagal bayar: Hanya calon penerima yang memenuhi standar risk rating internal [platform] yang lolos menjadi project di platform.
+
+Perlindungan data: [kalimat tentang status regulator disamarkan]
+
+SDM: Head of Risk [platform] adalah [nama] (halaman tentang [platform]).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

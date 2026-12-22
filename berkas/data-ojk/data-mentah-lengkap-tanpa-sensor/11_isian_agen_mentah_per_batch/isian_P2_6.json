@@ -1,0 +1,1441 @@
+{
+ "batch": "P2_6",
+ "entitas": [
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya admin 2%-3% per transaksi; bunga 2%-4% flat per bulan tergantung risk assessment dan jangka waktu; denda harian sebesar 0,5% x angsuran saat gagal bayar (halaman Biaya).",
+     "kutipan": "Besaran biaya admin adalah 2% - 3% per transaksi. ... Besar bunga saat ini adalah sebesar 2% - 4% flat tiap bulannya ... pengenaan denda harian sebesar 0.5% x angsuran",
+     "berkas": "S079__p2_biaya.txt",
+     "url": "https://pinjammodal.id/biaya",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pendapatan": {
+     "isi": "Jumlah pendapatan 2025 Rp10.830.661.580 (laporan keuangan audit untuk tahun yang berakhir 31 Desember 2025).",
+     "kutipan": "Jumlah Pendapatan 10.830.661.580",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "rencana_sdm": {
+     "isi": "Per 31 Des 2025 dan 2024: Presiden Komisaris Francis Lay Sioe Ho; Komisaris Sudjono; Presiden Direktur Tjiu Herman Handoko; Direktur Ichwan Peryana dan Muhamad Fauzi Purnama (laporan keuangan audit 2025).",
+     "kutipan": "Francis Lay Sioe Ho : President Commissioner ... Sudjono : Commissioner ... Tjiu Herman Handoko : President Director ... Ichwan Peryana : Director ... Muhamad Fauzi Purnama : Director",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Saham disetor penuh 90.000 saham tahun 2025 dengan nilai nominal Rp1.000.000 per saham (laporan keuangan audit 2025).",
+     "kutipan": "Rp 1,000,000 per share ... 90.000 saham tahun 2025",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Per 31 Des 2025: jumlah aset Rp19.644.320.909; jumlah beban Rp38.657.782.290; rugi tahun berjalan Rp35.066.408.286 (laporan keuangan audit 2025).",
+     "kutipan": "JUMLAH ASET 19.644.320.909 ... Jumlah Beban (38.657.782.290 ) ... RUGI TAHUN BERJALAN (35.066.408.286 )",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Anak perusahaan (subsidiary) PT BFI Finance Indonesia Tbk; persentase kepemilikan tidak tercantum di halaman ini.",
+     "kutipan": "Subsidiary of PT BFI Finance Indonesia Tbk",
+     "berkas": "S079__p2_biaya.txt",
+     "url": "https://pinjammodal.id/biaya",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Teks situs menampilkan TKB90 100 % (halaman Biaya).",
+     "kutipan": "TKB90 100 % TKP",
+     "berkas": "S079__p2_biaya.txt",
+     "url": "https://pinjammodal.id/biaya",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Menu produk memuat Pinjam Modal Inventory, Pinjam Modal Usaha, dan Pinjam Modal Toko.",
+     "kutipan": "Pinjam Modal Inventory ... Pinjam Modal Usaha ... Pinjam Modal Toko",
+     "berkas": "S079__p2_biaya.txt",
+     "url": "https://pinjammodal.id/biaya",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "tenor_dan_plafon",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "S079__p2_beranda.txt",
+     "S079__p2_biaya.txt",
+     "S079__p2_cara_pinjam.txt",
+     "S079__p2_lk.txt",
+     "S079__p2_lk2025_pdf.txt",
+     "S079__p2_struktur.txt",
+     "S079__syarat_ketentuan.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "S079__p2_beranda.txt",
+     "S079__p2_biaya.txt",
+     "S079__p2_cara_pinjam.txt",
+     "S079__p2_lk.txt",
+     "S079__p2_lk2025_pdf.txt",
+     "S079__p2_struktur.txt",
+     "S079__syarat_ketentuan.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "wilayah": [
+     "S079__p2_beranda.txt",
+     "S079__p2_biaya.txt",
+     "S079__p2_cara_pinjam.txt",
+     "S079__p2_lk.txt",
+     "S079__p2_lk2025_pdf.txt",
+     "S079__p2_struktur.txt",
+     "S079__syarat_ketentuan.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tenor_dan_plafon": [
+     "S079__p2_beranda.txt",
+     "S079__p2_biaya.txt",
+     "S079__p2_cara_pinjam.txt",
+     "S079__p2_lk.txt",
+     "S079__p2_lk2025_pdf.txt",
+     "S079__p2_struktur.txt",
+     "S079__syarat_ketentuan.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "S079__p2_beranda.txt",
+     "S079__p2_biaya.txt",
+     "S079__p2_cara_pinjam.txt",
+     "S079__p2_lk.txt",
+     "S079__p2_lk2025_pdf.txt",
+     "S079__p2_struktur.txt",
+     "S079__syarat_ketentuan.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Beranda live pinjammodal.id (S079__p2_beranda.txt) sedang pemeliharaan dan tidak dipakai. Kutipan lama (S079__live_01..05, r3_hal_*, lk2_01) tidak ada di disk; fakta diganti dengan halaman biaya, struktur manajemen, dan laporan keuangan audit 2025 (PDF dari tautan di halaman Publikasi Laporan Keuangan). Keanggotaan AFPI tidak diisi karena halaman hanya menyebut pelaporan transaksi ke AFPI. Tenor, plafon, wilayah, dan calon pelanggan belum ditemukan."
+  },
+  {
+   "kode": "S006",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "OVO Finansial adalah LPBBTI menurut beranda situs resmi.",
+     "kutipan": "OVO Finansial adalah LPBBTI",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Beranda: OVO Finansial hanya menawarkan pinjaman dan dapat digunakan melalui platform mitra kami, yaitu Grab.",
+     "kutipan": "OVO Finansial hanya menawarkan pinjaman dan dapat digunakan melalui platform mitra kami, yaitu Grab.",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Beranda menyatakan layanan telah terjangkau 300+ kota.",
+     "kutipan": "300+ Kota Telah terjangkau",
+     "berkas": "S006__p2_beranda.txt",
+     "url": "https://www.ovofinansial.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Untuk terdaftar atau mengajukan pinjaman, pengguna harus berusia 18 sampai 65 tahun (syarat dan ketentuan situs).",
+     "kutipan": "mengajukan pinjaman kepada Kami, Anda harus berusia 18 - 65 tahun",
+     "berkas": "S006__p2_syarat_pdf.txt",
+     "url": "https://asset.prd.ovofinansial.com/lending/taralite-com/assets/files/terms-condition.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara, dengan persetujuan tiap Pengguna, berhak mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan data pribadi Pengguna (syarat dan ketentuan).",
+     "kutipan": "berhak mengakses, memperoleh, menyimpan, mengelola, memproses dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "S006__p2_syarat_pdf.txt",
+     "url": "https://asset.prd.ovofinansial.com/lending/taralite-com/assets/files/terms-condition.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "biaya": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "alamat_kantor": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kinerja_penyaluran": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "mitra_kerja_sama": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kontak_pengaduan": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S006__p2_beranda.txt",
+     "S006__p2_syarat_pdf.txt",
+     "S006__p2_uji_f99b1378.txt",
+     "S006__p2_uji_fa5b2d89.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Berkas sumber lama (S006__r3_lk_1/2 tentang Taralite) tidak ada di disk, dan halaman faq/tentang kami yang ditebak (ovofinansial.com/faq, taralite.com/faq, ovofinansial.com/tentang-kami) gagal diakses (ERR_HTTP_RESPONSE_CODE_FAILURE), sehingga fakta bunga, provisi, dan plafon Taralite tidak dipakai. Dokumen syarat dan ketentuan menyebut PT Indonusa Bara Sejahtera sebagai penyelenggara (KEP-19/D.05/2020). Testimoni di beranda tidak dipakai sebagai sumber biaya."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Syarat pinjaman UMKM: menyerahkan persyaratan administratif seperti KTP, akta pendirian usaha, SIUP, SITU, dan TDP.",
+     "kutipan": "Menyerahkan persyaratan administratif seperti: KTP, Akta pendirian usaha, SIUP, SITU, TDP",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Situs menyatakan membantu karyawan/pekerja memperoleh gaji lebih cepat, serta menumbuhkan uang dengan pasti.",
+     "kutipan": "Membantu karyawan/pekerja untuk memperoleh gaji lebih cepat, serta tumbuhkan uang dengan pasti.",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda menampilkan pinjaman tersalurkan Rp.1.16 Triliun dan label Total Outstanding.",
+     "kutipan": "Pinjaman Tersalurkan ... Rp.1.16 Triliun ... Total Outstanding",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Situs menyatakan Dompet Kilat bekerja sama dengan beberapa pihak, diantaranya PT. Bayer, Indo Buana Berkah, dan asuransi.",
+     "kutipan": "Dompet Kilat bekerjasama dengan beberapa pihak diantaranya PT. Bayer, Indo Buana Berkah & asuransi",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Beranda mencantumkan email hello@dompetkilat.co.id.",
+     "kutipan": "hello@dompetkilat.co.id",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat di situs: Gedung Mutiara Building Lt. 2 - Unit 205, Jl. Mampang Prapatan Raya No. 10, Jakarta Selatan, DKI Jakarta 12790.",
+     "kutipan": "Gedung Mutiara Building Lt. 2 - Unit 205 Jl. Mampang Prapatan Raya No. 10 Jakarta Selatan, DKI Jakarta 12790",
+     "berkas": "S078__live_01.txt",
+     "url": "https://dompetkilat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "biaya": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "rencana_sdm": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt",
+     "S078__tambahan_1.txt",
+     "S078__tambahan_2.txt",
+     "S078__tambahan_3.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Beranda dompetkilat.co.id adalah aplikasi satu halaman (tanpa tautan HTML), sehingga halaman biaya, tentang kami, dan laporan keuangan tidak dapat ditelusuri. Fakta tahun berdiri lama (hak cipta 2016-2026) tidak dipakai karena bukan tahun pendirian. Fakta biaya, pendapatan, dan rencana SDM belum ditemukan."
+  },
+  {
+   "kode": "G017",
+   "nama_pt": "PT Gerakan Digital Akselerasi Indonesia",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Syarat pengajuan pinjaman (FAQ arsip Agustus 2020): berusia minimal 17 tahun dan memiliki KTP yang masih berlaku.",
+     "kutipan": "Berusia minimal 17 tahun, Memiliki KTP yang masih berlaku",
+     "berkas": "G017__faq.txt",
+     "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga tergantung tenor/waktu pinjaman (sampai dengan maks 8%); biaya admin Rp35.000 untuk sekali transaksi; penalti Rp50.000 bila transaksi jatuh tempo (FAQ arsip 2020).",
+     "kutipan": "Besarnya bunga tergantung pada tenor/ waktu pinjaman (sampai dengan max 8%). ... Hanya ada biaya admin Rp. 35.000 ... Kami hanya mengenakan penalti sebesar Rp 50.000",
+     "berkas": "G017__faq.txt",
+     "url": "https://web.archive.org/web/20200814143445/https://pinjamkan.co.id/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Per 30 Maret 2021, OJK mencatat satu penyelenggara fintech lending yang Surat Tanda Bukti Terdaftarnya dibatalkan, yaitu PT Gerakan Digital Akselerasi Indonesia; halaman ini tidak menyebut alasannya.",
+     "kutipan": "Adapun terdapat 1 (satu) penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Gerakan Digital Akselerasi Indonesia",
+     "berkas": "G017__p2_ojk_30mar2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-30-Maret-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "rencana_sdm": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "alamat_kantor": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kinerja_penyaluran": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "mitra_kerja_sama": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kontak_pengaduan": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "G017__contact_html.txt",
+     "G017__faq.txt",
+     "G017__lender.txt",
+     "G017__p2_ojk_30mar2021.txt",
+     "G017__pendanaan.txt",
+     "G017__team_html.txt",
+     "G017__tentang_kami.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Situs pinjamkan.co.id tidak aktif; sumber yang dipakai arsip Wayback 2019-2020 dan halaman OJK direktori fintech per 30 Maret 2021. Nama direksi dan komisaris serta wilayah layanan tidak ditemukan di arsip. Testimoni dan kutipan pendanaan tidak dipakai sebagai fakta."
+  },
+  {
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "fakta": {
+    "biaya": {
+     "isi": "Beranda menampilkan biaya admin dengan label RINGAN (tanpa angka).",
+     "kutipan": "BIAYA ADMIN RINGAN",
+     "berkas": "S013__live_01.txt",
+     "url": "https://www.papitupisyariah.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Beranda menampilkan TKB90 : 68,29% (diakses 19 Des 2026).",
+     "kutipan": "TKB90 : 68,29% Beranda Pembiayaan",
+     "berkas": "S013__live_01.txt",
+     "url": "https://www.papitupisyariah.com/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S013__layanan_papitupi.txt",
+     "S013__live_01.txt",
+     "S013__live_02.txt",
+     "S013__live_03.txt",
+     "S013__live_04.txt",
+     "S013__live_05.txt",
+     "S013__live_06.txt",
+     "S013__live_07.txt",
+     "S013__live_08.txt",
+     "S013__live_09.txt",
+     "S013__live_10.txt",
+     "S013__partner_with_lender.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Biaya hanya tersedia sebagai label 'RINGAN' di beranda, tanpa angka. Berkas laporan keuangan lama (lk2_01..03) tidak ada di disk, dan halaman laporan-keuangan (S013__live_05) tidak memuat angka. Wilayah layanan belum ditemukan."
+  },
+  {
+   "kode": "G020",
+   "nama_pt": "PT Digital Tunai Kita",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Didirikan Januari 2017 (halaman About, arsip Wayback 2018).",
+     "kutipan": "Founded in Jan 2017, PT. TunaiKita combines",
+     "berkas": "G020__en_about.txt",
+     "url": "https://web.archive.org/web/20181006085940/https://www.tunaikita.com/en/about/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Berita 4 Nov 2021: OJK membatalkan tanda bukti terdaftar PT Digital Tunai Kita (TunaiKita) dan PT Kapital Boost Indonesia; OJK menyebut ketidakmampuan penyelenggara meneruskan kegiatan operasional; jumlah berkurang menjadi 104 platform per 25 Oktober 2021.",
+     "kutipan": "Tanda bukti terdaftar dua platform, yaitu PT Digital Tunai Kita (TunaiKita - tunaikita.com) ... ketidakmampuan penyelenggara meneruskan kegiatan operasional ... berjumlah 104 platform per 25 Oktober 2021",
+     "berkas": "G020__p2_media_bisnis_2021.txt",
+     "url": "https://finansial.bisnis.com/read/20211104/563/1462226/dua-pinjol-dicabut-daftar-fintech-p2p-lending-resmi-jadi-104-platform",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "rencana_sdm": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "alamat_kantor": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kinerja_penyaluran": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "mitra_kerja_sama": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kontak_pengaduan": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "G020__en_about.txt",
+     "G020__kontak_backup.txt",
+     "G020__news_satu_indonesia_satu_sentuhan_cakupan_tunaikit.txt",
+     "G020__p2_media_bisnis_2021.txt",
+     "G020__p2_newall_dir.txt",
+     "G020__p2_ojk_batal5.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Situs tunaikita.com tidak dibuka; sumber berasal dari arsip Wayback 2018 dan berita Bisnis.com 2021. Halaman OJK (G020__p2_ojk_batal5.txt) berisi pembatalan tahun 2018 untuk perusahaan lain dan tidak menyebut TunaiKita, sehingga tidak dipakai. Direktori pihak ketiga (newall.network, G020__p2_newall_dir.txt) menyebut TunaiKita tidak tercantum sejak edisi 25 Oktober 2021 tanpa alasan resmi. Biaya dan rencana SDM tidak ditemukan."
+  },
+  {
+   "kode": "G012",
+   "nama_pt": "PT Anantara Digital Indonesia",
+   "fakta": {
+    "rencana_sdm": {
+     "isi": "Profil manajemen (arsip 2019): Komisaris Utama Made Adi Wibawa; Komisaris Ketut Andi Setiawan; Direktur Utama O.M. Dana Karseno; Direktur Krisna Sudiro.",
+     "kutipan": "Made Adi Wibawa Komisaris Utama ... Ketut Andi Setiawan Komisaris ... O.M. Dana Karseno Direktur Utama ... Krisna Sudiro Direktur",
+     "berkas": "G012__menu_page_about.txt",
+     "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Direktori pihak ketiga (newall.network): PT Anantara Digital Indonesia tidak lagi tercantum di daftar OJK sejak edisi 24 Mei 2021; pengumuman OJK tentang alasannya tidak ditemukan.",
+     "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 24 Mei 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+     "berkas": "G012__p2_newall_dir.txt",
+     "url": "https://newall.network/cek-pinjol-legal/anantaradigitalindonesia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "biaya",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "biaya": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kinerja_penyaluran": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "mitra_kerja_sama": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "G012__live_01.txt",
+     "G012__menu_page_about.txt",
+     "G012__menu_page_faq.txt",
+     "G012__menu_page_general_terms_condition.txt",
+     "G012__menu_page_kebijakan_privasi.txt",
+     "G012__menu_page_privacy_policy.txt",
+     "G012__p2_newall_dir.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Situs modalantara.id tidak aktif; sumber berasal dari arsip Wayback 2019-2020 dan direktori pihak ketiga. Wilayah layanan dan biaya tidak ditemukan; alamat kantor di Jakarta Selatan tidak dipakai sebagai wilayah."
+  },
+  {
+   "kode": "S036",
+   "nama_pt": "PT Modal Rakyat Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Bunga pinjaman berkisar 15-20% per tahun; provisi dapat berupa potongan pencairan, ditentukan saat penilaian risiko (halaman borrow).",
+     "kutipan": "Bunga (Interest berkisar 15-20% per tahun) ... Provisi (dapat berupa Potongan Pencairan, ditentukan saat penilaian Risiko)",
+     "berkas": "S036__live_03.txt",
+     "url": "https://www.modalrakyat.id/borrow",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda: total pinjaman tersalurkan Rp 12.70 T, total pinjaman tahun berjalan Rp 71 M, total aplikasi pinjaman 568.9 Rb.",
+     "kutipan": "Total Pinjaman Tersalurkan Rp 12.70 T ... Total Pinjaman Tahun Berjalan Rp 71 M ... Total Aplikasi Pinjaman 568.9 Rb",
+     "berkas": "S036__live_01.txt",
+     "url": "https://www.modalrakyat.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+     "S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+     "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "S036__blog_cara_meminimalisir_risiko_investasi.txt",
+     "S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+     "S036__live_01.txt",
+     "S036__live_02.txt",
+     "S036__live_03.txt",
+     "S036__live_04.txt",
+     "S036__live_05.txt",
+     "S036__live_06.txt",
+     "S036__live_07.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "modal_disetor_aktual": [
+     "S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+     "S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+     "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "S036__blog_cara_meminimalisir_risiko_investasi.txt",
+     "S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+     "S036__live_01.txt",
+     "S036__live_02.txt",
+     "S036__live_03.txt",
+     "S036__live_04.txt",
+     "S036__live_05.txt",
+     "S036__live_06.txt",
+     "S036__live_07.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+     "S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+     "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "S036__blog_cara_meminimalisir_risiko_investasi.txt",
+     "S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+     "S036__live_01.txt",
+     "S036__live_02.txt",
+     "S036__live_03.txt",
+     "S036__live_04.txt",
+     "S036__live_05.txt",
+     "S036__live_06.txt",
+     "S036__live_07.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S036__blog_cara_cepat_dapat_uang_dan_kaya_raya_dengan_be.txt",
+     "S036__blog_cara_investasi_paling_praktis_siapapun_bisa.txt",
+     "S036__blog_cara_membuat_laporan_keuangan_sederhana.txt",
+     "S036__blog_cara_meminimalisir_risiko_investasi.txt",
+     "S036__blog_contoh_risiko_investasi_dan_cara_menghadapiny.txt",
+     "S036__live_01.txt",
+     "S036__live_02.txt",
+     "S036__live_03.txt",
+     "S036__live_04.txt",
+     "S036__live_05.txt",
+     "S036__live_06.txt",
+     "S036__live_07.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Berkas laporan keuangan lama (lk2_01, lk2_02) dan RIPLAY lama tidak ada di disk; RIPLAY yang tersedia (S036__live_pdf_01) tidak memuat kata kunci biaya atau wilayah yang bisa dikutip. Wilayah layanan dan tkb90 belum ditemukan."
+  },
+  {
+   "kode": "S046",
+   "nama_pt": "PT Fintek Digital Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "Beranda menampilkan TKB90 = 97.02%.",
+     "kutipan": "TKB90 = 97.02% >",
+     "berkas": "S046__live_01.txt",
+     "url": "https://kredito.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "rencana_sdm": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tahun_berdiri": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "pemegang_saham": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "sertifikasi": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt",
+     "S046__live_07.txt",
+     "S046__live_08.txt",
+     "S046__live_09.txt",
+     "S046__live_pdf_01.txt",
+     "S046__live_pdf_02.txt",
+     "S046__live_pdf_03.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Halaman profil (S046__live_04.txt) tidak mencantumkan nama direksi; daftar manajemen dimuat dinamis (tab Management Team). Wilayah layanan tidak ditemukan. Berkas RIPLAY dan laporan keuangan tahun lalu tersedia di sumber_halaman tetapi tidak memuat wilayah atau rencana SDM."
+  },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya administrasi 0,5% dari nominal pinjaman; biaya layanan 0,5% mulai dari limit pinjaman Rp 2.500.000; denda keterlambatan 0,1% per hari dari nilai pokok tertunggak per angsuran.",
+     "kutipan": "0,5% dari nominal pinjaman ... 0,5% mulai dari limit pinjaman Rp 2.500.000 ... 0,1% per hari dari nilai pokok tertunggak per angsuran",
+     "berkas": "S054__live_02.txt",
+     "url": "https://fintag.id/ajukan-pinjaman",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda: total pendanaan sejak berdiri Rp 33.883.500.000; penerima dana 6.138; pemberi dana 52.",
+     "kutipan": "TOTAL PENDANAAN Rp 33.883.500.000 ... PENERIMA DANA 6.138 ... PEMBERI DANA 52",
+     "berkas": "S054__live_01.txt",
+     "url": "https://fintag.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Beranda menampilkan lencana 'Berizin OJK' dan 'ISO 27001' (nomor sertifikat tidak dirinci).",
+     "kutipan": "Berizin OJK ISO 27001",
+     "berkas": "S054__live_01.txt",
+     "url": "https://fintag.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S054__kebijakan_privasi.txt",
+     "S054__ketentuan_layanan_pengaduan.txt",
+     "S054__laporan_tahunan.txt",
+     "S054__live_01.txt",
+     "S054__live_02.txt",
+     "S054__live_03.txt",
+     "S054__live_04.txt",
+     "S054__live_05.txt",
+     "S054__live_06.txt",
+     "S054__live_07.txt",
+     "S054__live_08.txt",
+     "S054__live_09.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "S054__kebijakan_privasi.txt",
+     "S054__ketentuan_layanan_pengaduan.txt",
+     "S054__laporan_tahunan.txt",
+     "S054__live_01.txt",
+     "S054__live_02.txt",
+     "S054__live_03.txt",
+     "S054__live_04.txt",
+     "S054__live_05.txt",
+     "S054__live_06.txt",
+     "S054__live_07.txt",
+     "S054__live_08.txt",
+     "S054__live_09.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "laporan_keuangan": [
+     "S054__kebijakan_privasi.txt",
+     "S054__ketentuan_layanan_pengaduan.txt",
+     "S054__laporan_tahunan.txt",
+     "S054__live_01.txt",
+     "S054__live_02.txt",
+     "S054__live_03.txt",
+     "S054__live_04.txt",
+     "S054__live_05.txt",
+     "S054__live_06.txt",
+     "S054__live_07.txt",
+     "S054__live_08.txt",
+     "S054__live_09.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Dokumen RIPLAY dan laporan keuangan tidak ditemukan di sumber_halaman. Angka pendanaan diambil dari beranda yang dibuka 19 Des 2026 dan berbeda dari fakta lama (33.880.500.000); kutipan lama tidak lagi ada di halaman."
+  },
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan 2025: pendapatan Rp27.574.966.616; jumlah beban usaha Rp33.218.049.798; rugi usaha (Rp5.643.083.182); tabel pembanding 2024 tidak dikutip.",
+     "kutipan": "PENDAPATAN 2b, 2m, 17 27.574.966.616 ... Jumlah beban usaha 33.218.049.798 ... RUGI USAHA (5.643.083.182)",
+     "berkas": "S088__live_pdf_01.txt",
+     "url": "https://komunal.co.id/assets/files/laporan-keuangan/laporan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Beranda menyatakan bekerja sama dengan lembaga keuangan, penyedia pembayaran, dan mitra pendanaan terpercaya (tanpa nama mitra).",
+     "kutipan": "Bekerja sama dengan lembaga keuangan, penyedia pembayaran, dan mitra pendanaan terpercaya",
+     "berkas": "S088__live_01.txt",
+     "url": "https://komunal.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt",
+     "S088__live_05.txt",
+     "S088__live_06.txt",
+     "S088__live_07.txt",
+     "S088__live_08.txt",
+     "S088__live_09.txt",
+     "S088__live_10.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "kinerja_penyaluran": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt",
+     "S088__live_05.txt",
+     "S088__live_06.txt",
+     "S088__live_07.txt",
+     "S088__live_08.txt",
+     "S088__live_09.txt",
+     "S088__live_10.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "tkb90": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt",
+     "S088__live_05.txt",
+     "S088__live_06.txt",
+     "S088__live_07.txt",
+     "S088__live_08.txt",
+     "S088__live_09.txt",
+     "S088__live_10.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt",
+     "S088__live_05.txt",
+     "S088__live_06.txt",
+     "S088__live_07.txt",
+     "S088__live_08.txt",
+     "S088__live_09.txt",
+     "S088__live_10.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Kinerja penyaluran dan TKB90 di situs tampil sebagai tanda strip (kosong). Kutipan mitra asuransi lama (live_11) tidak lagi ada di halaman yang tersimpan sehingga tidak dipakai."
+  },
+  {
+   "kode": "S073",
+   "nama_pt": "PT Dana Pinjaman Inklusif",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Angka laporan keuangan (tabel 31 Desember 2025 dan 2024): jumlah aset Rp23.745.201.997; rugi tahun berjalan (Rp1.311.722.117).",
+     "kutipan": "JUMLAH ASET 23.745.201.997 ... RUGI TAHUN BERJALAN (1.311.722.117)",
+     "berkas": "S073__live_pdf_06.txt",
+     "url": "https://www.pinjamango.co.id/laporan/FinacialReport_DPI_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tkb90": {
+     "isi": "Beranda menampilkan TKB 90 = 96.15%.",
+     "kutipan": "TKB 90 = 96.15%",
+     "berkas": "S073__live_01.txt",
+     "url": "https://www.pinjamango.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S073__live_01.txt",
+     "S073__live_02.txt",
+     "S073__live_03.txt",
+     "S073__live_04.txt",
+     "S073__live_05.txt",
+     "S073__live_06.txt",
+     "S073__live_07.txt",
+     "S073__live_pdf_01.txt",
+     "S073__live_pdf_02.txt",
+     "S073__live_pdf_03.txt",
+     "S073__live_pdf_04.txt",
+     "S073__live_pdf_05.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ],
+    "mitra_kerja_sama": [
+     "S073__live_01.txt",
+     "S073__live_02.txt",
+     "S073__live_03.txt",
+     "S073__live_04.txt",
+     "S073__live_05.txt",
+     "S073__live_06.txt",
+     "S073__live_07.txt",
+     "S073__live_pdf_01.txt",
+     "S073__live_pdf_02.txt",
+     "S073__live_pdf_03.txt",
+     "S073__live_pdf_04.txt",
+     "S073__live_pdf_05.txt",
+     "tidak ada informasi yang relevan pada berkas di atas"
+    ]
+   },
+   "catatan": "Fakta TKB90 lama (95,47%) tidak dipakai karena halaman yang tersimpan sekarang menampilkan 96.15%. Kolom angka pada tabel laporan mengikuti urutan tahun 31 Desember 2025 lalu 2024; hanya kolom pertama yang dikutip. Mitra kerja sama tidak ditemukan dalam nama."
+  }
+ ]
+}

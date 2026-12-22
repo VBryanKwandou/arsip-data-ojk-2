@@ -1,0 +1,774 @@
+{
+ "batch": "P4_2",
+ "entitas": [
+  {
+   "kode": "X010",
+   "nama_pt": "PT Danakita Data Prima",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X010__p2_ojk_tolak_danakita.txt (hanya berisi siaran pers penolakan izin, tidak ada info segmen)",
+     "cari web: \"PT Danakita Data Prima\" putusan pailit (hanya hasil berita OJK dan CNBC Indonesia, tidak ada putusan)"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "produk": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "layanan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "saluran": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "wilayah": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "pendapatan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "biaya": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "rencana_data": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "rencana_sdm": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "tahun_berdiri": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "alamat_kantor": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "pemegang_saham": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "tkb90": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "sertifikasi": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "laporan_keuangan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "direksi_komisaris": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "akta_pendirian": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "putusan_pengadilan": [
+     "diperiksa berkas: X010__p2_cnbc_danakita.txt; X010__p2_live_beranda.txt; X010__p2_ojk_tolak_danakita.txt; X010_pt_danakita_data_prima.txt",
+     "periksa.py grep X010 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ]
+   },
+   "catatan": "Entitas keluar. Sumber resmi (siaran pers OJK arsip Wayback 2019): OJK menolak perizinan dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima karena POJK 77/POJK.01/2016, pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018. Isian ini sudah ada di isian_sudah_ada dan tidak diulang. Isian operasional (produk, layanan, wilayah, dan lainnya) tidak pernah dioperasikan, dan sumber yang ada tidak memuatnya, sehingga dibiarkan kosong. Tidak ada putusan pengadilan yang ditemukan. Dataset tidak memuat arsip situs (danakita.com tidak punya teks arsip)."
+  },
+  {
+   "kode": "X004",
+   "nama_pt": "PT Arthatech Internasional Manajemen",
+   "fakta": {
+    "kontak_pengaduan": {
+     "isi": "Alamat email dukungan Kaching! yang tercantum di situs (arsip Agustus 2020).",
+     "kutipan": "Baiklah support@kaching.id",
+     "berkas": "X004_pt_arthatech_internasional_manajemen.txt",
+     "url": "https://web.archive.org/web/20200804171325/https://www.kaching.id/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada info segmen pelanggan)",
+     "X004__p2_ojk_terdaftar_jun2020.txt (daftar OJK Juni 2020, hanya nama dan situs)"
+    ],
+    "calon_pelanggan_awal": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada info calon pelanggan awal)"
+    ],
+    "wilayah": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada info wilayah)"
+    ],
+    "pendapatan": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada data pendapatan)"
+    ],
+    "tenor_dan_plafon": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada tenor atau plafon)"
+    ],
+    "rencana_data": [
+     "X004_pt_arthatech_internasional_manajemen.txt (hanya kebijakan privasi umum, bukan rencana data)"
+    ],
+    "rencana_sdm": [
+     "X004_pt_arthatech_internasional_manajemen.txt (tidak ada informasi SDM)"
+    ],
+    "tahun_berdiri": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "alamat_kantor": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "pemegang_saham": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "tkb90": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "sertifikasi": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "laporan_keuangan": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "direksi_komisaris": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "akta_pendirian": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "putusan_pengadilan": [
+     "diperiksa berkas: X004__p2_ojk_terdaftar_jun2020.txt; X004_pt_arthatech_internasional_manajemen.txt",
+     "periksa.py grep X004 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ]
+   },
+   "catatan": "Entitas keluar (keluar_tambahan). Sumber: arsip situs kaching.id Agustus 2020, dataset entitas. Situs menyatakan terdaftar di OJK pada 30 April 2019, sedangkan Direktori OJK mencatat 2019-05-28 s.d. 2020-06-11; perbedaan ini dicatat dan tidak dipakai untuk isian. Isian produk, layanan, jenis_pendanaan, biaya, saluran, dan riwayat sudah ada, sehingga tidak dikerjakan ulang. Pencarian putusan pengadilan dan dokumen akta belum dilakukan pada batch ini."
+  },
+  {
+   "kode": "G009",
+   "nama_pt": "PT Berkah Finteck Syariah",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G009__p2_media_trenasia.txt (hanya menyebut Surabaya sebagai lokasi berdiri, bukan wilayah layanan)",
+     "G009__live_01..09.txt (portal berita, tanpa info wilayah layanan)"
+    ],
+    "pendapatan": [
+     "G009__p2_ojk_direktori_8sep2021.txt (tidak ada data pendapatan)",
+     "G009__p2_media_trenasia.txt (tidak ada data pendapatan)"
+    ],
+    "biaya": [
+     "G009__p2_media_trenasia.txt (tanpa angka biaya atau bunga/ujrah/margin)",
+     "G009__tambahan_1.txt (hanya judul situs)"
+    ],
+    "tenor_dan_plafon": [
+     "G009__p2_media_trenasia.txt (tanpa tenor atau plafon)"
+    ],
+    "rencana_gagal_bayar": [
+     "G009__p2_media_trenasia.txt (tidak ada rencana gagal bayar)"
+    ],
+    "rencana_data": [
+     "G009__live_01..09.txt (tidak ada rencana data)"
+    ],
+    "rencana_sdm": [
+     "G009__live_01..09.txt (tidak ada informasi SDM)"
+    ],
+    "alamat_kantor": [
+     "G009__p2_media_trenasia.txt (hanya kota Surabaya, tanpa alamat)",
+     "web cari: \"PT Berkah Finteck Syariah\" (hanya halaman direktori pihak ketiga Cybo, tidak dipakai)"
+    ],
+    "pemegang_saham": [
+     "G009 seluruh berkas (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G009 seluruh berkas (tidak ada laporan keuangan atau akta)"
+    ],
+    "kinerja_penyaluran": [
+     "G009__p2_media_trenasia.txt (hanya TKB90, sudah ada di isian)"
+    ],
+    "sertifikasi": [
+     "G009 seluruh berkas (tidak ada sertifikasi)"
+    ],
+    "mitra_kerja_sama": [
+     "G009__p2_media_trenasia.txt (tidak ada mitra kerja sama)"
+    ],
+    "kontak_pengaduan": [
+     "G009__live_01..09.txt (hanya hak cipta, tanpa kontak)",
+     "G009__tambahan_1.txt (tanpa kontak)"
+    ],
+    "laporan_keuangan": [
+     "G009 seluruh berkas (tidak ada laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "G009__p2_media_trenasia.txt (tidak menyebut direksi)",
+     "web cari: \"PT Berkah Finteck Syariah\" (hanya profil LinkedIn, tidak dipakai)"
+    ],
+    "akta_pendirian": [
+     "G009 seluruh berkas (tidak ada akta)"
+    ],
+    "putusan_pengadilan": [
+     "web cari: \"PT Berkah Finteck Syariah\" putusan (tidak ada putusan pengadilan)"
+    ]
+   },
+   "catatan": "Entitas gagal. Isian inti dan tambahan yang sumbernya ada sudah tercatat di isian_sudah_ada (termasuk riwayat_perusahaan_lengkap dari OJK Direktori 8 Sep 2021: pembatalan tanda bukti terdaftar karena ketidakmampuan meneruskan kegiatan operasional). Tidak ditemukan sumber resmi baru untuk isian kosong. Situs finteksyariah.co.id hanya portal berita, arsip homepage 2019 tanpa isi profil. Hasil pencarian web (LinkedIn, Cybo, Kompasiana) tidak dikutip karena bukan dokumen resmi."
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Data halaman Tentang Kami Avantee (arsip 17 Agustus 2019): Dewan Direksi Firman Wiranata dan Minto Lim; Komisaris Roy Armand Afandi.",
+     "kutipan": "Roy Armand Afandi yang menjabat sebagai Komisaris ... Dewan Direksi diisi oleh Firman Wiranata dan Minto Lim",
+     "berkas": "S039__p2_wb_20190817_tentang_2019.txt",
+     "url": "https://web.archive.org/web/20190817205353/https://avantee.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor_lengkap": {
+     "isi": "Alamat PT Grha Dana Bersama menurut halaman laporan Avantee (arsip 19 September 2021): ATRIA @ SUDIRMAN Lt 16, Jl. Jend. Sudirman Kav 33A, Jakarta 10220.",
+     "kutipan": "ATRIA @ SUDIRMAN Lt 16 Jl Jend. Sudirman Kav 33A Jakarta 10220",
+     "berkas": "S039__p2_wb_20210919_lap_2021.txt",
+     "url": "https://web.archive.org/web/20210919224233/https://avantee.co.id/laporan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Situs Avantee (arsip 6 Desember 2025) menampilkan TKB90 sebesar 62.54%.",
+     "kutipan": "pinjam meminjam dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo 62.54%",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs Avantee (arsip 6 Desember 2025) menampilkan jumlah pendanaan tersalurkan tahun berjalan 173.50 J (satuan J seperti tertulis di situs).",
+     "kutipan": "Jumlah Pendanaan Tersalurkan Tahun Berjalan 173.50 J",
+     "berkas": "S039_pt_grha_dana_bersama.txt",
+     "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S039_pt_grha_dana_bersama.txt, S039__p2_wb_20190817_tentang_2019.txt, S039__p2_wb_20210919_lap_2021.txt (tidak ada info wilayah layanan)"
+    ],
+    "pendapatan": [
+     "seluruh berkas S039 (tidak ada data pendapatan)"
+    ],
+    "tahun_berdiri": [
+     "seluruh berkas S039 (tidak ada tahun berdiri)",
+     "cari web: \"PT Grha Dana Bersama\" akta pendirian notaris (TIDAK ADA HASIL)"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas S039 (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas S039 (tidak ada laporan keuangan atau angka modal)"
+    ],
+    "sertifikasi": [
+     "seluruh berkas S039 (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S039 AFPI|AFSI (tidak ada kutipan)"
+    ],
+    "mitra_kerja_sama": [
+     "S039_pt_grha_dana_bersama.txt (hanya judul 'Partner Kami' tanpa daftar)"
+    ],
+    "laporan_keuangan": [
+     "S039__p2_wb_20210919_lap_2021.txt (halaman laporan tanpa angka atau dokumen)"
+    ],
+    "akta_pendirian": [
+     "seluruh berkas S039 (tidak ada akta)",
+     "cari web: \"PT Grha Dana Bersama\" akta pendirian notaris (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin KEP-66/D.05/2021). Sumber utama: arsip situs avantee.co.id 2019, 2021, dan 2025. Data direksi dan komisaris berasal dari arsip 2019 dan perlu dibaca sebagai data tanggal tersebut. Isian inti wilayah dan pendapatan tidak ditemukan di sumber."
+  },
+  {
+   "kode": "G005",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Alamat kantor PT Investree Radhika Jaya pada arsip situs investree.id Juli 2024: AIA Central Lantai 21, Jalan Jend. Sudirman Kav. 48A, Jakarta Selatan.",
+     "kutipan": "AIA Central Lantai 21, Jalan Jend. Sudirman Kav. 48A, RT05/RW04, Karet Semanggi, Jakarta Selatan, Indonesia 12930",
+     "berkas": "G005_pt_investree_radhika_jaya.txt",
+     "url": "https://web.archive.org/web/20240721223825/https://investree.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Halaman FAQ Investree (arsip 11 Desember 2019) mencantumkan TKB90 sebesar 99.26 %.",
+     "kutipan": "TKB90 = 99.26 %",
+     "berkas": "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+     "url": "https://web.archive.org/web/20191211133259/https://www.investree.id/id/how-it-works/working-capital-term-loan-faq",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Wawancara CNN Indonesia (12 Maret 2018) menyebut CEO Investree Adrian Gunadi. Data hanya satu jabatan dan tanggal 2018; komisaris dan direksi lain tidak tercantum.",
+     "kutipan": "CEO Investree Adrian Gunadi",
+     "berkas": "G005__p2_uji_3a2e8486.txt",
+     "url": "https://www.cnnindonesia.com/ekonomi/20180312120159-84-282290/investree-cicip-bisnis-pinjam-meminjam-berbasis-syariah",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "G005 seluruh berkas (tidak ada data pendapatan)"
+    ],
+    "rencana_sdm": [
+     "G005 seluruh berkas (tidak ada informasi rencana SDM)"
+    ],
+    "tahun_berdiri": [
+     "G005 seluruh berkas (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "G005 seluruh berkas (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G005 seluruh berkas (tidak ada angka modal disetor di sumber yang tersimpan)"
+    ],
+    "sertifikasi": [
+     "G005 seluruh berkas (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep G005 AFPI|AFSI|asosiasi (tidak ada kutipan)"
+    ],
+    "mitra_kerja_sama": [
+     "G005__p2_uji_2eedfaa3.txt (menyebut efishery sebagai mitra salah satu proyek, bukan daftar mitra resmi; tidak dikutip)"
+    ],
+    "akta_pendirian": [
+     "G005 seluruh berkas (tidak ada akta)",
+     "cari web: \"PT Investree Radhika Jaya\" putusan pailit pembubaran pengadilan (hanya siaran pers OJK dan berita, tidak ada putusan)"
+    ],
+    "putusan_pengadilan": [
+     "cari web: \"PT Investree Radhika Jaya\" putusan pailit pembubaran pengadilan (tidak ada putusan pengadilan; yang ada: siaran pers OJK penyerahan tersangka dan berita pembubaran, bukan putusan)",
+     "G005__live_01.txt (pengumuman likuidasi, bukan putusan pengadilan)"
+    ]
+   },
+   "catatan": "Entitas gagal (izin dicabut KEP-53/D.06/2024). Sumber: arsip investree.id 2024, pengumuman likuidasi di investree.id (2025, dicatat di G005__live_01.txt, bukan isian ini), dan arsip 2019. Isian tkb90 dan direksi berasal dari tahun 2018-2019, bukan data terbaru. Dasar pembubaran (RUPS) tidak tercatat di berkas tersimpan, sehingga tidak dikutip. Penyidikan pidana (OJK menyerahkan dua tersangka) tidak dicatat sebagai putusan pengadilan karena belum ada putusan di sumber."
+  },
+  {
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Profil Perusahaan PAPITUPI Syariah (diambil 19 Des 2026): Komisaris Utama Jeffry F Pandie; CEO (Dewan Direksi) Nugroho. Tanggal data halaman tidak tertulis.",
+     "kutipan": "Jeffry F Pandie ... Dewan Direksi Nugroho CEO",
+     "berkas": "S013__live_04.txt",
+     "url": "https://www.papitupisyariah.com/tentang-kami/profil-perusahaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Platform PAPITUPI Syariah tersertifikasi Kementerian Komunikasi dan Informasi RI dengan nomor tanda daftar 01466/DJAI.PSE/04/2019 dan berizin di OJK (pernyataan situs).",
+     "kutipan": "telah tersertifikasi oleh Kementerian Komunikasi dan Informasi Republik Indonesia dengan nomor tanda daftar 01466/DJAI.PSE/04/2019",
+     "berkas": "S013__live_06.txt",
+     "url": "https://www.papitupisyariah.com/informasi",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S013__live_01.txt, S013__live_04.txt (hanya alamat kantor operasional Jakarta Selatan, bukan wilayah layanan)",
+     "S013__layanan_papitupi.txt (tidak ada wilayah layanan)"
+    ],
+    "tahun_berdiri": [
+     "grep S013 berdiri|didirikan|tahun 20xx (hanya 'Sejak Berdiri' penanda statistik, tanpa tahun)"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas S013 (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas S013 (laporan keuangan audited 2022-2025 terdaftar di situs tetapi isi PDF tidak tersimpan; angka tidak tersedia)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S013__live_01.txt (bagian 'Anggota dari' hanya berupa logo tanpa nama)"
+    ],
+    "laporan_keuangan": [
+     "S013__live_05.txt (daftar 'Laporan Keuangan Audited PAPITUPI Syariah 2022 s.d. 2025' tanpa angka; isi PDF tidak tersimpan)"
+    ],
+    "akta_pendirian": [
+     "seluruh berkas S013 (tidak ada akta)"
+    ]
+   },
+   "catatan": "Entitas sukses. Sumber: situs papitupisyariah.com (diambil 19 Des 2026, bagian live) dan entitas. Isian wilayah dan tahun berdiri tidak ditemukan di sumber. Tanggal data pengurus tidak tercantum di halaman."
+  },
+  {
+   "kode": "S025",
+   "nama_pt": "PT Ammana Fintek Syariah",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman FAQ ammana.id (diambil 2026): Direktur Utama Lutfi Adhiansyah, Direktur Widji Tri Kusuma Adhi, Komisaris Utama Supriyono. Tanggal data tidak tertulis.",
+     "kutipan": "Direktur Utama: Lutfi Adhiansyah, Direktur: Widji Tri Kusuma Adhi, Komisaris Utama: Supriyono",
+     "berkas": "S025__live_01.txt",
+     "url": "https://ammana.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S025__live_01.txt, S025__riplay.txt, S025__privacy_policy.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas S025 (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas S025 (tidak ada angka modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S025__live_01.txt (angka 'Outstanding Pembiayaan' dan 'Tahun Berjalan' tampil 0 pada snapshot, tidak dikutip)"
+    ],
+    "tkb90": [
+     "S025__live_01.txt (nilai TKB 90 tampil 0 pada snapshot, tidak dikutip)",
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt (hanya rumus TKB90, tanpa nilai)"
+    ],
+    "sertifikasi": [
+     "S025__live_01.txt (hanya 'Berizin & diawasi OJK' dan keanggotaan AFPI, bukan sertifikasi)"
+    ],
+    "mitra_kerja_sama": [
+     "seluruh berkas S025 (tidak ada daftar mitra)"
+    ],
+    "laporan_keuangan": [
+     "S025__live_01.txt (ada tautan 'Silahkan download disini' tanpa isi laporan tersimpan)"
+    ],
+    "akta_pendirian": [
+     "seluruh berkas S025 (tidak ada akta)"
+    ]
+   },
+   "catatan": "Entitas sukses. Isian inti sudah lengkap di isian_sudah_ada. Isian tkb90 dan kinerja_penyaluran di snapshot situs menampilkan 0 (kemungkinan belum termuat), sehingga tidak dikutip."
+  },
+  {
+   "kode": "S082",
+   "nama_pt": "PT Kuaikuai Tech Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Pinjam Yuk (arsip/ snapshot, bagian Pengurus): Komisaris Agung Hari Pamuji; Direktur Utama Leonard Timothy; Direktur Ao Liu. Tanggal data tidak tertulis.",
+     "kutipan": "Agung Hari Pamuji Komisaris ... Leonard Timothy Direktur Utama",
+     "berkas": "S082__live_03.txt",
+     "url": "https://www.pinjamyuk.co.id/explore",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S082 seluruh berkas (tidak ada data pendapatan)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas S082 (tidak ada angka modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S082_pt_kuaikuai_tech_indonesia.txt, S082__live_01.txt (angka 'Performa Pinjam Yuk' tidak berpasangan jelas dengan labelnya, tidak dikutip)"
+    ],
+    "mitra_kerja_sama": [
+     "S082__index_privacypolicy.txt (menyebut kerja sama dengan bank dan agen pembayaran pihak ketiga secara umum, bukan daftar mitra)"
+    ],
+    "laporan_keuangan": [
+     "S082__laporanpublikasi.txt (halaman laporan publikasi tanpa angka keuangan)"
+    ],
+    "akta_pendirian": [
+     "seluruh berkas S082 (tidak ada akta)"
+    ]
+   },
+   "catatan": "Entitas sukses. Isian tahun berdiri (2018) sudah ada di isian_sudah_ada. Direksi diambil dari halaman Pengurus; tanggal data tidak tercantum."
+  },
+  {
+   "kode": "G011",
+   "nama_pt": "PT BBX Digital Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman tim BBX Fintech (arsip situs 2021, bagian Tim Kami): Presiden Direktur Erick Gunawan, M.M.; Direktur Susandarini, S.H., LL.M.",
+     "kutipan": "Erick Gunawan, M.M. Presiden Direktur ... Susandarini, S.H., LL.M. Direktur",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "diperiksa berkas: G011__mobile_aboutus.txt; G011__p2_companyhouse.txt; G011__p2_newall.txt; G011_pt_bbx_digital_teknologi.txt",
+     "periksa.py grep G011 (kata kunci isian terkait): tidak ada kutipan yang cocok"
+    ],
+    "tahun_berdiri": [
+     "G011_pt_bbx_digital_teknologi.txt, G011__mobile_aboutus.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas G011 (tidak ada data pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G011__mobile_aboutus.txt (ada ekuitas 2,295 juta per 31 Desember 2020, bukan modal disetor; tidak dikutip)"
+    ],
+    "akta_pendirian": [
+     "seluruh berkas G011 (tidak ada akta)",
+     "G011__p2_companyhouse.txt (tidak memuat akta yang dapat dikutip)"
+    ],
+    "putusan_pengadilan": [
+     "cari web: \"PT BBX Digital Teknologi\" putusan pengadilan pailit (TIDAK ADA HASIL)"
+    ]
+   },
+   "catatan": "Entitas gagal (tercatat hingga 2021-09-02 lalu dibatalkan). Pendiri Ronald Kumalaputra disebut di entitas, tetapi bukan jabatan direksi aktif, sehingga tidak masuk isian direksi_komisaris. Tanggal data direksi adalah tanggal arsip 2021."
+  },
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman profil situs Komunal (diambil 2026): Direktur Utama Stefanus Randy Gunadi, Direktur R. P Yudi Puspito G, Komisaris Peter Jacobs. Tanggal data tidak tertulis.",
+     "kutipan": "Stefanus Randy Gunadi Direktur Utama ... Peter Jacobs Komisaris",
+     "berkas": "S088__live_05.txt",
+     "url": "https://komunal.co.id/profil",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S088__live_01.txt, S088__daftar_lender.txt (hanya 'badan hukum yang didirikan', tanpa tahun)"
+    ],
+    "kinerja_penyaluran": [
+     "S088__live_02.txt, S088__live_01.txt (angka proyek dan imbal hasil tampil '—' pada snapshot, tidak dikutip)"
+    ],
+    "tkb90": [
+     "S088__live_02.txt (TKB90 'Per Des 2026' tampil '—', tidak ada nilai)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S088 AFPI|AFSI|Asosiasi (tidak ada kutipan)"
+    ],
+    "akta_pendirian": [
+     "S088__daftar_borrower.txt (hanya label 'Nomor Akta' pada formulir, bukan akta perusahaan)",
+     "seluruh berkas S088 (tidak ada akta pendirian perusahaan)"
+    ]
+   },
+   "catatan": "Entitas sukses. Teks OCR laporan keuangan 2025 dipakai untuk modal; nilai pada baris lain tidak diambil karena OCR berantakan."
+  },
+  {
+   "kode": "S052",
+   "nama_pt": "PT Sejahtera Sama Kita",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim SamaKita (diambil 2026): Komisaris Utama Bambang Wijoyosatrio B., Komisaris Andy Nahil Gultom, Direktur Gandan Wicitra Wiranegara. Tanggal data tidak tertulis.",
+     "kutipan": "Bambang Wijoyosatrio B. merupakan Komisaris Utama PT Sejahtera Sama Kita ... Gandan Wicitra Wiranegara Direktur",
+     "berkas": "S052__live_02.txt",
+     "url": "https://samakita.co.id/about",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "tkb90",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S052__about3_php.txt, S052__live_02.txt (menyebut 'didirikan oleh tim' tanpa tahun)"
+    ],
+    "tkb90": [
+     "grep S052 TKB|tingkat keberhasilan (tidak ada kutipan)"
+    ],
+    "laporan_keuangan": [
+     "laporan keuangan audit (PDF OCR) dibuang: angka dibaca dari OCR berantakan dan urutan kolom disimpulkan; putaran 2 mencari sumber yang terbaca jelas"
+    ],
+    "akta_pendirian": [
+     "grep S052 OCR Akta|Notaris (tidak ada kutipan)",
+     "seluruh berkas S052 (tidak ada akta pendirian)"
+    ]
+   },
+   "catatan": "Entitas sukses. Angka laporan keuangan diambil dari OCR PDF audit 2025; kolom dibaca dari urutan tabel (2025, 2024, 2023) dan dicocokkan dengan saldo awal 2024 pada laporan ekuitas. Isian tahun berdiri dan akta pendirian belum ditemukan."
+  }
+ ]
+}

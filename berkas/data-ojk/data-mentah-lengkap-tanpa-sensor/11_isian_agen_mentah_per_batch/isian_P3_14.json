@@ -1,0 +1,2280 @@
+{
+ "batch": "P3_14",
+ "entitas": [
+  {
+   "kode": "A004",
+   "nama_pt": "PT Simplefi Teknologi Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "AwanTunai (PT Simplefi Teknologi Indonesia) menyelenggarakan pendanaan bersama berbasis teknologi informasi yang berfokus pada ekosistem rantai pasok FMCG-Sembako (halaman Tentang Kami, arsip 25 Mei 2024).",
+     "kutipan": "AwanTunai bergerak dalam kegiatan penyelenggaraan pendanaan bersama berbasis teknologi informasi yang berfokus pada pengembangan ekosistem rantai pasok industri FMCG-Sembako.",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran distributor dan grosir (Supplier Financing) serta warung dan toko kelontong (AwanTempo) yang membutuhkan modal kerja, dalam rangka UMKM sembako dan barang konsumsi (arsip situs 21 Sep 2026).",
+     "kutipan": "Distributor dan grosir membutuhkan modal kerja yang mudah didapat, fleksibel, dan biaya rendah untuk berkembang. ... Warung dan toko kelontong memerlukan modal kerja untuk mendapatkan berbagai stok produk guna menarik lebih banyak pelanggan.",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Warung yang berbelanja di toko grosir yang sudah bekerja sama dengan AwanTunai, sebagai pinjaman modal untuk belanja stok (halaman AwanTempo, arsip 25 Mei 2024).",
+     "kutipan": "AwanTempo adalah pinjaman modal untuk warung yang melakukan pembelanjaan di Toko Grosir yang sudah bekerja sama dengan AwanTunai",
+     "berkas": "A004__p2_wb_20240525_awantempo_en.txt",
+     "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk AwanTempo berupa permodalan warung untuk menambah modal stok, dengan limit hingga Rp 200 juta (halaman AwanTempo, arsip 25 Mei 2024).",
+     "kutipan": "Permodalan warung sampai Rp 200 juta! ... Pakai AwanTempo untuk nambahin modal nyetok warung",
+     "berkas": "A004__p2_wb_20240525_awantempo_en.txt",
+     "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan modal kerja berupa pembiayaan pembelian persediaan yang terintegrasi ke produk ERP AwanToko Pro dan aplikasi seluler AwanToko.",
+     "kutipan": "Kami menyediakan modal kerja dengan bermitra bersama AwanToko, pembiayaan untuk pembelian persediaan yang terintegrasi ke dalam produk ERP dan aplikasi seluler AwanToko.",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran: ERP AwanToko Pro untuk pemasok atau grosir tradisional, dan aplikasi seluler AwanToko untuk toko kelontong dan warung.",
+     "kutipan": "ERP AwanToko Pro membantu mendigitalisasi operasi pemasok tradisional, sedangkan aplikasi seluler AwanToko mendukung digitalisasi toko kelontong dan warung.",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Jangkauan wilayah dinyatakan secara umum sebagai Indonesia; halaman tidak merinci provinsi atau kota.",
+     "kutipan": "AwanTunai Terus Memperluas Jangkauan Wilayah untuk Mensejahterakan UKM di Indonesia",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pendanaan produktif: modal kerja berupa pembiayaan untuk pembelian persediaan usaha.",
+     "kutipan": "pembiayaan untuk pembelian persediaan yang terintegrasi ke dalam produk ERP",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya admin pinjaman AwanTempo sebesar 2,0% sampai 2,5% per 30 hari (halaman AwanTempo, arsip 25 Mei 2024).",
+     "kutipan": "Perhitungan biaya admin mudah dan transparan, dengan besaran 2.0% hingga 2.5% per 30 hari",
+     "berkas": "A004__p2_wb_20240525_awantempo_en.txt",
+     "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Limit pinjaman hingga 200 juta dengan tenor 7 hari, 14 hari, dan 30 hari (AwanTempo, arsip 25 Mei 2024).",
+     "kutipan": "Kamu bisa mendapatkan limit pinjaman hingga 200 juta loh! ... Kamu bisa menggunakan tenor 7 hari, 14 hari, dan 30 hari",
+     "berkas": "A004__p2_wb_20240525_awantempo_en.txt",
+     "url": "https://web.archive.org/web/20240525233911/https://awantunai.co.id/en/awantempo/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Disclaimer situs menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana. Penagihan atau mitigasi oleh penyelenggara tidak dirinci dalam kutipan ini.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer situs).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Dana dan/atau Penerima Dana) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Halaman Tentang Kami memuat jajaran Direksi dan Komisaris beserta latar belakangnya; contoh: Rico memiliki pengalaman selama satu dekade di bisnis perbankan dengan paparan pada Corporate dan Consumer Banking.",
+     "kutipan": "Rico memiliki pengalaman selama satu dekade di bisnis perbankan dengan paparan pada Corporate dan Consumer Banking",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan di Indonesia pada 2017 (PT Simplefi Teknologi Indonesia atau AwanTunai), menurut halaman Tentang Kami arsip 25 Mei 2024.",
+     "kutipan": "PT Simplefi Teknologi Indonesia atau lebih dikenal sebagai AwanTunai didirikan di Indonesia pada 2017.",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Tokopedia Tower Ciputra World 2 Lt.37, Jl. Prof. Dr. Satrio No. Kav. 11 RT.3/RW.3, Karet Semanggi (alamat pada halaman Tentang Kami).",
+     "kutipan": "Tokopedia Tower Ciputra World 2 Lt.37 Jl. Prof. Dr. Satrio No. Kav. 11 RT.3/ RW.3, Karet Semanggi",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham: Windy Hil Pte. Ltd. dan Rama Notowidigdo (halaman Tentang Kami, arsip 25 Mei 2024).",
+     "kutipan": "Windy Hil Pte.Ltd. dan Rama Notowidigdo adalah pemegang saham perusahaan.",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Halaman Laporan Kinerja Permodalan (arsip 21 Sep 2026) menampilkan label TOTAL AKUMULASI PENDANAAN dengan angka 3,61 T. Angka lain (1543, 569,90 M, 1,51 T, 35589, 1120) tidak terpetakan pasti dari teks arsip.",
+     "kutipan": "TOTAL AKUMULASI PENDANAAN 3,61 T",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 sebesar 99,99%, dengan TKB0 96,33%, TKB30 99,56%, dan TKB60 99,97% (arsip situs 19 Jun 2024).",
+     "kutipan": "TKB0 96.33% TKB30 99.56% TKB60 99.97% TKB90 99.99%",
+     "berkas": "A004__p2_wb_20240619_supplier_financing_en.txt",
+     "url": "https://web.archive.org/web/20240619083045/https://awantunai.co.id/en/supplier-financing/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Situs menyediakan unduhan daftar lengkap Mitra Grosir; daftar itu sendiri tidak tersimpan di berkas ini.",
+     "kutipan": "Unduh untuk lihat daftar lengkap Mitra Grosir",
+     "berkas": "A004_pt_simplefi_teknologi_indonesia.txt",
+     "url": "https://web.archive.org/web/20260921132553/https://awantunai.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Pengaduan: layanan@awantunai.com; WhatsApp 0811-8120-0122 (halaman Tentang Kami).",
+     "kutipan": "Pengaduan: layanan@awantunai.com ... WhatsApp: 0811-8120-0122",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Situs mencantumkan laporan keuangan per Desember 2023 dengan opini audit 2023 Wajar Tanpa Pengecualian. Angka pokok (pendapatan, laba, aset, ekuitas) tidak tercantum di halaman ini.",
+     "kutipan": "Per Desember 2023 Opini Audit 2023: Wajar Tanpa Pengecualian",
+     "berkas": "A004__p2_wb_20240525_tentang_kami_en.txt",
+     "url": "https://web.archive.org/web/20240525223532/https://awantunai.co.id/en/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "A004__p2_wb_20240525_tentang_kami_en.txt, A004__p2_wb_20240525_awantempo_en.txt, A004__p2_wb_20240619_supplier_financing_en.txt (tidak ada sumber pendapatan perusahaan)",
+     "https://web.archive.org/web/20240619065733/https://awantunai.co.id/en/about-us/ (daftar tangkapan, tidak diunduh: isi sama dengan Tentang Kami)",
+     "cari: \"PT Simplefi Teknologi Indonesia\" AwanTunai (hasil Glints, Bisalunas, ZoomInfo; tidak memuat pendapatan)"
+    ],
+    "modal_disetor_aktual": [
+     "A004__p2_wb_20240525_tentang_kami_en.txt (bagian Laporan Keuangan hanya memuat opini audit, tanpa modal disetor)",
+     "arsip.py daftar awantunai.co.id saring \"laporan|keuangan|pdf\" (38 tangkapan; tidak ada PDF laporan keuangan)",
+     "cari: \"PT Simplefi Teknologi Indonesia\" AwanTunai (tidak ada modal disetor)"
+    ],
+    "sertifikasi": [
+     "A004_pt_simplefi_teknologi_indonesia.txt dan A004__p2_wb_20240525_tentang_kami_en.txt (judul Sertifikasi tanpa nama sertifikat; logo tidak terbaca sebagai teks)"
+    ],
+    "keanggotaan_asosiasi": [
+     "A004_pt_simplefi_teknologi_indonesia.txt dan A004__p2_wb_20240525_tentang_kami_en.txt (judul Anggota dari tanpa nama asosiasi di teks; kata Kreditur dan Investor tidak menyebut asosiasi)"
+    ]
+   },
+   "catatan": "Sumber utama arsip Wayback (Tentang Kami 25 Mei 2024, AwanTempo 25 Mei 2024, Supplier Financing 19 Jun 2024) dan berkas Direktori. Pencarian web pertama gagal karena galat browser (tanpa hasil); pencarian ulang lewat salinan cari14.py. Hasil pihak ketiga (Bisalunas, Glints, ZoomInfo) tidak dipakai sebagai isian. Testimoni pengguna dan kisah pilot bunga 2% per bulan di Tentang Kami tidak dipakai sebagai biaya saat ini. Status berizin: izin KEP-22/D.05/2020 dan tanda terdaftar S-2538/NB.111/2017 (dari Direktori OJK, bukan isian)."
+  },
+  {
+   "kode": "X005",
+   "nama_pt": "PT Asia Ocean Fintek",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "PT Asia Ocean Fintek adalah penyedia layanan pinjaman gotong royong online (P2P lending) di Indonesia, menurut halaman beranda Tolongku (arsip 13 Agustus 2020).",
+     "kutipan": "PT. Asia Ocean Fintek adalah penyedia layanan pinjaman Gotong Royong Online (P2P Lending) di Indonesia",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Target segmentasi adalah masyarakat yang membutuhkan layanan keuangan untuk kegiatan usaha (productive loan) dan kebutuhan dana yang bersifat mendadak.",
+     "kutipan": "Target segmentasi yang hendak kami layani adalah masyarakat yang membutuhkan penyediaan layanan keuangan untuk keperluan kegiatan usaha (productive loan) dan kebutuhan dana yang bersifat mendadak",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pinjaman tanpa jaminan dengan pilihan pinjaman cicilan dan pinjam cepat (judul beranda, arsip 13 Agustus 2020).",
+     "kutipan": "TANPA JAMINAN PINJAMAN CICILAN PINJAM CEPAT PELAYANAN BERKUALITAS",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan simulasi pendanaan; hasil simulasi bergantung pada credit risk rating sheet masing-masing peminjam dan tidak mutlak.",
+     "kutipan": "Simulasi Pendanaan yang dicantumkan tidak mutlak atau nominal yang dicantumkan berdasarkan hasil dari credit risk rating sheet masing-masing Peminjam.",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan pinjaman melalui aplikasi yang dapat diunduh (langkah Download Aplikasi lalu Mengajukan Pinjaman).",
+     "kutipan": "Download Aplikasi ... Mengajukan Pinjaman",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Layanan dinyatakan sebagai layanan pinjam meminjam uang berbasis teknologi informasi di Indonesia; halaman tidak merinci provinsi.",
+     "kutipan": "Layanan Pinjam meminjam uang berbasis teknologi informasi di Indonesia",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman produktif (productive loan) untuk kegiatan usaha, serta dana mendadak.",
+     "kutipan": "masyarakat yang membutuhkan penyediaan layanan keuangan untuk keperluan kegiatan usaha (productive loan)",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Penyelenggara memperoleh komisi 1% yang dipotong dari jumlah yang diperoleh pemberi pinjaman.",
+     "kutipan": "dengan komisi sebesar 1% untuk penyelenggara ... Jumlah yang diperoleh pemberi pinjaman sudah dipotong komisi penyelenggara",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya admin maksimal 5% dikenakan kepada peminjam; suku bunga per bulan 3,00% sampai 7,00% (simulasi, arsip 13 Agustus 2020).",
+     "kutipan": "Biaya admin sebesar maksimal 5% dikenakan kepada peminjam ... Suku Bunga (per bulan) 3.00% - 7.00%",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Plafon pinjaman mulai dari Rp 3.000.000 sampai Rp 10.000.000; pilihan durasi peminjaman tersedia di simulasi (arsip 13 Agustus 2020).",
+     "kutipan": "Mulai dari Rp. 3,000,000 ke Rp. 10,000,000 ... Pilih Durasi Peminjaman Anda",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung. Penagihan atau mitigasi oleh penyelenggara tidak dirinci.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses, memperoleh, menyimpan, mengelola, dan menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer situs).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Jl. Balirejo No.23, Muja Muju, Kec. Umbulharjo, Kota Yogyakarta, Daerah Istimewa Yogyakarta (alamat pada halaman beranda).",
+     "kutipan": "Jl. Balirejo No.23, Muja Muju, Kec. Umbulharjo, Kota Yogyakarta",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 sebesar 100,00% pada halaman beranda (arsip 13 Agustus 2020).",
+     "kutipan": "Hubungi Kami TKB90 100.00%",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: telepon +62 21108741 dan email cs@tolongku.id (halaman beranda, arsip 13 Agustus 2020).",
+     "kutipan": "+62 21108741 cs@tolongku.id",
+     "berkas": "X005__p2_wb_20200813_beranda.txt",
+     "url": "https://web.archive.org/web/20200813055135/http://tolongku.asia/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK menyatakan (rilis per 22 Desember 2020) bahwa Surat Tanda Bukti Terdaftar PT Asia Ocean Fintek dibatalkan, bersama PT Seva Kreasi Digital.",
+     "kutipan": "dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Seva Kreasi Digital dan PT Asia Ocean Fintek.",
+     "berkas": "X005__p2_ojk_22des2020.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-22-Desember-2020.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "X005__p2_wb_20200813_beranda.txt (segmen dinyatakan, tetapi profil calon peminjam tidak dirinci; dipakai di segmen)",
+     "X005__p2_ojk_22des2020.txt (tidak memuat profil peminjam)"
+    ],
+    "rencana_sdm": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada daftar direksi, komisaris, atau jumlah karyawan)",
+     "https://web.archive.org/web/20200813055135/http://tolongku.asia/ (satu-satunya tangkapan yang diunduh; tidak memuat SDM)"
+    ],
+    "tahun_berdiri": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada tahun berdiri; hanya hak cipta 2020)",
+     "X005__p2_wb_20211203_tentang_kami.txt (Tentang Kami 3 Des 2021: teks contoh Lorem ipsum, tanpa tahun berdiri)",
+     "cari: lihat tugas/skrip_agen/P3_14/cari_X.txt"
+    ],
+    "pemegang_saham": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada informasi kepemilikan)",
+     "cari: lihat tugas/skrip_agen/P3_14/cari_X.txt"
+    ],
+    "modal_disetor_aktual": [
+     "X005__p2_wb_20200813_beranda.txt dan X005__p2_ojk_22des2020.txt (tidak ada angka modal)",
+     "cari: lihat tugas/skrip_agen/P3_14/cari_X.txt"
+    ],
+    "kinerja_penyaluran": [
+     "X005__p2_wb_20200813_beranda.txt (hanya simulasi, tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada mitra)"
+    ],
+    "laporan_keuangan": [
+     "X005__p2_wb_20200813_beranda.txt (tidak ada tautan laporan keuangan)",
+     "X005__p2_wb_20211203_tentang_kami.txt (Lorem ipsum, tanpa laporan keuangan)"
+    ]
+   },
+   "catatan": "Direktori OJK (data pemberi tugas, berkas ENT X005): tanda terdaftar S -725/NB.213/2019 tanggal 2019-12-20, izin usaha kosong, tercatat di Direktori 2019-12-20 s.d. 2020-12-07. Tangkapan Wayback yang diunduh: beranda 13 Agustus 2020 dan Tentang Kami 3 Desember 2021 (teks contoh, tidak dipakai). FAQ dan Syarat 2021 tercatat di arsip.py daftar tolongku.asia tetapi tidak diunduh. Angka TKB90 100,00% hanya dari beranda 2020."
+  },
+  {
+   "kode": "X010",
+   "nama_pt": "PT Danakita Data Prima",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "OJK menolak permohonan perizinan PT Danakita Data Prima sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (siaran OJK).",
+     "kutipan": "Otoritas Jasa Keuangan (OJK) menolak permohonan perizinan sekaligus membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima sebagai Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+     "berkas": "X010__p2_ojk_tolak_danakita.txt",
+     "url": "https://web.archive.org/web/20190819231512/https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Tolak-Permohonan-Izin-dan-Batalkan-Tanda-Terdaftar-Danakita.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Setelah pemeriksaan 25 Juni 2018 dan verifikasi lapangan 2-4 Juli 2018, OJK menolak permohonan izin dan membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima melalui surat S-539/NB.213/2018 tanggal 13 Juli 2018. Perusahaan dinyatakan melanggar Pasal 10 ayat (2), (3), dan (4) POJK 77/2016, diwajibkan menyelesaikan hak dan kewajiban pengguna, dan diwajibkan menghentikan operasional sistem elektroniknya.",
+     "kutipan": "Otoritas Jasa Keuangan (OJK) menolak permohonan perizinan sekaligus membatalkan Surat Tanda Bukti Terdaftar PT Danakita Data Prima ... OJK telah melakukan pemeriksaan dan evaluasi pada 25 Juni 2018, serta verifikasi ke lapangan pada 2-4 Juli 2018 ... Penolakan dan pembatalan tersebut dituangkan dalam Surat Direktur Pengaturan, Perizinan, dan Pengawasan Financial Technology Nomor S-539/NB.213/2018 tanggal 13 Juli 2018. ... dinyatakan melanggar Pasal 10 ayat (2), (3), dan (4) POJK Nomor 77/POJK.01/2016 ... menghentikan seluruh operasional sistem elektroniknya",
+     "berkas": "X010__p2_ojk_tolak_danakita.txt",
+     "url": "https://web.archive.org/web/20190819231512/https://www.ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Tolak-Permohonan-Izin-dan-Batalkan-Tanda-Terdaftar-Danakita.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "saluran": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X010__p2_ojk_tolak_danakita.txt (rilis OJK, satu-satunya sumber teks)",
+     "diperiksa: dataset_90_30/entitas/X010_pt_danakita_data_prima.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Direktori 2018-01-25 s.d. 2018-01-25)",
+     "diperiksa: ojk_halaman/bukti_pdf/ojk_tolak_permohonan_izin_dan_batalkan_tanda_terdaftar_danakita_aspx.pdf (PDF salinan rilis yang sama)",
+     "situs: Direktori OJK tidak mencantumkan situs (keluar_terdaftar_67.csv: situs tidak tercantum)",
+     "situs: arsip.py daftar danakita.com: 23 tangkapan 2007-2013 (sebelum pendaftaran 2018) tidak diunduh karena belum terbukti milik PT Danakita Data Prima",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Entitas gagal sebelum berjalan: situs dan aplikasi tidak tercantum di Direktori, arsip situs kosong, sehingga sebagian besar isian produk tidak tersedia dari sumber publik. Rilis OJK tidak memuat profil bisnis. Tanggal tercatat di Direktori 2018-01-25 (ENT X010)."
+  },
+  {
+   "kode": "X015",
+   "nama_pt": "PT Digital Quantum Tek",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Judul halaman arsip situs TunaSaku (2020): TunaSaku sebagai layanan pinjaman uang cepat dengan sekali pengajuan.",
+     "kutipan": "TunaSaku - Pinjaman Uang Cepat Sekali Pengajuan",
+     "berkas": "X015_pt_digital_quantum_tek.txt",
+     "url": "https://web.archive.org/web/20200803173626/https://www.tunasaku.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 14 Oktober 2020) mencatat PT Digital Quantum Tek termasuk penyelenggara fintech lending yang dibatalkan Surat Tanda Bukti Terdaftarnya.",
+     "kutipan": "dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu: ... PT Digital Quantum Tek.",
+     "berkas": "X015__p2_ojk_14okt2020.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-14-Oktober-2020.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "saluran": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X015__p2_ojk_14okt2020.txt (rilis OJK per 14 Oktober 2020)",
+     "diperiksa: dataset_90_30/entitas/X015_pt_digital_quantum_tek.txt (judul halaman arsip 3 Agustus 2020, tanpa isi lain)",
+     "diperiksa: arsip.py ambil X015 20200803173626 https://www.tunasaku.co.id/ (KOSONG, 47 karakter)",
+     "diperiksa: arsip.py ambil X015 20190916024400 https://www.tunasaku.co.id/ (KOSONG, 47 karakter; satu-satunya tangkapan lain di daftar)",
+     "situs: arsip.py daftar tunasaku.co.id: hanya 1 tangkapan (16 Sep 2019), kosong saat diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Situs TunaSaku tidak punya teks arsip yang bisa diunduh selain judul halaman (2020). Aplikasi TunaSaku tercantum di Direktori (S-453/NB.213/2019 tanggal 7 Agustus 2019; tercatat 2019-08-07 s.d. 2020-08-14 menurut ENT X015). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X020",
+   "nama_pt": "PT Global Kapital Tech",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Artikel blog Finsy (25 Juli 2019): melalui Finsy, pengguna dapat mengajukan pinjaman online dari lembaga keuangan resmi dan terpercaya dengan proses mudah dan cepat.",
+     "kutipan": "Melalui Finsy, kamu bisa mengajukan pinjaman online dari lembaga keuangan resmi dan terpercaya dengan proses yang mudah dan cepat",
+     "berkas": "X020__5_cara_mudah_melunasi_utangmu.txt",
+     "url": "https://web.archive.org/web/20210615211956/https://www.finsy.co.id/5-cara-mudah-melunasi-utangmu/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Layanan diakses melalui aplikasi Finsy, yang disebut sebagai solusi praktis untuk masalah keuangan pengguna (artikel blog Finsy).",
+     "kutipan": "Soal solusi keuangan, aplikasi Finsy bisa jadi solusi praktis untuk masalah keuanganmu",
+     "berkas": "X020__5_cara_mudah_melunasi_utangmu.txt",
+     "url": "https://web.archive.org/web/20210615211956/https://www.finsy.co.id/5-cara-mudah-melunasi-utangmu/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 22 Januari 2021) menyatakan satu penyelenggara fintech lending, yaitu PT Global Kapital Tech, dibatalkan Surat Tanda Bukti Terdaftarnya.",
+     "kutipan": "dibatalkan Surat Tanda Bukti Terdaftarnya, yaitu PT Global Kapital Tech.",
+     "berkas": "X020__p2_ojk_22jan2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-22-Januari-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+     "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+     "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_biaya_.txt (artikel blog, tidak memuat profil perusahaan)",
+     "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+     "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Profil bisnis finsy minim di arsip yang diunduh. Artikel blog Finsy menyebut pinjaman online dari lembaga keuangan resmi, tetapi tidak merinci produk. Tanda terdaftar S-614/NB.213/2019 tanggal 30 Oktober 2019 (ENT X020). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X025",
+   "nama_pt": "PT Kinerja Sukses Gemilang",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Platform penghubung para pemilik usaha mikro dan kecil yang membutuhkan pembiayaan dengan para pendana yang ingin memberikan dampak sosial (KFUND, halaman Tentang Kami 2019).",
+     "kutipan": "Platform penghubung para pemilik usaha mikro dan kecil yang membutuhkan pembiayaan dengan para pendana yang ingin memberikan dampak sosial",
+     "berkas": "X025__tes_page_about_html.txt",
+     "url": "https://web.archive.org/web/20190217014549/http://kfund.id:80/tes/page/about.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "KFUND memudahkan pengusaha mikro, terutama yang belum tersentuh layanan perbankan (beranda, arsip 18 Mei 2021).",
+     "kutipan": "Komitmen KFUND untuk memudahkan pengusaha mikro, terutama yang belum tersentuh layanan perbankan.",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Platform peer to peer lending (P2P) untuk pendanaan jangka pendek dan menengah (KFUND, halaman Tentang Kami 2019).",
+     "kutipan": "KFUND hadir dengan Platform Peer to peer Lending (P2P)",
+     "berkas": "X025__tes_page_about_html.txt",
+     "url": "https://web.archive.org/web/20190217014549/http://kfund.id:80/tes/page/about.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon peminjam dengan latar belakang karyawan minimal 24 bulan bekerja di instansi atau perusahaan saat ini, dengan gaji melalui payroll bank atau transfer rekening bank (FAQ KFUND, arsip 17 Februari 2019).",
+     "kutipan": "Bagi calon peminjam dengan latar belakang Karyawan, sudah menjadi Karyawan minimal 24 bulan di instansi / di perusahaan tempat bekerja saat ini.",
+     "berkas": "X025__p2_wb_20190217_faq.txt",
+     "url": "https://web.archive.org/web/20190217022637/http://kfund.id:80/tes/block/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Peminjam atau pendana dikenakan biaya jasa layanan yang dibayar satu kali di depan, sebelum pencairan pinjaman (FAQ KFUND, arsip 17 Februari 2019).",
+     "kutipan": "Anda Sebagai Peminjam atau Pendana akan dikenakan biaya Jasa Layanan kami, biaya ini hanya anda bayarkan satu kali saja didepan, sebelum pencairan pinjaman",
+     "berkas": "X025__p2_wb_20190217_faq.txt",
+     "url": "https://web.archive.org/web/20190217022637/http://kfund.id:80/tes/block/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "KFUND menampilkan profil calon peminjam berdasarkan grade dari hasil skor dan analisa pinjaman, agar pendana dapat memperhitungkan risiko (beranda, arsip 18 Mei 2021).",
+     "kutipan": "KFUND menampilkan profil calon Peminjam berdasarkan grade atas hasil skor dan analisa pinjaman para calon Peminjam",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pendanaan jangka pendek dan menengah, 1 bulan sampai 24 bulan (halaman Tentang Kami 2019).",
+     "kutipan": "Melalui pendanaan jangka pendek dan menengah (1 bulan sd 24 bulan)",
+     "berkas": "X025__tes_page_about_html.txt",
+     "url": "https://web.archive.org/web/20190217014549/http://kfund.id:80/tes/page/about.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung (disclaimer beranda 2021). Penagihan atau mitigasi oleh penyelenggara tidak dirinci.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer beranda 2021).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Grogol Petamburan, Jakarta Barat 11470 (alamat pada beranda 2021).",
+     "kutipan": "Grogol Petamburan, Jakarta Barat 11470",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Beranda menampilkan TKB90 100% dengan rumus TKB90 = 100% - TWP90 (arsip 18 Mei 2021).",
+     "kutipan": "TKB90 : 100% ... TKB90 = 100% - TWP90",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Bantuan: telepon +62 21 5021 8998 atau email cs@kfund.id (beranda 2021).",
+     "kutipan": "Perlu Bantuan? Hubungi +62 21 5021 8998 atau kirim email ke cs@kfund.id",
+     "berkas": "X025__p2_wb_20210518_beranda.txt",
+     "url": "https://web.archive.org/web/20210518204936/https://kfund.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 24 Mei 2021) menyebut PT Kinerja Sukses Gemilang termasuk enam fintech lending yang dibatalkan tanda terdaftarnya sebagai tindak lanjut atas pengembalian tanda terdaftar ke OJK.",
+     "kutipan": "PT Kinerja Sukses Gemilang, PT Pendanaan Gotong Royong ... dibatalkan tanda terdaftarnya sebagai tindak lanjut atas pengembalian tanda terdaftarnya ke OJK",
+     "berkas": "X025__p2_ojk_24mei2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-24-Mei-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X025__tes_page_about_html.txt (Tentang Kami 2019)",
+     "diperiksa: X025__p2_wb_20210518_beranda.txt (beranda 18 Mei 2021)",
+     "diperiksa: X025__p2_ojk_24mei2021.txt (rilis OJK)",
+     "diperiksa: X025_pt_kinerja_sukses_gemilang.txt (ENT: Direktori 2019-12-20 s.d. 2021-05-04)",
+     "situs: arsip.py daftar kfund.id: 3 tangkapan (kebijakan privasi 2022, FAQ 2019, Tentang Kami 2019); FAQ 2019 dan Tentang Kami 2019 diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Tanda terdaftar S -728/NB.213/2019 tanggal 20 Desember 2019 (ENT). Angka penyaluran dan tahun berdiri tidak tampil pada arsip yang diunduh. Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X030",
+   "nama_pt": "PT Oke Ptop Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Peminjam yang layak kredit terhubung dengan pemberi pinjaman melalui pinjaman online, menurut beranda OK!P2P (arsip 21 September 2021).",
+     "kutipan": "Peminjam yang layak kredit yang mencari pinjaman online terhubung dengan Pemberi Pinjaman yang mencari untuk menumbuhkan aset mereka",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk Pribadi Jangka Pendek (layanan pinjaman OK!P2P, halaman produk arsip 10 Agustus 2020).",
+     "kutipan": "Layanan Pinjaman PRIBADI JANGKA PENDEK",
+     "berkas": "X030__loan_paydayproduct.txt",
+     "url": "https://web.archive.org/web/20200810072609/http://okp2p.co.id/loan/paydayProduct",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Pengajuan pinjaman dilakukan melalui aplikasi (beranda OK!P2P, arsip 21 September 2021).",
+     "kutipan": "Anda dapat dengan mudah mengajukan persyaratan pinjaman melalui aplikasi.",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Tingkat bunga 0,272% per hari dan biaya administrasi 9,0% untuk produk Pribadi Jangka Pendek (arsip 10 Agustus 2020).",
+     "kutipan": "Tingkat bunga 0.272% / Hari ... Biaya Administrasi 9.0%",
+     "berkas": "X030__loan_paydayproduct.txt",
+     "url": "https://web.archive.org/web/20200810072609/http://okp2p.co.id/loan/paydayProduct",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Jangka waktu pinjaman 30 hari dan 61 hari; jumlah batas pinjaman Rp 1.000.000 sampai Rp 8.000.000 (produk Pribadi Jangka Pendek, arsip 10 Agustus 2020).",
+     "kutipan": "Jangka Waktu Pinjaman 30 hari, 61 hari ... Rp 1,000,000 - Rp. 8,000,000",
+     "berkas": "X030__loan_paydayproduct.txt",
+     "url": "https://web.archive.org/web/20200810072609/http://okp2p.co.id/loan/paydayProduct",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman; tidak ada lembaga negara yang menanggung (disclaimer beranda 2021). Penagihan atau mitigasi oleh penyelenggara tidak dirinci.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada Lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses, memperoleh, menyimpan, dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer beranda 2021).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10120 (alamat pada beranda 2021).",
+     "kutipan": "Kecamatan Gambir, Kota Jakarta Pusat Daerah Khusus Ibukota Jakarta 10120",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: telepon 021-2283-6073 dan email cs@okp2p.co.id (beranda 2021).",
+     "kutipan": "Tel 021-2283-6073 Email cs@okp2p.co.id",
+     "berkas": "X030__p2_wb_20210921_beranda.txt",
+     "url": "https://web.archive.org/web/20210921054240/https://www.okp2p.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun buku 2020 (perbandingan 2019), PT Oke Ptop Indonesia: jumlah aset 2020 Rp 20.443.759.368; jumlah ekuitas 2020 Rp 20.335.629.110; rugi bersih 2020 Rp (15.952.558.612).",
+     "kutipan": "JUMLAH ASET 20.443.759.368 ... Jumlah Ekuitas 20.335.629.110 ... RUGI BERSIH (15.952.558.612)",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan pertama kali pada 2019 dengan Akta Pendirian Perusahaan No. 16 tanggal 15 Februari 2019 (catatan laporan keuangan 2020).",
+     "kutipan": "Didirikan pertama kali pada Tahun 2019 dengan Akta Pendirian Perusahaan ... No. 16 Tanggal 15 Februari 2019",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham tercantum dalam catatan modal saham laporan keuangan 2020: WONCHASING CO., LTD dan Tuan Shin Myo Chul.",
+     "kutipan": "WONCHASING CO., LTD ... Tuan Shin Myo Chul",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal disetor penuh Rp 42.240.000.000 (300.000 lembar saham), menurut catatan laporan keuangan 2020.",
+     "kutipan": "telah disetor penuh 300.000 lembar saham atau sebesar Rp 42.240.000.000",
+     "berkas": "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt",
+     "url": "https://web.archive.org/web/20210728155946/https://okp2p.co.id/images/VERSI-2-PT%20OKE%20PTOP%20INDONESIA%202020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 8 September 2021) menyebut tujuh pembatalan tanda bukti terdaftar fintech lending karena ketidakmampuan penyelenggara meneruskan kegiatan operasional, termasuk PT Oke Ptop Indonesia.",
+     "kutipan": "dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional. Adapun penyelenggara dimaksud yaitu: ... PT Oke Ptop Indonesia",
+     "berkas": "X030__p2_ojk_8sep2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "rencana_sdm",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "X030__p2_wb_20210921_beranda.txt: rumus TKB90 = 100% - NPL90 ada, tetapi nilai ditampilkan sebagai templat {{lnBalAm}}% (tidak terisi)"
+    ],
+    "kinerja_penyaluran": [
+     "X030__p2_wb_20210921_beranda.txt: label Pinjaman Yang Disalurkan Rp dan Pinjaman Tahun ini Rp tanpa angka (templat tidak terisi)"
+    ],
+    "segmen": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+     "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+     "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+     "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+     "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+     "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Cicilan (PRIBADI CICILAN, plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan) ada di X030__loan_installmentproduct.txt, tidak dikutip karena isian produk memakai berkas payday. Tanda terdaftar S-601/NB.213/2019 tanggal 30 Oktober 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X035",
+   "nama_pt": "PT Qreditt Indonesia Satu",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Direktori OJK Penyelenggara Terdaftar per Oktober 2018 mencantumkan PT Qreditt Indonesia Satu, platform Qreditt, situs https://qreditt.com, dengan surat S-5039/NB.111/2017 tanggal 16 Oktober 2017.",
+     "kutipan": "PT Qreditt Indonesia Satu https://qreditt.com S-5039/NB.111/2017 16 Oktober 2017 Qreditt",
+     "berkas": "X035__p2_direktori_okt2018.txt",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/publikasi/Documents/Pages/Penyelenggara-Fintech-Terdaftar-di-OJK-per-Oktober-2018/Penyelenggara%20Terdaftar%20per%20Oktober%20%202018.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "segmen": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "saluran": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X035__p2_direktori_okt2018.txt (Direktori Penyelenggara Terdaftar per Oktober 2018, baris PT Qreditt Indonesia Satu)",
+     "diperiksa: dataset_90_30/entitas/X035_pt_qreditt_indonesia_satu.txt (aplikasi, situs, jenis usaha kosong; arsip situs kosong; Tercatat di Direktori 2018-01-25 s.d. 2018-10-28)",
+     "diperiksa: ojk_halaman/pdf_pengumuman/ojk__Pengumuman_PT_Qreditt_Indonesia_Satu.pdf (pengumuman pengeluaran OJK, berupa gambar tanpa lapisan teks; tidak dikutip)",
+     "diperiksa: arsip.py ambil X035 20180819100905 https://qreditt.com/ (KOSONG, 33 karakter)",
+     "diperiksa: arsip.py daftar qreditt.com: 17 tangkapan, tangkapan beranda 19 Agustus 2018 juga kosong",
+     "situs: https://qreditt.com/ (tangkapan 2018 kosong; tangkapan 2017 berupa halaman login dan API, tidak memuat profil)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Entitas keluar tanpa jejak teks di arsip situs. Tanggal berhenti 28 Oktober 2018 dan pengumuman OJK hanya ada sebagai PDF gambar (ojk_halaman/pdf_pengumuman), jadi tidak bisa dikutip. Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X040",
+   "nama_pt": "PT Smart Karya Digital",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Artikel blog FinanKu (arsip 12 Juni 2021) menyebut FinanKu sebagai platform fintech P2P terdaftar OJK. Ini klaim blog, bukan dokumen OJK.",
+     "kutipan": "seperti FinanKu dan beberapa platform lainnya sebagai Fintech Terdaftar OJK",
+     "berkas": "X040__p2_wb_20210612_blog_fintech_terdaftar.txt",
+     "url": "https://web.archive.org/web/20210612095617/https://finanku.com/id/blog/perbedaan-fintech-terdaftar-ojk-dengan-fintech-ilegal-dari-cara-beriklan/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 2 September 2021) mencatat pembatalan tanda bukti terdaftar PT Smart Karya Digital, bersama PT Tujuh Mandiri Sejahtera, karena ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+     "kutipan": "(i) PT Smart Karya Digital; (ii) PT Tujuh Mandiri Sejahtera dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+     "berkas": "X040__p2_ojk_2sep2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-2-September-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "saluran": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "wilayah": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X040__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: X040__p2_wb_20210612_blog_fintech_terdaftar.txt (artikel blog, 12 Juni 2021)",
+     "diperiksa: dataset_90_30/entitas/X040_pt_smart_karya_digital.txt (aplikasi FinanKu, situs finanku.com; arsip beranda kosong; Direktori 2019-08-07 s.d. 2021-08-25)",
+     "situs: arsip.py ambil X040 20211025172553 https://finanku.com/ (KOSONG, 7 karakter)",
+     "situs: arsip.py ambil X040 20190705040142 http://finanku.com/ (KOSONG, 76 karakter)",
+     "situs: arsip.py daftar finanku.com: 12 tangkapan; artikel blog 2021 yang diunduh, tidak ada halaman profil atau produk",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Beranda finanku.com di arsip kosong. Hanya artikel blog 2021 yang menyebut FinanKu. Tanda terdaftar S-452/NB.213/2019 tanggal 7 Agustus 2019 (ENT). Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  },
+  {
+   "kode": "X045",
+   "nama_pt": "PT Tujuh Mandiri Sejahtera",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Vestia adalah platform yang membuat penggunanya mendapat dua profit sekaligus, yakni membantu sesama dan memperoleh profit investasi tanpa modal besar (beranda Vestia, arsip 17 September 2017).",
+     "kutipan": "Selamat Datang di Vestia Sebuah platform yang membuat Anda mendapat dua profit sekaligus, yakni membantu sesama dan juga memperoleh profit investasi tanpa modal besar",
+     "berkas": "X045__p2_wb_20170917_beranda_2017.txt",
+     "url": "https://web.archive.org/web/20170917023614/http://web.vestia.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Calon peminjam dari berbagai kategori pada sektor usaha mikro (beranda Vestia, arsip 17 September 2017).",
+     "kutipan": "Cari calon peminjam dari berbagai kategori pada sektor usaha mikro",
+     "berkas": "X045__p2_wb_20170917_beranda_2017.txt",
+     "url": "https://web.archive.org/web/20170917023614/http://web.vestia.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Calon peminjam sektor usaha mikro tersebar di seluruh wilayah Indonesia (beranda Vestia, arsip 17 September 2017).",
+     "kutipan": "Cari calon peminjam dari berbagai kategori pada sektor usaha mikro yang tersebar di seluruh wilayah Indonesia",
+     "berkas": "X045__p2_wb_20170917_beranda_2017.txt",
+     "url": "https://web.archive.org/web/20170917023614/http://web.vestia.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "OJK (rilis per 2 September 2021) mencatat pembatalan tanda bukti terdaftar PT Tujuh Mandiri Sejahtera karena ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+     "kutipan": "(ii) PT Tujuh Mandiri Sejahtera dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+     "berkas": "X045__p2_ojk_2sep2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-2-September-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "kontak_pengaduan",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "produk": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "layanan": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "saluran": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "jenis_pendanaan": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pendapatan": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "biaya": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tenor_dan_plafon": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_data": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "rencana_sdm": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tahun_berdiri": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "alamat_kantor": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "pemegang_saham": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "modal_disetor_aktual": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kinerja_penyaluran": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "tkb90": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "kontak_pengaduan": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "sertifikasi": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "mitra_kerja_sama": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ],
+    "laporan_keuangan": [
+     "diperiksa: X045__p2_wb_20170917_beranda_2017.txt (beranda Vestia 17 Sep 2017)",
+     "diperiksa: X045__p2_ojk_2sep2021.txt (rilis OJK)",
+     "diperiksa: dataset_90_30/entitas/X045_pt_tujuh_mandiri_sejahtera.txt (ENT: Direktori 2018-12-09 s.d. 2021-08-25; arsip 2022 berisi konten situs lain)",
+     "situs: arsip 6 Juli 2022 (web.vestia.co.id) berisi konten situs Siwani.Co.Id, bukan Vestia; tidak dipakai",
+     "situs: arsip.py daftar web.vestia.co.id: 23 tangkapan, sebagian besar halaman 2017 (tangkapan beranda 2017 yang diunduh)",
+     "isian ini tidak tercantum pada sumber di atas"
+    ]
+   },
+   "catatan": "Domain web.vestia.co.id sudah dipakai situs lain pada 2022 (konten Siwani.Co.Id), sehingga tangkapan 2022 tidak dipakai. Aplikasi vestia tercantum di Direktori (S-1074/NB.213/2018 tanggal 7 Desember 2018, ENT). Isian operasional dan keuangan tidak tersedia pada arsip 2017. Pencarian web lihat tugas/skrip_agen/P3_14/cari_X.txt."
+  }
+ ]
+}

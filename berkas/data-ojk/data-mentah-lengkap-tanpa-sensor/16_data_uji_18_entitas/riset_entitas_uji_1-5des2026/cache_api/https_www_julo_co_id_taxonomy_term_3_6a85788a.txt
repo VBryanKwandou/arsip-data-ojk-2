@@ -1,0 +1,78 @@
+URL: https://www.julo.co.id/taxonomy/term/3
+
+Keuangan & Bisnis | JULO 
+Skip to main content
+ Perhatian
+ Hati-hati, transaksi ini beresiko tinggi. Anda dapat saja mengalami kerugian
+ atau kehilangan uang. Jangan berutang jika tidak memiliki kemampuan membayar.
+ Pertimbangkan secara bijak sebelum bertransaksi.
+ Main navigation
+ Beranda 
+ Produk & Layanan 
+ Dana Tunai 
+ Dana Tunai 
+ Pinjam Dana Online 
+ GoPay 
+ OVO 
+ LinkAja 
+ ShopeePay 
+ Paylater 
+ Paylater 
+ Tokopedia 
+ Shopee 
+ Lazada 
+ Blibli 
+ Tiktok Shop 
+ Tagihan Online 
+ Tagihan Online 
+ Bayar Listrik 
+ Isi Pulsa & Data 
+ Pascabayar 
+ Bayar BPJS 
+ PDAM 
+ Biaya Pendidikan 
+ Kredit 
+ Kredit 
+ Handphone (HP) 
+ Laptop 
+ Motor 
+ Tentang Kami 
+ Dampak Sosial 
+ Jadi Partner JULO 
+ Berita & Tips 
+ Artikel 
+ Kamus Keuangan 
+ Promo 
+ Bantuan 
+ Karir 
+ Download Aplikasi JULO 
+ Download Aplikasi JULO 
+ 20 ? scroll = true : scroll = false" x-show="scroll" @click="window.scrollTo({top: 0, behavior: 'smooth'})" type="button" data-mdb-ripple="true" data-mdb-ripple-color="light" class="to_top inline-block text-xs font-medium leading-tight text-white uppercase transition duration-150 ease-in-out shadow-md hover:bg-primary-hover hover:shadow-lg focus:bg-primary-hover focus:shadow-lg focus:outline-none focus:ring-0 active:bg-primary-slected active:shadow-lg bottom-5 right-5" id="btn-back-to-top" x-transition.opacity>
+ JULO Kredit Digital
+ Tentang Kami 
+ Berita & Tips 
+ Bantuan 
+ Promo 
+ Karir We Are Hiring! 
+ Produk & Layanan
+ Dana Tunai 
+ Paylater 
+ Tagihan Online 
+ RIPLAY Beta 
+ Lainnya
+ Syarat & Ketentuan 
+ Kebijakan Privasi 
+ Laporan Penipuan 
+ Cara Membayar 
+ Jadi Partner JULO 
+ Media Sosial Kami
+ Standar Keamanan
+ Menjadi Anggota
+ PT. JULO Teknologi Finansial
+88@Kasablanka Tower A Lantai 5. Jl. Raya Casablanca
+Kav.88, Jakarta Selatan 12870
+cs@julo.co.id
+ Ajukan Pinjaman JULO
+ Limit Hingga 50 JUTA 
+ Download Sekarang!
+ © 2026 JULO adalah merek milik PT. JULO Teknologi Finansial. Terdaftar pada Direktorat Jendral Kekayaan Intelektual Republik Indonesia.

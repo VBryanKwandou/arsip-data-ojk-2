@@ -1,0 +1,861 @@
+{
+ "batch": "P3_10",
+ "entitas": [
+  {
+   "kode": "G007",
+   "nama_pt": "PT Ringan Teknologi Indonesia",
+   "fakta": {
+    "segmen": {
+     "isi": "Segmen konsumtif (pinjaman tunai tanpa agunan) sebagai lini utama; sempat berniat merambah segmen produktif UMKM lewat RinganKTA (diumumkan September 2021, menurut media).",
+     "kutipan": "RINGAN juga sempat menyatakan ambisi merambah segmen pembiayaan produktif untuk UMKM ... lini bisnis pinjaman konsumtifnya yang selama ini menjadi andalan",
+     "berkas": "G007__p2_uji_f03e8d9e.txt",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "jenis_sumber": "media"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Warga Negara Indonesia berusia 21-55 tahun; pengajuan cukup dengan KTP dan handphone (menurut halaman pembanding).",
+     "kutipan": "Warga Negara Indonesia berusia 21-55 tahun ... Pengajuan pinjaman dana tunai hanya membutuhkan KTP dan handphone",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "produk": {
+     "isi": "Produk pinjaman dana online KTA Kilat dengan jumlah pinjaman hingga Rp20.000.000 (menurut halaman pembanding duwitmu).",
+     "kutipan": "Produk Pinjaman Dana Online KTA Kilat ... Jumlah pinjaman hingga Rp20,000,000",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "layanan": {
+     "isi": "Pinjaman tunai tanpa agunan yang diajukan sepenuhnya secara digital lewat aplikasi ponsel (penyelenggara LPBBTI).",
+     "kutipan": "Sebagai penyelenggara LPBBTI, RINGAN menawarkan pinjaman tunai tanpa agunan yang dapat diajukan sepenuhnya secara digital lewat aplikasi ponsel.",
+     "berkas": "G007__p2_uji_f03e8d9e.txt",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "jenis_sumber": "media"
+    },
+    "wilayah": {
+     "isi": "Daftar kota layanan yang tercantum di halaman pembanding untuk kawasan Jawa (Jakarta, Depok, Tangerang, Bekasi, Bogor, Bandung, Semarang, Yogyakarta, Surabaya, dan lainnya). Kawasan lain tidak dikutip.",
+     "kutipan": "Jawa: Jakarta, Depok, Tangerang, Tangerang Selatan, Bekasi, Bogor",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "biaya": {
+     "isi": "Bunga mulai 0,05% per hari dan biaya admin dikenakan di muka sebesar 3% (menurut halaman pembanding).",
+     "kutipan": "Bunga mulai 0,05% per hari. Biaya admin dikenakan di muka sebesar 3%.",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "rencana_data": {
+     "isi": "Salinan kebijakan privasi di halaman pembanding: data pribadi (identitas, kontak referensi, data dari ponsel) dapat diberikan kepada pihak ketiga untuk keperluan layanan. Ini bukan teks dari situs resmi.",
+     "kutipan": "Kami dapat memberikan Data Pribadi Anda dan Individu Yang Relevan kepada pihak ketiga untuk keperluan Layanan",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan di Jakarta pada 2018 sebagai corporate venture (menurut youngster.id). Halaman pembanding duwitmu menyebut November 2019, jadi angka ini berbeda dan tidak dipakai sebagai acuan tunggal.",
+     "kutipan": "PT Ringan Teknologi Indonesia didirikan di Jakarta pada 2018 sebagai corporate venture",
+     "berkas": "G007__p2_uji_f03e8d9e.txt",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "jenis_sumber": "media"
+    },
+    "alamat_kantor": {
+     "isi": "Beralamat di Sequis Center, Lantai 2, Jl. Jend. Sudirman No. 71, Senayan, Kebayoran Baru, Jakarta Selatan (menurut surat pencabutan OJK, 2025).",
+     "kutipan": "yang beralamat di Sequis Center, Lantai 2, Jl. Jend. Sudirman No. 71, Senayan, Kebayoran Baru, Jakarta Selatan DKI Jakarta",
+     "berkas": "G007__p2_ojk_peng22_cabut.txt",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG-22.PL.02.2025%20Pencabutan%20Izin%20Usaha%20Penyelenggara%20LPBBTI%20PT%20Ringan%20Teknologi%20Indonesia.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham Lufax dan Ping An Group (menurut youngster.id, mengutip keterangan OJK).",
+     "kutipan": "pemegang saham—yakni Lufax dan Ping An Group",
+     "berkas": "G007__p2_uji_f03e8d9e.txt",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "jenis_sumber": "media"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), menurut halaman pembanding duwitmu.",
+     "kutipan": "Ringan merupakan bagian dan anggota aktif dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "G007__p2_uji_be0f38a0.txt",
+     "url": "https://duwitmu.com/product-comparison/pinjaman-online/ringan",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "laporan_keuangan": {
+     "isi": "Bukan laporan keuangan publikasi. Neraca sementara tim likuidasi (30 Oktober 2025, menurut media): total aset Rp18,89 miliar, kas tunai Rp16,8 miliar, kewajiban Rp1 miliar, utang ke lender nol.",
+     "kutipan": "masih memiliki total aset Rp18,89 miliar—dengan Rp16,8 miliar di antaranya berupa kas tunai ... serta kewajiban yang hanya Rp1 miliar",
+     "berkas": "G007__p2_uji_f03e8d9e.txt",
+     "url": "https://youngster.id/news/features-news/kenapa-fintech-ringan-memilih-tutup-saat-masih-solven/",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "G007__p2_ojk_peng22_cabut.txt (tidak ada angka modal disetor)",
+     "G007__p2_uji_be0f38a0.txt (tidak ada angka modal)",
+     "G007__p2_uji_f03e8d9e.txt (tidak ada angka modal disetor)",
+     "arsip.py daftar ringan.co.id text/html (22 tangkapan; beranda 20200814161230 dan FAQ 20220529110820 dicoba, FAQ kosong saat diunduh, tidak ada laporan)",
+     "cari.py \"PT Ringan Teknologi Indonesia laporan keuangan\" (hasil: portal OJK, PitchBook, tidak ada angka modal yang bisa dikutip)"
+    ],
+    "kinerja_penyaluran": [
+     "G007__p2_uji_f03e8d9e.txt (tidak ada angka penyaluran Ringan, hanya TWP90 industri)",
+     "G007__p2_uji_be0f38a0.txt (tidak ada angka penyaluran)",
+     "arsip.py daftar ringan.co.id (tidak ada halaman statistik)",
+     "cari.py \"PT Ringan Teknologi Indonesia laporan keuangan\" (tidak ada hasil relevan)"
+    ],
+    "tkb90": [
+     "G007__p2_uji_f03e8d9e.txt (hanya TWP90 agregat industri, bukan TKB90 Ringan)",
+     "G007__p2_uji_be0f38a0.txt (tidak ada TKB90)",
+     "G007__p2_ojk_peng22_cabut.txt (tidak ada TKB90)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G007 \"ISO\" (tidak ada baris cocok)",
+     "G007__p2_uji_be0f38a0.txt (tidak ada sertifikasi)",
+     "G007__p2_uji_f03e8d9e.txt (tidak ada sertifikasi)"
+    ],
+    "mitra_kerja_sama": [
+     "G007__p2_uji_f03e8d9e.txt (hanya 'ekosistem captive market Lippo Group' dan akses teknologi Ping An, bukan kerja sama resmi yang bisa dikutip)",
+     "G007__p2_uji_be0f38a0.txt (tidak ada mitra kerja sama)",
+     "cari.py \"PT Ringan Teknologi Indonesia laporan keuangan\" (tidak ada hasil)"
+    ],
+    "kontak_pengaduan": [
+     "G007__p2_uji_be0f38a0.txt (ada alamat email layanan pelanggan, tetapi teksnya disamarkan [email protected] sehingga tidak bisa dikutip)",
+     "G007__p2_ojk_peng22_cabut.txt (hanya kontak OJK, bukan kontak Ringan)",
+     "arsip.py daftar ringan.co.id (tidak ada halaman kontak tersimpan)"
+    ]
+   },
+   "catatan": "Entitas gagal (izin dicabut OJK, KEP-17/D.06/2025, 24 April 2025, dikembalikan sukarela). Sumber resmi situs ringan.co.id hanya ada sebagai tangkapan Wayback yang tidak tersimpan. Angka dan profil diambil dari media (youngster.id) dan halaman pembanding pihak ketiga (duwitmu.com). Tahun berdiri dan kutipan biaya/kebijakan privasi memakai sumber non-resmi dan ditandai sebagai demikian."
+  },
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "fakta": {
+    "biaya": {
+     "isi": "Struktur beban perusahaan tahun 2025 (dalam jutaan rupiah): beban penjualan Rp90 juta, beban umum dan administrasi Rp15.777 juta, beban keuangan Rp3 juta. Biaya yang dibebankan kepada pengguna tidak dinyatakan.",
+     "kutipan": "Beban penjualan (90) Beban umum dan administrasi (15.777)",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan neto tahun 2025 sebesar Rp2.784 juta (dalam jutaan rupiah). Sumber pendapatan (bunga, biaya platform) tidak dirinci di situs.",
+     "kutipan": "Pendapatan neto 2.784",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Penagihan terhadap Peminjam dilakukan KlikA2C sesuai aturan yang berlaku. Asuransi atau mitigasi lain tidak disebut di situs.",
+     "kutipan": "Melakukan penagihan terhadap Peminjam, sesuai dengan aturan yang berlaku",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "KlikA2C berkomitmen tidak memperjual-belikan data pribadi pengguna dan menyimpan data pribadi minimal 5 tahun sesuai Permenkominfo 20/2016 (kebijakan privasi, pembaruan terakhir 5 Maret 2020).",
+     "kutipan": "KlikA2C berkomitmen untuk tidak memperjual-belikan Data Pribadi Anda kepada pihak manapun ... Penyimpanan Data Pribadi oleh KlikA2C adalah selama paling singkat 5 (lima) tahun",
+     "berkas": "S043__p2_privasi.txt",
+     "url": "https://klika2c.co.id/kebijakan-privasi",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Dewan Komisaris dan Direksi menurut situs: R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), Angela Oetama (Operational Director). Jumlah karyawan tidak tercantum.",
+     "kutipan": "Dewan Komisaris & Direksi R. Ananda Hamid Commisioner Yogi Romadhan Business Director Angela Oetama Operational Director",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Jakarta 10220.",
+     "kutipan": "Gedung Atria@Sudirman Lantai 15A, Jalan Jenderal Sudirman Nomor Kaveling 33A, Jakarta 10220",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham menurut situs: ICS Direct Lending Strategic Fund Pte Ltd 83,1%; Peter Djatmiko 8,5%; PT Penta Widjaja Investindo 3,4%; PT Praba Cipta Sarana 3,1%; PT Simian Technologies 1,9%.",
+     "kutipan": "ICS Direct Lending Strategic Fund Pte Ltd 83.1% Peter Djatmiko 8.5% PT. Penta Widjaja Investindo 3.4% PT. Praba Cipta Sarana 3.1% PT. Simian Technologies 1.9%",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Statistik di situs (data per 19 Desember 2026): total pinjaman tersalurkan Rp 47.727.220.000, jumlah pinjaman tersalurkan 55, jumlah pendana 9, jumlah peminjam 20; total outstanding pinjaman Rp 52.316.319.585,03. Periode tiap angka tidak dipisahkan jelas di situs.",
+     "kutipan": "Total Pinjaman Tersalurkan Rp 47.727.220.000 Jumlah Pinjaman Tersalurkan 55 Jumlah Pendana 9 Jumlah Peminjam 20",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Nomor telepon +62811303555 / +6281585630323 dan email support@klika2c.com (kontak resmi yang tercantum di situs).",
+     "kutipan": "Nomor Telpon: +62811303555 / +6281585630323 ... Email : support@klika2c.com",
+     "berkas": "S043__live_01.txt",
+     "url": "https://klika2c.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan posisi keuangan 31 Desember 2025 (dalam jutaan rupiah): total aset 19.402; ekuitas 16.366; total liabilitas 3.036. Laporan laba rugi 2025: pendapatan neto 2.784; rugi tahun berjalan (11.835). Situs memuat opini audit 2025.",
+     "kutipan": "Total aset 19.402 Ekuitas 16.366 ... Rugi tahun berjalan (11.835)",
+     "berkas": "S043__p2_tentang_kami.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tenor_dan_plafon",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S043__p2_tentang_kami.txt (tidak ada daftar wilayah layanan, hanya alamat kantor di Jakarta)",
+     "S043__live_01.txt, S043__live_02.txt, S043__p2_privasi.txt (tidak ada wilayah)",
+     "ambil.py S043 https://klika2c.co.id/riplay (kosong, 93 karakter, tidak tersimpan)"
+    ],
+    "tenor_dan_plafon": [
+     "S043__p2_tentang_kami.txt (hanya 'Nilai Pengembalian mulai dari 12,17% flat per tahun', tanpa tenor atau plafon)",
+     "S043__live_01.txt, S043__live_02.txt, S043__live_03.txt (tidak ada tenor atau plafon)",
+     "ambil.py S043 https://klika2c.co.id/riplay (kosong, tidak tersimpan)",
+     "ambil.py S043 https://klika2c.co.id/syarat-dan-ketentuan (dicoba, lihat catatan)"
+    ],
+    "tahun_berdiri": [
+     "S043__p2_tentang_kami.txt (hanya label 'Sejak Didirikan' tanpa tahun)",
+     "S043__tambahan_1.txt (metadata situs tanpa tahun)",
+     "periksa.py grep S043 'didirikan|berdiri' (tidak ada tahun berdiri; angka 2017 dan 2019 di data adalah nomor tanda terdaftar dan izin, bukan tahun berdiri)"
+    ],
+    "modal_disetor_aktual": [
+     "S043__p2_tentang_kami.txt (laporan posisi keuangan 2025 hanya memuat Ekuitas 16.366, tanpa baris modal disetor)",
+     "S043__p2_privasi.txt (tidak ada angka modal)"
+    ],
+    "tkb90": [
+     "S043__p2_tentang_kami.txt (statistik 'Lancar 89,44%' adalah kualitas pinjaman, bukan TKB90)",
+     "periksa.py grep S043 'TKB|90 hari' (tidak ada baris cocok)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S043 'ISO|sertifikasi' (tidak ada baris cocok di 8 berkas)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S043__p2_tentang_kami.txt (label 'Anggota:' tanpa nama asosiasi)",
+     "S043__p2_privasi.txt (AFPI/FDC hanya disebut sebagai pihak penerima data, bukan keanggotaan)"
+    ],
+    "mitra_kerja_sama": [
+     "S043__p2_tentang_kami.txt (hanya peran 'Mitra' tanpa nama mitra)",
+     "S043__live_01.txt (tidak ada nama mitra)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-87/D.05/2019). Sumber utama situs resmi klika2c.co.id (tentang-kami, kebijakan privasi, beranda). Halaman RIPLAY dan syarat-dan-ketentuan tidak tersimpan (unduhan kosong), sehingga biaya, tenor, dan plafon belum bisa dikutip dari RIPLAY. Tangkapan Wayback 20260814145403 tercatat di profil tetapi tidak diunduh."
+  },
+  {
+   "kode": "G011",
+   "nama_pt": "PT BBX Digital Teknologi",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam diminta memberikan rincian pribadi, termasuk foto KTP dan foto diri; pengajuan dianalisis dengan sistem credit-scoring (halaman depan situs, arsip Wayback 2021).",
+     "kutipan": "Kami akan meminta Anda untuk memberikan beberapa rincian pribadi, termasuk foto ktp dan foto diri",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pinjaman ditetapkan minimal Rp800.000 sampai Rp10.000.000 dengan jangka waktu 3, 6, dan 12 bulan (FAQ situs, arsip Wayback 2021).",
+     "kutipan": "BBX Fintech akan menetapkan pinjaman dengan minimal Rp.800.000 sampai Rp.10.000.000 dan dengan jangka waktu 3,6,12 bulan",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Mayapada Tower 1 Lt 11, Jl. Jend. Sudirman Kav 28, Jakarta Selatan (halaman Hubungi Kami, arsip Wayback 2021).",
+     "kutipan": "Mayapada Tower 1 Lt 11 Jl. Jend Sudirman Kav 28 Jakarta Selatan",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Angka di halaman depan (arsip Wayback 2021): total akumulasi pinjaman Rp6,2 miliar; akumulasi pinjaman 2021 Rp1,6 miliar; total outstanding Rp2,3 miliar; jumlah akumulasi borrower 115,6 ribu.",
+     "kutipan": "Total Akumulasi Pinjaman Rp. 6.2 M Akumulasi Pinjaman (2021) Rp. 1.6 M Total Outstanding Rp. 2.3 M Jumlah Akumulasi Borrower 115.6 rb",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Halaman depan (arsip Wayback 2021) menampilkan TKB90 100%, dengan rumus TKB90 = 100% - NPL90.",
+     "kutipan": "TKB90 100% Total Akumulasi Pinjaman",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "sertifikasi": {
+     "isi": "Tersertifikasi ISO 27001 (halaman depan, arsip Wayback 2021).",
+     "kutipan": "Tersertifikasi ISO 27001",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Telah tergabung dalam Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) (halaman mobile aboutus, arsip Wayback 2021).",
+     "kutipan": "BBX Fintech juga telah tergabung dalam Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "G011__mobile_aboutus.txt",
+     "url": "https://web.archive.org/web/20211206092821/https://bbxfintech.co.id/mobile/aboutus",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Rekening dana lender (RDL) dibuat dan bekerja sama dengan BNI; seluruh lalu lintas pendanaan dikelola bersama bank rekanan (FAQ situs, arsip Wayback 2021).",
+     "kutipan": "menggunakan RDL (Rekening Dana Lender) yang dibuat dan bekerjasama dengan BNI",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon 021-521-4266, WhatsApp 081-806-762-762, dan email customer.service@bbxfintech.co.id (halaman Hubungi Kami, arsip Wayback 2021).",
+     "kutipan": "No Telepon: 021-521-4266 Whatsapp: 081-806-762-762 Email: customer.service @ bbxfintech.co.id",
+     "berkas": "G011_pt_bbx_digital_teknologi.txt",
+     "url": "https://web.archive.org/web/20210924185547/https://bbxfintech.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan posisi keuangan 31 Desember 2020 (jutaan rupiah): total aset 3.009 (aset lancar 3.007); liabilitas 714; ekuitas 2.295. Laba rugi 2020: pendapatan 928; beban 1.041; lain-lain 5; rugi komprehensif 118. Opini audit 2020: wajar tanpa pengecualian.",
+     "kutipan": "Laporan Posisi Keuangan Per 31 Desember 2020 (Dalam Jutaan Rupiah) Asset Asset Lancar 3,007 ... Pendapatan 928 Beban 1,041 Lain-lain 5 Rugi Komprehensif 118",
+     "berkas": "G011__mobile_aboutus.txt",
+     "url": "https://web.archive.org/web/20211206092821/https://bbxfintech.co.id/mobile/aboutus",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "riwayat_perusahaan": {
+     "isi": "PT BBX Digital Teknologi tercantum di Direktori OJK sejak edisi 20 Desember 2019 dengan surat S-722/NB.213/2019 (tanda terdaftar). Tidak lagi tercantum sejak edisi 8 September 2021; edisi terakhir yang memuatnya 2 September 2021. Newall (pihak ketiga) tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 8 September 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+     "berkas": "G011__p2_newall.txt",
+     "url": "https://newall.network/cek-pinjol-legal/bbxdigitalteknologi/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G011_pt_bbx_digital_teknologi.txt (tidak ada daftar wilayah layanan, hanya alamat kantor Jakarta)",
+     "G011__mobile_aboutus.txt (tidak ada wilayah)",
+     "G011__p2_newall.txt (tidak ada wilayah)",
+     "G011__p2_companyhouse.txt (tidak ada wilayah layanan)",
+     "cari.py \"PT BBX Digital Teknologi dicabut OJK\" (tidak ada hasil wilayah)"
+    ],
+    "tahun_berdiri": [
+     "G011__mobile_aboutus.txt (tidak ada tahun berdiri)",
+     "G011_pt_bbx_digital_teknologi.txt (hanya tahun lahir pendiri 1977 dan tanggal daftar OJK 2019, bukan tahun berdiri)",
+     "G011__p2_companyhouse.txt (tidak memuat tanggal pendirian yang bisa dikutip)",
+     "G011__p2_newall.txt (edisi pertama Direktori 20 Desember 2019, bukan tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "G011__mobile_aboutus.txt (tidak ada)",
+     "G011_pt_bbx_digital_teknologi.txt (tidak ada daftar pemegang saham)",
+     "G011__p2_companyhouse.txt (bagian pemegang saham hanya ada di laporan berbayar, tanpa data)",
+     "cari.py \"BBX Fintech pinjaman online OJK tanda terdaftar berakhir\" (hasil companyhouse.id dan newall, tidak ada data pemegang saham gratis)"
+    ],
+    "modal_disetor_aktual": [
+     "G011__mobile_aboutus.txt (laporan posisi keuangan 2020 tanpa baris modal disetor, hanya Ekuitas 2.295)",
+     "G011_pt_bbx_digital_teknologi.txt (tidak ada angka modal)",
+     "G011__p2_companyhouse.txt (tidak ada modal disetor)"
+    ]
+   },
+   "catatan": "Entitas gagal (tanda terdaftar berakhir sebelum izin usaha). Situs resmi hanya tersedia sebagai arsip Wayback 2021 (berkas entitas dan mobile aboutus). Sumber lain: Newall (riwayat OJK, pihak ketiga) dan companyhouse.id (profil registrasi, sebagian berbayar). Angka 2020 adalah angka terakhir yang tersedia. Tidak ditemukan pengumuman OJK tentang alasan keluar."
+  },
+  {
+   "kode": "G025",
+   "nama_pt": "PT Jayindo Fintek Pratama",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Plaza Kuningan, Unit 605 Menara Selatan, Jalan H.R. Rasuna Said Kav. C 11-14, Karet Kuningan, Setiabudi, Jakarta 12940 (halaman hubungi kami, arsip Wayback 2020).",
+     "kutipan": "Plaza Kuningan, Unit 605 Menara Selatan Jalan H.R. Rasuna Said Kav. C 11-14 Karet Kuningan ,Setiabudi Jakarta 12940-Indonesia",
+     "berkas": "G025__contactus_html.txt",
+     "url": "https://web.archive.org/web/20200813050755/http://jayindo.id/contactUs.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Nomor HP 0812-1399-3739 (hanya panggilan) dan email info.solusikita@gmail.com (halaman hubungi kami, arsip Wayback 2020). Email memakai domain gmail, bukan domain perusahaan.",
+     "kutipan": "No. HP 0812-1399-3739( call only ) Email info.solusikita@gmail.com",
+     "berkas": "G025__contactus_html.txt",
+     "url": "https://web.archive.org/web/20200813050755/http://jayindo.id/contactUs.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan pada tahun 2018 (profil LinkedIn perusahaan, diunduh 2026).",
+     "kutipan": "Didirikan pada tahun 2018, Jayindo merupakan sebuah platform keuangan berbasis internet",
+     "berkas": "G025__p2_linkedin.txt",
+     "url": "https://id.linkedin.com/company/pt-jayindo-fintek-pratama-solusikita",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G025__borrow_html.txt (tidak ada daftar wilayah layanan)",
+     "G025__english_team_html.txt (hanya frasa 'offline lending business in many cities' tanpa nama kota, tidak dikutip)",
+     "G025__p2_linkedin.txt (hanya lokasi kantor Jakarta Selatan)",
+     "G025__p2_companyhouse.txt (hanya kota kantor)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\" (tidak ada daftar wilayah)"
+    ],
+    "pendapatan": [
+     "G025__borrow_html.txt (tidak ada sumber pendapatan)",
+     "G025__contactus_html.txt (tidak ada)",
+     "G025__p2_ojk_direktori_20des2019.txt dan G025__p2_ojk_direktori_27jul2021.txt (hanya daftar status, tanpa data keuangan)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\" (tidak ada hasil relevan)"
+    ],
+    "biaya": [
+     "G025__borrow_html.txt (tidak ada struktur biaya; label 'Perhitungan' tanpa isi)",
+     "G025__contactus_html.txt (tidak ada)",
+     "G025__p2_ojk_direktori_27jul2021.txt (tidak ada biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "G025__borrow_html.txt (label 'Jumlah pinjaman' dan 'Tenor' tanpa nilai)",
+     "G025__english_team_html.txt dan G025__team_html.txt (tidak ada)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\" (tidak ada tenor atau plafon)"
+    ],
+    "pemegang_saham": [
+     "G025__team_html.txt dan G025__english_team_html.txt (hanya nama komisaris dan direksi, tanpa pemegang saham)",
+     "G025__p2_companyhouse.txt (bagian 'Shareholder Data' tidak tampil di halaman gratis)"
+    ],
+    "modal_disetor_aktual": [
+     "G025__p2_companyhouse.txt (tidak ada angka modal)",
+     "G025__p2_linkedin.txt (tidak ada angka modal)",
+     "G025__p2_ojk_direktori_27jul2021.txt (daftar status, tanpa modal)"
+    ],
+    "kinerja_penyaluran": [
+     "G025__borrow_html.txt (tidak ada angka penyaluran)",
+     "G025__p2_linkedin.txt (tidak ada angka penyaluran)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\" (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G025 atau baca seluruh berkas G025 (tidak ada ISO atau sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "seluruh berkas G025 (tidak ada keanggotaan asosiasi)",
+     "G025__p2_linkedin.txt (tidak ada AFPI)"
+    ],
+    "mitra_kerja_sama": [
+     "seluruh berkas G025 (tidak ada mitra kerja sama)"
+    ],
+    "laporan_keuangan": [
+     "seluruh berkas G025 (tidak ada laporan keuangan)",
+     "G025__p2_companyhouse.txt (tidak ada angka keuangan gratis)",
+     "cari.py \"PT Jayindo Fintek Pratama SolusiKita\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Entitas gagal (tanda terdaftar 20 Desember 2019; OJK membatalkan tanda bukti terdaftar pada Juli 2021, lihat G025__p2_ojk_direktori_27jul2021.txt, sudah tercatat di isian_sudah_ada). Situs jayindo.id tidak tersedia sebagai Wayback yang bisa diunduh. Profil LinkedIn dan companyhouse.id dipakai sebagai sumber pihak ketiga."
+  },
+  {
+   "kode": "S056",
+   "nama_pt": "PT Tri Digi Fin",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya platform dibebankan kepada borrower sekali per pinjaman, dipotong langsung saat pencairan. Penalty keterlambatan dibebankan sejak hari pertama keterlambatan (halaman Biaya-Biaya, arsip Wayback 28 Mei 2023). Besaran angka tidak tercantum.",
+     "kutipan": "Biaya yang dibebankan kepada borrower ketika pinjaman disetujui, dibayarkan pada saat pencairan dana pinjaman yang dipotong langsung ... Biaya yang dibebankan pada borrower ketika keterlambatan pembayaran pinjaman terjadi",
+     "berkas": "S056__p2_wb_20230528_biaya.txt",
+     "url": "https://web.archive.org/web/20230528064417/https://kreditpro.id/biaya-biaya",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Laporan laba rugi di halaman Laporan-laporan (arsip Wayback 28 Mei 2023) mencantumkan pendapatan Rp14.974.240.000 untuk tahun buku 2022. Angka ini tidak konsisten dengan satuan jutaan yang tertulis, dan sumber pendapatan (bunga atau biaya platform) tidak dirinci.",
+     "kutipan": "Pendapatan Rp14.974.240.000",
+     "berkas": "S056__p2_wb_20230528_profil.txt",
+     "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Kerja sama dengan Bank DBS Indonesia untuk pembiayaan rantai pasok ekosistem UMKM, diumumkan 14 Februari 2023 (siaran pers DBS).",
+     "kutipan": "DBS Bank Ltd (DBS) dan Bank DBS Indonesia bekerja sama dengan KreditPro (PT. Tri Digi Fin)",
+     "berkas": "S056__p2_dbs.txt",
+     "url": "https://www.dbs.com/newsroom/DBS_dan_KreditPro_Dorong_Pertumbuhan_UMKM",
+     "jenis_sumber": "media"
+    },
+    "laporan_keuangan": {
+     "isi": "Laba rugi tahun buku 31 Desember 2022 (dalam tampilan situs): pendapatan Rp14.974.240.000; beban operasional Rp2.276.092; laba/rugi Rp2.276.092. Angka ini berupa ringkasan laporan inhouse di situs, bukan laporan audit, dan satuannya tidak konsisten.",
+     "kutipan": "Akumulasi untuk Tahun yang Berakhir Pada tanggal 31 Desember 2022 (dalam jutaan Rupiah) Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092 Laba/Rugi Rp2.276.092",
+     "berkas": "S056__p2_wb_20230528_profil.txt",
+     "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "grep S056 seluruh berkas (tidak ada tahun berdiri PT Tri Digi Fin; 'Berdiri sejak 2017' di S056__p2_dbs.txt merujuk ke DigiAsia, bukan PT Tri Digi Fin)",
+     "S056__p2_wb_20230528_profil.txt (tidak ada tahun berdiri)",
+     "cari.py \"PT Tri Digi Fin KreditPro didirikan\" (hasil bisalunas, companiesfacts, companyhouse; tidak ada tahun berdiri yang bisa dikutip dari hasil pencarian)"
+    ],
+    "modal_disetor_aktual": [
+     "S056__p2_wb_20230528_profil.txt (hanya 'Modal Sendiri/Modal Disetor 112%', rasio dan bukan nominal)",
+     "cari.py \"PT Tri Digi Fin KreditPro didirikan\" (companiesfacts.id memuat struktur modal, belum diunduh)"
+    ],
+    "kinerja_penyaluran": [
+     "S056__p2_wb_20230528_profil.txt (tidak ada angka penyaluran)",
+     "S056__p2_wb_20230528_biaya.txt (tidak ada angka penyaluran)",
+     "S056__p2_dbs.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "grep S056 'ISO|sertifikasi' (tidak ada baris cocok di 6 berkas)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S056 'AFPI|asosiasi' (tidak ada baris cocok di 6 berkas)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-130/D.05/2019). Halaman situs kreditpro.id diambil dari arsip Wayback 28 Mei 2023. Angka laba rugi 2022 pada situs tidak konsisten satuannya dan label laporan posisi keuangan (beban 200.000.000, hutang 4.969.130) tidak dipakai karena membingungkan. Situs RIPLAY tidak ditemukan dalam berkas."
+  },
+  {
+   "kode": "S085",
+   "nama_pt": "PT Intekno Raya",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Pendapatan neto tahun 2023 sebesar Rp22.102.301, dibandingkan Rp2.507.498.899 untuk 2022 (disajikan kembali), menurut laporan keuangan 2023 (hasil OCR PDF resmi). Sumber pendapatan tidak dirinci.",
+     "kutipan": "Pendapatan neto 22.102.301",
+     "berkas": "S085__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20250504001815/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "biaya": {
+     "isi": "Beban umum dan administrasi tahun 2023 sebesar Rp4.672.238.966 (2022 disajikan kembali Rp4.692.340.367), menurut laporan keuangan 2023 (hasil OCR; tanda kurung pada angka diduga salah baca OCR). Biaya yang dibebankan kepada pengguna tidak dinyatakan.",
+     "kutipan": "administrasi 4.672.238.966) 15 4.692.340.367)",
+     "berkas": "S085__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20250504001815/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal saham tercatat Rp28.000.000.000 pada 31 Desember 2022 dan Rp18.000.000.000 pada 31 Desember 2021, menurut laporan keuangan 2022 (hasil OCR PDF resmi, audit KAP Budiandru dan Rekan).",
+     "kutipan": "Modal saham 28.000.000.000 18.000.000.000",
+     "berkas": "S085__r3_dok_lk_2_ocr.txt",
+     "url": "https://web.archive.org/web/20250503041305/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2023 (hasil OCR PDF resmi, audit KAP Suharli, Sugiharto & Rekan): jumlah aset Rp7.739.753.697; rugi tahun berjalan Rp4.960.486.258; defisit Rp23.867.103.198. Auditor memberi opini wajar dengan paragraf ketidakpastian material kelangsungan usaha.",
+     "kutipan": "JUMLAH ASET 7.739.753.697 9.173.217.745 2.555.613.885 ... Rugi Tahun Berjalan 4.960.486.258) 3.386.406.529)",
+     "berkas": "S085__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20250504001815/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S085__r3_dok_lk_1_ocr.txt (hanya kata 'Pemegang Saham' sebagai pihak penerima laporan auditor, tanpa daftar nama dan persentase)",
+     "S085__r3_dok_lk_2_ocr.txt (tidak ada daftar pemegang saham)",
+     "seluruh berkas S085 dibaca (tidak ada daftar pemegang saham)"
+    ],
+    "tkb90": [
+     "S085__live_01.txt (bagian 'Kualitas Pendanaan' tidak menampilkan angka TKB90 pada teks yang tersimpan)",
+     "S085__about_html.txt (tidak ada TKB90)",
+     "seluruh berkas S085 dibaca (tidak ada angka TKB90)"
+    ],
+    "sertifikasi": [
+     "seluruh berkas S085 dibaca (tidak ada ISO atau sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "seluruh berkas S085 dibaca (tidak ada AFPI atau keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "seluruh berkas S085 dibaca (tidak ada mitra kerja sama yang bisa dikutip)",
+     "S085__live_01.txt (hanya 'Pendana' dan 'Peminjam' sebagai pihak, tanpa nama mitra)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-48/D.05/2020). Laporan keuangan 2022 dan 2023 berupa PDF yang disimpan sebagai hasil OCR (Windows OCR), jadi beberapa angka mungkin salah baca, dan kutipan diambil apa adanya dari teks OCR. Laporan 2022 memakai opini wajar dengan pengecualian; laporan 2023 memakai opini wajar dengan paragraf ketidakpastian material. Angka pendapatan 2023 dan 2022 tidak sebanding, dan tercatat seperti itu."
+  },
+  {
+   "kode": "S012",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Biaya dalam pinjaman (RIPLAY): biaya cadangan provisi, biaya suku bunga, biaya layanan, biaya mitigasi risiko, dan PPN. Manfaat ekonomi maksimal 0,3% flat per hari untuk tenor 180 hari atau kurang, dan 0,2% per hari untuk tenor lebih dari 180 hari. Denda keterlambatan maksimal 0,3% per hari untuk tenor kurang dari 6 bulan dan 0,2% per hari untuk tenor 6 bulan atau lebih.",
+     "kutipan": "Biaya Cadangan Provisi Biaya Suku Bunga Biaya Layanan Biaya Mitigasi Risiko Biaya PPN ... Biaya denda keterlambatan mengikuti tenor pinjaman: untuk tenor kurang dari 6 bulan sebesar maksimal 0.3% per hari",
+     "berkas": "S012__live_08.txt",
+     "url": "https://www.rupiahcepat.co.id/riplay/index.html",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Situs menyatakan data pengguna tersimpan sesuai standar internasional ISO 27001. Ini klaim situs; sertifikat itu sendiri tidak ditunjukkan dalam berkas.",
+     "kutipan": "Rupiah Cepat menjamin bahwa data kamu tersimpan dengan aman sesuai dengan standar internasional ISO 27001",
+     "berkas": "S012__live_01.txt",
+     "url": "https://www.rupiahcepat.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "seluruh berkas S012 dibaca (tidak ada nominal modal disetor; 'modal' hanya muncul sebagai 'Modal Usaha')",
+     "S012__about.txt (hanya struktur pemegang saham tanpa nominal modal)"
+    ],
+    "kinerja_penyaluran": [
+     "seluruh berkas S012 dibaca (tidak ada angka total penyaluran pinjaman)",
+     "S012__live_01.txt (hanya batas pinjaman dan contoh cicilan, bukan kinerja penyaluran)",
+     "S012__live_08.txt (hanya 'Nominal batas pinjaman tersedia mulai dari Rp 200.000,- hingga Rp 200.000.000,-', bukan kinerja)"
+    ],
+    "tkb90": [
+     "S012__riplay_index_html.txt (definisi TKB0, TKB30, TKB60, TKB90 ada, tetapi nilai 'TKB90 =' kosong di teks tersimpan)",
+     "S012__about_index_html.txt (daftar 'TKB90 =' tanpa angka)",
+     "S012__privacy.txt (daftar 'TKB90 =' tanpa angka)",
+     "S012__live_08.txt (RIPLAY tanpa angka TKB)"
+    ],
+    "mitra_kerja_sama": [
+     "S012__live_01.txt (bagian 'Mitra Dan Bagian Dari' tanpa daftar nama mitra; 'AFPI & HIPMI Bali' hanya disebut pada kegiatan)",
+     "S012__about.txt (hanya 'mitra RupiahCepat' secara umum)"
+    ],
+    "laporan_keuangan": [
+     "S012__about.txt dan S012__about_index_html.txt (hanya tautan 'Laporan keuangan' tanpa isi angka)",
+     "arsip.py daftar rupiahcepat.co.id \"laporan|keuangan|financial|audit|\\.pdf\" (2 PDF: ppp2023-2024.pdf dan ppp2023-2025.pdf)",
+     "arsip.py ambil S012 20260715221833 https://rupiahcepat.co.id/pdf/ppp2023-2025.pdf (tersimpan S012__p2_wb_20260715_ppp2025.txt, isinya rekap pengaduan, bukan laporan keuangan)",
+     "seluruh berkas S012 dibaca (tidak ada laporan keuangan yang tersimpan)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-132/D.05/2019). Halaman RIPLAY tersimpan (S012__live_08.txt, S012__riplay_index_html.txt). Laporan keuangan tidak ditemukan di arsip; PDF ppp2023-2024 belum diunduh (polanya sama dengan ppp2023-2025, yang berisi rekap pengaduan, tetapi isinya belum diperiksa)."
+  },
+  {
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S013__live_01.txt, S013__live_02.txt, S013__live_03.txt (hanya alamat kantor operasional Jakarta Selatan; tidak ada daftar wilayah layanan)",
+     "grep S013 'wilayah|seluruh Indonesia|provinsi|Jawa|Sumatera|kota' (hanya alamat dan kata umum, tidak ada wilayah layanan)"
+    ],
+    "tahun_berdiri": [
+     "S013__live_01.txt (hanya label 'Sejak Berdiri' tanpa tahun)",
+     "S013__live_04.txt (profil perusahaan tanpa tahun berdiri)",
+     "cari.py \"PT Piranti Alphabet Perkasa PAPITUPI Syariah didirikan\" (hasil companyhouse.id, newall, legalkah.id; tidak diunduh karena hanya memuat nomor izin)"
+    ],
+    "pemegang_saham": [
+     "S013__live_04.txt dan S013__live_05.txt (hanya nama dewan komisaris, direksi, dan DPS, tanpa pemegang saham)",
+     "arsip.py daftar papitupisyariah.com (0 tangkapan)",
+     "cari.py \"PT Piranti Alphabet Perkasa PAPITUPI Syariah didirikan\" (companyhouse.id memuat data pemegang saham hanya di laporan berbayar)"
+    ],
+    "modal_disetor_aktual": [
+     "S013__live_04.txt dan S013__live_05.txt (tidak ada angka modal)",
+     "arsip.py daftar papitupisyariah.com \"laporan|keuangan|financial|audit|\\.pdf|profil\" (0 tangkapan, PDF laporan keuangan tidak bisa diunduh)"
+    ],
+    "sertifikasi": [
+     "S013__live_04.txt dan S013__live_05.txt (hanya label 'Tersertifikasi' dengan logo tanpa nama lembaga atau nomor)",
+     "grep S013 'ISO|sertifikat' (tidak ada nama sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S013__live_04.txt dan S013__live_05.txt (hanya label 'Anggota dari' dengan logo tanpa nama asosiasi)",
+     "grep S013 'AFPI|asosiasi' (tidak ada nama asosiasi)"
+    ],
+    "laporan_keuangan": [
+     "S013__live_05.txt (daftar judul 'Laporan Keuangan Audited PAPITUPI Syariah 2022, 2023, 2024, 2025' tanpa angka; tautan PDF tidak tersimpan)",
+     "arsip.py daftar papitupisyariah.com \"laporan|keuangan|financial|audit|\\.pdf|profil\" (0 tangkapan)",
+     "S013__live_04.txt (tidak ada angka keuangan)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-90/D.05/2021; syariah). Halaman laporan keuangan di situs hanya memuat judul, tanpa angka. Tidak ada tangkapan Wayback untuk situs papitupisyariah.com. Sebagian besar isi tambahan belum tersedia di sumber publik yang bisa diunduh."
+  },
+  {
+   "kode": "S024",
+   "nama_pt": "PT Harapan Fintech Indonesia",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Menurut situs: Change International Leasing Co Ltd (Hongkong) memiliki 85% saham; I Dewa Gde Suthapa (komisaris) memiliki 15%.",
+     "kutipan": "CIL Memiliki saham 85% pada Klik Kami ... Memiliki saham 15% pada Klik Kami",
+     "berkas": "S024__about.txt",
+     "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Kebijakan SMKI perusahaan menyebut pemenuhan persyaratan SMKI berdasarkan standar ISO 27001:2013. Ini pernyataan kebijakan, bukan sertifikat yang ditunjukkan.",
+     "kutipan": "berdasarkan standar ISO 27001:2013",
+     "berkas": "S024__about.txt",
+     "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan 31 Desember 2025 (PDF audit di situs): jumlah aset Rp38.358.268.630; pendapatan usaha Rp90.527.111.108; laba tahun berjalan Rp5.064.490.009; jumlah ekuitas Rp34.393.977.053. Pembanding 31 Desember 2024: jumlah aset Rp41.584.784.813; laba tahun berjalan Rp5.055.603.486.",
+     "kutipan": "JUMLAH ASET 38.358.268.630 ... PENDAPATAN USAHA 90.527.111.108 ... LABA TAHUN BERJALAN 5.064.490.009 ... JUMLAH EKUITAS 34.393.977.053",
+     "berkas": "S024__live_pdf_03.txt",
+     "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S024__live_01.txt dan S024__about.txt (tidak ada angka penyaluran)",
+     "grep S024 'penyaluran|tersalurkan' (tidak ada baris cocok)",
+     "S024__live_pdf_01.txt sampai S024__live_pdf_03.txt (laporan audit, tidak memuat angka penyaluran pinjaman)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S024 'AFPI|asosiasi' (tidak ada baris cocok)",
+     "S024__about.txt dan S024__contact.txt (tidak ada nama asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "S024__about.txt dan S024__contact.txt (hanya judul 'Mitra Kami' tanpa daftar nama mitra)",
+     "S024__live_01.txt (tidak ada nama mitra)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-31/D.05/2021). Laporan keuangan diambil dari PDF audit 2025 yang diunggah di situs (LapAuditHFIWeb2025.pdf). Situs menyebut laporan keuangan 2020 juga, tetapi PDF 2020 tidak tersimpan. Perusahaan ini memakai nama 'Klik Kami' di situs."
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S028__live_01.txt (label 'Total Pendanaan Sejak Berdiri' tanpa tahun)",
+     "S028__about_us.txt (tidak ada tahun berdiri)",
+     "S028__lender.txt dan S028__borrower.txt (tidak ada tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "S028__about_us.txt (judul 'Profil Direksi, Komisaris dan Pemegang Saham' tanpa daftar pemegang saham; hanya Serli Khong sebagai direktur dan Alex Susanto sebagai komisaris)",
+     "S028__live_01.txt (label 'Pemegang Saham' tanpa isi)",
+     "cari.py \"PT Pinjaman Kemakmuran Rakyat klikUMKM pemegang saham laporan keuangan\" (companyhouse.id menawarkan data pemegang saham hanya di laporan berbayar)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas S028 dibaca (tidak ada angka modal disetor)",
+     "S028__live_01.txt (hanya angka pendanaan, bukan modal)"
+    ],
+    "tkb90": [
+     "periksa Select-String S028 'TKB|Tingkat Keberhasilan|NPL' (tidak ada baris cocok di 12 berkas S028)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S028__lender.txt dan S028__borrower.txt (menyebut 'naungan asosiasi' dan 'Bekerja Sama dengan Asosiasi' tanpa nama asosiasi)",
+     "S028__live_01.txt (label 'Anggota dari' dengan logo tanpa nama)"
+    ],
+    "laporan_keuangan": [
+     "S028__about_us.txt dan S028__live_01.txt (tautan 'Laporan Keuangan Tahunan 2025 Audited' serta Neraca, Laba Rugi, dan Laporan Auditor Independen tanpa angka tersimpan)",
+     "arsip.py daftar klikumkm.co.id \"laporan|keuangan|financial|audit|\\.pdf|pdf|file/\" (0 tangkapan)",
+     "cari.py \"PT Pinjaman Kemakmuran Rakyat klikUMKM pemegang saham laporan keuangan\" (tidak ada laporan keuangan yang bisa diunduh)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-13/D.05/2021). Situs memuat profil direksi dan komisaris, tetapi tidak memuat angka kepemilikan, modal, atau laporan keuangan dalam teks yang tersimpan. Halaman laporan keuangan di situs memakai tab tertutup tanpa angka tersimpan."
+  },
+  {
+   "kode": "S052",
+   "nama_pt": "PT Sejahtera Sama Kita",
+   "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Mitra SamaKita adalah perusahaan tempat calon peminjam bekerja, yang memiliki perjanjian kerja sama dengan SamaKita dan menjamin status karyawan calon peminjam (FAQ situs). Situs tidak memuat daftar nama mitra.",
+     "kutipan": "Mitra SamaKita merupakan perusahaan yang melakukan perjanjian kerja sama dengan SamaKita dalam layanan pinjam meminjam uang berbasis teknologi informasi",
+     "berkas": "S052__faq_html.txt",
+     "url": "https://web.archive.org/web/20191127131134/http://samakita.co.id:80/faq.html",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S052__live_01.txt (label 'SEJAK BERDIRI' tanpa tahun)",
+     "S052__about3_php.txt dan S052__live_02.txt (tertulis 'didirikan oleh tim' tanpa tahun)",
+     "S052__faq_html.txt (tidak ada tahun berdiri)"
+    ],
+    "tkb90": [
+     "Select-String S052 'TKB|Tingkat Keberhasilan' (tidak ada baris cocok di 40 berkas S052)"
+    ],
+    "laporan_keuangan": [
+     "S052__live_pdf_02_ocr.txt sampai S052__live_pdf_04_ocr.txt dan S052__live_pdf_06.txt (teks PDF tersebar: label dan angka tidak berurutan, sehingga tahun kolom tidak bisa dipastikan dan tidak dikutip)",
+     "S052__live_pdf_07.txt (176 byte, tidak terbaca sebagai laporan 2025)",
+     "S052__live_05.txt (hanya tautan laporan 2022-2025 tanpa angka)",
+     "S052__r3_dok_riplay_1.txt dan S052__r3_dok_riplay_2.txt (dokumen RIPLAY, tidak memuat laporan keuangan)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-95/D.05/2021). Laporan audit 2020 sampai 2024 tersimpan sebagai PDF dan hasil OCR. Angka laporan keuangan tidak dikutip karena urutan kolom pada teks PDF tidak bisa dipastikan. Tahun berdiri tidak tercantum. Angka kinerja penyaluran sudah ada di isian_sudah_ada."
+  },
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "grep S088 'didirikan|berdiri|Berdiri' (hanya kalimat badan hukum tanpa tahun, dan label 'Tanggal Berdiri' di formulir daftar_lender dan daftar_borrower)",
+     "S088__live_01.txt (tidak ada tahun berdiri)"
+    ],
+    "kinerja_penyaluran": [
+     "S088__live_01.txt (bagian 'Data Terkini' menampilkan total pinjaman dan penerima dana sebagai '—', dimuat dari sistem)",
+     "S088__live_02.txt (blok 'Total Penyaluran Dana' dan 'Akumulasi sejak berdiri' bernilai '—' pada teks tersimpan)"
+    ],
+    "tkb90": [
+     "S088__live_02.txt (TKB90 'Per Des 2026' bernilai '—' pada teks tersimpan)",
+     "S088__live_04.txt (hanya rumus 'TKB90= 100% - TWP90' tanpa nilai)",
+     "S088__live_10.txt (label 'TKB: %' tanpa nilai)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S088 'AFPI|asosiasi|Asosiasi' (tidak ada nama asosiasi)",
+     "S088__live_01.txt (hanya kerja sama dengan Nusumma Jatim sejak 2021, bukan keanggotaan asosiasi)"
+    ]
+   },
+   "catatan": "Entitas sukses (berizin OJK, KEP-51/D.05/2021). Situs mengambil data kinerja secara dinamis, sehingga angka tidak tersimpan pada teks. Laporan keuangan tahunan 2019 sampai 2025 tersimpan sebagai PDF dan sudah tercantum di isian_sudah_ada; belum dibuat versi _lengkap."
+  }
+ ]
+}

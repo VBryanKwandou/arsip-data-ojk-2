@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-019
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pemberi dana (lender) yang aktif di platform peer-to-peer lending.
+
+Calon pelanggan awal: Pemilik dana menganggur yang bingung memanfaatkannya secara optimal.
+
+Produk: [produk]: aplikasi [platform] daring terpercaya.
+
+Layanan: [platform] daring terpercaya melalui aplikasi [produk].
+
+Saluran: Aplikasi [produk] di Google Play Store dan App Store.
+
+Wilayah: Pemohon harus berdomisili di Indonesia; platform diposisikan untuk inklusi keuangan di Indonesia (cakupan provinsi tidak dirinci).
+
+Jenis pendanaan: Artikel platform menyebut penggunaan pinjaman untuk kebutuhan mendesak (biaya kesehatan, modal usaha, pelunasan utang) dan modal usaha kecil atau UMKM.
+
+Sumber pendapatan: Pendapatan dari peminjam: bunga maksimal 0,3% per hari (POJK 40/2024), biaya administrasi dipotong di muka saat pencairan, denda keterlambatan maksimal 0,3% per hari, biaya insidental pelunasan dipercepat 12%-20% (diskon tersedia). Total manfaat ekonomi tidak melebihi 100% dari nominal pencairan (SEOJK 19/SEOJK.06/2025). Contoh simulasi: pokok Rp1.100.000, biaya administrasi Rp32.967, tenor 180 hari.
+
+Struktur biaya: Biaya menurut RIPLAY [platform] Fintech 2026: biaya administrasi dipotong di muka saat pencairan (pokok pinjaman dikurangi biaya jasa dan pajak); denda keterlambatan maksimal 0,3% per hari dari jumlah tertunggak; biaya insidental pelunasan dipercepat 12% sampai 20%, dengan diskon pelunasan sebelum jatuh tempo.
+
+Tenor dan plafon: Pinjaman daring tanpa jaminan dengan plafon hingga Rp 48.000.000. Tenor tidak disebut dalam sumber.
+
+Penanganan gagal bayar: [produk] menyediakan fitur untuk lender yang ingin menyalurkan dana tanpa khawatir risiko borrower telat bayar.
+
+Perlindungan data: Penyelenggara mengakses, memperoleh, menyimpan, mengelola, dan menggunakan data pribadi pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

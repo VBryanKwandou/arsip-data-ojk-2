@@ -1,0 +1,821 @@
+{
+ "batch": "P2_5",
+ "entitas": [
+  {
+   "kode": "S070",
+   "label": "sukses",
+   "nama_pt": "PT Kreditku Teknologi Indonesia",
+   "aplikasi": "Kredinesia",
+   "situs": "www.kredinesia.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "saluran",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "segmen",
+     "isi": "Konsumen perorangan: pendanaan konsumtif tanpa jaminan untuk individu/perorangan.",
+     "kutipan": "Platform Kredinesia ditujukan bagi Warga Negara Indonesia untuk memperoleh pendanaan Konsumtif",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Penerima dana perorangan WNI berusia 20-60 tahun, punya KTP, nomor telepon aktif dan kontak darurat.",
+     "kutipan": "Pengguna perorangan berusia minimum 20 tahun dan maksimum 60 tahun yang memiliki kecakapan hukum",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "layanan",
+     "isi": "Fasilitas pendanaan yang diajukan lewat smartphone, tanpa survei; solusi keuangan untuk individu/perorangan; Pemberi Dana memilih produk pendanaan yang ingin didanai.",
+     "kutipan": "Kredinesia menyediakan fasilitas pendanaan yang dapat diajukan melalui smartphone.",
+     "berkas_lama": "S070__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Penerima dana dikenai biaya administrasi maksimum 5% per bulan sesuai periode pinjaman, bunga harian variatif dengan batas OJK, dan biaya keterlambatan (bunga keterlambatan + penalti).",
+     "kutipan": "Biaya administrasi dengan batas maksimum 5% per bulan sesuai periode pinjaman;",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Plafon pinjaman Rp800.000 sampai Rp25.000.000 (bisa naik sesuai ketentuan); tenor tidak disebut angka di halaman tersimpan.",
+     "kutipan": "Batas pinjaman yang dapat diberikan melalui Layanan di Platform Kredinesia adalah paling sedikit Rp800.000,-",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Penilaian kelayakan dengan prinsip watak (Character), kemampuan membayar kembali, modal (Capital), dan kondisi ekonomi; rasio cicilan maksimum 40% (2025) dan 30% (sejak 2026); e-KYC, verifikasi telepon, penilaian risiko pihak ketiga; penagihan sesuai Perjanjian Pendanaan.",
+     "kutipan": "Kredinesia berhak untuk melakukan penilaian kelayakan dan kemampuan Calon Penerima Dana untuk memenuhi kewajiban pembayaran pendanaan",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Data pribadi disimpan minimal 5 tahun sejak berakhirnya hubungan usaha, konten disimpan dengan aman, akun dilindungi PIN dan OTP.",
+     "kutipan": "Data Pribadi Pengguna disimpan oleh Kredinesia paling singkat selama 5 (lima) tahun sejak berakhirnya hubungan usaha",
+     "berkas_lama": "S070__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Kantor pusat dan layanan pengaduan: Blugreen Integrated Boutique Office Lantai 6, Jl. Lingkar Luar Barat No. 88, Kembangan Utara, Jakarta Barat 11610; kantor cabang administrasi Ruko F55, Jl. Jenderal Sudirman No. 1, Cikokol, Kota Tangerang 15117.",
+     "kutipan": "Blugreen Integrated Boutique Office Lantai 6",
+     "berkas_lama": "S070__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Data per 15 November 2026: total pendanaan tersalurkan sejak berdiri Rp 2,56 T, tahun berjalan Rp 320,1 M, posisi terakhir Rp 125,8 M; penerima dana sejak berdiri 491.828, tahun berjalan 36.244, posisi terakhir 66.056; pemberi dana 10 sejak berdiri (6 posisi terakhir).",
+     "kutipan": "Data Pinjaman Kredinesia Per ... Rp 2,56 T",
+     "berkas_lama": "S070__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "keanggotaan_asosiasi",
+     "isi": "Terdaftar sebagai anggota AFPI.",
+     "kutipan": "Sudah terdaftar menjadi anggota Assosiasi Fintech Pendanaan Indonesia",
+     "berkas_lama": "S070__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Telepon 021 5086 5026, email cs@kredinesia.id, Senin-Minggu 09.00-17.00; kantor pusat sekaligus layanan pengaduan konsumen.",
+     "kutipan": "Kantor Pusat & Layanan Pengaduan Konsumen",
+     "berkas_lama": "S070__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G021",
+   "label": "gagal",
+   "nama_pt": "PT Dynamic Credit Asia",
+   "aplikasi": "goena",
+   "situs": "https://goena.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G025",
+   "label": "gagal",
+   "nama_pt": "PT Jayindo Fintek Pratama",
+   "aplikasi": "SolusiKita",
+   "situs": "www.jayindo.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "Situs arsip 13 Agustus 2020 mencantumkan TKB90= 100%.",
+     "kutipan": "TKB90= 100%...Tim Jayindo",
+     "berkas_lama": "G025__team_html.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Syarat peminjam (Google Play arsip 2021): WNI, usia 21 hingga 50 tahun, punya rekening bank pribadi, pekerjaan tetap dan penghasilan stabil.",
+     "kutipan": "Memiliki pekerjaan tetap dan penghasilan yang stabil",
+     "berkas_lama": "G025__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Periode pinjaman 91 hari s/d 180 hari; limit maksimum Rp 10.000.000.",
+     "kutipan": "Limit pinjaman maksimum: Rp 10.000.000",
+     "berkas_lama": "G025__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Bunga rendah maksimum APR 19% per tahun; contoh Rp2.000.000 selama 91 hari: bunga total Rp96.055,56.",
+     "kutipan": "Bunga rendah (maksimum APR): 19% pertahun",
+     "berkas_lama": "G025__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk",
+     "isi": "SolusiKita: pinjaman uang tunai online tanpa agunan/jaminan lewat aplikasi, dapat berupa cicilan.",
+     "kutipan": "Aplikasi pinjaman uang tunai online cash cair tanpa agunan",
+     "berkas_lama": "G025__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S077",
+   "label": "sukses",
+   "nama_pt": "PT Idana Solusi Sejahtera",
+   "aplikasi": "Cairin",
+   "situs": "www.cairin.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "biaya",
+    "rencana_data"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "G011",
+   "label": "gagal",
+   "nama_pt": "PT BBX Digital Teknologi",
+   "aplikasi": "BBX FINTECH",
+   "situs": "www.bbxfintech.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "tenor_dan_plafon"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "biaya",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tkb90"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Peminjam individu mendaftar dengan data diri valid, foto KTP dan selfie, diverifikasi via Privy (arsip 2020).",
+     "kutipan": "Pilih gambar foto ktp dan selfie Anda",
+     "berkas_lama": "G011__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Privy untuk verifikasi data dan tanda tangan digital.",
+     "kutipan": "Pihak Pendana dan Peminjam akan menandatangani dokumen perjanjian menggunakan tanda tangan digital PRIVY",
+     "berkas_lama": "G011__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S030",
+   "label": "sukses",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "aplikasi": "Akseleran",
+   "situs": "https://www.akseleran.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya",
+    "tenor_dan_plafon"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Contoh kampanye pendanaan di situs (Februari 2025): tenor 2, 3, 5, 10, 12 bulan; jumlah pinjaman mulai Rp1.800.000 sampai Rp11.000.000; bunga efektif per rating A++ 9.5% sampai C 30%. Plafon resmi tidak disebut.",
+     "kutipan": "Rp11.000.000 ... 12 Bulan",
+     "berkas_lama": "S030__live_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Situs 7 Des 2026: total pendanaan tersalurkan Rp12.558.490.969.373 (sejak berdiri), total outstanding Rp187.685.943.566; tertulis penyaluran 2026 Rp0 (kemungkinan data tidak dimuat penuh).",
+     "kutipan": "Total Pendanaan Tersalurkan ... Rp12.558.490.969.373 ... Total Outstanding Pendanaan",
+     "berkas_lama": "S030__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk",
+     "isi": "Draf Standar Perjanjian Pinjaman untuk \"Fasilitas Pinjaman Usaha\" (pinjaman usaha); PT Akseleran Keuangan Inklusif Indonesia bertindak sebagai Agen Fasilitas.",
+     "kutipan": "FASILITAS PINJAMAN USAHA ... sebagai Agen Fasilitas",
+     "berkas_lama": "S030__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Struktur ketentuan pokok dalam perjanjian: bunga dinyatakan [X]% per tahun, flat atau efektif, dan Biaya Penggalangan Pinjaman sebesar [X]% dari Jumlah Pinjaman (angka masih kosong pada templat).",
+     "kutipan": "[X]% per tahun, [flat]/[efektif] ... [X]% dari Jumlah Pinjaman",
+     "berkas_lama": "S030__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar_lengkap",
+     "isi": "Perjanjian standar memuat kolom Agunan dan Penanggungan, Pemberi Jaminan, dan Penanggung sebagai bagian ketentuan pokok pinjaman.",
+     "kutipan": "Agunan dan Penanggungan: ... Pemberi Jaminan: ... Penanggung:",
+     "berkas_lama": "S030__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G006",
+   "label": "gagal",
+   "nama_pt": "PT Crowde Membangun Bangsa",
+   "aplikasi": "CROWDE",
+   "situs": "https://crowde.co",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S034",
+   "label": "sukses",
+   "nama_pt": "PT Trust Teknologi Finansial",
+   "aplikasi": "Danaku",
+   "situs": "http://danaku.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "wilayah"
+   ],
+   "isian_tambahan_belum_ada": [
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Per 6 Desember 2026: akumulasi pinjaman sejak berdiri Rp2.270.096.796.801; 347.023 penerima dana unik akumulatif; 25 pemberi dana unik akumulatif; outstanding Rp255.563.322.555.",
+     "kutipan": "Per 6 Desember 2026... Rp 2.270.096.796.801... Seluruh penyaluran sejak beroperasi... 347.023... Rp 255.563.322.555",
+     "berkas_lama": "S034__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB 90 sebesar 100.00% per 6 Desember 2026 (TKB 0 56.03%, TKB 30 69.78%, TKB 60 83.62%).",
+     "kutipan": "Per 6 Desember 2026... TKB 90... 100.00%",
+     "berkas_lama": "S034__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "segmen",
+     "isi": "Syarat peminjam: berusia 20 tahun ke atas.",
+     "kutipan": "Be 20 years old or older.",
+     "berkas_lama": "S034__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S022",
+   "label": "sukses",
+   "nama_pt": "PT Lentera Dana Nusantara",
+   "aplikasi": "Lentera Dana Nusantara",
+   "situs": "www.lenteradana.co.id/lender/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "kinerja_penyaluran",
+    "tkb90",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "Halaman situs resmi (diakses 7 Des 2026) menampilkan indikator \"Lancar\" 88.48% (diduga tingkat pembayaran lancar; label TKB90 tidak disebut eksplisit dan tanggal data tidak tertera).",
+     "kutipan": "",
+     "berkas_lama": "S022__live_01.txt",
+     "url_lama": "",
+     "pola": [
+      "^Lancar$",
+      "^: 88\\.48%"
+     ]
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Call center (021) 5086 7055; email cs@support.lenteradana.co.id; tersedia Layanan Pengaduan Pelanggan dan LAPS.",
+     "kutipan": "",
+     "berkas_lama": "S022__live_14.txt",
+     "url_lama": "",
+     "pola": [
+      "^Email: cs@support\\.lenteradana\\.co\\.id",
+      "^Nomor telepon: \\(021\\) 5086 7055"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "S028",
+   "label": "sukses",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "aplikasi": "klikUMKM",
+   "situs": "www.klikUMKM.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "riplay_laporan",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kualitas_pendanaan",
+     "isi": "Situs menampilkan kualitas pendanaan: Lancar 2.89%, Dalam Perhatian Khusus 2.05%, Kurang Lancar 13.78%, Diragukan 81.28%, Macet 0.00% (bukan angka TKB90).",
+     "kutipan": "Lancar =...2.89%...Diragukan =...81.28%",
+     "berkas_lama": "S028__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S044",
+   "label": "sukses",
+   "nama_pt": "PT Pohon Dana Indonesia",
+   "aplikasi": "Pohondana",
+   "situs": "https://pohondana.id/",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Total akumulasi pinjaman sejak berdiri Rp 3.903,93 M (miliar); persentase keberhasilan bayar 90 hari 98,53% (beranda, diakses 7 Des 2026).",
+     "kutipan": "",
+     "berkas_lama": "S044__live_01.txt",
+     "url_lama": "",
+     "pola": [
+      "^98,53%",
+      "^Presentase Keberhasilan Bayar dalam 90 hari",
+      "^Rp 3\\.903,93 M",
+      "^Total Akumulasi Pinjaman Sejak Berdiri"
+     ]
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 98,53% (Persentase Keberhasilan Bayar dalam 90 hari), tampil di bilah atas situs diakses 7 Des 2026; tanggal data tidak tertera.",
+     "kutipan": "",
+     "berkas_lama": "S044__live_01.txt",
+     "url_lama": "",
+     "pola": [
+      "^98,53%",
+      "^Presentase Keberhasilan Bayar dalam 90 hari"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "S020",
+   "label": "sukses",
+   "nama_pt": "PT Info Tekno Siaga",
+   "aplikasi": "AdaPundi",
+   "situs": "www.adapundi.com",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tkb90",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "layanan",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_lengkap",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Telepon (021)50860666, WhatsApp 0811-50860666, email cs@adapundi.com; aduan online Senin-Minggu 08.00-20.00, aduan langsung Senin-Jumat 09.00-17.00.",
+     "kutipan": "Call (021)50860666 ... WhatsApp 0811-50860666 ... Mail cs@adapundi.com",
+     "berkas_lama": "S020__live_11.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  }
+ ]
+}

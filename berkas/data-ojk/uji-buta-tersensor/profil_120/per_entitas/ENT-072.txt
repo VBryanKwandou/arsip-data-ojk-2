@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-072
+
+Deskripsi singkat: Layanan pinjam meminjam berbasis teknologi informasi yang menjembatani individu dan pelaku usaha dengan para pemodal.
+
+Segmen pelanggan: Peminjam: individu dan pelaku usaha yang membutuhkan modal.
+
+Calon pelanggan awal: Menjembatani individu dan pelaku usaha untuk memperoleh akses pinjaman dari pemodal.
+
+Produk: Tiga produk: [nama], [nama], dan [nama].
+
+Layanan: Platform peer-to-peer lending sebagai marketplace yang mempertemukan peminjam dengan investor melalui website.
+
+Saluran: Melalui website [platform].id.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Campuran: pinjaman untuk individu dan pelaku usaha.
+
+Sumber pendapatan: Peminjam membayar kembali pinjaman beserta margin keuntungan di akhir masa pinjaman.
+
+Struktur biaya: Halaman about [platform] (arsip Wayback 19 Juli [platform]) memuat ketentuan pinjaman yang mewajibkan peminjam membayar setiap biaya lain-lain dari pengaturan fasilitas pinjaman kepada PT. [platform] Indonesia. Nilai biaya tidak disebutkan pada berkas.
+
+Tenor dan plafon: Plafon pinjaman minimal Rp 500 ribu sampai Rp 50 juta per pemohon; tenor tidak tercantum.
+
+Penanganan gagal bayar: Saat peminjam gagal bayar, platform memberi peringatan dalam 7 hari kerja sejak tanggal gagal bayar.
+
+Perlindungan data: Komitmen menjaga dan melindungi informasi pribadi pengguna.
+
+SDM: Profil manajemen (arsip [platform]): Komisaris Utama Made Adi Wibawa; Komisaris Ketut Andi Setiawan; Direktur Utama O.M. [nama]; Direktur [nama] [nama].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

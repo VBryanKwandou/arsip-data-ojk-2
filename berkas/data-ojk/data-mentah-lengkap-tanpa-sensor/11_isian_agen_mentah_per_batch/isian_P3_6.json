@@ -1,0 +1,788 @@
+{
+ "batch": "P3_6",
+ "entitas": [
+  {
+   "kode": "G009",
+   "nama_pt": "PT Berkah Finteck Syariah",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Direktori OJK per 8 September 2021 mencatat 7 pembatalan tanda bukti terdaftar fintech lending karena ketidakmampuan penyelenggara meneruskan kegiatan operasional, termasuk PT Berkah Finteck Syariah. Dataset mencatat tanda terdaftar 2019-10-30 s.d. 2021-09-02.",
+     "kutipan": "pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional ... PT Berkah Finteck Syariah;",
+     "berkas": "G009__p2_ojk_direktori_8sep2021.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx"
+    },
+    "segmen": {
+     "isi": "Fokus pembiayaan pada IKM dan UKM khusus di bidang perikanan, peternakan dan properti syariah (artikel media 28 Agustus 2020).",
+     "kutipan": "fokus melakukan pembiayaan pada industri kecil menengah (IKM) dan usaha kecil menengah (UKM) khusus di bidang perikanan, peternakan dan properti syariah",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "produk": {
+     "isi": "Produk berbasis syariah menurut artikel media 28 Agustus 2020: pendanaan musyarakah dan mudharabah, serta pembiayaan IMBT (sewa berakhir hibah), ijarah multijasa, dan murabahah.",
+     "kutipan": "Ijarah Muntahiya Bi Tamlik (IMBT) ... Pembiayaan Ijarah Muntahiya Bi Tamlik (IMBT) adalah pembiayaan yang memberikan akses pembiayaan kepada masyarakat",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "layanan": {
+     "isi": "Peran sebagai wakil yang mempertemukan penerima pendanaan atau pembiayaan (LKS atau masyarakat) dengan pemberi pendanaan melalui akad wakalah bi al ujrah (artikel media 28 Agustus 2020).",
+     "kutipan": "Selanjutnya, BFS mempertemukan pihak penerima pendanaan (LKS) kepada pemberi pendanaan",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Penerima pendanaan dapat berupa koperasi syariah, Lembaga Keuangan Mikro Syariah (LKMS), dan Bank Pembiayaan Rakyat Syariah (BPRS) yang mengajukan permohonan modal usaha (artikel media 28 Agustus 2020).",
+     "kutipan": "koperasi syariah, Lembaga Keuangan Mikro Syariah (LKMS) dan Bank Pembiayaan Rakyat Syariah (BPRS) dapat mengajukan permohonan modal usaha",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "tahun_berdiri": {
+     "isi": "Perusahaan didirikan pada tahun 2019 awal di Surabaya, Jawa Timur (artikel media 28 Agustus 2020).",
+     "kutipan": "Perusahaan ini didirikan pada tahun 2019 awal di Surabaya, Jawa Timur.",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Menurut artikel media 28 Agustus 2020, BFS tergabung dalam AFPI dan juga menjadi bagian dari Asosiasi Fintech Syariah Indonesia (AFSI).",
+     "kutipan": "BFS tergabung dalam Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI) dan juga menjadi bagian dari Asosiasi Fintech Syariah Indonesia (AFSI)",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    },
+    "tkb90": {
+     "isi": "Menurut artikel media 28 Agustus 2020, nilai TKB90 BFS mencapai level 100%. Ini nilai tahun 2020, bukan data terkini.",
+     "kutipan": "nilai TKB90 atau Tingkat Keberhasilan Bayar pada hari ke-90 nasabah BFS mencapai level 100%",
+     "berkas": "G009__p2_media_trenasia.txt",
+     "jenis_sumber": "media",
+     "url": "https://www.trenasia.id/uncategorized/mengenal-fintech-p2p-lending-resmi-berkah-finteck-syariah-pinjol-halal"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G009__p2_media_trenasia.txt (hanya lokasi pendirian di Surabaya, Jawa Timur, bukan wilayah layanan)",
+     "G009__live_01..09 dan G009__tambahan_1.txt (tidak ada wilayah layanan)",
+     "cari: \"PT Berkah Finteck Syariah\" OJK (hasil cari.py: newall.network, trenasia.id, kompasiana, LinkedIn, Facebook, tidak menyebut wilayah layanan secara resmi)"
+    ],
+    "pendapatan": [
+     "G009__p2_media_trenasia.txt (tidak ada sumber pendapatan perusahaan)",
+     "G009 berkas entitas dan live_01..09 (tidak ada informasi pendapatan)"
+    ],
+    "biaya": [
+     "G009__p2_media_trenasia.txt (menyebut 'tambahan keuntungan sebagai ujrah' dan 'nisbah' untuk pemberi pendanaan, bukan struktur biaya platform)",
+     "G009__live_01..09 dan G009__tambahan_1.txt (tidak ada biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "G009__p2_media_trenasia.txt (tidak ada tenor atau plafon)",
+     "G009__live_01..09 (tidak ada tenor atau plafon)"
+    ],
+    "rencana_gagal_bayar": [
+     "G009__p2_media_trenasia.txt (tidak ada rencana penagihan atau mitigasi)",
+     "G009__live_01..09 (tidak ada rencana penagihan)"
+    ],
+    "rencana_data": [
+     "G009__p2_media_trenasia.txt dan G009__live_01..09 (tidak ada kebijakan data pribadi)"
+    ],
+    "rencana_sdm": [
+     "G009__p2_media_trenasia.txt (tidak ada direksi atau karyawan)",
+     "G009__live_01..09 (tidak ada direksi atau karyawan)"
+    ],
+    "alamat_kantor": [
+     "G009__tambahan_1.txt dan G009__live_01 (tidak ada alamat kantor)",
+     "arsip Wayback 2021-09-25 (arsip.py ambil G009 dua kali gagal, file tidak tersimpan)"
+    ],
+    "pemegang_saham": [
+     "G009__p2_media_trenasia.txt dan G009 berkas entitas (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G009 berkas entitas dan G009__p2_media_trenasia.txt (tidak ada modal disetor)"
+    ],
+    "kinerja_penyaluran": [
+     "G009__p2_media_trenasia.txt (tidak ada angka penyaluran)",
+     "G009__live_01..09 (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "G009__p2_media_trenasia.txt (tidak ada sertifikasi perusahaan)",
+     "G009__live_01..09 (tidak ada sertifikasi)"
+    ],
+    "mitra_kerja_sama": [
+     "G009__p2_media_trenasia.txt (tidak ada daftar mitra)",
+     "G009__live_01..09 (tidak ada mitra)"
+    ],
+    "kontak_pengaduan": [
+     "G009__tambahan_1.txt (tidak ada kontak pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "G009 berkas entitas dan live_01..09 (tidak ada laporan keuangan)",
+     "arsip Wayback 2021-09-25 (dicoba dua kali, gagal)",
+     "cari: \"PT Berkah Finteck Syariah\" laporan keuangan (tidak diperiksa lebih lanjut, kandidat hanya halaman media dan blog)"
+    ]
+   },
+   "catatan": "Domain finteksyariah.co.id pada berkas live_01..09 (diakses 2026-12-19) menampilkan portal artikel umum yang tidak berhubungan dengan profil LPBBTI, sehingga tidak dipakai. Artikel media trenasia.id (28 Agustus 2020) dipakai sebagai sumber media, dan semua klaim dari artikel itu bertanggal 2020. Hasil cari.py dari kompasiana dan newall.network tidak dipakai (blog dan situs pihak ketiga). Kutipan TKB90 bersumber dari media 2020, bukan data terkini. Arsip 2021 tidak berhasil diunduh."
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Restock adalah platform peer-to-peer lending di Indonesia yang menghubungkan pelaku UMKM yang membutuhkan pembiayaan dengan kumpulan pemberi pembiayaan (situs resmi, halaman kontak).",
+     "kutipan": "Restock adalah Peer-to-Peer lending platform di Indonesia yang menghubungkan pelaku UMKM yang membutuhkan Pembiayaan untuk mengembangkan usaha dengan kumpulan Pemberi Pembiayaan yang memiliki dana lebih untuk membiayai usaha tersebut.",
+     "berkas": "S002__live_01.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://restock.id/"
+    },
+    "segmen": {
+     "isi": "Sasaran pasar pelaku UMKM: pembiayaan bisnis UMKM dengan menggunakan aset dan inventori usaha sebagai jaminan (situs resmi).",
+     "kutipan": "Restock.id adalah P2P Lending pertama di Indonesia yang memudahkan pembiayaan bisnis UMKM dengan menggunakan aset dan inventori usaha untuk dijadikan jaminan pembiayaan",
+     "berkas": "S002__live_01.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://restock.id/"
+    },
+    "produk": {
+     "isi": "Produk pendanaan P2P konvensional, tipe berbasis stok dagang (inventory financing) atau berbasis invoice/purchase order (supply chain financing), tenor 1 sampai 12 bulan (RIPLAY versi umum, arsip Wayback 2026-05-13).",
+     "kutipan": "Jenis Produk: Pendanaan P2P Konvensional ... Tipe Pendanaan Pendanaan Berbasis Stok Dagang (Inventory Financing) atau Pendanaan",
+     "berkas": "S002__r3_dok_riplay_4.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://web.archive.org/web/20260513183224/https://restock.id/files/public/riplay-restock-id-lender.pdf"
+    },
+    "layanan": {
+     "isi": "Layanan pendanaan P2P dilakukan melalui sistem terintegrasi berupa website yang dapat diakses pemberi pendanaan (RIPLAY versi umum).",
+     "kutipan": "Pendanaan dilakukan melalui sistem terintegrasi yaitu",
+     "berkas": "S002__r3_dok_riplay_4.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://web.archive.org/web/20260513183224/https://restock.id/files/public/riplay-restock-id-lender.pdf"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan, dan tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar (disclaimer risiko situs resmi).",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pembiayaan. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+     "berkas": "S002__live_01.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://restock.id/"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi pengguna dengan persetujuan masing-masing pengguna, setelah memberitahukan tujuan, batasan dan mekanisme pemanfaatan data (situs resmi).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pembiayaan dan/atau Penerima Pembiayaan) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "S002__live_01.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://restock.id/"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan Keuangan 2025 PT Cerita Teknologi Indonesia (situs resmi, laporan keuangan audit 2025): total aset Rp12.845.712.528; total liabilitas Rp3.309.691.838; ekuitas Rp9.536.020.688; pendapatan Rp8.279.750.757; total laba rugi tahun berjalan -Rp3.448.775.743.",
+     "kutipan": "Total Aset Rp 12.845.712.528 ... Total Liabilitas Rp 3.309.691.838 ... Ekuitas Rp 9.536.020.688 ... Pendapatan Rp 8.279.750.757 ... Total Laba Rugi Tahun Berjalan -Rp 3.448.775.743",
+     "berkas": "S002__live_13.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://restock.id/report/financial"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Dalam laporan keuangan PDF arsip (judul: untuk tahun yang berakhir pada 31 Desember 2020), modal saham disetor penuh 5.000 saham senilai Rp5.000.000.000 pada kolom pertama dan Rp2.500.000.000 pada kolom pembanding. Urutan kolom diasumsikan dari judul, belum diverifikasi.",
+     "kutipan": "dan disetor penuh 5.000 saham 5.000.000.000 5i 2.500.000.000",
+     "berkas": "S002__p2_uji_3698caf8.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://web.archive.org/web/20211017162425/https://restock.id/financial-report-download/Laporan%20Keuangan%20Restock%20-%2020210730161732142974.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Situs menyatakan catatan kredit penerima pembiayaan dilaporkan secara berkala kepada OJK dan Asosiasi Fintech Pendanaan Bersama Indonesia. Keanggotaan formal tidak dinyatakan secara eksplisit di sumber ini.",
+     "kutipan": "dilaporkan secara berkala kepada Otoritas Jasa Keuangan dan Asosiasi Fintech Pendanaan Bersama Indonesia",
+     "berkas": "S002__live_07.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://restock.id/information/risk"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "tkb90",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S002__company_about.txt (hanya 'pusat pergudangan di seluruh Indonesia', bukan wilayah layanan pembiayaan)",
+     "S002__live_01.txt dan S002__lender_product.txt (tidak menyebut wilayah layanan)",
+     "cari: kata kunci wilayah layanan di berkas S002 (tidak ada hasil relevan)"
+    ],
+    "tahun_berdiri": [
+     "S002__company_about.txt dan S002__live_09.txt (tahun pendidikan direksi saja, tidak ada tahun pendirian perusahaan)",
+     "S002__live_pdf_03.txt (memuat 'Akta Pendirian' tanpa tanggal dalam potongan teks yang tersimpan)",
+     "cari: kata kunci didirikan/pendirian di berkas S002 (tidak ada hasil)"
+    ],
+    "tkb90": [
+     "S002__borrower_product.txt dan S002__lender_product.txt memuat 'TKB90 : 100%' tanpa tanggal dan panjangnya kurang dari 15 karakter sehingga tidak memenuhi aturan kutipan",
+     "S002__company_about.txt (hanya label 'TKB-Total')"
+    ],
+    "sertifikasi": [
+     "S002__company_about.txt (sertifikasi Fintech P2P Lending dan manajemen risiko adalah sertifikasi perorangan direksi/komisaris, bukan sertifikasi perusahaan)",
+     "S002__live_pdf_01.txt, S002__live_pdf_02.txt (tidak ditemukan ISO 27001 atau sertifikasi perusahaan)"
+    ]
+   },
+   "catatan": "Laporan keuangan utama adalah laporan keuangan audit 2025 yang ditampilkan di halaman resmi restock.id/report/financial (live_13, diakses 2026-12-19). Isian modal_disetor_aktual berasal dari PDF arsip 2020 dan kolom tahunnya belum diverifikasi penuh. Arsip laporan PDF 2024 dan 2023 tersedia di halaman yang sama tetapi belum diunduh. Isian sertifikasi dan tkb90 kosong karena sumber tidak memenuhi aturan."
+  },
+  {
+   "kode": "G005",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Izin usaha KEP-45/D.05/2019 (2019-05-13). Tercatat di Direktori OJK s.d. 2024-07-12 dan tidak tercantum lagi per 2024-10-21. Pencabutan melalui KEP-53/D.06/2024 (2024-10-21) dengan jenis dicabut (sanksi). Alasan menurut OJK: melanggar ekuitas minimum dan ketentuan lain, kinerja memburuk (SP-158/GKPB/OJK/X/2024). Ringkasan dataset ini merujuk pengumuman OJK, PDF bukti tidak tersimpan di sumber_halaman.",
+     "kutipan": "KEP pencabutan: KEP-53/D.06/2024 (2024-10-21) ... Tercatat di Direktori OJK: s.d. 2024-07-12; tidak tercantum lagi per 2024-10-21",
+     "berkas": "G005_pt_investree_radhika_jaya.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://web.archive.org/web/20240721223825/https://investree.id/"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon peminjam awal adalah pegiat UKM. Produk pinjaman berfokus pada rantai pasokan (arsip situs investree.id, Wayback 2024-07-21).",
+     "kutipan": "solusi bisnis secara digital kepada para pegiat UKM melalui produk-produk pinjaman yang berfokus pada rantai pasokan",
+     "berkas": "G005_pt_investree_radhika_jaya.txt",
+     "jenis_sumber": "arsip_wayback",
+     "url": "https://web.archive.org/web/20240721223825/https://investree.id/"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs (arsip Wayback 2024-07-21) mencantumkan nilai pinjaman tersalurkan sejak berdiri sebesar Rp14,47 T dan jumlah fasilitas pinjaman sejak berdiri Rp22,66 T.",
+     "kutipan": "Rp 14,47 T Nilai Pinjaman Tersalurkan ( Sejak berdiri )",
+     "berkas": "G005_pt_investree_radhika_jaya.txt",
+     "jenis_sumber": "arsip_wayback",
+     "url": "https://web.archive.org/web/20240721223825/https://investree.id/"
+    },
+    "laporan_keuangan": {
+     "isi": "Media mengutip laporan keuangan Investree tahun 2021: rugi komprehensif Rp27,8 miliar, pendapatan Rp138,28 miliar, beban operasional Rp158,38 miliar. Media juga menyebut total aset Rp159,07 miliar dan ekuitas Rp28,52 miliar tanpa tahun eksplisit pada kalimat tersebut. Ini angka media, bukan laporan keuangan publikasi asli.",
+     "kutipan": "rugi komprehensif sebesar Rp 27,8 miliar pada 2021 ... Pendapatan perusahaan mencapai Rp 138,28 miliar ... total aset Investree mencapai Rp 159,07 miliar ... ekuitas cukup tebal mencapai Rp 28,52 miliar",
+     "berkas": "G005__p2_uji_2eedfaa3.txt",
+     "jenis_sumber": "media",
+     "url": "https://investor.id/finance/327033/2023-investree-yakin-mulai-untung"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "G005__p2_uji_2eedfaa3.txt (hanya angka total pendapatan 2021 dari media, tidak menjelaskan sumber pendapatan)",
+     "G005_pt_investree_radhika_jaya.txt (halaman depan: biaya pinjaman 'mulai dari 0,9% per bulan' hanya biaya bagi peminjam, tanpa rincian pendapatan perusahaan)",
+     "G005__live_01.txt (pengumuman likuidasi, tidak ada rincian pendapatan)"
+    ],
+    "rencana_sdm": [
+     "G005__live_01.txt (pengumuman tim likuidasi, tanpa info direksi atau karyawan)",
+     "G005__p2_uji_8df57acd.txt (halaman about-us arsip 2019, cek kata direksi/karyawan/komisaris: hanya kalimat disclaimer tentang Karyawan, bukan rencana SDM)",
+     "cari: kata kunci direksi/karyawan Investree di berkas G005 (tidak ada hasil relevan)"
+    ],
+    "tahun_berdiri": [
+     "G005_pt_investree_radhika_jaya.txt dan G005__p2_uji_8df57acd.txt (hanya 'berdiri lebih dari 5 tahun', tanpa tahun)"
+    ],
+    "alamat_kantor": [
+     "G005__p2_uji_8df57acd.txt (halaman about-us, tanpa alamat kantor)",
+     "G005__live_01.txt (kontak tim likuidasi: email dan WhatsApp, bukan alamat kantor)"
+    ],
+    "pemegang_saham": [
+     "G005 berkas entitas dan arsip about-us (tidak ada daftar pemegang saham)",
+     "cari: pemegang saham Investree di berkas G005 (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "G005 berkas entitas (tidak ada modal disetor)",
+     "G005__p2_uji_2eedfaa3.txt (media, tanpa modal disetor)"
+    ],
+    "tkb90": [
+     "G005_pt_investree_radhika_jaya.txt memuat 'TKB TOTAL 96,68%' (Tingkat Keberhasilan Total, bukan TKB90) sehingga tidak dipakai"
+    ],
+    "sertifikasi": [
+     "G005 berkas entitas dan arsip about-us (tidak ditemukan sertifikasi ISO atau lainnya)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G005 berkas entitas dan arsip about-us (tidak ditemukan AFPI atau asosiasi lain)"
+    ],
+    "mitra_kerja_sama": [
+     "G005 berkas entitas (tidak ada daftar mitra kerja sama resmi)"
+    ]
+   },
+   "catatan": "Status likuidasi: G005__live_01.txt (investree.id, diakses Chrome 2026-12-19) memuat 'Dalam rangka pelaksanaan proses likuidasi PT Investree Radhika Jaya (Dalam Likuidasi)' dan 'Tim Likuidasi telah membuka Periode Pengajuan Tagihan selama 60 (enam puluh) hari kalender, terhitung sejak tanggal 9 April 2025 sampai dengan 8 Juni 2025'. Kutipan ini tidak dipasang karena riwayat_perusahaan memakai satu berkas; isi likuidasi tercantum di catatan. Bukti PDF pencabutan OJK (SP-OJK CABUT IZIN USAHA) hanya tercatat di berkas dataset, tidak tersimpan di sumber_halaman. Angka TKB TOTAL dan pemegang saham tidak ada di sumber resmi yang tersimpan."
+  },
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {
+    "tenor_dan_plafon": {
+     "isi": "Tenor pendanaan di Amartha terdiri atas 1 tahun, 6, 5, 4, 3, 2, dan 1 bulan (syarat dan ketentuan situs resmi). Plafon pendanaan tidak ditemukan di sumber yang tersimpan.",
+     "kutipan": "Tenor pendanaan di Amartha terdiri atas 1 (satu) tahun, 6 (enam) bulan, 5 (lima) bulan, 4 (empat) bulan, 3 (tiga) bulan, 2 (dua) bulan, dan 1 (satu) bulan",
+     "berkas": "S037__p2_syarat_dan_ketentuan.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://amartha.com/syarat-dan-ketentuan"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Sesuai ketentuan OJK, Amartha bertindak sebagai perantara administratif. Risiko kredit atau gagal bayar Penerima Dana berada sepenuhnya di pihak Pemberi Dana, kecuali jika Pemberi Dana memakai pertanggungan penjaminan pendanaan (syarat dan ketentuan situs resmi).",
+     "kutipan": "risiko kredit atau risiko gagal bayar Penerima Dana berada sepenuhnya di pihak Pemberi Dana",
+     "berkas": "S037__p2_syarat_dan_ketentuan.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://amartha.com/syarat-dan-ketentuan"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Per Desember 2025, Amartha telah menyalurkan dana secara kumulatif lebih dari IDR 46,38 triliun (laporan keberlanjutan 2025, sumber resmi perusahaan).",
+     "kutipan": "As of December 2025, Amartha has cumulatively disbursed more than IDR 46.38 trillion funds",
+     "berkas": "S037__r3_dok_tahunan_1.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://web.archive.org/web/20260814092155/https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf"
+    },
+    "sertifikasi": {
+     "isi": "Laporan keberlanjutan 2025 menyatakan Amartha mematuhi ISO 27001 dan POJK 10/2022 untuk perlindungan data nasabah. Ini pernyataan kepatuhan, bukan bukti sertifikat yang tersimpan.",
+     "kutipan": "Amartha complies with ISO 27001 and Otoritas Jasa Keuangan (Financial Services Authority) Regulation POJK 10/2022 to safeguard customer data",
+     "berkas": "S037__r3_dok_tahunan_1.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://web.archive.org/web/20260814092155/https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Laporan keberlanjutan 2025 menyebut AFPI sebagai asosiasi resmi LPBBTI, dan Amartha adalah penandatangan kode etik perusahaan pinjaman yang ditetapkan AFPI.",
+     "kutipan": "Amartha is a signatory to the code of conduct for lending companies established by AFPI",
+     "berkas": "S037__r3_dok_tahunan_1.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://web.archive.org/web/20260814092155/https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keberlanjutan 2025 (bukan laporan keuangan audit) menyebut Amartha membukukan pendapatan IDR 2,2 triliun pada 2025, naik 19% dari 2024, dan beban operasional IDR 584,82 miliar.",
+     "kutipan": "In 2025, Amartha has booked IDR 2.2 trillion in revenue, a 19% increase from 2024. ... IDR 584.82 billion in operating expenses",
+     "berkas": "S037__r3_dok_tahunan_1.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://web.archive.org/web/20260814092155/https://content-hub.amartha.com/uploads/Amartha_Sustainability_Report_2025_63e9ed42c7.pdf"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S037__r3_dok_tahunan_1.txt (memuat total pendapatan 2025, bukan sumber pendapatan seperti bunga atau biaya platform)",
+     "S037__p2_syarat_dan_ketentuan.txt (menyebut bagi hasil untuk pendana, bukan pendapatan perusahaan)",
+     "S037__live_01..06 dan blog (tidak ada rincian sumber pendapatan)",
+     "cari kata kunci: 'Amartha sumber pendapatan' tidak dijalankan karena sumber lokal sudah diperiksa"
+    ],
+    "biaya": [
+     "S037__p2_syarat_dan_ketentuan.txt dan S037__r3_dok_tahunan_1.txt (tidak ada biaya layanan atau biaya platform; kata 'biaya' hanya muncul dalam konteks umum)",
+     "S037__p2_pinjaman.txt (tidak ada struktur biaya)",
+     "S037__p2_laporan_keuangan.txt (halaman 404 di amartha.com/laporan-keuangan)"
+    ],
+    "pemegang_saham": [
+     "S037__r3_dok_tahunan_1.txt (hanya penyebutan shareholders dalam konteks komite keberagaman, tanpa daftar pemegang saham)",
+     "S037__p2_laporan_keuangan.txt (404)"
+    ],
+    "modal_disetor_aktual": [
+     "S037__r3_dok_tahunan_1.txt (tidak ada modal disetor)",
+     "S037__p2_laporan_keuangan.txt (404, tidak tersedia laporan keuangan)"
+    ],
+    "tkb90": [
+     "S037__* (tidak ditemukan 'TKB' atau 'TKB90' di berkas entitas)"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan amartha.com/laporan-keuangan (S037__p2_laporan_keuangan.txt, Chrome 2026-12-19) menampilkan 404, sehingga laporan keuangan audit tidak ditemukan. Sumber laporan_keuangan adalah laporan keberlanjutan 2025 yang diarsipkan Wayback 2026-08-14, bukan laporan keuangan audit. S037__blog_* dan S037__live_* berisi artikel umum, bukan sumber fakta perusahaan."
+  },
+  {
+   "kode": "G008",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "OJK melalui KEP-11/D.06/2026 tanggal 2 April 2026 mencabut izin usaha PT Astra Welab Digital Arta (pengumuman PENG-6/PL.02/2026). Sejak pencabutan, perusahaan dilarang melakukan kegiatan usaha LPBBTI.",
+     "kutipan": "KEP-11/D.06/2026 tanggal 2 April 2026 telah mencabut izin usaha ... Dengan telah dicabutnya izin usaha dimaksud, Perusahaan dilarang melakukan",
+     "berkas": "G008__p2_ojk_peng6.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG-6.PL.02.2026_Pencabutan%20Izin%20Usaha%20Penyelenggara%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20PT%20Astra%20Welab%20Digital%20Arta.pdf"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat PT Astra Welab Digital Arta menurut pengumuman OJK PENG-6/PL.02/2026 (2026): Menara FIF Lt. 11, Jl. T.B. Simatupang Kav. 15, Pondok Pinang, Cilandak, Jakarta Selatan, DKI Jakarta 12440.",
+     "kutipan": "yang beralamat di Menara FIF Lt. 11, Jl. T.B. Simatupang Kav. 15",
+     "berkas": "G008__p2_ojk_peng6.txt",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG-6.PL.02.2026_Pencabutan%20Izin%20Usaha%20Penyelenggara%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20PT%20Astra%20Welab%20Digital%20Arta.pdf"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit tahun buku 2024 (jutaan rupiah, pembanding 2023): pendapatan 49.077 (2023: 52.648); jumlah aset 82.708 (2023: 51.392); jumlah ekuitas 27.522 (2023: (13.178)). Diaudit KAP Rintis, Jumadi, Rianto C Rekan dengan opini tertanggal 19 Februari 2025.",
+     "kutipan": "Pendapatan 49,077 52,648 Revenue ... Jumlah aset 82,708 51,392 Total assets ... Jumlah ekuitas 27,522 (13,178) Total equity",
+     "berkas": "G008__p2_uji_e8b22729.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://web.archive.org/web/20260314022015id_/https://maucash.id/wp-content/uploads/2026/03/Financial_Information_of_PT_Astra_Welab_Digital_Arta_2024.pdf"
+    },
+    "kontak_pengaduan": {
+     "isi": "Pengaduan Maucash dikirim melalui email halo@maucash.id (arsip situs maucash.id/bantuan.html, Wayback 2019-07-18).",
+     "kutipan": "Kirimkan pengaduan Anda melalui email kami di halo@maucash.id.",
+     "berkas": "G008__p2_uji_935b4c15.txt",
+     "jenis_sumber": "arsip_wayback",
+     "url": "https://web.archive.org/web/20190718212806/https://maucash.id/bantuan.html"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut Katadata (media) yang mengutip laman resmi Maucash, Maucash telah menyalurkan Rp5,5 triliun sejak berdiri dengan 886 ribu penerima pinjaman; outstanding tercatat Rp0. Tanggal artikel tidak terbaca di berkas.",
+     "kutipan": "Dikutip dari laman resmi, Maucash telah menyalurkan Rp 5,5 triliun sejak berdiri",
+     "berkas": "G008__p2_uji_5cd1da8e.txt",
+     "jenis_sumber": "media",
+     "url": "https://katadata.co.id/amp/digital/fintech/695e6303ac765/platform-pinjaman-online-besutan-astra-dan-welab-maucash-tutup/"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "G008__p2_ojk_peng6.txt (hanya tanggal KEP 2 April 2026, bukan tahun pendirian)",
+     "G008__p2_uji_5cd1da8e.txt (hanya 'WeLab berdiri pada 2013' untuk induk di Hong Kong, bukan AWDA)",
+     "G008__p2_uji_8b8f0315.txt dan G008_pt_astra_welab_digital_arta.txt (izin usaha 30 September 2019, bukan tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "G008__p2_uji_5cd1da8e.txt (struktur kepemilikan Astra Financial dan WeLab Sky hanya untuk Bank Jasa Jakarta, bukan AWDA)",
+     "G008__p2_ojk_peng6.txt dan G008__live_01.txt (tidak menyebut pemegang saham AWDA)",
+     "G008__p2_uji_8b8f0315.txt (menyebut 'milik Astra' secara umum, tanpa daftar pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G008__p2_uji_e8b22729.txt (laporan keuangan 2024 memuat jumlah ekuitas, tanpa baris modal disetor yang tersimpan)",
+     "G008__live_01.txt (tidak ada modal disetor)"
+    ],
+    "tkb90": [
+     "G008__cara_syarat_pinjaman_koperasi.txt memuat 'TKB 90 | 100%' tanpa tanggal dan kurang dari 15 karakter per potongan, sehingga tidak memenuhi aturan kutipan"
+    ],
+    "sertifikasi": [
+     "G008__p2_ojk_peng6.txt (hanya tanda tangan elektronik BSrE, bukan sertifikasi perusahaan)",
+     "G008 berkas lain (tidak ditemukan sertifikasi ISO atau sejenis)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G008__p2_uji_8b8f0315.txt (kontan: judul 'AFPI: Industri P2P lending makin kredibel' tanpa penyebutan keanggotaan AWDA)",
+     "G008 berkas lain (tidak ada pernyataan keanggotaan AFPI untuk AWDA)"
+    ],
+    "mitra_kerja_sama": [
+     "G008__p2_uji_1e0c0814.txt (menyebut jaringan cabang Astra sebagai jalur offline penyaluran, bukan kerja sama resmi yang dinyatakan)",
+     "G008 berkas lain (tidak ada daftar mitra resmi)"
+    ]
+   },
+   "catatan": "Status likuidasi: G008__live_01.txt (maucash.id, diakses Chrome 2026-12-19) memuat pengumuman likuidasi PT Astra Welab Digital Arta (Dalam Likuidasi) tanggal 15 Mei 2026 dan proses audit neraca penutupan yang ditargetkan selesai November 2026. Isian riwayat_perusahaan memakai pengumuman OJK. Daftar 'dikembalikan sukarela' dari dataset tidak tampak di pengumuman OJK yang tersimpan. Sumber kinerja_penyaluran berupa media Katadata dan tidak diverifikasi langsung ke laman resmi."
+  },
+  {
+   "kode": "S038",
+   "nama_pt": "PT Inovasi Terdepan Nusantara",
+   "fakta": {
+    "pendapatan": {
+     "isi": "Sumber pendapatan PT Inovasi Terdepan Nusantara pada laporan laba rugi 2023 (PDF Pernyataan Keuangan 2023): administrasi transaksi platform.",
+     "kutipan": "Pendapatan Administration of platform transactions",
+     "berkas": "S038__p2_lk_2023.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf"
+    },
+    "biaya": {
+     "isi": "Struktur beban pada laporan laba rugi 2023 (PDF Pernyataan Keuangan 2023) terdiri atas beban pokok penjualan (cost of income) dan beban usaha berupa administrasi dan umum. Angka per pos tidak dipakai karena tata letak tabel PDF rusak.",
+     "kutipan": "Beban Pokok Penjualan Cost Of Income ... Administrasi dan umum General and administration Expense",
+     "berkas": "S038__p2_lk_2023.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan 2023 PT Inovasi Terdepan Nusantara mencatat modal saham nominal Rp1.000.000 per saham, dengan 10.000 saham ditempatkan dan disetor penuh. Tabel perubahan ekuitas menampilkan angka 10.000.000.000 pada kolom modal disetor, sehingga modal disetor sekitar Rp10 miliar. Angka ini dibaca dari PDF berlayout rusak dan belum diverifikasi ulang.",
+     "kutipan": "Rp. 1.000.000,- per share ... dan disetor penuh 10.000 saham ... Modal Disetor / Issued",
+     "berkas": "S038__p2_lk_2023.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://itn-static.360kredi.id/pdf/Pernyataan%20Keuangan%202023.pdf"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S038__live_01.txt dan S038__live_02.txt (alamat kantor di Jakarta Pusat, tanpa wilayah layanan)",
+     "S038__gateway_idn_app_server_agreement_privacy_ios.txt (tidak ada cakupan wilayah)",
+     "S038__live_03..08 (tidak ada wilayah layanan)"
+    ],
+    "tkb90": [
+     "S038__live_01..08 dan S038__gateway_idn_app_server_agreement_privacy_ios.txt (kata kunci TKB dan TKB90 tidak ditemukan)"
+    ],
+    "mitra_kerja_sama": [
+     "S038__live_01.txt (bagian 'Mitra' hanya judul dengan logo, tanpa nama mitra dalam teks tersimpan)",
+     "S038__live_02.txt (tidak ada daftar mitra)"
+    ],
+    "laporan_keuangan": [
+     "S038__p2_lk_2023.txt (PDF Pernyataan Keuangan 2023 tersimpan, tetapi kolom angka rusak sehingga pos pendapatan dan laba tidak bisa dipetakan dengan aman; opini auditor tidak ada di teks tersimpan)",
+     "https://itn-static.360kredi.id/pdf/PTInovasiTerdeanNusantara_31_Dec_22_Final_Released.pdf (hasil cari.py, belum diunduh)"
+    ]
+   },
+   "catatan": "Laporan keuangan 2023 hasil cari.py (itn-static.360kredi.id) tersimpan sebagai S038__p2_lk_2023.txt. Opini auditor yang muncul di hasil pencarian tidak ada di teks yang tersimpan, sehingga tidak dikutip. Pemegang saham (XINFEI DIGITAL PTE. LTD 85%, PT Solusi Perkasa Manajemen 15%) sudah ada di isian_sudah_ada dan tidak dikerjakan ulang. Ada isian laporan_keuangan yang tidak diisi karena angka PDF tidak terbaca dengan pasti (lihat penelusuran)."
+  },
+  {
+   "kode": "S061",
+   "nama_pt": "PT Progo Puncak Group",
+   "fakta": {
+    "biaya": {
+     "isi": "Halaman produk Pinjamin menyatakan cicilan per bulan sudah termasuk biaya layanan, dengan contoh cicilan Rp590.000 (tanpa rincian plafon dan persentase biaya).",
+     "kutipan": "Cicilan Perbulan Termasuk biaya layanan Rp 590,000",
+     "berkas": "S061__live_02.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://pinjamin.com/pinjaman"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan PT Progo Puncak Group tahun buku 2024 diaudit oleh KAP Doli, Bambang, Sulistiyanto, Dadang & Ali (Cabang Jakarta Selatan), dengan opini wajar. Angka pokok (aset, ekuitas, pendapatan, laba) belum dikutip karena tabel PDF tidak terpetakan kolomnya dengan pasti.",
+     "kutipan": "Kami telah mengaudit laporan keuangan PT PROGO PUNCAK GROUP, yang terdiri dari laporan posisi keuangan tanggal 31 Desembet 2024",
+     "berkas": "S061__p2_lk_2024.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://pinjamin.com/lk2024.pdf"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S061__live_03.txt (halaman tentang-kami: hanya profil Komisaris dan Direktur, tanpa tahun pendirian)",
+     "S061__p2_lk_2024.txt (laporan keuangan 2024, tanpa tahun pendirian dalam teks)",
+     "S061__live_01..11 dan S061_pt_progo_puncak_group.txt (kata kunci berdiri/didirikan tidak ditemukan)"
+    ],
+    "alamat_kantor": [
+     "S061__p2_lk_2024.txt (alamat Jl. Mampang Prapatan VIII No. R25B adalah alamat KAP auditor, bukan alamat perusahaan)",
+     "S061__live_01..11 dan S061_pt_progo_puncak_group.txt (tidak ada alamat kantor perusahaan; hanya alamat umum di kebijakan privasi)",
+     "cari: \"PT Progo Puncak Group\" alamat (hasil cari.py: pinjamin.com/tentang-kami, lk2024.pdf, OJK download counter; alamat kantor tidak tampak di cuplikan)"
+    ],
+    "pemegang_saham": [
+     "S061__live_03.txt dan S061__p2_lk_2024.txt (hanya Komisaris dan Direktur, dan kata 'Pemegang Saham' pada alamat laporan auditor; daftar pemegang saham tidak ditemukan)"
+    ],
+    "modal_disetor_aktual": [
+     "S061__p2_lk_2024.txt (catatan modal saham memuat 'Issued and fully paid capital 125.000 shares' dan '2.500 shares' dengan nilai 2.500.000.000 dan 12.500.000.000, tetapi kolom tahun dan keterkaitan antar-baris tidak dapat dipastikan dari tata letak PDF, sehingga tidak dikutip)"
+    ],
+    "kinerja_penyaluran": [
+     "S061__live_01..11 (tidak ada angka penyaluran)",
+     "S061_pt_progo_puncak_group.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "S061__live_01..11 dan S061__p2_lk_2024.txt (tidak ada TKB90)"
+    ]
+   },
+   "catatan": "Laporan keuangan audit 2024 (pinjamin.com/lk2024.pdf) didapat dari hasil pencarian cari.py lalu diunduh dengan ambil.py. Dua PDF audit 2022 dan 2023 di arsip Wayback berupa gambar tanpa teks, sehingga tidak bisa dikutip. Angka laporan 2024 tidak bisa dipetakan dengan aman dari teks PDF. Pinjamin (PT Progo Puncak Group) tercantum sebagai anggota AFPI di hasil pencarian (pinjamin.com/tentang-kami), tetapi belum dipakai sebagai isian karena isian keanggotaan_asosiasi sudah ada."
+  },
+  {
+   "kode": "S057",
+   "nama_pt": "PT Anugerah Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S057__live_01.txt dan S057__live_02.txt (halaman depan dan pengumuman, tanpa direksi atau karyawan)",
+     "S057__live_pdf_01.txt (RIPLAY: profil perusahaan dan fitur produk, tanpa rencana SDM)",
+     "S057__live_pdf_01.txt (RIPLAY) dan S057_pt_anugerah_digital_indonesia.txt (tidak ada informasi jumlah atau struktur karyawan)"
+    ],
+    "tahun_berdiri": [
+     "S057__live_pdf_01.txt (RIPLAY profil perusahaan: hanya izin KEP-28/D.05/2021 dan keanggotaan AFPI, tanpa tahun pendirian)",
+     "S057__live_01.txt dan S057__live_02.txt (tidak ada tahun pendirian)",
+     "cari: \"PT Anugerah Digital Indonesia\" laporan keuangan audit dan \"SOLUSIKU\" OJK (hasil cari.py: solusi-ku.id, siaran pers OJK tentang pemanggilan Solusiku terkait penagihan, tidak ada tahun pendirian)"
+    ],
+    "pemegang_saham": [
+     "S057__live_pdf_01.txt (RIPLAY, tanpa daftar pemegang saham)",
+     "S057__live_01.txt dan S057__live_02.txt (tidak ada pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S057__live_pdf_01.txt (RIPLAY, tanpa modal disetor)",
+     "S057 berkas lain (tidak ada modal disetor)"
+    ],
+    "kinerja_penyaluran": [
+     "S057__live_01.txt dan S057__live_02.txt (tidak ada angka penyaluran)",
+     "S057__live_pdf_01.txt (RIPLAY: hanya plafon pinjaman Rp100.000 sampai Rp10.000.000, tanpa angka penyaluran kumulatif)"
+    ],
+    "mitra_kerja_sama": [
+     "S057__live_01.txt (bagian 'Mitra & Asosiasi' hanya judul dengan logo, tanpa nama mitra dalam teks tersimpan)"
+    ],
+    "laporan_keuangan": [
+     "S057__* (tidak ada laporan keuangan tersimpan)",
+     "cari: \"PT Anugerah Digital Indonesia\" laporan keuangan audit (hasil cari.py: tidak menemukan laporan keuangan; hasil: solusi-ku.id dan siaran pers OJK)"
+    ]
+   },
+   "catatan": "Riwayat penting tidak masuk isian karena riwayat_perusahaan tidak termasuk isian tambahan untuk entitas ini: S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima berlaku sejak 30 September 2026 (penyesuaian lokasi). Siaran pers OJK tentang pemanggilan Solusiku terkait dugaan pelanggaran proses penagihan muncul di hasil cari.py (ojk.go.id), belum diunduh. Sumber S057 bersifat minim: hanya 4 berkas."
+  },
+  {
+   "kode": "S069",
+   "nama_pt": "PT Mekar InvestamaTeknologi",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Situs resmi mekar.id (diperbarui 13 Nov 2026) mencantumkan jumlah penyaluran pendanaan sejak berdiri sebesar Rp 1,9 triliun. Sisa tagihan tercatat Rp 153,4 miliar dan penyaluran bulan berjalan Rp 42,6 miliar (pasangan nilai dan label dibaca dari urutan halaman).",
+     "kutipan": "Rp 1.9 Triliun Jumlah Penyaluran Pendanaan Sejak Berdiri",
+     "berkas": "S069__live_01.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://mekar.id/"
+    },
+    "tkb90": {
+     "isi": "Halaman lender situs mekar.id mencantumkan TKB90 sebesar 96% (tanggal data tidak tercantum di teks tersimpan).",
+     "kutipan": "TKB90: 96% Mitigasi Risiko yang Komprehensif",
+     "berkas": "S069__live_02.txt",
+     "jenis_sumber": "situs_resmi",
+     "url": "https://mekar.id/microlending/lender/"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "S069__live_01.txt dan S069__live_02.txt (hanya 'tingkat suku bunga dan biaya lainnya' sebagai kewajiban umum penerima dana, tanpa rincian biaya)",
+     "S069__live_03.txt dan S069__live_04.txt (tidak ada rincian biaya)",
+     "S069__en_microlending_service_3.txt dan S069__en_microlending_help_center_about_loans_lending_pa.txt (tidak ada rincian biaya layanan)"
+    ],
+    "modal_disetor_aktual": [
+     "S069__live_01..11 dan S069_pt_mekar_investamateknologi.txt (tidak ada modal disetor)",
+     "S069 berkas lain (tidak ditemukan angka modal)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S069__live_01..11 dan S069_pt_mekar_investamateknologi.txt (kata kunci AFPI tidak ditemukan)"
+    ],
+    "laporan_keuangan": [
+     "S069__live_01..11 dan S069_pt_mekar_investamateknologi.txt (tidak ada tautan atau isi laporan keuangan)",
+     "S069__en_microlending_help_center_about_loans_lending_pa.txt (menyebut NPL, CAR, dan rasio cakupan penyisihan sebagai kriteria penilaian, bukan angka perusahaan)"
+    ]
+   },
+   "catatan": "Halaman mekar.id yang tersimpan dipakai sebagai situs resmi. Angka penyaluran dan TKB90 berasal dari halaman web yang dapat berubah, tanggal ambil tidak sama dengan tanggal pembaruan halaman. Isian biaya belum ada rincian yang bisa dikutip."
+  },
+  {
+   "kode": "S058",
+   "nama_pt": "PT Dana Syariah Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S058__en_faq_by_category.txt dan S058__en_news_detil_324/325 (hanya contoh perhitungan imbal hasil untuk pemberi dana, bukan pendapatan perusahaan)",
+     "S058__p2_wb_20251118_sejarah_2025.txt (arsip situs danasyariah.id, sejarah perusahaan tanpa angka pendapatan)",
+     "S058__live_01.txt (halaman https://danasyariah.id/privacy milik parkir domain, tidak dipakai)"
+    ],
+    "modal_disetor_aktual": [
+     "S058__p2_wb_20251118_sejarah_2025.txt (tanpa modal disetor)",
+     "S058__p2_wb_20251118_direksi_2025.txt (tanpa modal disetor)",
+     "S058__* lainnya (tidak ditemukan angka modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S058__p2_wb_20251118_sejarah_2025.txt (tanpa angka penyaluran; hanya kemitraan properti 2023)",
+     "S058__live_01.txt (parkir domain, tidak dipakai)",
+     "S058__en_faq_by_category.txt (tidak ada angka penyaluran)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S058__p2_wb_20251118_sejarah_2025.txt dan S058__en_faq_by_category.txt (AFPI hanya disebut sebagai pembentuk Fintech Data Center, bukan keanggotaan perusahaan yang dinyatakan)"
+    ],
+    "laporan_keuangan": [
+     "S058__* (tidak ada laporan keuangan tersimpan)"
+    ]
+   },
+   "catatan": "Sumber bermasalah: https://danasyariah.id/ (dan /privacy, live_01) saat diakses 2026-12-19 menampilkan halaman parkir domain PARKINGCREW dan Team Internet AG (S058__live_01.txt), sehingga bukan situs resmi PT Dana Syariah Indonesia dan tidak dipakai. Sumber resmi yang dipakai hanya arsip Wayback 2025-11-18 halaman sejarah dan direksi (S058__p2_wb_20251118_*). Halaman sejarah itu menyebut ISO 9001:2015 dan izin OJK 2021, tetapi isian tersebut sudah ada dan tidak dikerjakan ulang. Laporan keuangan tidak dicari lebih lanjut di tahap ini."
+  },
+  {
+   "kode": "S087",
+   "nama_pt": "PT Digital Micro Indonesia",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Catatan 14 laporan keuangan audit 31 Desember 2025 (PT Digital Micro Indonesia): total saham 1.513.131 lembar dengan jumlah Rp19.958.197.890 per 31 Desember 2025 (Rp13.963.342.890 per 31 Desember 2024, catatan yang sama).",
+     "kutipan": "Jumlah/Total 100,00% 1.513.131 19.958.197.890",
+     "berkas": "S087__p2_lk_2025.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://getincome.com/blog/wp-content/uploads/2026/10/Danabijak-FS_2025-audited.pdf"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit tahun buku 2025 (dengan pembanding 2024) PT Digital Micro Indonesia. Pendapatan berupa komisi sebesar Rp15.427.153.106 pada 2025 dan Rp16.358.096.744 pada 2024. Modal saham Rp19.958.197.890 per 31 Desember 2025 (catatan 14).",
+     "kutipan": "LAPORAN KEUANGAN 31 Desember 2025 dan 2024 ... Komisi 15.427.153.106 16.358.096.744 Commission fees",
+     "berkas": "S087__p2_lk_2025.txt",
+     "jenis_sumber": "laporan_keuangan",
+     "url": "https://getincome.com/blog/wp-content/uploads/2026/10/Danabijak-FS_2025-audited.pdf"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "S087__live_01..08 dan S087__tambahan_1..3 (tidak ada rincian biaya bagi pengguna atau struktur beban)",
+     "S087__live_05.txt (perjanjian penyaluran pinjaman menyebut 'biaya-biaya yang disepakati' tanpa angka atau struktur)",
+     "S087__p2_lk_2025.txt (catatan pendapatan hanya komisi, beban gaji dan operasional tanpa rincian biaya yang dapat dikutip sebagai biaya bagi pengguna)"
+    ],
+    "tkb90": [
+     "S087__live_01..08 dan S087__tambahan_1..3 (kata kunci TKB90 tidak ditemukan)",
+     "cari: \"PT Digital Micro Indonesia\" danabijak laporan keuangan (hasil cari.py tidak memuat TKB90)"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 diunduh dari getincome.com (blog pihak ketiga yang menyimpan PDF audit, bukan situs resmi danabijak.com) dengan ambil.py, dan dipakai sebagai laporan keuangan karena situs resmi hanya memuat tautan laporan 2020 sampai 2024 tanpa angka. Halaman danabijak.com/about-us (S087__live_04.txt) memuat daftar tautan laporan keuangan 2020 sampai 2024 dan pemegang saham. Pemegang saham dan sertifikasi ISO/AFPI sudah ada di isian_sudah_ada. Laporan audit 2023 dan 2022 hasil pencarian belum diunduh."
+  },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "Arsip situs fintag.id (Wayback 2021-07-29, halaman laporan tahunan) menampilkan TKB90=0%. Arsip kebijakan privasi 2020-10-21 menampilkan TKB90=100%, sehingga nilai TKB90 pada sumber ini tidak konsisten antar tanggal.",
+     "kutipan": "TKB90=0% Ajukan Pinjaman Beri Pinjaman",
+     "berkas": "S054__laporan_tahunan.txt",
+     "jenis_sumber": "arsip_wayback",
+     "url": "https://web.archive.org/web/20210729014155/https://fintag.id/laporan-tahunan"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S054__laporan_tahunan.txt (halaman laporan tahunan arsip 2021: 'Laporan Keuangan 2020', 'Pernyataan Keuangan 2020', 'Laporan Keuangan 2019' bertanda 'not available', tanpa angka modal)",
+     "S054_pt_fintegra_homido_indonesia.txt, S054__kebijakan_privasi.txt, S054__ketentuan_layanan_pengaduan.txt, S054__syarat_ketentuan.txt, S054__live_01..10 (tidak ditemukan modal disetor)",
+     "cari: \"PT Fintegra Homido Indonesia\" laporan keuangan (hasil: dua PDF audit di fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/)"
+    ],
+    "laporan_keuangan": [
+     "S054__p2_lk_2021_2022_2.txt (ambil.py pada laporan_keuangan_2021_&2022.pdf: server menolak akses 'bucket referer policy' (AccessDenied); berkas yang tersimpan berisi pesan galat XML, bukan isi laporan, sehingga tidak dikutip)",
+     "S054 Laporan_Keuangan_2020_&_2021.pdf (URL dari cari.py; unduhan latar belakang tidak menghasilkan berkas dan tidak diulang, sehingga tidak tersimpan)",
+     "S054__laporan_tahunan.txt (arsip 2021: laporan keuangan 2019 dan 2020 tertulis 'not available')"
+    ]
+   },
+   "catatan": "Sumber bermasalah: server laporan keuangan fintag-production.oss (aliyuncs) menolak unduhan dengan kebijakan referer, sehingga laporan keuangan audit 2021 dan 2022 tidak bisa diambil. Berkas S054__p2_lk_2021_2022_2.txt berisi galat server dan tidak dipakai sebagai kutipan. Arsip situs 2021 menyatakan laporan tahunan belum tersedia. Isian tkb90 memakai arsip 2021 (TKB90=0%) karena arsip itu paling baru di berkas, dan nilai 100% pada arsip 2020 disebut di isi."
+  }
+ ]
+}

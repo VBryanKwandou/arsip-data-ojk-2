@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-055
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: [platform] multiguna maupun produktif, mendukung wirausahawan di Indonesia (juga UMKM sebagai penerima dana).
+
+Calon pelanggan awal: Calon penerima dana cukup memiliki KTP dan nomor handphone; berusia 18 tahun atau lebih dan memiliki rekening aktif.
+
+Produk: Produk [platform] berarti penyaluran dana dari [nama] kepada [nama].
+
+Layanan: Proses registrasi dan pencairan dana serba cepat.
+
+Saluran: Kanal pengaduan melalui call center 1500 038.
+
+Wilayah: Layanan dalam cakupan wilayah Republik Indonesia; kantor pusat Jakarta Selatan.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga rendah dengan batas maksimal 0,3 persen.
+
+Struktur biaya: Laporan keuangan audit 2023 (2022): Jumlah Beban Usaha Rp10.512.513.872 (Rp6.337.333.262), seluruhnya [nama] dan [nama] 2023 (2022): gaji, lembur, THR dan tunjangan Rp5.229.144.356 (Rp3.470.130.985); BPJS Rp479.152.831 (Rp285.856.518); pajak Rp1.882.888.218 (Rp296.123.398); sewa gedung kantor Rp399.034.667 (Rp378.798.000); legalitas dan sertifikasi Rp461.793.589 (Rp319.309.771); promosi Rp243.628.605 (Rp270.667.260). Harga pokok pendapatan 2023 Rp108.410.642.751 (2022 Rp45.774.614.806): iklan Rp43.238.764.429, penagihan Rp29.595.161.908, portal pembayaran Rp18.953.266.711, penilaian pinjaman Rp11.844.889.800, SMS gateway Rp3.503.052.543, IT Rp716.803.377.
+
+Tenor dan plafon: Simulasi di situs resmi (7 Des 2026): jumlah dana Rp500.000 sampai Rp20.000.000, contoh Rp20.000.000 tenor 90 hari, pembayaran per bulan Rp8.482.507, total pengembalian Rp25.447.520, bunga+PPN Rp5.447.520; bunga rendah maks. 0,3% (per hari menurut beranda).
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh [nama].
+
+Perlindungan data: Kebijakan privasi berlaku mengikat untuk seluruh pengunjung platform [platform].
+
+SDM: Dewan Komisaris: Komisaris Utama Wikancahyo Wicaksono, Komisaris Bayu Pahala Radityo. Direksi: Direktur Utama Iwan Setiawan, Direktur Taufiq Budiman (tanpa perubahan 2022-2023).
+
+Modal disetor (laporan keuangan): Modal disetor Rp10.000.000.000 (100.000 lembar), per 31 Desember 2023 dan 2022 (tahun buku 2023).
+

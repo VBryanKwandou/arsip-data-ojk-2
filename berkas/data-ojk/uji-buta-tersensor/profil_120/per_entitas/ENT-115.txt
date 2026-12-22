@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-115
+
+Deskripsi singkat: [platform] dioperasikan oleh PT [platform] Indonesia.
+
+Segmen pelanggan: UMKM / pelaku usaha produktif (modal kerja, proyek, invoice), plus [platform] multiguna dan employee loan.
+
+Calon pelanggan awal: Pelaku usaha UMKM yang butuh permodalan (bisnis feasible tetapi tidak bankable); juga karyawan perusahaan mitra untuk employee loan.
+
+Produk: Kredit modal kerja hingga Rp200 juta; pembiayaan proyek hingga Rp500 juta; pembiayaan tagihan/invoice hingga Rp300 juta; [platform] multiguna hingga Rp25 juta; employee loan.
+
+Layanan: Seleksi, analisis, dan persetujuan aplikasi [platform] penerima dana; menyediakan escrow account sebagai rekening penampungan; mempertemukan pemberi dan penerima dana.
+
+Saluran: Informasi finansial dan pribadi dikumpulkan saat pengguna memakai laman [platform].
+
+Wilayah: S&K: layanan ditujukan untuk orang yang berdomisili di Indonesia. Halaman pendaftaran penerima dana (kemungkinan usang, era pandemi) menyebut pengajuan hanya diproses untuk daerah Jakarta.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Biaya admin 3%-5% dari [platform] yang berhasil didanai (dibayar penerima dana); pemberi dana kena biaya Rp3.500 per penarikan dana; pendaftaran gratis.
+
+Struktur biaya: [platform] mengenakan biaya admin 3% sampai 5% per [platform], hanya berlaku saat [platform] berhasil didanai. Pendaftaran pemberi maupun penerima dana tidak dikenakan biaya. Total biaya bagi penerima dana tidak melebihi bunga tetap 0,40% per hari (kode etik AFPI).
+
+Tenor dan plafon: Tenor 1 sampai 12 bulan; plafon per produk Rp25 juta (multiguna) sampai Rp500 juta (proyek); bunga 10%-36% efektif per tahun (halaman biaya).
+
+Penanganan gagal bayar: Kelayakan peminjam dinilai melalui proses credit-scoring.
+
+Perlindungan data: Hanya sejumlah staf yang memiliki akses ke data pengguna.
+
+SDM: Per 31 Desember 2022 (laporan keuangan 2022): Komisaris Utama Arwani Pranajaya, Komisaris Marianto, Direktur Utama Ryan Filbert Wijaya, Direktur Fandy Gunawan. Rata-rata karyawan 14 orang (tidak diaudit).
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor 15.000 saham per 31 Desember 2022 (modal dasar 28.000 saham dengan nilai nominal Rp1.000.000 per saham), menurut laporan keuangan 2022.
+

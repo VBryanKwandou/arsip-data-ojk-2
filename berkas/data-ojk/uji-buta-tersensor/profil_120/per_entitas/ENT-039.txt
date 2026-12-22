@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-039
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Situs memposisikan diri sebagai marketplace P2P lending dengan fokus [platform] UMKM di Indonesia.
+
+Calon pelanggan awal: Calon peminjam berupa badan usaha dalam bentuk perusahaan atau institusi.
+
+Produk: Pinjaman bisnis dengan invoice sebagai jaminan; situs juga memuat pinjaman bisnis dengan PO sebagai jaminan dan modal kerja.
+
+Layanan: Situs menyediakan informasi cara kerja layanan sebelum pengajuan dan [platform].
+
+Saluran: Belum ada layanan melalui aplikasi di AppStore maupun Google Play.
+
+Wilayah: Alamat kantor di Jakarta ([gedung]) yang tercantum di situs.
+
+Jenis pendanaan: Produktif-UMKM: pinjaman bisnis untuk modal kerja perusahaan.
+
+Sumber pendapatan: Laporan laba rugi di halaman Laporan-laporan (arsip Wayback 28 Mei 2023) mencantumkan pendapatan Rp14.974.240.000 untuk tahun buku 2022. Angka ini tidak konsisten dengan satuan jutaan yang tertulis, dan sumber pendapatan (bunga atau biaya platform) tidak dirinci.
+
+Struktur biaya: Biaya platform dibebankan kepada borrower sekali per pinjaman, dipotong langsung saat pencairan. Penalty keterlambatan dibebankan sejak hari pertama keterlambatan (halaman Biaya-Biaya, arsip Wayback 28 Mei 2023). Besaran angka tidak tercantum.
+
+Tenor dan plafon: Plafon pinjaman hingga 80% dari kebutuhan modal kerja, dengan basis laporan keuangan perusahaan 2 tahun terakhir.
+
+Penanganan gagal bayar: Jika gagal bayar terjadi, [platform] melakukan penagihan secara skematis dan memberi kabar perkembangan penagihan kepada Borrower lewat email dan notifikasi aplikasi.
+
+Perlindungan data: Situs menyatakan akan menempatkan pengaturan pengamanan yang wajar agar Data Pribadi pengguna terlindungi dan aman.
+
+SDM: Situs menyebut didukung manajemen dan tim operasional yang solid, berkompetensi tinggi, profesional, dan berpengalaman; jumlah karyawan dan direksi tidak tercantum.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

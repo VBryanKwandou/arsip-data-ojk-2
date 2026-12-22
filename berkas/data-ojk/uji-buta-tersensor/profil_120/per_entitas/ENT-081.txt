@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-081
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pengguna yang membutuhkan pinjaman harian untuk kebutuhan mendadak, cukup dengan KTP.
+
+Calon pelanggan awal: Calon peminjam harus Warga Negara Indonesia (WNI).
+
+Produk: Produk [produk]: [platform] harian untuk digunakan secara fleksibel.
+
+Layanan: Pinjaman multiguna untuk kebutuhan bisnis maupun personal, dengan jaminan yang disepakati.
+
+Saluran: Melalui aplikasi dan laman website.
+
+Wilayah: Layanan [platform] digunakan untuk transaksi pinjam meminjam di Indonesia.
+
+Jenis pendanaan: Campuran: pinjaman harian dan pinjaman multiguna untuk bisnis maupun personal.
+
+Sumber pendapatan: Biaya layanan 0,3% per hari dan biaya denda 0,3% per hari.
+
+Struktur biaya: Laporan laba rugi tahun buku 2024 mencatat beban administrasi dan umum sebesar Rp4.775.233.063 dan beban pokok pendapatan sebesar Rp980.772.471.
+
+Tenor dan plafon: Jangka waktu 14 hari dengan nominal Rp400 ribu sampai Rp10 juta.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi Pengguna setelah mendapat persetujuan Pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

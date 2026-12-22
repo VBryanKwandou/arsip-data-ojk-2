@@ -1,0 +1,1090 @@
+{
+ "batch": "P4_4",
+ "entitas": [
+  {
+   "kode": "X036",
+   "nama_pt": "PT Relasi Perdana Indonesia",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Pengumuman OJK (tanggal 12 September 2017 pada halaman) menyatakan OJK memberikan surat tanda bukti terdaftar kepada PT Relasi Perdana Indonesia sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi.",
+     "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Relasi Perdana Indonesia",
+     "berkas": "X036__p2_ojk_pemberian.txt",
+     "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Relasi-Perdana-Indonesia-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk segmen)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "produk": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk produk)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "layanan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk layanan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "saluran": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk saluran)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "jenis_pendanaan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk jenis_pendanaan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "biaya": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk biaya)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk rencana_gagal_bayar)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk rencana_data)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "alamat_kantor": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk alamat_kantor)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk kontak_pengaduan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk direksi_komisaris)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X036__p2_newall_ojk.txt (tidak ada kutipan yang memenuhi untuk putusan_pengadilan)",
+     "putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain)",
+     "putaran 2: ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)"
+    ]
+   },
+   "catatan": "Kode dari daftar keluar_tambahan; kedua berkas (entitas dan newall) hanya memuat riwayat Direktori OJK 2018 (tercantum 25 Jan 2018 s.d. 8 Jun 2018 menurut newall). Belum ada isian profil yang memenuhi syarat kutipan; berkas situs (arsip) kosong. Putaran 2: cari.py \"PT Relasi Perdana Indonesia\" fintech (hasil: halaman OJK pemberian dan OJK pembatalan 5 penyelenggara, tanpa rincian isian lain); ambil.py X036 halaman OJK pemberian (tersimpan X036__p2_ojk_pemberian.txt)."
+  },
+  {
+   "kode": "G026",
+   "nama_pt": "PT Serba Digital Teknologi",
+   "fakta": {
+    "layanan": {
+     "isi": "Menu situs Pinjamindo (arsip beranda 14 Agustus 2020) mencantumkan produk Pinjaman Usaha.",
+     "kutipan": "Produk Pinjaman Usaha",
+     "berkas": "G026__tambahan_1.txt",
+     "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk segmen)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "biaya": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk biaya)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk rencana_gagal_bayar)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk direksi_komisaris)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G026__p2_newall.txt, G026__tambahan_1.txt (tidak ada kutipan yang memenuhi untuk putusan_pengadilan)",
+     "putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan)",
+     "putaran 2: cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)",
+     "putaran 3: cari.py \"PT Serba Digital Teknologi\" pinjamindo pailit (tidak dijalankan sampai selesai pada putaran ini)"
+    ]
+   },
+   "catatan": "Situs pinjamindo.co.id tidak lagi tersedia di sesi ini. Hanya arsip beranda 2020 yang tersimpan sebagai sumber; isian lain tidak ditemukan dalam berkas yang ada. Newall (G026__p2_newall.txt) hanya memuat data OJK (S-734/NB.213/2019) yang sudah tercatat. Putaran 2: arsip.py daftar pinjamindo.co.id (0 tangkapan); cari.py \"PT Serba Digital Teknologi\" laporan keuangan (hasil: D&B, sini.id; tidak ada laporan keuangan); cari.py \"PT Serba Digital Teknologi\" pinjamindo (hasil: getit.pinjamindo.co.id, apps.apple.com; tidak diunduh karena bukan situs resmi terverifikasi)."
+  },
+  {
+   "kode": "S090",
+   "nama_pt": "PT Smartec Teknologi Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami (arsip 20 Mei 2022): Direktur Utama Dr. Ooi, Direktur Operasional Arnoldyth Rodes Medo, Direktur SDM Satriya Putra.",
+     "kutipan": "Dr. Ooi Direktur Utama ... ARNOLDYTH RODES MEDO Direktur Operasional ... SATRIYA PUTRA Direktur SDM",
+     "berkas": "S090__about.txt",
+     "url": "https://web.archive.org/web/20220520012314/https://www.bantusaku.id/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Situs BantuSaku mencantumkan sarana pengaduan pengguna melalui email pengaduan@bantusaku.id (akses langsung, tanpa tanggal data).",
+     "kutipan": "Sarana Pengaduan Pengguna: pengaduan@bantusaku.id",
+     "berkas": "S090__live_01.txt",
+     "url": "https://bantusaku.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "akta_pendirian": {
+     "isi": "PT Smartec Teknologi Indonesia didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018 dari Notaris Netty Maria Machdar, S.H., disahkan Menteri Hukum dan HAM dengan Surat Keputusan No. AHU-0171424.AH.01.11.Tahun 2018 tanggal 17 Desember 2018 (laporan keuangan 31 Desember 2022).",
+     "kutipan": "berdasarkan Akta No. 146 tanggal 13 Desember 2018 dari Notaris Netty Maria Machdar, S.H. ... Surat Keputusan No. AHU-0171424.AH.01.11.Tahun 2018, tanggal 17 Desember 2018",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Laporan keuangan 2022 mencantumkan susunan direksi per 31 Desember 2022: Direktur Utama Ooi Chuan Hock dan Direktur Arnoldyth Rodes.",
+     "kutipan": "Ooi Chuan Hock President Director ... Arnoldyth Rodes Director",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Peningkatan modal ditempatkan dan disetor berdasarkan Akta No. 26 tanggal 28 Desember 2022 diambil bagian oleh Ooi Chuan Hock sebanyak 2.100 saham dan Satriya Putra sebanyak 870 saham.",
+     "kutipan": "Ooi Chuan Hock sejumlah 2.100 saham dengan nilai nominal Rp2.100.000.000 dan Satriya Putra sejumlah 870 saham",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan 2022 mencatat modal ditempatkan dan disetor menjadi 10.387 saham dengan nominal keseluruhan Rp10.387.000.000.",
+     "kutipan": "modal ditempatkan dan disetor Perusahaan menjadi 10.387 saham dengan nominal keseluruhan Rp10.387.000.000",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2022 (31 Desember 2022), angka pada kolom pertama: jumlah aset Rp10.600.182.341 dan jumlah liabilitas Rp4.411.517.807.",
+     "kutipan": "JUMLAH ASET 10.600.182.341 ... JUMLAH LIABILITAS 4.411.517.807",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "produk": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk produk)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "biaya": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk biaya)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt)",
+     "putaran 2: arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S090__about.txt, S090__lender.txt, S090__live_01.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)"
+    ]
+   },
+   "catatan": "Halaman Tentang Kami arsip 2022 memuat direksi; alamat dan kontak sudah ada. Laporan keuangan hanya berupa tautan tanpa angka di berkas yang tersimpan. Mitra Kami pada beranda hanya logo, tanpa nama. Putaran 2: arsip.py daftar bantusaku.id (3 tangkapan: about 2022, dua laporan PDF); arsip.py ambil S090 laporan keuangan 2022 (tersimpan S090__p2_wb_20230601_lk_2022.txt); arsip.py ambil S090 laporan keuangan 2021 (gagal: berkas kosong)."
+  },
+  {
+   "kode": "G004",
+   "nama_pt": "PT Akur Dana Abadi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami (arsip 10 Juni 2023) milik PT Akur Dana Abadi: Komisaris Utama Solijanti Tedja, Komisaris Yulvina Napitupulu, Direktur Utama Robert Rompas.",
+     "kutipan": "Jembatan Emas merupakan platform peer to peer lending online milik PT Akur Dana Abadi ... Solijanti Tedja Komisaris Utama Yulvina Napitupulu Komisaris Robert Rompas Direktur Utama",
+     "berkas": "G004__tentang_kami_2.txt",
+     "url": "https://web.archive.org/web/20230610150430/https://www.jembatanemas.id/tentang-kami-2/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "akta_pendirian": {
+     "isi": "PT Akur Dana Abadi didirikan 14 Agustus 2018 berdasarkan akta pendirian nomor 04 di hadapan Notaris Herlina Latief, S.H., M.Kn. di Tangerang, disahkan dengan AHU-0038816.AH.01.01 tahun 2018 tanggal 16 Agustus 2018 (laporan keuangan 2022).",
+     "kutipan": "didirikan di Republik Indonesia pada tanggal 14 Agustus 2018 berdasarkan akta pendirian nomor 04, yang dibuat dihadapan Herlina Latief, S.H., M.Kn., Notaris di Tangerang ... dengan nomor: AHU-0038816.AH.01.01 tahun 2018 tanggal 16 Agustus 2018",
+     "berkas": "G004__p2_wb_20230610_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Catatan atas laporan keuangan 2022 mencantumkan Komisaris Utama Solijanti Tedja dan Komisaris Yulvina Maulita Napitupulu.",
+     "kutipan": "Komisaris Utama : Solijanti Tedja ... Komisaris : Yulvina Maulita Napitupulu",
+     "berkas": "G004__p2_wb_20230610_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2022 (31 Desember 2022), angka pada kolom pertama: total aset Rp17.446.152.597.",
+     "kutipan": "TOTAL ASET 17.446.152.597",
+     "berkas": "G004__p2_wb_20230610_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk pendapatan)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "biaya": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk biaya)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk tenor_dan_plafon)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G004__ketentuan_penggunaan_jembatan_emas.txt, G004__mekanisme_layanan_pengaduan_pengguna.txt, G004__p2_berita_kompas_tutup.txt, G004__p2_ojk_pengumuman_cabut.txt, G004__p2_ojk_siaran_pengembalian.txt, G004__p2_uji_24c23e51.txt, G004__p2_uji_78616c70.txt, G004__p2_uji_9c75fc3e.txt, G004__p2_uji_e83310a7.txt, G004__privacy_policy_mobile_app.txt, G004__tentang_kami_2.txt (tidak ada kutipan yang memenuhi untuk putusan_pengadilan)",
+     "putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt)",
+     "putaran 2: arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)"
+    ]
+   },
+   "catatan": "Berkas OJK pencabutan dan berita sudah dipakai di isian yang ada (alasan_keluar_resmi_ojk, riwayat_perusahaan). Tidak ditemukan akta, laporan keuangan angka, atau putusan pengadilan di berkas yang tersimpan. Halaman tentang kami arsip 2023 dipakai untuk direksi. Putaran 2: arsip.py daftar jembatanemas.id (8 tangkapan); arsip.py ambil G004 laporan keuangan 2021 (tersimpan G004__p2_wb_20220624_lk_2021.txt); arsip.py ambil G004 laporan keuangan 2022 (tersimpan G004__p2_wb_20230610_lk_2022.txt)."
+  },
+  {
+   "kode": "X005",
+   "nama_pt": "PT Asia Ocean Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk calon_pelanggan_awal)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk direksi_komisaris)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X005__p2_ojk_22des2020.txt, X005__p2_wb_20200813_beranda.txt, X005__p2_wb_20211203_tentang_kami.txt (tidak ada kutipan yang memenuhi untuk putusan_pengadilan)",
+     "putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)",
+     "putaran 3: belum diproses"
+    ]
+   },
+   "catatan": "Halaman tentang kami arsip 3 Desember 2021 (X005__p2_wb_20211203_tentang_kami.txt) memuat teks placeholder lorem ipsum pada bagian profil, sehingga nama pada halaman itu tidak dikutip. Keputusan OJK 22 Des 2020 sudah tercantum di isian alasan_keluar_resmi_ojk. Putaran 2: arsip.py daftar tolongku.asia (2 tangkapan: privasi, tentang kami 2021; tentang kami berisi placeholder lorem ipsum)."
+  },
+  {
+   "kode": "G010",
+   "nama_pt": "PT Dana Aguna Nusantara",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Danamart mencantumkan Patrick Gunadi sebagai Chief Executive Officer (nama dan jabatan berurutan pada halaman; tanpa tanggal data).",
+     "kutipan": "Patrick Gunadi Chief Executive Officer",
+     "berkas": "G010__live_03.txt",
+     "url": "https://danamart.id/about.html",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "biaya",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "biaya": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk biaya)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G010__app_kebijakan_privasi.txt, G010__blog_inilah_cara_investasi_saham_atau_stock_untuk_.txt, G010__blog_investasi_di_securities_crowdfunding_bagaiman.txt, G010__live_01.txt, G010__live_02.txt, G010__live_03.txt, G010__live_04.txt, G010__live_05.txt, G010__live_06.txt, G010__live_07.txt, G010__live_08.txt, G010__live_09.txt, G010__p2_ojk_izin_urun_dana_2023.txt (tidak ada kutipan yang memenuhi untuk putusan_pengadilan)",
+     "putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum)",
+     "putaran 2: arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai)",
+     "putaran 2: arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)",
+     "putaran 3: belum diproses"
+    ]
+   },
+   "catatan": "Laporan keuangan dan akta tidak ditemukan di berkas yang tersimpan. Direksi dikutip dari halaman Tim Danamart; jabatan direktur lain tidak tertulis lengkap pada halaman. Putaran 2: arsip.py daftar danamart.id (tangkapan blog dan halaman umum); arsip.py ambil G010 tentang-kami 2026 (berisi templat blog, tidak dipakai); arsip.py ambil G010 kontak 2023 (tersimpan, tanpa isian baru)."
+  },
+  {
+   "kode": "S057",
+   "nama_pt": "PT Anugerah Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk rencana_sdm)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk kinerja_penyaluran)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk laporan_keuangan)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk direksi_komisaris)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019)",
+     "putaran 2: arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)",
+     "putaran 3: belum diproses"
+    ]
+   },
+   "catatan": "Berkas Solusiku (beranda, pinjaman, RIPLAY) memuat kantor operasional yang sudah ditutup; alamat tersebut tidak dipakai sebagai alamat_kantor. Tidak ada direksi, akta, atau laporan keuangan di berkas yang tersimpan. Putaran 2: arsip.py daftar solusi-ku.id (1 tangkapan: TentangKami 2019); arsip.py ambil S057 TentangKami 2019 (gagal: berkas kosong)."
+  },
+  {
+   "kode": "S061",
+   "nama_pt": "PT Progo Puncak Group",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Pinjamin menyebut Radityo Utomo Suhud sebagai Komisaris (direksi tidak tercantum dalam kutipan ini).",
+     "kutipan": "Radityo Utomo Suhud menjabat sebagai Komisaris, dengan membawa pengalaman profesional selama 15 tahun",
+     "berkas": "S061__live_03.txt",
+     "url": "https://pinjamin.com/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda Pinjamin: nilai pendanaan tersalurkan Rp2,50 triliun pada tahun berjalan dan Rp7,29 triliun sejak mulai usaha (angka beranda, tanpa tanggal data).",
+     "kutipan": "Rp. 2,50 Triliun Nilai Pendanaan yang Tersalurkan pada Tahun Berjalan ... Rp. 7,29 Triliun Nilai Pendanaan yang Tersalurkan Sejak Melakukan Kegiatan Usaha",
+     "berkas": "S061__live_01.txt",
+     "url": "https://pinjamin.com/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ],
+    "alamat_kantor": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk alamat_kantor)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+    ]
+   },
+   "catatan": "Laporan keuangan 2024 (S061__p2_lk_2024.txt) belum dikutip karena pencarian kata akta/direksi tidak menemukan baris yang cocok pada pemeriksaan ini. Pemegang saham dan alamat hanya ada di berkas entitas tanpa baris Sumber, sehingga tidak dipakai. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)."
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Restock (akses langsung, tanpa tanggal data) memuat biografi Muhammad Audi Vialdo (Direktur Utama) dan Rega Prasidhagiwa Sardjono (Direktur).",
+     "kutipan": "Muhammad Audi Vialdo, warga negara Indonesia, berdomisili di DKI Jakarta. ... Rega Prasidhagiwa Sardjono, warga negara Indonesia, berdomisili di DKI Jakarta.",
+     "berkas": "S002__live_09.txt",
+     "url": "https://restock.id/company/about",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "tkb90",
+    "sertifikasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
+     "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
+     "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
+     "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
+     "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
+     "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+    ]
+   },
+   "catatan": "Laporan keuangan OCR dan RIPLAY sudah ada di isian lain. Halaman tentang kami tidak memuat akta. Tahun berdiri dan TKB90 belum ditemukan di berkas yang tersimpan. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)."
+  },
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang UKU (akses langsung, tanpa tanggal data): Tony sebagai Komisaris Utama dan Kelvin sebagai Direktur Utama.",
+     "kutipan": "Kini sebagai Komisaris Utama, Tony mengawasi jalannya perusahaan ... Kini sebagai Direktur Utama, Kelvin",
+     "berkas": "S055__live_03.txt",
+     "url": "https://ukuindo.com/tentanguku",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "tkb90",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S055__aboutus_news_html.txt, S055__kebijakanprivasi.txt, S055__kontakkami.txt, S055__live_01.txt, S055__live_02.txt, S055__live_03.txt, S055__live_04.txt, S055__live_05.txt, S055__live_06.txt, S055__live_07.txt, S055__live_pdf_01.txt, S055__live_pdf_02.txt, S055__live_pdf_02_ocr.txt, S055__pendanaan.txt, S055__riplay.txt, S055__tentanguku.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
+     "putaran 2: arsip.py daftar ukuindo.com (4 tangkapan)",
+     "putaran 2: arsip.py ambil S055 intro 2019 (tersimpan; daftar direksi tanpa jabatan jelas, tidak dikutip)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S055__aboutus_news_html.txt, S055__kebijakanprivasi.txt, S055__kontakkami.txt, S055__live_01.txt, S055__live_02.txt, S055__live_03.txt, S055__live_04.txt, S055__live_05.txt, S055__live_06.txt, S055__live_07.txt, S055__live_pdf_01.txt, S055__live_pdf_02.txt, S055__live_pdf_02_ocr.txt, S055__pendanaan.txt, S055__riplay.txt, S055__tentanguku.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
+     "putaran 2: arsip.py daftar ukuindo.com (4 tangkapan)",
+     "putaran 2: arsip.py ambil S055 intro 2019 (tersimpan; daftar direksi tanpa jabatan jelas, tidak dikutip)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S055__aboutus_news_html.txt, S055__kebijakanprivasi.txt, S055__kontakkami.txt, S055__live_01.txt, S055__live_02.txt, S055__live_03.txt, S055__live_04.txt, S055__live_05.txt, S055__live_06.txt, S055__live_07.txt, S055__live_pdf_01.txt, S055__live_pdf_02.txt, S055__live_pdf_02_ocr.txt, S055__pendanaan.txt, S055__riplay.txt, S055__tentanguku.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
+     "putaran 2: arsip.py daftar ukuindo.com (4 tangkapan)",
+     "putaran 2: arsip.py ambil S055 intro 2019 (tersimpan; daftar direksi tanpa jabatan jelas, tidak dikutip)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S055__aboutus_news_html.txt, S055__kebijakanprivasi.txt, S055__kontakkami.txt, S055__live_01.txt, S055__live_02.txt, S055__live_03.txt, S055__live_04.txt, S055__live_05.txt, S055__live_06.txt, S055__live_07.txt, S055__live_pdf_01.txt, S055__live_pdf_02.txt, S055__live_pdf_02_ocr.txt, S055__pendanaan.txt, S055__riplay.txt, S055__tentanguku.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: arsip.py daftar ukuindo.com (4 tangkapan)",
+     "putaran 2: arsip.py ambil S055 intro 2019 (tersimpan; daftar direksi tanpa jabatan jelas, tidak dikutip)"
+    ]
+   },
+   "catatan": "Halaman Tentang UKU memuat keanggotaan AFPI dan sertifikasi ISO 27001 (sudah tercatat di sertifikasi). Akta pendirian dan tahun berdiri tidak ditemukan di berkas yang tersimpan. Angka TKB90 pada halaman TKB tidak tertulis di bagian yang tersimpan. Putaran 2: arsip.py daftar ukuindo.com (4 tangkapan); arsip.py ambil S055 intro 2019 (tersimpan; daftar direksi tanpa jabatan jelas, tidak dikutip)."
+  },
+  {
+   "kode": "S059",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Catatan laporan keuangan 31 Desember 2021 mencantumkan Direktur Utama Dikry Paren dan Komisaris Utama Fardhi Taqin.",
+     "kutipan": "Direktur Utama : Dikry Paren ... Komisaris Utama : Fardhi Taqin",
+     "berkas": "S059__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "akta_pendirian": {
+     "isi": "PT Qazwa Mitra Hasanah didirikan berdasarkan Akta No. 12 tanggal 16 Maret 2018 di hadapan Notaris Syofilawati, S.H. di Bekasi; disahkan dengan AHU 0014671.AH.01.01 Tahun 2018 (catatan laporan keuangan 31 Desember 2021).",
+     "kutipan": "didirikan berdasarkan Akta No. 12 Tanggal 16 Maret 2018 yang dibuat dihadapan Syofilawati S.H., notaris di Bekasi",
+     "berkas": "S059__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2021 (31 Desember 2021), angka kolom pertama: jumlah aset Rp1.312.531.072.",
+     "kutipan": "JUMLAH ASET 1.312.531.072",
+     "berkas": "S059__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20240605214913/https://qazwa.id/documents/FS_PT_Qazwa_2021_Audited_Final.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "sertifikasi": [
+     "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.txt, S059__live_03.txt, S059__live_04.txt, S059__live_05.txt, S059__live_06.txt, S059__live_07.txt, S059__live_pdf_01.txt, S059__live_pdf_02.txt, S059__live_pdf_02_ocr.txt, S059__live_pdf_03.txt, S059__live_pdf_03_ocr.txt, S059__live_pdf_04.txt, S059__live_pdf_05.txt, S059__live_pdf_05_ocr.txt, S059__live_pdf_06.txt, S059__live_pdf_07.txt, S059__r3_dok_lk_1.txt, S059__r3_dok_lk_1_ocr.txt, S059__r3_dok_lk_2.txt, S059__r3_dok_lk_3.txt, S059__r3_dok_lk_3_ocr.txt, S059__tambahan_1.txt, S059__tambahan_2.txt, S059__tambahan_3.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.txt, S059__live_03.txt, S059__live_04.txt, S059__live_05.txt, S059__live_06.txt, S059__live_07.txt, S059__live_pdf_01.txt, S059__live_pdf_02.txt, S059__live_pdf_02_ocr.txt, S059__live_pdf_03.txt, S059__live_pdf_03_ocr.txt, S059__live_pdf_04.txt, S059__live_pdf_05.txt, S059__live_pdf_05_ocr.txt, S059__live_pdf_06.txt, S059__live_pdf_07.txt, S059__r3_dok_lk_1.txt, S059__r3_dok_lk_1_ocr.txt, S059__r3_dok_lk_2.txt, S059__r3_dok_lk_3.txt, S059__r3_dok_lk_3_ocr.txt, S059__tambahan_1.txt, S059__tambahan_2.txt, S059__tambahan_3.txt (tidak ada kutipan yang memenuhi untuk keanggotaan_asosiasi)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.txt, S059__live_03.txt, S059__live_04.txt, S059__live_05.txt, S059__live_06.txt, S059__live_07.txt, S059__live_pdf_01.txt, S059__live_pdf_02.txt, S059__live_pdf_02_ocr.txt, S059__live_pdf_03.txt, S059__live_pdf_03_ocr.txt, S059__live_pdf_04.txt, S059__live_pdf_05.txt, S059__live_pdf_05_ocr.txt, S059__live_pdf_06.txt, S059__live_pdf_07.txt, S059__r3_dok_lk_1.txt, S059__r3_dok_lk_1_ocr.txt, S059__r3_dok_lk_2.txt, S059__r3_dok_lk_3.txt, S059__r3_dok_lk_3_ocr.txt, S059__tambahan_1.txt, S059__tambahan_2.txt, S059__tambahan_3.txt (tidak ada kutipan yang memenuhi untuk mitra_kerja_sama)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+     "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.txt, S059__live_03.txt, S059__live_04.txt, S059__live_05.txt, S059__live_06.txt, S059__live_07.txt, S059__live_pdf_01.txt, S059__live_pdf_02.txt, S059__live_pdf_02_ocr.txt, S059__live_pdf_03.txt, S059__live_pdf_03_ocr.txt, S059__live_pdf_04.txt, S059__live_pdf_05.txt, S059__live_pdf_05_ocr.txt, S059__live_pdf_06.txt, S059__live_pdf_07.txt, S059__r3_dok_lk_1.txt, S059__r3_dok_lk_1_ocr.txt, S059__r3_dok_lk_2.txt, S059__r3_dok_lk_3.txt, S059__r3_dok_lk_3_ocr.txt, S059__tambahan_1.txt, S059__tambahan_2.txt, S059__tambahan_3.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
+     "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)"
+    ]
+   },
+   "catatan": "Urutan nama dan jabatan pada halaman Tim Kami tidak eksplisit; kutipan dibaca sebagai nama lalu jabatan (konvensi halaman G004 yang serupa). Laporan audit dan RIPLAY sudah tersimpan sebagai berkas; tidak dipakai karena tidak memuat isian kosong ini pada pemeriksaan ini. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)."
+  }
+ ]
+}

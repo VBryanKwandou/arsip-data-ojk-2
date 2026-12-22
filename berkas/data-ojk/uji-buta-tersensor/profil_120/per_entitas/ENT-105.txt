@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-105
+
+Deskripsi singkat: Platform P2P untuk [platform] dan pinjaman usaha UMKM.
+
+Segmen pelanggan: Pinjaman UKM khusus di wilayah Jawa Timur.
+
+Calon pelanggan awal: Calon penerima dana: pelaku UMKM berpotensi (perorangan dan badan usaha, sektor produktif, pinjaman Rp100 juta-Rp5 miliar); contoh proyek di situs berupa invoice/project financing perusahaan.
+
+Produk: Pinjaman individu khusus karyawan perusahaan terafiliasi.
+
+Layanan: Pinjaman didanai oleh pendana [platform].
+
+Saluran: Aplikasi [platform] tersedia di Google Play Store.
+
+Wilayah: Kantor di Surabaya, Jawa Timur.
+
+Jenis pendanaan: Konsumen: pinjaman individu karyawan.
+
+Sumber pendapatan: Simulasi pinjaman [platform] menyebut perkiraan pembayaran per bulan belum termasuk biaya admin 2%.
+
+Struktur biaya: Beban usaha 2025: penjualan dan pemasaran Rp25.000.000; umum dan administrasi Rp33.217.426.186; total beban usaha Rp33.218.049.798 (2024: Rp52.436.244.216, terdiri dari penjualan dan pemasaran Rp356.368.433 dan umum administrasi Rp52.055.499.395). Pendapatan 2025 Rp27.574.966.616; rugi tahun berjalan Rp5.782.845.518.
+
+Tenor dan plafon: Minimal pinjaman individu Rp 5.000.000.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman.
+
+Perlindungan data: Penyelenggara mengakses dan memakai data pribadi pengguna hanya dengan persetujuan pengguna.
+
+SDM: Direktur Utama Stefanus Randy Gunadi; Direktur R. P [nama] G; Komisaris Peter Jacobs.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh Rp11.932.001.000 (11.932.001 saham, nominal Rp1.000) per 31 Desember 2025, naik dari Rp3.932.000.000 pada 31 Desember 2024; ditambah dana setoran modal Rp1.500.000.000; modal dasar 15.728.000 saham.
+

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-040
+
+Deskripsi singkat: Layanan pinjam meminjam uang berbasis teknologi.
+
+Segmen pelanggan: Pemodal dengan tipe akun personal atau korporat.
+
+Calon pelanggan awal: Calon penerima dana: pemilik [nama] (OBA) yang membutuhkan modal stok warung.
+
+Produk: Layanan Pembiayaan Modal Usaha: pembiayaan barang warung kepada [nama] (OBA), tipe pinjaman produktif.
+
+Layanan: Pembiayaan Modal Usaha: pinjaman produktif untuk outlet binaan Aksesmu (kerja sama PT [nama]/Aksesmu); pemberi dana memilih debitur sendiri.
+
+Saluran: Aplikasi dapat diunduh gratis.
+
+Wilayah: [platform] melayani 50.000+ OBA yang tersebar pada 22 Provinsi dan lebih dari 150 kota (situs).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Jumlah pinjaman Rp 300.000 - Rp 10.000.000 dengan tenor 7 hari (RIPLAY Pembiayaan Modal Usaha).
+
+Penanganan gagal bayar: Calon peminjam dipilih lewat seleksi ketat dengan prinsip kehati-hatian; risiko keterlambatan/gagal bayar ditanggung pemberi dana; lender memperoleh 100% denda keterlambatan.
+
+Perlindungan data: Pemanfaatan data pribadi pengguna hanya dengan persetujuan setiap pengguna dan diinformasikan terlebih dahulu (RIPLAY).
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,779 @@
+{
+ "batch": "P3_5",
+ "entitas": [
+  {
+   "kode": "G029",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Menurut berita OJK (Nov 2020), iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam pengusaha UMKM.",
+     "kutipan": "iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi yang menjembatani pendana dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    },
+    "segmen": {
+     "isi": "Sasaran peminjam: pengusaha usaha mikro kecil dan menengah (UMKM), menurut berita OJK 2020.",
+     "kutipan": "yang menjembatani pendana dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Peminjam awal: pengusaha UMKM (profil peminjam menurut berita OJK 2020; syarat kredit tidak tercantum).",
+     "kutipan": "dan peminjam yang merupakan pengusaha usaha mikro kecil dan menengah",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    },
+    "layanan": {
+     "isi": "Layanan pinjam meminjam berbasis teknologi informasi (fintech lending P2P), menurut berita OJK 2020.",
+     "kutipan": "iKredo memberikan layanan pinjam meminjam berbasis teknologi informasi",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan pada 28 Juni 2018 (menurut berita Bareksa, 25 Nov 2020).",
+     "kutipan": "yang didirikan pada 28 Juni 2018 dan merupakan salah satu anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), menurut berita Bareksa 2020.",
+     "kutipan": "merupakan salah satu anggota Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "G029__p2_bareksa_ojk.txt",
+     "url": "https://www.bareksa.com/berita/pasar-modal/2020-11-25/ojk-tambahkan-3-dan-batalkan-1-fintech-terdaftar-ini-datanya",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "produk": [
+     "G029__p2_bareksa_ojk.txt (tidak ada nama produk pinjaman; baris produk hanya menu Bareksa)",
+     "G029__p2_detik_ojk.txt (tidak ada info produk)",
+     "G029__tambahan_1.txt (hanya baris Sumber, tanpa isi)",
+     "ambil.py G029 https://web.archive.org/web/20201204203842/https://www.ikredo.id/ (0 karakter, gagal)"
+    ],
+    "wilayah": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info wilayah)",
+     "G029__p2_detik_ojk.txt (tidak ada info wilayah)",
+     "ambil.py beranda Wayback 2020-12-04 (0 karakter, gagal)"
+    ],
+    "pendapatan": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info pendapatan)",
+     "G029__p2_detik_ojk.txt (tidak ada info pendapatan)",
+     "ambil.py beranda Wayback 2020-12-04 (0 karakter, gagal)"
+    ],
+    "biaya": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info biaya)",
+     "G029__p2_detik_ojk.txt (tidak ada info biaya)",
+     "G029__tambahan_1.txt (kosong)"
+    ],
+    "tenor_dan_plafon": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info tenor)",
+     "G029__p2_detik_ojk.txt (tidak ada info tenor)"
+    ],
+    "rencana_gagal_bayar": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info gagal bayar)",
+     "G029__p2_detik_ojk.txt (tidak ada info gagal bayar)"
+    ],
+    "rencana_data": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info perlindungan data)",
+     "G029__p2_detik_ojk.txt (tidak ada info perlindungan data)"
+    ],
+    "rencana_sdm": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info SDM)",
+     "G029__p2_detik_ojk.txt (tidak ada info SDM)"
+    ],
+    "alamat_kantor": [
+     "G029__p2_bareksa_ojk.txt (tidak ada alamat perusahaan)",
+     "G029__p2_detik_ojk.txt (tidak ada alamat perusahaan)",
+     "ambil.py beranda Wayback 2020-12-04 (gagal, 0 karakter)"
+    ],
+    "pemegang_saham": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info pemegang saham)",
+     "G029__p2_detik_ojk.txt (tidak ada info pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G029__p2_bareksa_ojk.txt (tidak ada angka modal)",
+     "G029__p2_detik_ojk.txt (tidak ada angka modal)",
+     "dataset_90_30 G029 (tidak memuat laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "G029__p2_bareksa_ojk.txt (tidak ada angka penyaluran)",
+     "G029__p2_detik_ojk.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "periksa.py grep G029 'TKB'  (tidak ada baris cocok)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G029 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "mitra_kerja_sama": [
+     "G029__p2_bareksa_ojk.txt (tidak ada info mitra kerja sama perusahaan)",
+     "G029__p2_detik_ojk.txt (tidak ada info mitra)"
+    ],
+    "kontak_pengaduan": [
+     "G029__p2_detik_ojk.txt (hanya nomor Kontak OJK 157, bukan kontak perusahaan)",
+     "G029__p2_bareksa_ojk.txt (hanya nomor Kontak OJK 157, bukan kontak perusahaan)",
+     "ambil.py beranda Wayback 2020-12-04 (gagal, 0 karakter)"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas G029 (tidak ada laporan keuangan)",
+     "ambil.py beranda Wayback 2020-12-04 (gagal, 0 karakter)",
+     "cari.py \"PT Investdana Fintek Nusantara\" iKredo (dijalankan, gagal tanpa hasil)"
+    ]
+   },
+   "catatan": "Entitas gagal (tanda terdaftar dibatalkan, hilang dari Direktori OJK 2020-10-14). Dua berita 2020 (Bareksa, Detik) memuat pengumuman OJK: pembatalan STTD PT Investdana Fintek Nusantara. Situs ikredo.id tidak bisa diunduh dari Wayback (0 karakter). Halaman Bareksa memuat menu situs Bareksa yang tidak berkaitan; hanya teks artikel yang dipakai."
+  },
+  {
+   "kode": "S003",
+   "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Situs CICIL: PT Cicil Solusi Mitra Teknologi adalah LPBBTI atau P2P lending (Pindar) yang memulai perjalanan pada 2016 melalui akses pendanaan kebutuhan pendidikan.",
+     "kutipan": "PT Cicil Solusi Mitra Teknologi (CICIL) merupakan perusahaan Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) atau Peer to Peer (P2P) Lending atau Pinjaman Daring (Pindar) yang memulai perjalanan pada tahun 2016",
+     "berkas": "S003__live_02.txt",
+     "url": "https://www.cicil.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Pemberi dana: investor institusi/retail; penerima dana: perusahaan (modal kerja) melalui rantai pasok (Supplier, Distributor, Reseller dari Anchor), menurut RIPLAY Nov 2024.",
+     "kutipan": "Pendanaan Modal Kerja bagi perusahaan melalui skema pembiayaan ... Merupakan pembiayaan yang diberikan kepada para Supplier, Distributor atau Reseller dari suatu Anchor",
+     "berkas": "S003__live_pdf_01.txt",
+     "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Dua produk menurut RIPLAY (Nov 2024): Supply Chain Financing dan Ecosystem Financing.",
+     "kutipan": "Supply Chain Financing ... Ecosystem Financing",
+     "berkas": "S003__live_pdf_01.txt",
+     "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Biaya bagi pengguna menurut RIPLAY Nov 2024: biaya administrasi 0,5% per pencairan; platform fee 1%-1,5% per bulan; suku bunga 13%-18% per tahun (Supply Chain Financing).",
+     "kutipan": "Biaya administrasi 0.5% per-pencairan ... Platform fee 1% -1.5% per-bulan ... Suku Bunga 13% - 18% per-tahun",
+     "berkas": "S003__live_pdf_01.txt",
+     "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/CICIL-RIPLAY.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tahun_berdiri": {
+     "isi": "Situs menyebut CICIL memulai perjalanan pada tahun 2016 (bukan tanggal akta pendirian).",
+     "kutipan": "yang memulai perjalanan pada tahun 2016 melalui pemberian akses pendanaan kebutuhan pendidikan yang terjangkau",
+     "berkas": "S003__live_02.txt",
+     "url": "https://www.cicil.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Landmark Centre Tower A Lantai 7, Jl. Jend. Sudirman Kav 1, Kuningan, Setiabudi, Jakarta Selatan, DKI Jakarta 12910.",
+     "kutipan": "Landmark Centre Tower A. Lantai 7 Jl. Jend. Sudirman Kav 1 Kuningan, Setiabudi, Jakarta Selatan DKI Jakarta 12910",
+     "berkas": "S003__live_01.txt",
+     "url": "https://www.cicil.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "CICIL Technologies Private Limited (Singapura) pemegang saham mayoritas; PT Cicil Teknologi Investasi pemegang saham lain (situs CICIL).",
+     "kutipan": "CICIL Technologies Private Limited berdomisili di Singapura merupakan Pemegang Saham Mayoritas dari PT Cicil Solusi Mitra Teknologi",
+     "berkas": "S003__live_02.txt",
+     "url": "https://www.cicil.co.id/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal saham Rp90.511.300.000 per 30 Juni 2025 (laporan posisi keuangan APOLO OJK, cetak 27/08/2025).",
+     "kutipan": "1. Modal Saham 90.511.300.000",
+     "berkas": "S003__live_pdf_08.txt",
+     "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/Laporan_Keuangan_30_Juni_2025_%28In-house%29.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs CICIL (tampilan saat diakses 2026-12-19): total dana tersalur Rp5,25 triliun; TKP lancar 94,6%; 1.309 jumlah pemberi dana; 62.343 jumlah penerima dana. Tanggal data tidak tercantum.",
+     "kutipan": "Rp5.25T Total Dana Tersalur ... 94.6% TKP Lancar ... 1,309 Jumlah Pemberi Dana",
+     "berkas": "S003__live_01.txt",
+     "url": "https://www.cicil.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Implementasi ISO/IEC 27001:2022 Sistem Manajemen Keamanan Informasi (SMKI), menurut kebijakan privasi situs.",
+     "kutipan": "implementasi ISO/IEC 27001:2022 Sistem Manajemen Keamanan Informasi (SMKI)",
+     "berkas": "S003__live_09.txt",
+     "url": "https://www.cicil.co.id/privacy-policy",
+     "jenis_sumber": "situs_resmi"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Kebijakan privasi menyebut pelaporan data kredit ke FDC yang dikelola AFPI (asosiasi LPBBTI yang disetujui OJK); pernyataan ini bukan bukti keanggotaan langsung.",
+     "kutipan": "yang dikelola oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), asosiasi Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) yang disetujui oleh OJK",
+     "berkas": "S003__live_09.txt",
+     "url": "https://www.cicil.co.id/privacy-policy",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Situs CICIL menampilkan bagian Mitra Kami dengan kategori Mitra Pendana BPR (nama mitra tidak tercantum dalam teks).",
+     "kutipan": "Mitra Kami Mitra Pendana BPR",
+     "berkas": "S003__live_01.txt",
+     "url": "https://www.cicil.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Pengaduan diajukan ke tim Customer Care melalui halaman kontak; tiket dikirim ke email terdaftar penerima pembiayaan.",
+     "kutipan": "Penerima Pembiayaan dapat mengajukan pertanyaan dan atau keluhan pada tim Customer Care melalui halaman kontak kami",
+     "berkas": "S003__live_06.txt",
+     "url": "https://www.cicil.co.id/complaint-procedure",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit tahun buku 31 Desember 2024: pendapatan bersih Rp20.496.307.859; laba tahun berjalan Rp10.863.250.194; jumlah aset Rp18.989.761.699; jumlah ekuitas bersih Rp14.940.165.231.",
+     "kutipan": "Untuk tahun yang berakhir pada tanggal 31 Desember 2024 ... PENDAPATAN – BERSIH 20.496.307.859 ... LABA (RUGI) TAHUN BERJALAN 10.863.250.194 ... JUMLAH ASET 18.989.761.699 ... JUMLAH EKUITAS – BERSIH 14.940.165.231",
+     "berkas": "S003__live_pdf_07.txt",
+     "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/PT%20Cicil%20Solusi%20Mitra%20Teknologi%20-%2031%20Desember%202024%20-%20Completed-1-13.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S003__p2_uji_ac92338c.txt (media Jawapos: 'tingkat keberhasilan bayar 97,18 persen' hingga Agustus 2025; metrik ini tidak disebut TKB90 secara eksplisit, jadi tidak dipakai)",
+     "periksa.py grep S003 'TKB|TKB90' (hanya definisi TKB90 di p2_uji_65799de0 dan p2_uji_88a079d7, tanpa angka perusahaan)",
+     "S003__live_01.txt, S003__live_02.txt, S003__live_pdf_07.txt (tidak ada TKB90)"
+    ]
+   },
+   "catatan": "Izin: situs menulis KEP-20/D.05/2021 tanggal 14 April 2021, RIPLAY menulis tanggal 22 April 2021 (dataset: 2021-04-14). Tahun berdiri adalah tahun mulai kegiatan menurut situs, bukan tanggal akta. Laporan keuangan 2024 diambil dari PDF audited; angka berasal dari kolom tahun 2024."
+  },
+  {
+   "kode": "S067",
+   "nama_pt": "PT IKI Karunia Indonesia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Didirikan berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019 (SK Kemenkumham AHU-0032323.AH.01.01 Tahun 2019 tanggal 8 Juli 2019).",
+     "kutipan": "berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019",
+     "berkas": "S067__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh 30.000 saham senilai Rp30.000.000.000 per 31 Desember 2024 (laporan keuangan audited 2024).",
+     "kutipan": "disetor penuh - 30.000 ... saham 30.000.000.000",
+     "berkas": "S067__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tkb90": {
+     "isi": "Situs Pijar (blog, arsip 21 Apr 2025) menampilkan TKB 90 98,53% dan TKB 60 99,26%; periode data tidak tercantum.",
+     "kutipan": "TKB 90 98.53% TKB 60 99.26%",
+     "berkas": "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt",
+     "url": "https://web.archive.org/web/20250421205422/https://pijar.com/blog/kenali-produk-pinjaman-sebelum-mengajukan/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited tahun buku 31 Desember 2024: jumlah aset Rp9.320.797.110; jumlah ekuitas neto Rp7.866.615.977; pendapatan neto Rp1.012.542.673; defisit Rp(24.083.384.023).",
+     "kutipan": "Untuk Tahun-tahun yang Berakhir 31 Desember 2024 dan 2023 ... JUMLAH ASET 9.320.797.110 ... JUMLAH EKUITAS - NETO 7.866.615.977 ... PENDAPATAN NETO 1.012.542.673 ... Defisit (24.083.384.023)",
+     "berkas": "S067__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "biaya",
+    "alamat_kantor",
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (hanya penjelasan jenis pinjaman umum, tidak ada syarat Pijar)",
+     "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (tidak ada syarat peminjam)",
+     "S067__r3_dok_lk_1.txt (laporan keuangan, tidak ada profil pelanggan)"
+    ],
+    "biaya": [
+     "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (tidak ada biaya Pijar; baris biaya hanya klausul umum OJK)",
+     "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (tidak ada biaya)",
+     "S067__r3_dok_lk_1.txt (beban usaha, bukan biaya bagi pengguna)"
+    ],
+    "alamat_kantor": [
+     "periksa.py grep S067 'alamat|jakarta|kantor' (tidak ada alamat Pijar pada berkas)",
+     "S067__r3_dok_lk_1.txt (tidak ada alamat kantor pada halaman yang dibaca)"
+    ],
+    "pemegang_saham": [
+     "S067__r3_dok_lk_1.txt (tidak ada daftar pemegang saham pada bagian yang dibaca; hanya nilai modal)"
+    ],
+    "kinerja_penyaluran": [
+     "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (tidak ada angka penyaluran)",
+     "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S067 'ISO' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S067 'AFPI|asosiasi' (hanya istilah akuntansi di laporan keuangan)"
+    ],
+    "mitra_kerja_sama": [
+     "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt (hanya kalimat Pijar sebagai mitra finansial, tanpa nama mitra)"
+    ],
+    "kontak_pengaduan": [
+     "S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt (hanya kontak Kemendag Perlindungan Konsumen, bukan kontak perusahaan)"
+    ]
+   },
+   "catatan": "Footer blog kenali produk memuat teks 'situs IKI Modal/WEBSITE'; nama itu dicatat, tidak dipakai sebagai nama lain. Angka TKB 90 berasal dari widget situs yang diarsipkan 2025-04-21, bukan laporan resmi."
+  },
+  {
+   "kode": "S071",
+   "nama_pt": "PT Oriente Mas Sejahtera",
+   "fakta": {
+    "layanan": {
+     "isi": "Menurut blog Finmas (arsip 8 Des 2021): fintech penyedia kredit online yang dipercaya masyarakat sejak 2018.",
+     "kutipan": "Sejak 2018, fintech penyedia kredit online ini telah dipercaya masyarakat",
+     "berkas": "S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt",
+     "url": "https://web.archive.org/web/20211208065735/https://www.finmas.co.id/page/blog/3-cara-menghindari-risiko-gagal-bayar-pinjaman-online",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "wilayah",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt (hanya 'debitur baru' umum, bukan sasaran Finmas)",
+     "S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt (artikel umum)",
+     "S071__live_01.txt (domain finmas.co.id 2026-12-19: templat SaaS Lorem ipsum, tidak dipakai)"
+    ],
+    "calon_pelanggan_awal": [
+     "S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt (tidak ada syarat Finmas)",
+     "S071__live_02.txt (menu saja)",
+     "S071__live_03.txt (menu saja)"
+    ],
+    "wilayah": [
+     "periksa.py grep S071 'wilayah|provinsi|seluruh indonesia' (tidak ada baris cocok)"
+    ],
+    "rencana_gagal_bayar": [
+     "S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt (saran umum pengguna, bukan rencana penyelenggara)"
+    ],
+    "rencana_data": [
+     "periksa.py grep S071 'data pribadi' (tidak ada baris cocok)",
+     "S071__live_01.txt (templat, tidak relevan)"
+    ],
+    "tkb90": [
+     "periksa.py grep S071 'TKB' (tidak ada baris cocok)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S071 'ISO' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S071 'AFPI|asosiasi' (tidak ada baris cocok)"
+    ],
+    "mitra_kerja_sama": [
+     "S071__live_01.txt (templat, testimoni generik, tidak relevan)"
+    ],
+    "kontak_pengaduan": [
+     "S071__live_02.txt (hanya menu Kontak)",
+     "S071__live_03.txt (hanya menu Kontak)",
+     "S071__live_01.txt (alamat dan email contoh templat, tidak dipakai)"
+    ]
+   },
+   "catatan": "Domain finmas.co.id saat diakses 2026-12-19 (S071__live_01, live_02, live_03) menampilkan templat SaaS Lorem ipsum dengan email support@example.com dan alamat contoh, jadi tidak dipakai sebagai sumber penyelenggara. Isian diambil dari arsip Wayback blog Finmas (2021, 2025). Laporan keuangan audit 31 Des 2020 (S071__r3_dok_lk_1.txt) tidak diulang karena sudah ada."
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {
+    "biaya": {
+     "isi": "Situs KawanCicil: perusahaan tidak membebankan biaya apa pun kepada pengguna untuk layanan pengaduan. Tarif pinjaman tidak tercantum dalam teks yang tersimpan.",
+     "kutipan": "KawanCicil tidak membebankan biaya apapun kepada Pengguna atas pelayanan pengaduan",
+     "berkas": "S084__live_01.txt",
+     "url": "https://kawancicil.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S084__live_01.txt, live_02.txt, live_05.txt (hanya alamat kantor Jakarta Barat; tidak ada wilayah layanan)",
+     "S084__syarat_dan_ketentuan_pengguna.txt (tidak ada wilayah layanan)",
+     "periksa.py grep S084 'wilayah' (hanya ketentuan penyimpanan data di wilayah RI, bukan wilayah layanan)"
+    ],
+    "pendapatan": [
+     "periksa.py grep S084 'pendapatan|komisi|platform fee' (tidak ada baris cocok)",
+     "S084__syarat_dan_ketentuan_pengguna.txt (tidak ada sumber pendapatan Perusahaan)",
+     "S084__live_01.txt (tidak ada laporan pendapatan)"
+    ],
+    "tahun_berdiri": [
+     "periksa.py grep S084 'didirikan|berdiri' (hanya 'Sejak berdiri' pada angka penyaluran, tanpa tahun)",
+     "S084__laporan_keuangan.txt (arsip 2021, tidak memuat tahun pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "S084__r3_dok_lk_1.txt (PDF Laporan Keuangan 2020 berupa gambar tanpa lapisan teks, tidak terbaca)",
+     "S084__laporan_keuangan.txt (tidak ada angka modal)"
+    ],
+    "tkb90": [
+     "periksa.py grep S084 'TKB' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S084 'AFPI|asosiasi' (hanya kata umum asosiasi pada ketentuan pendaftaran)",
+     "S084__syarat_dan_ketentuan_pengguna.txt (menyebut LAPS SJK sebagai lembaga penyelesaian sengketa, bukan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "S084__live_05.txt (bagian Mitra Kami hanya memuat nama perusahaan sendiri)"
+    ],
+    "laporan_keuangan": [
+     "S084__laporan_keuangan.txt (arsip halaman Laporan Keuangan 2020, hanya daftar tautan PDF)",
+     "S084__r3_dok_lk_1.txt (PDF Laporan Keuangan 2020 berupa gambar tanpa lapisan teks, angka tidak terbaca)"
+    ]
+   },
+   "catatan": "Laporan Keuangan 2020 hanya tersedia sebagai PDF gambar (teks tidak terbaca) sehingga angka tidak diisi. Syarat dan ketentuan menyebut keanggotaan LAPS SJK, bukan AFPI; tidak dimasukkan ke keanggotaan_asosiasi."
+  },
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Syarat usia pengguna (arsip Kebijakan Privasi 2020): pengguna harus berusia 21 tahun ke atas.",
+     "kutipan": "pengguna harus berusia 21 tahun ke atas",
+     "berkas": "S042__kebijakanprivasi.txt",
+     "url": "https://web.archive.org/web/20200207111116/http://adamodal.co.id:80/kebijakanprivasi",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Suku bunga pinjaman menurut halaman RIPLAY situs (diakses 2026-12-19): 0,3% per hari untuk konsumtif dan 2% per bulan untuk produktif.",
+     "kutipan": "Suku Bunga : 0.3% Per Hari ... Suku Bunga : 2% Per Bulan",
+     "berkas": "S042__live_05.txt",
+     "url": "https://www.adamodal.co.id/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs AdaModal, data per 13 Desember 2026: total akumulasi pinjaman sejak berdiri Rp929.664.498.500.",
+     "kutipan": "Rp929.664.498.500 Total Akumulasi Pinjaman Sejak Berdiri",
+     "berkas": "S042__live_01.txt",
+     "url": "https://www.adamodal.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Footer situs AdaModal (arsip 7 Feb 2020) mencantumkan TKB90 = 100%; periode data tidak tercantum.",
+     "kutipan": "cs@solidfintek.co.id TKB90 = 100%",
+     "berkas": "S042__kebijakanprivasi.txt",
+     "url": "https://web.archive.org/web/20200207111116/http://adamodal.co.id:80/kebijakanprivasi",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S042__live_04.txt (hanya 'didirikan secara sah berdasarkan hukum Indonesia', tanpa tahun)",
+     "S042__riplay.txt (hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia', tanpa tahun)",
+     "periksa.py grep S042 'berdiri|didirikan' (tidak ada tahun pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S042 'modal disetor|modal dasar' (tidak ada baris cocok)",
+     "S042__report.txt (hanya daftar tautan laporan 2019-2022, tanpa angka)"
+    ],
+    "mitra_kerja_sama": [
+     "periksa.py grep S042 'mitra|kerja sama|bekerja sama' pada live_01-03 (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "S042__report.txt (arsip 2 Mar 2024: judul tautan Laporan Keuangan 2019-2022 tanpa angka)",
+     "S042__riplay.txt (tidak ada angka keuangan)",
+     "tautan PDF laporan keuangan tidak ada di sumber_halaman, tidak diunduh"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan (arsip 2024) hanya memuat tautan; PDF laporan tidak tersimpan, sehingga angka tidak diisi. Kutipan TKB90 berasal dari footer halaman arsip 2020, bukan laporan resmi."
+  },
+  {
+   "kode": "S051",
+   "nama_pt": "PT Sol Mitra Fintec",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan audit tahun 2023 (KAP Haryono, Junianto & Asmoro; opini wajar tanpa pengecualian): pendapatan 622.335.450; beban operasional 3.664.493.621; laba (rugi) setelah pajak (3.021.553.340).",
+     "kutipan": "Pendapatan 622.335.450 ... Beban Operasional (3.664.493.621) ... Laba (Rugi) Setelah Pajak (3.021.553.340) ... Opini Audit 2023 Wajar tanpa pengecualian",
+     "berkas": "S051__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20241013020738/http://invoila.co.id/Content/invassets/docs/LaporanAuditPTSMF2023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "mitra_kerja_sama": {
+     "isi": "FAQ Invoila (arsip 2019): seluruh lalu lintas pendanaan dikelola oleh Invoila yang bekerja sama dengan bank mitra.",
+     "kutipan": "seluruh lalu lintas pendanaan akan dikelola oleh Invoila yang bekerjasama dengan Bank mitra",
+     "berkas": "S051__faq.txt",
+     "url": "https://web.archive.org/web/20190716102342/https://invoila.co.id/FAQ",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep S051 'karyawan|direksi|komisaris|direktur|pendiri|tim kami' (hanya 'anggota tim kami' pada bagian mitigasi bencana, bukan rencana SDM)",
+     "S051__about.txt, S051__carakerja.txt, S051__live_01.txt (tidak ada profil tim atau rencana SDM)"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep S051 'pemegang saham' (tidak ada baris cocok)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S051 'modal disetor|modal saham' (tidak ada baris cocok)",
+     "S051__r3_dok_lk_3.txt (salinan ringkasan audit 2023 tanpa angka modal)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S051 'penyaluran|tersalur' (tidak ada baris cocok)",
+     "S051__live_01.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S051 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S051 'AFPI|asosiasi' (tidak ada baris cocok)"
+    ]
+   },
+   "catatan": "Laporan audit 2025 (S051__live_pdf_01, live_pdf_02) hanya berisi angka tanpa label yang pasti sehingga tidak dipakai. Angka audit 2023 dicek silang: 622.335.450 - 3.664.493.621 + 20.604.831 = (3.021.553.340)."
+  },
+  {
+   "kode": "S063",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "fakta": {
+    "biaya": {
+     "isi": "Syarat dan ketentuan DanaKredi: biaya layanan harian maksimal 0,2%; PPN maksimal 11% dari total bunga ditambah biaya layanan; biaya tanda tangan elektronik maksimal Rp25.000 dibebankan di muka.",
+     "kutipan": "Biaya Layanan: Tingkat biaya harian maksimal 0,2% ... PPN: Maksimal 11% dari total bunga ditambah biaya layanan ... Biaya Tanda Tangan Elektronik: Dipungut per pesanan, dengan batas maksimal Rp25.000",
+     "berkas": "S063__live_08.txt",
+     "url": "https://danakredi.com/syarat-dan-ketentuan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs DanaKredi (tampilan periode 2026/07): total peminjaman yang sudah disalurkan Rp 18,0 T.",
+     "kutipan": "Total Peminjaman Yang Sudah Disalurkan Rp 18.0 T",
+     "berkas": "S063__live_01.txt",
+     "url": "https://danakredi.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Situs DanaKredi (diakses 2026-12-19) menampilkan TKB90 = 97,10%; periode data tidak tercantum.",
+     "kutipan": "Kontak TKB90 = 97.10%",
+     "berkas": "S063__live_01.txt",
+     "url": "https://danakredi.com/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar, ditempatkan dan disetor penuh 100 saham dengan nilai Rp2.500.000.000 pada 31 Desember 2025 (dan 2024), menurut laporan posisi keuangan audit.",
+     "kutipan": "disetor penuh 100 penuh 14 2.500.000.000",
+     "berkas": "S063__live_pdf_02.txt",
+     "url": "https://danakredi.com/wp-content/uploads/2026/08/Signed-Audit-Report-PT-Pindar-Berbagi-Bersama-31-Des-2025-Upload-website.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit tahun buku 31 Desember 2025 (PT Pindar Berbagi Bersama, dahulu PT Layanan Keuangan Berbagi): pendapatan neto Rp60.112.107.479 (2024: Rp135.142.660.857); laba tahun berjalan Rp626.972.679; jumlah aset Rp22.431.041.470.",
+     "kutipan": "Pendapatan - neto 17 60.112.107.479 ... BERJALAN 626.972.679 ... JUMLAH ASET 22.431.041.470",
+     "berkas": "S063__live_pdf_02.txt",
+     "url": "https://danakredi.com/wp-content/uploads/2026/08/Signed-Audit-Report-PT-Pindar-Berbagi-Bersama-31-Des-2025-Upload-website.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "periksa.py grep S063 'didirikan|pendirian|akta' pada live_pdf_01, live_pdf_02, live_pdf_03: hanya kalimat umum tanpa tanggal, tidak ada tahun berdiri PT",
+     "S063__live_02.txt (tanggal 10 November 2017 dan Maret 2010 milik grup Astral Technology Limited dan Leyu8 Limited, bukan PT Pindar Berbagi Bersama; tidak dipakai)"
+    ],
+    "sertifikasi": [
+     "S063__live_01.txt (baris 'Tersertifikasi' dan 'Terdaftar dalam' hanya logo tanpa nama lembaga)",
+     "periksa.py grep S063 'ISO' (tidak ada baris cocok)"
+    ]
+   },
+   "catatan": "Nama lama PT Layanan Keuangan Berbagi (merek DanaRupiah) pada RIPLAY dan laporan audit sama dengan PT Pindar Berbagi Bersama; izin KEP-18/D.05/2020 cocok dengan dataset. Laporan audit 2025 dipakai; angka par value di laporan tercetak tidak konsisten (Rp25.000.000.000 per saham), sehingga hanya jumlah yang dikutip."
+  },
+  {
+   "kode": "S065",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S065__live_04.txt (halaman Tentang Kami hanya memuat pengumuman pergantian pemegang saham dan tanda tangan 'Direksi Perseroan' tanpa nama atau jabatan)",
+     "periksa.py grep S065 'direksi|komisaris|direktur|karyawan' (tidak ada rencana SDM)",
+     "S065__riplay.txt (tidak ada informasi SDM)"
+    ],
+    "tahun_berdiri": [
+     "S065__live_01.txt sampai live_06.txt (tidak ada tahun pendirian; tahun 2018 pada teks hanya nomor surat Kominfo 01184/DJAI.PSE/10/2018 dan hak cipta)",
+     "periksa.py grep S065 'didirikan|berdiri' (tidak ada baris cocok)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S065 'modal disetor|modal saham|disetor penuh' (tidak ada baris cocok)",
+     "S065__riplay.txt (tidak ada angka modal)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S065 'ISO|sertifikasi' (tidak ada sertifikat mutu; nomor surat Kominfo bukan sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S065 'AFPI|asosiasi' (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "S065__live_01.txt sampai live_06.txt (tidak ada tautan laporan keuangan)",
+     "S065__riplay.txt (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Situs www.modalnasional.co.id memuat pengumuman OJK 2023 tentang perubahan pemegang saham (77,38% dan 22,62%); itu sudah tercakup pada isian pemegang_saham yang ada, sehingga tidak diulang. Tidak ada angka keuangan atau profil SDM yang tersimpan."
+  },
+  {
+   "kode": "S075",
+   "nama_pt": "PT Kredit Pintar Indonesia",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh 10.000.000 saham senilai Rp10.000.000.000 (laporan keuangan audited 2025; nilai yang sama pada 2024).",
+     "kutipan": "disetor penuh 10.000.000 16 10,000,000,000",
+     "berkas": "S075__live_pdf_03.txt",
+     "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "periksa.py grep S075 'direksi|komisaris|direktur' (tidak ada baris cocok)",
+     "S075__live_03.txt (about-us memuat pemegang saham dan profil perusahaan, tanpa daftar direksi atau jumlah karyawan)",
+     "S075__live_04.txt (halaman karier tanpa angka SDM)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S075 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S075 'AFPI|asosiasi' (tidak ada baris cocok)"
+    ],
+    "mitra_kerja_sama": [
+     "S075__live_03.txt (tidak ada daftar mitra)",
+     "S075__live_10.txt (kebijakan privasi hanya menyebut 'mitra bisnis' secara umum, tanpa nama mitra)"
+    ]
+   },
+   "catatan": "Laporan keuangan audited 2023 hingga 2025 tersedia (live_pdf_01 sampai live_pdf_03; r3_dok_lk_1 dan r3_dok_lk_2 untuk 2023-2024). Isian laporan_keuangan yang sudah ada tidak diulang. Angka modal dari audit 2025 (kolom 2025 dan 2024 sama)."
+  },
+  {
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "fakta": {
+    "sertifikasi": {
+     "isi": "Sertifikat ISO/IEC 27001:2022 atas nama PT Pintar Inovasi Digital (Management of Peer-to-Peer Lending Services) dari TÜV SÜD PSB, berlaku 2026-04-14 s.d. 2029-01-07.",
+     "kutipan": "certifies that the organization PT Pintar Inovasi Digital ... ISO/IEC 27001 : 2022 ... The certificate is valid from 2026-04-14 to 2029-01-07",
+     "berkas": "S072__live_pdf_02.txt",
+     "url": "https://static.asetku.co.id/public/read/ISO_statement260812/Certified_27001_2022_New.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Halaman privasi Asetku (arsip 28 Feb 2024) mencantumkan TKB0, TKB30, TKB60 dan TKB90 masing-masing 100%; periode data tidak tercantum.",
+     "kutipan": "TKB0 = 100 % TKB30 = 100 % TKB60 = 100 % TKB90 = 100 %",
+     "berkas": "S072__privacypolicy.txt",
+     "url": "https://web.archive.org/web/20240228035130/https://www.asetku.co.id/privacyPolicy/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "periksa.py grep S072 'modal disetor|modal saham|disetor penuh' (tidak ada baris cocok)",
+     "S072__live_pdf_01.txt sampai live_pdf_07.txt (sertifikat ISO, tanpa angka modal)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S072__r3_dok_riplay_1.txt baris 111-113 (menyebut batas bunga dan biaya mengikuti ketentuan OJK dan AFPI; bukan pernyataan keanggotaan)",
+     "S072__live_pdf_05.txt (RIPLAY versi lain dengan kalimat yang sama)"
+    ],
+    "laporan_keuangan": [
+     "S072__p2_about_live.txt (hanya tautan menu 'Laporan Keuangan' tanpa berkas)",
+     "periksa.py grep S072 'laporan keuangan' (hanya menu)"
+    ]
+   },
+   "catatan": "Tiga PDF sertifikat ISO (live_pdf_01, 03, 06 untuk ISO/IEC 27701:2019; live_pdf_02, 04, 07 untuk ISO/IEC 27001:2022) memakai nama PT yang sama. Isian sertifikasi diambil dari sertifikat 27001 (live_pdf_02); nama sertifikat lain tidak dikutip."
+  },
+  {
+   "kode": "S086",
+   "nama_pt": "PT Dana Bagus Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa.py grep S086 'TKB|keberhasilan bayar' (tidak ada baris cocok)",
+     "S086__live_01.txt sampai live_08.txt (tidak ada angka TKB)"
+    ],
+    "sertifikasi": [
+     "S086__live_01.txt sampai live_07.txt (hanya teks 'Telah Terdaftar dan Tersertifikasi oleh' dengan logo, tanpa nama lembaga atau nomor sertifikat)",
+     "periksa.py grep S086 'ISO|27001|SNI' (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S086__live_pdf_02.txt, live_pdf_03.txt, live_pdf_04.txt (keputusan AFPI No. 001/TAP/AFPI/X/2021 tentang batas bunga, bukan keanggotaan)",
+     "S086__live_03.txt (daftar kegiatan AFPI, bukan keanggotaan)",
+     "S086__live_08.txt (menyebut FDC (AFPI) sebagai pihak ketiga, bukan keanggotaan)"
+    ]
+   },
+   "catatan": "Isian DanaBagus yang tersisa tidak ditemukan dengan bukti yang bisa dikutip. Laporan tahunan 2019-2024 (live_pdf_01 sampai live_pdf_05) sudah tercakup pada isian yang ada. Nama PT mengikuti daftar penugasan (PT Dana Bagus Indonesia)."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-045
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Peminjam dan pemberi dana yang bertransaksi lewat aplikasi tanpa dokumen fisik.
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: Pinjaman tunai daring tanpa agunan.
+
+Layanan: Pengajuan pinjaman hingga pencairan dana langsung ke rekening peminjam.
+
+Saluran: Aplikasi [platform] yang diunduh dari Google Play Store atau App Store.
+
+Wilayah: Seluruh wilayah Indonesia.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga pinjaman mulai 0,2% per hari; bagian pendapatan untuk platform tidak disebutkan.
+
+Struktur biaya: Simulasi pinjaman [platform] mencantumkan biaya layanan 0,266% per hari dan biaya keterlambatan 0,199% per hari pada hari ke 1-3.
+
+Tenor dan plafon: Tenor hingga 12 bulan; nominal pinjaman tidak disebutkan secara angka.
+
+Penanganan gagal bayar: Penagihan dilakukan lewat prosedur penyelesaian yang disampaikan penyelenggara jika terjadi wanprestasi.
+
+Perlindungan data: Data pribadi pengguna hanya diakses dan diproses setelah mendapat persetujuan pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

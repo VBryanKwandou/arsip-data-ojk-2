@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-118
+
+Deskripsi singkat: [platform] (PT [platform] Finansial) adalah platform P2P lending yang membantu kebutuhan finansial dan usaha pengguna.
+
+Segmen pelanggan: Peminjam dana tunai harus memiliki penghasilan minimal Rp. 3.000.000.
+
+Calon pelanggan awal: Syarat pengajuan pada arsip RIPLAY Juni 2025: WNI dan memiliki KTP, berusia minimal 18 tahun atau sudah menikah dan maksimal 60 tahun, serta penghasilan minimal Rp3.000.000. Syarat ini dari arsip 2025 dan belum dikonfirmasi di halaman situs yang diunduh 19 Des 2026.
+
+Produk: Produk RIPLAY berupa pinjaman dana tunai.
+
+Layanan: Peminjam menentukan jangka waktu dan nominal pinjaman.
+
+Saluran: Layanan diakses online melalui Play Store.
+
+Wilayah: Area cakupan seluruh Indonesia.
+
+Jenis pendanaan: Konsumen: pinjaman tanpa jaminan dalam bentuk apapun.
+
+Sumber pendapatan: Bunga 0,3% per hari bagi peminjam.
+
+Struktur biaya: Menurut RIPLAY di situs (diakses 19 Des 2026): bunga mulai 0,1%-0,3% per hari; biaya tanda tangan elektronik Rp10.000; denda keterlambatan 0,3% dari total tagihan.
+
+Tenor dan plafon: Limit pinjaman Rp400.000 sampai Rp8.000.000.
+
+Penanganan gagal bayar: [kalimat tentang status regulator disamarkan]
+
+Perlindungan data: Informasi pribadi pengguna tidak akan diungkapkan ke pihak ketiga tanpa izin pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

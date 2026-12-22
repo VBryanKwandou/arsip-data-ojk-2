@@ -1,0 +1,515 @@
+{
+ "batch": "P2_3",
+ "entitas": [
+  {
+   "kode": "S062",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Alamat kantor PT iGrow Resources Indonesia: GKM Green Tower Lt. 5, Jl. TB Simatupang Kav. 89G, Jakarta Selatan 12520 (situs resmi).",
+     "kutipan": "GKM Green Tower Lt. 5",
+     "berkas": "S062__live_02.txt",
+     "url": "https://igrow.asia/pendanaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Sasaran: petani yang punya kemampuan bertani dan lahan tetapi tidak punya modal (situs iGrow).",
+     "kutipan": "Punya kemampuan bertani",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima dana: badan usaha atau perorangan yang mengajukan proyek pendanaan melalui halaman daftar mitra.",
+     "kutipan": "Ajukan proyek pendanaan untuk membangun Bisnis Anda lebih besar dan maju.",
+     "berkas": "S062__live_03.txt",
+     "url": "https://igrow.asia/register/borrower",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Pendanaan pertanian berbasis proyek: iGrow meluncurkan proyek terpilih dalam bentuk unit pendanaan untuk mengumpulkan dana proyek.",
+     "kutipan": "iGrow akan meluncurkan proyek terpilih dalam bentuk unit pendanaan untuk mengumpulkan dana proyek.",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pendapatan": {
+     "isi": "Pemberi pendanaan menerima margin rata-rata 12-18% sesuai periode proyek; sumber pendapatan iGrow sendiri tidak dijelaskan di halaman ini.",
+     "kutipan": "Rata-rata Margin",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Situs menampilkan statistik 'Total Biaya' 0,06% tanpa rincian pihak yang dikenai dan dasar perhitungannya.",
+     "kutipan": "0.06% Total Biaya",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Situs menyebut pendanaan berasuransi sebagai fitur utama; rincian mekanisme asuransi dan penagihan tidak ada di halaman ini.",
+     "kutipan": "Pendanaan Berasuransi",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs menyatakan pendanaan tersalurkan lebih dari Rp340 Miliar kepada lebih dari 10.000 petani; statistik tampilan: outstanding Rp 315.9 Miliar, tersalurkan Rp 653.9 Miliar, 220 penerima aktif, 1062 total penerima (diakses 19 Des 2026).",
+     "kutipan": "iGrow telah menyalurkan pendanaan sebesar lebih dari Rp340 Miliar",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "Situs menampilkan TKB90 sebesar 19,82% (halaman diakses 19 Des 2026).",
+     "kutipan": "19.82% Tingkat Keberhasilan 90 (TKB90)",
+     "berkas": "S062__live_01.txt",
+     "url": "https://igrow.asia/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: PT iGrow Resources Indonesia, halaman Pengaduan Pengguna tersedia di situs (lihat juga alamat kantor).",
+     "kutipan": "Pengaduan Pengguna",
+     "berkas": "S062__live_02.txt",
+     "url": "https://igrow.asia/pendanaan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "wilayah",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "rencana_sdm",
+    "tenor_dan_plafon",
+    "rencana_data",
+    "layanan",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S062__live_01.txt",
+     "S062__live_02.txt",
+     "S062__live_03.txt (tidak ada info wilayah operasi)"
+    ],
+    "rencana_sdm": [
+     "S062__live_01.txt, S062__live_02.txt (tidak ada info direksi/karyawan)"
+    ],
+    "tahun_berdiri": [
+     "S062__live_01.txt (hanya tertulis Copyright 2014-2026, bukan tahun berdiri)"
+    ]
+   },
+   "catatan": "Situs live hanya memuat beranda, halaman pendanaan, dan daftar mitra; halaman FAQ, syarat, dan privasi tidak diunduh ulang untuk batch ini."
+  },
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "S040__p2_live_beranda.txt (halaman indodana.id, operator tertulis PT Indodana Multi Finance; bukan PT Artha Dana Teknologi)",
+     "https://www.indodanafintech.id (gagal: ERR_CONNECTION_REFUSED)",
+     "arsip Wayback indodanafintech.id (timeout, tidak ada tangkapan terbaca)"
+    ]
+   },
+   "catatan": "Situs indodanafintech.id ditolak koneksinya; arsip Wayback domain itu tidak terbaca. Halaman yang bisa diunduh (indodana.id: beranda, tentang-kami, faq, syarat-dan-ketentuan, kebijakan-privasi) dikelola PT Indodana Multi Finance sebagai Pemberi Pembiayaan dan berisi produk PayLater konsumtif (bukan LPBBTI). Karena situs itu milik pihak lain, tidak satu fakta pun dipakai untuk PT Artha Dana Teknologi. Isian dibiarkan kosong. Perlu verifikasi terpisah: apakah PT Artha Dana Teknologi pemilik aplikasi Indodana, dan apa domain resminya."
+  },
+  {
+   "kode": "S082",
+   "nama_pt": "PT Kuaikuai Tech Indonesia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Pinjam Yuk (PT. Kuaikuai Tech Indonesia) didirikan pada 23 Januari 2018 (halaman syarat dan ketentuan).",
+     "kutipan": "didirikan pada 23 Januari 2018",
+     "berkas": "S082__index_privacypolicy.txt",
+     "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor: APL Tower Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28, Jakarta Barat (situs resmi).",
+     "kutipan": "APL Tower, Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Testimoni di situs menggambarkan pengguna berpendapatan terbatas yang membutuhkan pinjaman cepat.",
+     "kutipan": "Dengan pendapatan saya yang terbatas",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima pinjaman: pengguna yang mendaftar untuk pinjaman multiguna dan pinjaman produktif.",
+     "kutipan": "menawarkan layanan pinjaman multiguna dan pinjaman produktif bagi Penerima Pinjaman",
+     "berkas": "S082__index_privacypolicy.txt",
+     "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Produk: pinjaman multiguna dan pinjaman produktif (kebijakan privasi dan S&K).",
+     "kutipan": "menawarkan layanan pinjaman multiguna dan pinjaman produktif bagi Penerima Pinjaman",
+     "berkas": "S082__index_privacypolicy.txt",
+     "url": "https://web.archive.org/web/20240227173831/https://www.pinjamyuk.co.id/index/privacypolicy",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Layanan pinjaman cepat dan aman (tagline situs), diakses melalui aplikasi dan portal web.",
+     "kutipan": "Pinjaman Cepat dan Aman",
+     "berkas": "S082_pt_kuaikuai_tech_indonesia.txt",
+     "url": "",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Situs menampilkan bunga mulai dari 0,3% per hari sebagai solusi keuangan yang lebih ringan.",
+     "kutipan": "Bunga mulai dari 0,3% per hari",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Simulasi pinjaman di situs memakai lama pinjaman 120 hari; limit tertulis 'tinggi' tanpa angka plafon.",
+     "kutipan": "Lama Pinjaman (Hari)",
+     "berkas": "S082__live_02.txt",
+     "url": "https://www.pinjamyuk.co.id/product",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Halaman Tentang Kami mencantumkan pengurus, antara lain Agung Hari Pamuji (Komisaris).",
+     "kutipan": "Agung Hari Pamuji",
+     "berkas": "S082__live_03.txt",
+     "url": "https://www.pinjamyuk.co.id/explore",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham: Kuaikuai Belt and Road Holdings Pte. Ltd. (KBRH), Singapura, didirikan 11 Maret 2017; dan PT Lawyerindo Integrasi Jasapro.",
+     "kutipan": "Kuaikuai Belt and Road Holdings Pte. Ltd. (KBRH) adalah perusahaan asal Singapura yang didirikan pada 11 Maret 2017",
+     "berkas": "S082__live_03.txt",
+     "url": "https://www.pinjamyuk.co.id/explore",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Situs mencantumkan sertifikasi ISO 9001:2015 dan ISO/IEC 27001:2022.",
+     "kutipan": "ISO/IEC 27001:2022",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Situs menyatakan anggota AFPI.",
+     "kutipan": "Anggota AFPI, berkomitmen penuh menjaga data pribadi Anda.",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Laporan pengaduan dapat disampaikan melalui email wbs@pinjamyuk.co.id.",
+     "kutipan": "Laporan dapat disampaikan melalui email wbs@pinjamyuk.co.id",
+     "berkas": "S082__live_01.txt",
+     "url": "https://www.pinjamyuk.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S082__live_01.txt, S082__live_02.txt, S082__live_03.txt (tidak ada sumber pendapatan)"
+    ],
+    "tkb90": [
+     "S082__live_03.txt (tertulis 'TKB90: ...' tanpa angka)"
+    ],
+    "laporan_keuangan": [
+     "S082__laporanpublikasi.txt (tidak memuat angka keuangan)"
+    ]
+   },
+   "catatan": "Arsip TKB90 92,08% (2022) tidak dipakai karena berkas r3_hal_3 tidak ada di sumber_halaman. Halaman Tentang Kami (live_03) memuat pengurus dan pemegang saham."
+  },
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "ALAMI didirikan pada Desember 2017 (halaman tentang ALAMI).",
+     "kutipan": "sejak didirikan pada Desember 2017",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor: Plaza 89, Kav. X7, Jl. H.R. Rasuna Said No. 6, Jakarta Selatan (halaman tentang ALAMI).",
+     "kutipan": "Plaza 89, Kav. X7, Jln. H.R. Rasuna Said No. 6",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Kriteria lokasi penerima pembiayaan: berlokasi di Jakarta dan sekitarnya (halaman tentang ALAMI).",
+     "kutipan": "Berlokasi di Jakarta dan sekitarnya",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima pembiayaan: UKM dengan total penjualan per tahun minimal Rp2,5 miliar dan dokumen legal lengkap (halaman tentang ALAMI).",
+     "kutipan": "Total penjualan per tahun minimal Rp2,5 miliar",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Head of Risk ALAMI adalah Margani Muhammad Iqbal (halaman tentang ALAMI).",
+     "kutipan": "Head of Risk ALAMI, Margani Muhammad Iqbal",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Sejak didirikan Desember 2017 sampai Mei 2020, ALAMI telah mendistribusikan dana kurang lebih sebesar Rp150 miliar (halaman tentang ALAMI).",
+     "kutipan": "dana kurang lebih sebesar Rp150 miliar",
+     "berkas": "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt",
+     "url": "https://web.archive.org/web/20211024183650/https://alamisharia.co.id/en/hijrahfinansial/tentang-alami/ini-7-cara-alami-mitigasi-risiko-pembiayaan/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "TKB90 97,32% tertera pada halaman FAQ simulasi biaya (arsip Wayback 21 Jan 2026).",
+     "kutipan": "TKB90 97,32% TKB60 97,32%",
+     "berkas": "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt",
+     "url": "https://web.archive.org/web/20260121193632/https://alamisharia.co.id/faq-alami/simulasi-perhitungan-biaya-layanan-untuk-pendana-retail/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "pendapatan",
+    "tenor_dan_plafon",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "keanggotaan_asosiasi",
+    "rencana_gagal_bayar",
+    "rencana_data"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "alamisharia.co.id/laporan-keuangan (Cloudflare memblokir; ambil.py gagal)",
+     "arsip Wayback laporan keuangan 2020 dan 2021 (tanpa angka)",
+     "S026__faq_alami_simulasi_perhitungan_biaya_layanan_untuk.txt (tidak ada angka biaya)"
+    ],
+    "pendapatan": [
+     "S026__live_01.txt (halaman verifikasi Cloudflare, tidak ada isi)"
+    ]
+   },
+   "catatan": "Halaman live_01 hanya tantangan keamanan Cloudflare. Berkas lama (live_04, live_06, live_09, live_12) tidak ada di disk; isian dari kutipan lama tidak dipakai. Laporan keuangan 2021 arsip hanya memuat placeholder tanpa angka. Tahun berdiri: situs menulis Desember 2017, sedangkan kutipan lama menyebut April 2019 (terdaftar OJK); keduanya perlu dicek."
+  },
+  {
+   "kode": "S047",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "fakta": {
+    "produk": {
+     "isi": "Layanan Pembiayaan Modal Usaha: pembiayaan barang warung kepada Outlet Binaan Aksesmu (OBA), tipe pinjaman produktif.",
+     "kutipan": "Memberikan Pembiayaan Barang Warung kepada Outlet Binaan Aksesmu (OBA)",
+     "berkas": "S047__live_01.txt",
+     "url": "https://www.tokomodal.co.id/#/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima dana: pemilik Outlet Binaan Aksesmu (OBA) yang membutuhkan modal stok warung.",
+     "kutipan": "Pembiayaan Modal Usaha dapat digunakan oleh pengguna untuk memenuhi",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Jumlah pinjaman Rp 300.000 - Rp 10.000.000 dengan tenor 7 hari (RIPLAY Pembiayaan Modal Usaha).",
+     "kutipan": "Rp 300.000 - Rp 10.000.000 ... 7 Hari",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "wilayah": {
+     "isi": "Tokomodal melayani 50.000+ OBA yang tersebar pada 22 Provinsi dan lebih dari 150 kota (situs).",
+     "kutipan": "yang tersebar pada 22 Provinsi +150 Kota",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor: Kec. Mampang Prapatan, Kota Jakarta Selatan, DKI Jakarta 12710 (RIPLAY).",
+     "kutipan": "Kec. Mampang Prapatan, Kota Jakarta Selatan",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Nilai pendanaan disalurkan sejak melakukan kegiatan usaha Rp 1.626.442.017.484; tahun berjalan Rp 126.459.973.578; outstanding pembiayaan Rp 4.113.034.993 (situs).",
+     "kutipan": "Rp 1.626.442.017.484",
+     "berkas": "S047__live_01.txt",
+     "url": "https://www.tokomodal.co.id/#/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "TKB90 Tokomodal tertulis 98,24% (halaman situs, diakses 19 Des 2026).",
+     "kutipan": "TKB 60\n94,81%\nTKB 90\n98,24%",
+     "berkas": "S047__live_01.txt",
+     "url": "https://www.tokomodal.co.id/#/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Pemanfaatan data pribadi pengguna hanya dengan persetujuan setiap pengguna dan diinformasikan terlebih dahulu (RIPLAY).",
+     "kutipan": "dengan persetujuan dari setiap Pengguna (baik sebagai Pemberi",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Kerja sama pembiayaan dengan PT Sumber Trijaya Lestari (Aksesmu) untuk pembiayaan ke OBA.",
+     "kutipan": "menjalin kerjasama dengan PT Sumber Trijaya Lestari (Aksesmu)",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: cs@tokomodal.co.id dan telepon +62 822-4698-8864 (situs).",
+     "kutipan": "cs@tokomodal.co.id",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "rencana_gagal_bayar"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S047__live_01.txt",
+     "S047__live_pdf_01.txt (tidak ada sumber pendapatan)",
+     "lk2_06 lama tidak ada di disk"
+    ],
+    "biaya": [
+     "S047__live_pdf_01.txt (hanya 'tingkat bunga dan biaya layanan' tanpa angka)",
+     "lk2_06 lama tidak ada di disk"
+    ],
+    "rencana_sdm": [
+     "S047__live_01.txt, S047__live_pdf_01.txt (tidak ada info direksi/karyawan)"
+    ]
+   },
+   "catatan": "Berkas lama lk2_06, r3_hal_6, dan cms lama tidak lengkap di disk. Tahun berdiri dan pemegang saham belum ditemukan. Isian rencana_gagal_bayar belum dicari ulang karena arsip 2017 (r3_hal_6) tidak ada di disk."
+  },
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "wilayah": {
+     "isi": "Penerima dana (RELASI) harus berdomisili di Provinsi Lampung (syarat dan ketentuan, arsip 2019).",
+     "kutipan": "berdomisili di Provinsi Lampung",
+     "berkas": "S035__menu_pendana_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20191020063805/https://lahansikam.co.id/menu_pendana/syarat_ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon penerima dana: pelaku usaha dan petani Indonesia khususnya di Lampung yang bergerak dalam bidang usaha kecil dan pertanian (arsip 2019).",
+     "kutipan": "yang bergerak dalam bidang usaha kecil dan pertanian",
+     "berkas": "S035__menu_pendana_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20191020063805/https://lahansikam.co.id/menu_pendana/syarat_ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pendanaan pada menu situs: Pendanaan UMKM, Pendanaan Pertanian, dan Pembiayaan Karyawan (arsip 2019).",
+     "kutipan": "Pendanaan Pertanian ... Pembiayaan Karyawan",
+     "berkas": "S035__menu_pendana_syarat_ketentuan.txt",
+     "url": "https://web.archive.org/web/20191020063805/https://lahansikam.co.id/menu_pendana/syarat_ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 tertulis 98.07% pada arsip situs 23 Mei 2025; situs live (Des 2026) menampilkan error Cloudflare 525.",
+     "kutipan": "TKB90 : 98.07% Toggle navigation",
+     "berkas": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url": "https://web.archive.org/web/20250523214538/https://lahansikam.co.id/informasi/syarat-dan-ketentuan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "laporan_keuangan",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "S035_pt_lampung_berkah_finansial_teknologi.txt (dataset: tidak ada sumber pendapatan)",
+     "S035__menu_pendana_syarat_ketentuan.txt (hanya 'tingkat margin pendanaan dan biaya lainnya' tanpa angka)"
+    ],
+    "biaya": [
+     "S035__informasi_syarat_dan_ketentuan.txt (tidak ada angka biaya)",
+     "S035__live_01.txt (error Cloudflare 525, tidak ada isi)"
+    ],
+    "rencana_sdm": [
+     "S035__menu_pendana_syarat_ketentuan.txt (hanya definisi tim kerja, tanpa nama)"
+    ]
+   },
+   "catatan": "Situs live https://www.lahansikam.co.id/ menampilkan error SSL/Cloudflare 525 saat diakses 19 Des 2026, sehingga semua fakta berasal dari arsip Wayback (2019 dan 2025). Pengumuman di arsip 2025 menyatakan peringatan penipuan yang mengatasnamakan Lahan Sikam dan bahwa perusahaan tidak memiliki aplikasi untuk peminjam dan pendana. Ini belum dimasukkan ke isian saluran karena belum diverifikasi ulang."
+  }
+ ]
+}

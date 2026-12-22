@@ -1,0 +1,10 @@
+Sumber: PT KLIKCAIR MAGGA JAYA, Laporan Keuangan 31 Desember 2023 (audit Jojo Sunarjo & Rekan), file cache: klikcair_m9tdgyqw75pjfql5ok7hnxatq.pdf (halaman PDF 10, cetakan "- 3 -"), sumber unduhan: https://cms.klikcair.id/uploads/financial_reports/m9tdgyqw75pjfql5ok7hnxatq.pdf (tautan dari https://klikcair.com/kinerja-perusahaan)
+Teks dibaca dari gambar halaman hasil render (klikcair_lapkeu_2023_lr.png). Satuan: Rupiah.
+LAPORAN LABA RUGI DAN PENGHASILAN KOMPREHENSIF LAIN, untuk tahun yang berakhir 31 Desember 2023
+                                        2023            2022
+BEBAN LANGSUNG (catatan 16)             (3.692.931.277) (1.014.785.700)
+Beban Operasi (catatan 17)
+Beban Gaji dan Tunjangan                (3.176.706.114) (2.595.256.104)
+Beban Umum dan Adminstrasi              (878.315.505)   (944.350.530)
+Beban Penyusutan                        (92.486.565)    (105.430.356)
+Jumlah Beban Operasi                    (4.147.508.184) (3.645.036.990)

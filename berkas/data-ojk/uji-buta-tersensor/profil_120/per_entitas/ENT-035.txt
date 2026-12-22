@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-035
+
+Deskripsi singkat: [platform] bertindak sebagai arranger (penyelenggara) di bawah kerangka lisensi peer-to-peer POJK/77 untuk mengatur pinjaman tanpa agunan antara peer lender dan peminjam konsumen.
+
+Segmen pelanggan: Pelanggan berusia 20 tahun ke atas untuk pinjaman dengan pembayaran sekaligus.
+
+Calon pelanggan awal: [platform] berperan sebagai penyelenggara yang mempertemukan pemberi pinjaman dengan peminjam konsumen untuk pinjaman tanpa agunan.
+
+Produk: Dua produk: pinjaman dengan pembayaran sekaligus dan pinjaman produktif dengan cicilan.
+
+Layanan: Layanan pelanggan 7 hari seminggu lewat email, media sosial, dan live chat.
+
+Saluran: [kalimat tentang status regulator disamarkan]
+
+Wilayah: Layanan hadir di seluruh Indonesia.
+
+Jenis pendanaan: Konsumen: pinjaman tanpa agunan antara peer lender dan peminjam konsumen.
+
+Sumber pendapatan: Bunga 5%-8% per bulan untuk pinjaman produktif dengan sistem cicilan.
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: Plafon mulai Rp500 ribu sampai Rp20 juta, tenor 61 hari sampai 6 bulan.
+
+Penanganan gagal bayar: Penilaian kredit memakai big data dan machine learning, menggabungkan prinsip keuangan dan teknologi mobile, untuk evaluasi kredit dan underwriting pengajuan pinjaman.
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

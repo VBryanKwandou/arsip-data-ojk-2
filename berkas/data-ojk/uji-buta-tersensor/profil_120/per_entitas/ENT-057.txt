@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-057
+
+Deskripsi singkat: [platform] menyelenggarakan produk pembiayaan untuk pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.
+
+Segmen pelanggan: Pegawai perusahaan anggota koperasi karyawan dan karyawan perusahaan.
+
+Calon pelanggan awal: Karyawan perusahaan yang menjadi anggota [nama].
+
+Produk: [nama]: fasilitas pembiayaan anggota [nama] dengan skema bagi hasil (Mudharabah).
+
+Layanan: Penyediaan inovasi teknologi berbasis online untuk mengakses produk dan layanan keuangan.
+
+Saluran: Platform berbasis online.
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Campuran: kebutuhan produktif dan konsumtif karyawan, dengan skema syariah.
+
+Sumber pendapatan: Bagi hasil dengan skema Mudharabah atas fasilitas pembiayaan.
+
+Struktur biaya: Beranda menampilkan biaya admin dengan label RINGAN (tanpa angka).
+
+Tenor dan plafon: Pembiayaan Rp1.000.000 sampai Rp50.000.000; tenor 1, 3, 6, 9, 12, 18, 24, 36 bulan (beranda: limit hingga Rp50 juta, tenor hingga 36 bulan).
+
+Penanganan gagal bayar: Risiko pembiayaan atau gagal bayar ditanggung sepenuhnya oleh pemberi pembiayaan.
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi pengguna setelah mendapat persetujuan pengguna.
+
+SDM: Komisaris Utama Jeffry F Pandie; CEO Nugroho; Dewan Pengawas Syariah Nuruddin M. Ali dan [nama].
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

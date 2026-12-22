@@ -1,0 +1,670 @@
+{
+  "batch": "P2_4",
+  "entitas": [
+    {
+      "kode": "G028",
+      "nama_pt": "PT Karapoto Teknologi Finansial",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Situs P2P lending Karapoto (arsip 9 Juli 2018) menyebut PT Karapoto Teknologi Finansial sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi yang terdaftar di OJK.",
+          "kutipan": "yang berkantor Pusat di Wilayah Indonesia Timur adalah Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "wilayah": {
+          "isi": "Kantor pusat di Wilayah Indonesia Timur (alamat di Ternate) dan kantor cabang di Makassar, Sulawesi Selatan (arsip 9 Juli 2018).",
+          "kutipan": "yang berkantor Pusat di Wilayah Indonesia Timur adalah Penyelenggara Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "produk": {
+          "isi": "Empat kategori pinjaman di situs (arsip Juli 2018): micro loan (min 10 juta sampai maks 50 juta), small loan (50 juta sampai 100 juta), medium loan (100 juta sampai 1 miliar), dan big loan (1 miliar sampai 2 miliar).",
+          "kutipan": "MICRO LOAN Pinjaman minimal 10jt dengan maksimal 50jt ... BIG LOAN Pinjaman minimal 1M dengan maksimal 2M",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "tenor_dan_plafon": {
+          "isi": "Plafon pinjaman menurut arsip situs Juli 2018: 10 juta sampai 2 miliar rupiah sesuai kategori. Tenor tidak tercantum di sumber.",
+          "kutipan": "MICRO LOAN Pinjaman minimal 10jt dengan maksimal 50jt ... BIG LOAN Pinjaman minimal 1M dengan maksimal 2M",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "layanan": {
+          "isi": "Layanan pinjam meminjam online: pendanaan dan pengajuan pinjaman dilakukan secara online melalui platform Karapoto P2P Lending.",
+          "kutipan": "Seluruh aktivitas pinjam-meminjam baik pendanaan maupun pengajuan pinjaman hanya dapat dilakukan secara online melalui Karapoto P2P Lending",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "saluran": {
+          "isi": "Saluran: situs www.karapoto.co.id dan aplikasi Karapoto untuk perangkat Android (arsip Juli 2018).",
+          "kutipan": "melalui www.karapoto.co.id dan aplikasi Karapoto untuk perangkat mobile dengan Sistem Operasi Android",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "rencana_data": {
+          "isi": "Penyelenggara memakai data pribadi pengguna hanya dengan persetujuan masing-masing pengguna dan setelah memberitahukan tujuan, batasan, dan mekanismenya (arsip Juli 2018).",
+          "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Tidak ada rencana mitigasi gagal bayar di halaman; disclaimer menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip Juli 2018).",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "alamat_kantor": {
+          "isi": "Kantor pusat di Jl. Stadion, RT 06 RW 03, Kelurahan Stadion, Kecamatan Ternate Tengah (arsip Juli 2018).",
+          "kutipan": "Kantor Pusat Jl. Stadion, RT 06 RW 03, Kel. Stadion, Kec. Ternate Tengah, 97712",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "kontak_pengaduan": {
+          "isi": "Kontak di situs (arsip Juli 2018): email cs@karapoto.co.id dan telepon (0921) 3115377.",
+          "kutipan": "cs@karapoto.co.id ... (0921) 3115377",
+          "berkas": "G028__p2_wb_20180709_daftar_peminjam.txt",
+          "url": "https://web.archive.org/web/20180709231247/http://karapoto.co.id:80/register/borrower",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "riwayat_perusahaan": {
+          "isi": "Tercatat di Direktori OJK pada 25 Jan 2018 dan tidak tercantum lagi per 28 Agustus 2018; lalu tanda terdaftarnya dibatalkan OJK. Pembatalan dituangkan melalui surat Direktur Pengaturan, Perizinan, dan Pengawasan Financial Technology tanggal 24 Agustus 2018, bersama empat penyelenggara lain. Alasan tidak disebut di kalimat yang memuat nama Karapoto.",
+          "kutipan": "Pembatalan tersebut dituangkan melalui Surat Direktur Pengaturan, Perizinan, dan Pengawasan Financial Technology tanggal 24 Agustus 2018",
+          "berkas": "G028__p2_ojk_batalkan_5.txt",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/OJK-Batalkan-Tanda-Terdaftar-5-Penyelenggara-Fintech-.aspx",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "jenis_pendanaan",
+        "biaya",
+        "pendapatan",
+        "rencana_sdm",
+        "tahun_berdiri",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "tkb90",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "mitra_kerja_sama",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "biaya": [
+          "G028__p2_wb_20180709_daftar_peminjam.txt (hanya kalimat umum: tingkat bunga dan biaya lainnya wajib dipertimbangkan, tanpa besaran)"
+        ],
+        "rencana_sdm": [
+          "G028__p2_wb_20180709_daftar_peminjam.txt (tidak ada nama direksi atau jumlah karyawan)",
+          "cari.py PT Karapoto Teknologi Finansial: hanya direktori pihak ketiga, tidak dipakai"
+        ],
+        "laporan_keuangan": [
+          "arsip.py daftar karapoto.co.id: 11 tangkapan 2017-2018, tidak ada laporan keuangan"
+        ]
+      },
+      "catatan": "Entitas gagal (tanda terdaftar dibatalkan 2018). Halaman situs diambil dari arsip Wayback 2018 karena situs sudah tidak aktif. Tangkapan beranda 2017 kosong di arsip. Isi situs dibaca dari halaman daftar peminjam (9 Juli 2018), bukan halaman tentang kami. Pihak ketiga (companyhouse.id, Scribd) tidak dipakai."
+    },
+    {
+      "kode": "G009",
+      "nama_pt": "PT Berkah Finteck Syariah",
+      "fakta": {
+        "riwayat_perusahaan": {
+          "isi": "Tercatat di Direktori OJK 30 Okt 2019 sampai 2 Sep 2021. Pada direktori OJK 8 September 2021, nama perusahaan masuk daftar 7 penyelenggara yang tanda bukti terdaftarnya dibatalkan karena tidak mampu meneruskan kegiatan operasional.",
+          "kutipan": "terdapat 7 (tujuh) pembatalan tanda bukti terdaftar fintech lending dikarenakan ketidakmampuan penyelenggara meneruskan kegiatan operasional ... PT Berkah Finteck Syariah",
+          "berkas": "G009__p2_ojk_direktori_8sep2021.txt",
+          "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-8-September-2021.aspx",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        }
+      },
+      "masih_kosong": [
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "wilayah",
+        "pendapatan",
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_data",
+        "rencana_sdm",
+        "tahun_berdiri",
+        "alamat_kantor",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "tkb90",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "mitra_kerja_sama",
+        "kontak_pengaduan",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "deskripsi_singkat": [
+          "G009__live_01.txt (beranda finteksyariah.co.id)",
+          "G009__live_02.txt sampai G009__live_08.txt (artikel umum: paylater, drone, emas, tas, lansia Jepang)",
+          "G009__tambahan_1.txt (arsip Wayback 2019)"
+        ],
+        "produk": [
+          "G009__live_09.txt (feed RSS)"
+        ],
+        "biaya": [
+          "G009__live_02.txt (artikel edukasi paylater, bukan produk perusahaan)"
+        ]
+      },
+      "catatan": "Situs finteksyariah.co.id yang diunduh berisi artikel berita dan gaya hidup umum (drone, tas kulit, emas, lansia Jepang), bukan halaman produk pinjaman. Konten itu tidak dipakai karena tidak menjelaskan layanan penyelenggara dan tampak milik pengelola lain. Arsip Wayback 2019 hanya satu berkas kecil. Isian produk dan operasional kosong karena tidak ada sumber yang mendukung."
+    },
+    {
+      "kode": "G023",
+      "nama_pt": "PT Digital Yinshan Technology",
+      "fakta": {
+        "calon_pelanggan_awal": {
+          "isi": "Target pengguna adalah wiraswasta mikro (UMKM) yang membutuhkan modal usaha (beranda arsip Wayback 9 Agustus 2020).",
+          "kutipan": "Mempertemukan Para Wiraswasta Mikro (UMKM) & Pemberi Modal",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "layanan": {
+          "isi": "Menu layanan di situs: pinjaman, pinjaman produktif, dan pendanaan, dengan pusat bantuan dan FAQ (arsip 9 Agustus 2020).",
+          "kutipan": "Pinjaman Produktif Pendanaan Pusat Bantuan FAQ",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Tidak ada rencana mitigasi gagal bayar di halaman; disclaimer menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip 2020).",
+          "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "kontak_pengaduan": {
+          "isi": "Kontak di situs (arsip 2020): telepon 02139506666 dan email cs@ladangmodal.com.",
+          "kutipan": "02139506666 cs@ladangmodal.com",
+          "berkas": "G023_pt_digital_yinshan_technology.txt",
+          "url": "https://web.archive.org/web/20200809083811/https://www.ladangmodal.com/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "riwayat_perusahaan": {
+          "isi": "Tercatat di Direktori OJK 7 Agustus 2019 sampai 21 April 2021. Tanda terdaftar dikembalikan karena penyelenggara mengembalikan tanda terdaftar; dicatat dalam direktori OJK 4 Mei 2021 bersama tujuh penyelenggara lain, dan tidak tercantum lagi per 4 Mei 2021.",
+          "kutipan": "mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera ... PT Digital Yinshan Technology",
+          "berkas": "G023__p2_ojk_direktori_4mei2021.txt",
+          "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        }
+      },
+      "masih_kosong": [
+        "biaya",
+        "tenor_dan_plafon",
+        "rencana_sdm",
+        "tahun_berdiri",
+        "alamat_kantor",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "tkb90",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "mitra_kerja_sama",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "tenor_dan_plafon": [
+          "G023_pt_digital_yinshan_technology.txt (tidak ada angka plafon atau tenor)"
+        ],
+        "rencana_sdm": [
+          "G023_pt_digital_yinshan_technology.txt (tidak ada nama direksi atau karyawan)"
+        ],
+        "biaya": [
+          "G023_pt_digital_yinshan_technology.txt (hanya kalimat umum bahwa penerima pinjaman mempertimbangkan bunga dan biaya)"
+        ]
+      },
+      "catatan": "Entitas gagal. Tangkapan situs 9 Agustus 2020 dipakai karena situs sudah tidak aktif. Teks copyright 2015-2019 tidak dipakai sebagai tahun berdiri. Disclaimer gagal bayar di situs bukan rencana mitigasi; isian ini hanya menyatakan bahwa tidak ada mitigasi yang disebut."
+    },
+    {
+      "kode": "S075",
+      "nama_pt": "PT Kredit Pintar Indonesia",
+      "fakta": {
+        "calon_pelanggan_awal": {
+          "isi": "Syarat peminjam: WNI, usia 18-60 tahun, memiliki KTP yang masih berlaku, memiliki akun bank sesuai KTP, dan berdomisili di Indonesia (halaman produk, diakses 19 Des 2026).",
+          "kutipan": "Usia diantara 18-60 tahun ... Memiliki KTP yang masih berlaku ... Berdomisili di Indonesia",
+          "berkas": "S075__live_02.txt",
+          "url": "https://www.kreditpintar.com/product",
+          "jenis_sumber": "situs_resmi"
+        },
+        "layanan": {
+          "isi": "Layanan pinjaman tunai tanpa agunan melalui aplikasi; pengajuan dengan KTP dan dapat diajukan 24 jam.",
+          "kutipan": "penyedia layanan pinjaman tanpa agunan ... Pengajuan pinjaman dana online tersedia selama 24 jam",
+          "berkas": "S075__live_02.txt",
+          "url": "https://www.kreditpintar.com/product",
+          "jenis_sumber": "situs_resmi"
+        },
+        "biaya": {
+          "isi": "Menurut RIPLAY umum: suku bunga 1-5% per bulan; biaya administrasi maksimum 0,3% per hari; denda keterlambatan maksimum 0,3% per hari; biaya pelunasan dipercepat tidak ada.",
+          "kutipan": "Suku Bunga* : 1-5% Per Bulan ... Biaya Administrasi : Maksimum 0.3% per hari ... Denda Keterlambatan : Maksimum 0.3% per hari",
+          "berkas": "S075__live_11.txt",
+          "url": "https://www.kreditpintar.com/riplay",
+          "jenis_sumber": "situs_resmi"
+        },
+        "rencana_gagal_bayar": {
+          "isi": "Jika pinjaman wanprestasi, penyelenggara dapat menginformasikan prosedur penyelesaian dan penagihan sesuai perjanjian pinjaman (syarat dan ketentuan).",
+          "kutipan": "dan kami dapat menginformasikan prosedur penyelesaian dan penagihan",
+          "berkas": "S075__live_09.txt",
+          "url": "https://www.kreditpintar.com/terms-of-service",
+          "jenis_sumber": "situs_resmi"
+        },
+        "tahun_berdiri": {
+          "isi": "Perusahaan (nama badan usaha PT Kredit Pintar Indonesia) menyatakan telah berdiri sejak tahun 2018.",
+          "kutipan": "telah berdiri sejak tahun 2018",
+          "berkas": "S075__live_01.txt",
+          "url": "https://www.kreditpintar.com/",
+          "jenis_sumber": "situs_resmi"
+        },
+        "alamat_kantor": {
+          "isi": "Kantor pusat di Pasaraya Blok M, Jakarta Selatan.",
+          "kutipan": "Pasaraya Blok M, Building B, 1st Floor, Unit B1 Jl. Iskandarsyah Raya No. 2",
+          "berkas": "S075__live_01.txt",
+          "url": "https://www.kreditpintar.com/",
+          "jenis_sumber": "situs_resmi"
+        },
+        "pemegang_saham": {
+          "isi": "Pemegang saham yang tercantum di halaman Tentang Kami: Neuroncredit Pte. Ltd. (Singapura) dan PT Karya Widura Utama.",
+          "kutipan": "Neuroncredit Pte. Ltd. ... PT Karya Widura Utama",
+          "berkas": "S075__live_03.txt",
+          "url": "https://www.kreditpintar.com/about-us",
+          "jenis_sumber": "situs_resmi"
+        },
+        "kinerja_penyaluran": {
+          "isi": "Halaman Tentang Kami (terakhir diperbarui 10/12/2026): total pinjaman sejak didirikan Rp70T; total pinjaman tahun ini Rp9,8T; total pinjaman belum dibayar Rp3,3T; total peminjam 9,7 juta; peminjam aktif 657 ribu; jumlah peminjam tahun ini 1,25 juta.",
+          "kutipan": "Total pinjaman sejak didirikan Rp 70T ... Total pinjaman tahun Ini Rp 9,8T",
+          "berkas": "S075__live_03.txt",
+          "url": "https://www.kreditpintar.com/about-us",
+          "jenis_sumber": "situs_resmi"
+        },
+        "tkb90": {
+          "isi": "Bilah angka di halaman situs (diakses 19 Des 2026, periode tidak disebut): TKB90 100% dan TKB0 97,11%.",
+          "kutipan": "TKB90: 100% TKB0: 97.11%",
+          "berkas": "S075__live_02.txt",
+          "url": "https://www.kreditpintar.com/product",
+          "jenis_sumber": "situs_resmi"
+        },
+        "kontak_pengaduan": {
+          "isi": "Pengaduan produk dan layanan: email cs@kreditpintar.com dan hotline (021) 50598882.",
+          "kutipan": "Email ke cs@kreditpintar.com ... Hotline di (021) 50598882",
+          "berkas": "S075__live_11.txt",
+          "url": "https://www.kreditpintar.com/riplay",
+          "jenis_sumber": "situs_resmi"
+        },
+        "laporan_keuangan": {
+          "isi": "Laporan keuangan audit tahun buku 2025 (per 31 Des 2025, Rupiah): pendapatan Rp1.314.218.691.403; beban operasional Rp892.312.761.831; rugi bersih tahun berjalan Rp(88.957.154.120); total aset Rp765.519.886.220.",
+          "kutipan": "PENDAPATAN 17 1,314,218,691,403 ... Beban operasional 18,21 (892,312,761,831) ... (RUGI)/LABA BERSIH TAHUN BERJALAN (88,957,154,120) ... TOTAL ASET 765,519,886,220",
+          "berkas": "S075__live_pdf_03.txt",
+          "url": "https://www.kreditpintar.com/Publikasi%20Laporan%20Keuangan%20Audited%20Tahun%202025.pdf",
+          "jenis_sumber": "laporan_keuangan"
+        }
+      },
+      "masih_kosong": [
+        "rencana_sdm"
+      ],
+      "penelusuran": {
+        "rencana_sdm": [
+          "S075__live_03.txt",
+          "S075__live_04.txt (karir: hanya cerita karyawan, tanpa jumlah karyawan atau daftar direksi/komisaris)",
+          "S075__live_10.txt (kebijakan privasi, tidak relevan)"
+        ]
+      },
+      "catatan": "Biaya dan suku bunga diambil dari RIPLAY umum di situs (simulasi Agustus 2026). Angka TKB90 tampil di bilah atas semua halaman yang diunduh tanpa periode, jadi pemakaian sebagai data kinerja perlu hati-hati. rencana_sdm kosong: tidak ada jumlah karyawan atau susunan direksi di sumber."
+    },
+    {
+      "kode": "G007",
+      "nama_pt": "PT Ringan Teknologi Indonesia",
+      "fakta": {
+        "deskripsi_singkat": {
+          "isi": "Situs Ringan (arsip Wayback 8 November 2024) memperkenalkan layanan sebagai pinjaman online berbunga rendah yang resmi berizin OJK.",
+          "kutipan": "Ringan – Pinjaman Online Bunga Rendah Resmi Berizin OJK",
+          "berkas": "G007_pt_ringan_teknologi_indonesia.txt",
+          "url": "https://web.archive.org/web/20241108204721/https://www.ringan.co.id/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "riwayat_perusahaan": {
+          "isi": "Tercatat di Direktori OJK sampai 29 Okt 2024 dan tidak tercantum lagi per 31 Des 2025. Izin usaha KEP-65/D.05/2021 (2 Agustus 2021) dicabut OJK melalui KEP-17/D.06/2025 tanggal 24 April 2025 setelah perusahaan mengembalikan izin usaha (PENG-22/PL.02/2025).",
+          "kutipan": "Perusahaan mengembalikan izin usaha ... KEP-17/D.06/2025 tanggal 24 April 2025",
+          "berkas": "G007__p2_ojk_peng22_cabut.txt",
+          "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG-22.PL.02.2025%20Pencabutan%20Izin%20Usaha%20Penyelenggara%20LPBBTI%20PT%20Ringan%20Teknologi%20Indonesia.pdf",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        }
+      },
+      "masih_kosong": [
+        "biaya",
+        "rencana_data",
+        "segmen",
+        "calon_pelanggan_awal",
+        "produk",
+        "layanan",
+        "saluran",
+        "wilayah",
+        "jenis_pendanaan",
+        "pendapatan",
+        "tenor_dan_plafon",
+        "rencana_gagal_bayar",
+        "rencana_sdm",
+        "tahun_berdiri",
+        "alamat_kantor",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "tkb90",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "mitra_kerja_sama",
+        "kontak_pengaduan",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "biaya": [
+          "G007_pt_ringan_teknologi_indonesia.txt (tidak ada tarif atau struktur biaya)"
+        ],
+        "rencana_data": [
+          "G007_pt_ringan_teknologi_indonesia.txt (tidak ada kebijakan data)"
+        ],
+        "tahun_berdiri": [
+          "G007_pt_ringan_teknologi_indonesia.txt (hanya tanggal izin 2021 dan tanda terdaftar 2019, bukan tanggal pendirian)"
+        ],
+        "produk": [
+          "cari.py PT Ringan Teknologi Indonesia: kontan.co.id dan kompas.com (berita pencabutan izin, dipakai hanya sebagai konteks, tidak dikutip)"
+        ]
+      },
+      "catatan": "Entitas gagal, izin dikembalikan lalu dicabut OJK pada 2025. Berkas sumber situs hanya berisi judul beranda (arsip 2024). Dokumen pencabutan diambil dari situs OJK lewat cari.py. Isian operasional kosong karena tidak ada halaman produk atau syarat dalam sumber."
+    },
+    {
+      "kode": "S065",
+      "nama_pt": "PT Solusi Teknologi Finansial",
+      "fakta": {
+        "calon_pelanggan_awal": {
+          "isi": "Syarat pengajuan pada arsip RIPLAY Juni 2025: WNI dan memiliki KTP, berusia minimal 18 tahun atau sudah menikah dan maksimal 60 tahun, serta penghasilan minimal Rp3.000.000. Syarat ini dari arsip 2025 dan belum dikonfirmasi di halaman situs yang diunduh 19 Des 2026.",
+          "kutipan": "Berusia min 18 tahun atau sudah menikah dan maks 60 tahun ... Memiliki Penghasilan minimal Rp. 3.000.000",
+          "berkas": "S065__riplay.txt",
+          "url": "https://web.archive.org/web/20250618043846/https://modalnasional.co.id/riplay",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "biaya": {
+          "isi": "Menurut RIPLAY di situs (diakses 19 Des 2026): bunga mulai 0,1%-0,3% per hari; biaya tanda tangan elektronik Rp10.000; denda keterlambatan 0,3% dari total tagihan.",
+          "kutipan": "Bunga : Mulai dari 0.1% - 0.3% per hari ... Biaya TTD Eletronik : Rp. 10.000 ... Denda Keterlambatan : Denda Keterlambatan 0.3% dari total tagihan",
+          "berkas": "S065__live_02.txt",
+          "url": "https://www.modalnasional.co.id/riplay",
+          "jenis_sumber": "situs_resmi"
+        },
+        "alamat_kantor": {
+          "isi": "Alamat di halaman Hubungi Kami (arsip Wayback 7 Agustus 2026): Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147.",
+          "kutipan": "Jl. Kresek Raya Greenlake City Boulevard, Komplek Ruko Crown blok F19C, Cipondoh, Kota Tangerang, 15147",
+          "berkas": "S065_pt_solusi_teknologi_finansial.txt",
+          "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "kontak_pengaduan": {
+          "isi": "Email cs@modalnasional.co.id dan telepon 021-31196770 (arsip Wayback 7 Agustus 2026, halaman Hubungi Kami).",
+          "kutipan": "cs@modalnasional.co.id",
+          "berkas": "S065_pt_solusi_teknologi_finansial.txt",
+          "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "tkb90": {
+          "isi": "TKB90 98,01% dan TKB60 78,55% pada halaman situs (arsip Wayback 7 Agustus 2026, periode tidak disebut).",
+          "kutipan": "TKB90 : 98.01% TKB60 : 78.55%",
+          "berkas": "S065_pt_solusi_teknologi_finansial.txt",
+          "url": "https://web.archive.org/web/20260807210312/https://modalnasional.co.id/",
+          "jenis_sumber": "arsip_wayback"
+        }
+      },
+      "masih_kosong": [
+        "rencana_sdm"
+      ],
+      "penelusuran": {
+        "rencana_sdm": [
+          "S065__live_06.txt (karir: tidak memuat jumlah karyawan atau daftar direksi/komisaris)",
+          "S065__live_04.txt (pengumuman direksi 27 Okt 2023: hanya soal pemegang saham)"
+        ],
+        "tahun_berdiri": [
+          "S065_pt_solusi_teknologi_finansial.txt (tidak ada tanggal pendirian; hanya tanda terdaftar 2018 dan izin 2021)"
+        ]
+      },
+      "catatan": "Fakta lama (Google Play, tenor 21 tahun ke atas, dan produk lengkap) berkas sumbernya tidak ada di disk, dan halaman Google Play tidak dibuka ulang di sesi ini, jadi dihapus. Bunga di RIPLAY 2025 (0,3% per hari) berbeda dengan RIPLAY situs terbaru (0,1%-0,3% per hari); isian biaya memakai yang terbaru. Pemegang saham sudah terisi sebelumnya dan tidak diubah."
+    },
+    {
+      "kode": "S051",
+      "nama_pt": "PT Sol Mitra Fintec",
+      "fakta": {
+        "wilayah": {
+          "isi": "Layanan untuk WNI berusia minimal 18 tahun yang tinggal di Indonesia (FAQ arsip 16 Juli 2019). Cakupan wilayah tidak disebut lebih luas.",
+          "kutipan": "Seluruh Warga Negara Indonesia (WNI) berusia minimal 18 tahun yang tinggal di Indonesia",
+          "berkas": "S051__faq.txt",
+          "url": "https://web.archive.org/web/20190716102342/https://invoila.co.id/FAQ",
+          "jenis_sumber": "arsip_wayback"
+        },
+        "biaya": {
+          "isi": "Beranda situs (diakses 19 Des 2026): pinjaman yang disetujui dikenakan bunga rendah mulai 1% sampai 2,5% per bulan sesuai hasil analisa risiko, tanpa biaya tersembunyi.",
+          "kutipan": "bunga pinjaman rendah mulai 1% - 2,5% per bulan",
+          "berkas": "S051__live_01.txt",
+          "url": "https://invoila.co.id/",
+          "jenis_sumber": "situs_resmi"
+        }
+      },
+      "masih_kosong": [
+        "rencana_sdm",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "mitra_kerja_sama",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "rencana_sdm": [
+          "S051__about.txt, S051__carakerja.txt (tidak ada nama direksi atau jumlah karyawan)"
+        ],
+        "laporan_keuangan": [
+          "S051__live_pdf_01.txt (laporan audit 2025: angka tanpa label kolom, tidak dapat dikutip dengan pasti)",
+          "S051__r3_dok_lk_1.txt, S051__r3_dok_lk_2.txt (hanya judul opini atau tabel tanpa label)"
+        ],
+        "pemegang_saham": [
+          "S051_pt_sol_mitra_fintec.txt (tidak ada susunan pemegang saham)"
+        ]
+      },
+      "catatan": "Wilayah diisi dari syarat peminjam di FAQ arsip 2019, bukan dari halaman terbaru. Laporan audit 2025 (PDF) hanya menyediakan angka tanpa label kolom, sehingga tidak dimasukkan. Sumber TKB90 dalam berkas (99,95%) berasal dari arsip lama dan tidak dipakai. Alamat kantor di Jakarta Barat (Tentang Kami arsip) tidak diisi karena alamat sudah ada di isian sebelumnya."
+    },
+    {
+      "kode": "S017",
+      "nama_pt": "PT Abadi Sejahtera Finansindo",
+      "fakta": {
+        "kinerja_penyaluran": {
+          "isi": "Beranda situs (diakses 19 Des 2026): jumlah pengguna sejak perusahaan berdiri 11,2 juta; jumlah pendanaan telah disalurkan sejak perusahaan berdiri 8,9 triliun.",
+          "kutipan": "11,2 Juta Jumlah pengguna sejak perusahaan berdiri ... 8,9 Triliun Jumlah pendanaan telah disalurkan sejak perusahaan berdiri",
+          "berkas": "S017__live_01.txt",
+          "url": "https://www.singa.id/",
+          "jenis_sumber": "situs_resmi"
+        }
+      },
+      "masih_kosong": [
+        "biaya",
+        "rencana_sdm",
+        "alamat_kantor",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "tkb90",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "biaya": [
+          "S017__live_01.txt (hanya klaim bunga kompetitif tanpa angka)",
+          "S017_pt_abadi_sejahtera_finansindo.txt (simulasi tenor 1-12 bulan tanpa rincian biaya)",
+          "S017__r3_dok_riplay_1.txt dan S017__r3_dok_riplay_2.txt (RIPLAY berupa gambar tanpa lapisan teks, tidak bisa dikutip)"
+        ],
+        "rencana_sdm": [
+          "S017__live_01.txt dan S017_pt_abadi_sejahtera_finansindo.txt (tidak ada jumlah karyawan atau direksi)"
+        ]
+      },
+      "catatan": "RIPLAY resmi (dua PDF) hanya berisi gambar tanpa teks, sehingga biaya tidak bisa diisi dengan kutipan. Angka penyaluran diambil dari beranda yang diakses 19 Des 2026. Angka pengguna 11,2 juta dan pendanaan 8,9 triliun tidak disebut mata uangnya di sumber selain 'triliun'."
+    },
+    {
+      "kode": "S014",
+      "nama_pt": "PT Mitrausaha Indonesia Grup",
+      "fakta": {
+        "biaya": {
+          "isi": "Ketentuan Modalku (diakses 19 Des 2026): penerima dana wajib membayar setiap biaya terkait fasilitas pendanaan, termasuk biaya awal dan biaya fasilitas, sesuai perjanjian. Besaran biaya tidak tercantum di sumber.",
+          "kutipan": "untuk membayar setiap biaya terkait dengan fasilitas Pendanaan, termasuk biaya awal, biaya fasilitas",
+          "berkas": "S014__live_13.txt",
+          "url": "https://modalku.co.id/terms-of-service",
+          "jenis_sumber": "situs_resmi"
+        },
+        "tkb90": {
+          "isi": "Beranda Modalku (diakses 19 Des 2026): TKB90 97,09%, dengan TKB60 93,02% dan TKB30 91,45%.",
+          "kutipan": "TKB60 93,02% TKB90 97,09%",
+          "berkas": "S014__live_01.txt",
+          "url": "https://modalku.co.id/",
+          "jenis_sumber": "situs_resmi"
+        }
+      },
+      "masih_kosong": [
+        "modal_disetor_aktual",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "laporan_keuangan": [
+          "S014__lk2_01.txt dan sumber Google Drive pada fakta lama tidak ada di sumber_halaman (tidak bisa dikutip)",
+          "S014__live_01.txt sampai S014__live_15.txt (tidak ada laporan keuangan)"
+        ],
+        "modal_disetor_aktual": [
+          "S014_pt_mitrausaha_indonesia_grup.txt (tidak ada angka modal disetor terkini)"
+        ],
+        "keanggotaan_asosiasi": [
+          "S014__live_14.txt (AFPI disebut sebagai pihak yang menerima data, bukan keanggotaan)"
+        ]
+      },
+      "catatan": "Fakta lama tentang laporan keuangan 2025 (pendapatan 26.437, rugi 18.763, beban operasional 46.074 juta) dan opini audit tidak bisa dipertahankan karena berkas sumber lk2_01 tidak ada di disk, dan halaman Google Drive tidak diunduh ulang. Dihapus dari keluaran. Halaman TKB90 2026 menggantikan angka TKB90 lama."
+    },
+    {
+      "kode": "G003",
+      "nama_pt": "PT Tani Fund Madani Indonesia",
+      "fakta": {
+        "riwayat_perusahaan": {
+          "isi": "Tercatat di Direktori OJK sampai 9 Okt 2023 dan tidak tercantum lagi per 31 Mei 2024. OJK mencabut izin usaha melalui KEP-19/D.06/2024 tanggal 3 Mei 2024 sebagai sanksi, karena tidak memenuhi ekuitas minimum dan tidak melaksanakan rekomendasi OJK. Pengumuman PENG-18/PL.02/2024 ditetapkan 8 Mei 2024.",
+          "kutipan": "Perusahaan dikenakan sanksi pencabutan izin usaha ... tidak memenuhi ketentuan ekuitas minimum dan tidak melaksanakan rekomendasi OJK",
+          "berkas": "G003__p2_ojk_cabut_izin.txt",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG%20OJK%20Cabut%20Izin%20Usaha%20Penyelenggara%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20PT%20Tani%20Fund%20Madani%20Indonesia.pdf",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        },
+        "alamat_kantor": {
+          "isi": "Alamat perusahaan dalam pengumuman pencabutan izin OJK (2024): GoWork Menara Standard Chartered Podium Lt. 2, Jl. Prof. Dr. Satrio No. 164, Karet Semanggi, Setiabudi, Jakarta Selatan 12930.",
+          "kutipan": "GoWork Menara Standard Chartered Podium Lt. 2, Jl. Prof. Dr. Satrio No. 164",
+          "berkas": "G003__p2_ojk_cabut_izin.txt",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Documents/PENG%20OJK%20Cabut%20Izin%20Usaha%20Penyelenggara%20Layanan%20Pendanaan%20Bersama%20Berbasis%20Teknologi%20Informasi%20PT%20Tani%20Fund%20Madani%20Indonesia.pdf",
+          "jenis_sumber": "dokumen_resmi_ojk"
+        },
+        "tkb90": {
+          "isi": "Halaman syarat pengaduan TaniFund (arsip Wayback 24 September 2022): TKB90 = 59,59%.",
+          "kutipan": "Loading... TKB90 = 59.59%",
+          "berkas": "G003__terms_of_service_for_user_complaints.txt",
+          "url": "https://web.archive.org/web/20220924192621/https://tanifund.com/terms-of-service-for-user-complaints",
+          "jenis_sumber": "arsip_wayback"
+        }
+      },
+      "masih_kosong": [
+        "tahun_berdiri",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "sertifikasi",
+        "keanggotaan_asosiasi",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "tahun_berdiri": [
+          "G003_pt_tani_fund_madani_indonesia.txt (hanya tanggal izin 2021 dan tanda terdaftar 2018)"
+        ],
+        "laporan_keuangan": [
+          "G003__live_01.txt dan blog G003 (tidak ada laporan keuangan)"
+        ],
+        "pemegang_saham": [
+          "G003__live_01.txt (tidak ada susunan pemegang saham)"
+        ]
+      },
+      "catatan": "Entitas gagal dengan izin dicabut OJK (sanksi, 2024). Isian inti sudah lengkap sebelumnya. TKB90 dari arsip 2022 dipakai dengan catatan tanggal arsip. Kutipan TKB90 diperbaiki karena kutipan lama terlalu pendek (14 karakter) untuk audit."
+    },
+    {
+      "kode": "S018",
+      "nama_pt": "PT Fintech Bina Bangsa",
+      "fakta": {
+        "biaya": {
+          "isi": "Syarat dan ketentuan Edufund (diakses 19 Des 2026): peminjam membayar biaya cicilan beserta bunga dan pembebanan biaya lainnya ke Edufund melalui Edufund Escrow Account. Besaran tidak tercantum di halaman ini.",
+          "kutipan": "Peminjam membayarkan biaya cicilan beserta bunga dan pembebanan biaya lainnya",
+          "berkas": "S018__live_05.txt",
+          "url": "https://www.edufund.co.id/terms-and-conditions",
+          "jenis_sumber": "situs_resmi"
+        }
+      },
+      "masih_kosong": [
+        "tahun_berdiri",
+        "modal_disetor_aktual",
+        "kinerja_penyaluran",
+        "tkb90",
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "tahun_berdiri": [
+          "S018__live_03.txt (about-us, tidak menyebut tahun pendirian)"
+        ],
+        "kinerja_penyaluran": [
+          "S018__live_01.txt sampai S018__live_08.txt (tidak ada angka penyaluran)"
+        ],
+        "tkb90": [
+          "S018__live_0*.txt (tidak ada angka TKB)"
+        ]
+      },
+      "catatan": "Biaya diambil dari syarat dan ketentuan, bukan dari RIPLAY (RIPLAY tidak ada di sumber). Isi kebijakan privasi dan syarat tidak dipakai untuk isian lain."
+    },
+    {
+      "kode": "S010",
+      "nama_pt": "PT Pasar Dana Pinjaman",
+      "fakta": {
+        "kinerja_penyaluran": {
+          "isi": "Data per 18 Desember 2026 di beranda Danamas (diakses 19 Des 2026): pinjaman terealisasi Rp11.918.155.972.615; pemodal terdaftar 372.666; jumlah peminjam aktif 132; outstanding pinjaman Rp74.683.900.027; pinjaman tahun berjalan Rp74.672.334.685.",
+          "kutipan": "Pinjaman Terealisasi Rp11.918.155.972.615 ... Pemodal Terdaftar 372.666 ... Jumlah Peminjam Aktif 132",
+          "berkas": "S010__live_01.txt",
+          "url": "https://danamas.co.id/",
+          "jenis_sumber": "situs_resmi"
+        },
+        "tkb90": {
+          "isi": "Bilah angka beranda Danamas (diakses 19 Des 2026): TKB90 96,62% dan pinjaman lancar 93,06%.",
+          "kutipan": "TKB90: 96,62% Lancar: 93,06%",
+          "berkas": "S010__live_01.txt",
+          "url": "https://danamas.co.id/",
+          "jenis_sumber": "situs_resmi"
+        }
+      },
+      "masih_kosong": [
+        "laporan_keuangan"
+      ],
+      "penelusuran": {
+        "laporan_keuangan": [
+          "S010__r3_dok_tahunan_1.txt, S010__r3_dok_tahunan_2.txt, S010__live_pdf_01.txt sampai S010__live_pdf_08.txt (belum diperiksa rinci; isian ini belum diisi)"
+        ]
+      },
+      "catatan": "Fakta lama (per 6 Desember 2026: TKB90 96,80%, penyaluran Rp11.913.476.073.040) tidak cocok dengan halaman yang diunduh; isi diperbarui dari beranda per 18 Desember 2026. Laporan keuangan belum diisi karena belum ditelusuri sampai angka pokok."
+    }
+  ]
+}

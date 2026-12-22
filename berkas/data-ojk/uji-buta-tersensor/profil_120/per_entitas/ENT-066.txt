@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-066
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: [platform] konsumtif dan produktif (Personal dan [nama]), termasuk pelaku usaha berbadan hukum/usaha untuk produktif.
+
+Calon pelanggan awal: WNI usia 18 tahun (atau sudah menikah) sampai 70 tahun, tinggal di Indonesia, berpenghasilan minimal Rp3.000.000 per bulan; untuk produktif: badan hukum/badan usaha Indonesia.
+
+Produk: Layanan pinjaman tunai [platform].
+
+Layanan: Tim Customer Service menyediakan layanan pengaduan dan permintaan informasi terkait produk.
+
+Saluran: Layanan chat dalam Aplikasi [platform] untuk menghubungi Customer Service.
+
+Wilayah: Tersedia untuk seluruh pengguna yang berdomisili di Indonesia.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: RIPLAY: bunga konsumtif hingga maksimum 6%/bulan, produktif hingga 3%/bulan; biaya administrasi 6% dari total pinjaman dipotong dari dana yang dikirim; biaya asuransi bila pengguna memilih; bunga keterlambatan 0,3%/hari (tenor <=6 bulan).
+
+Struktur biaya: Biaya administrasi 6% dari total pinjaman dana tunai, dipotong langsung dari jumlah yang akan dikirim ke rekening penerima dana (RIPLAY Umum).
+
+Tenor dan plafon: RIPLAY: limit maksimum Rp2.000.000.000; jangka waktu 30 hari hingga 18 bulan. FAQ (produk 61 hari): limit hingga Rp5.000.000.
+
+Penanganan gagal bayar: Risiko kredit atau gagal bayar dan seluruh kerugian ditanggung sepenuhnya oleh Pemberi Pinjaman.
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi Pengguna setelah mendapat persetujuan Pengguna.
+
+SDM: [nama] memuat [nama]: Anita, [nama], [nama], [nama] (jabatan tidak tertulis di teks).
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

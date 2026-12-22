@@ -1,0 +1,758 @@
+{
+ "batch": "P2_8",
+ "entitas": [
+  {
+   "kode": "G024",
+   "label": "gagal",
+   "nama_pt": "PT Teknologi Finansial Asia",
+   "aplikasi": "PiNBee",
+   "situs": "http://tfa.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "rencana_sdm",
+     "isi": "Arsip situs tfa.co.id 17 Jan 2020 (halaman Tim): Gerald Hutagalung sebagai Chief Executive Director, Dr. H. Taridi Kasbi Ridho sebagai Director, Fenny Medika Tohir sebagai Head of Legal, ditambah tim programmer dan analis; halaman tidak menyebut nama PT Teknologi Finansial Asia secara eksplisit.",
+     "kutipan": "Gerald HutagalungChief Executive Director ... Fenny Medika TohirHead of Legal",
+     "berkas_lama": "G024__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S090",
+   "label": "sukses",
+   "nama_pt": "PT Smartec Teknologi Indonesia",
+   "aplikasi": "BantuSaku",
+   "situs": "bantusaku.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018 (Notaris Netty Maria Machdar, S.H.); disahkan Menkumham 17 Desember 2018.",
+     "kutipan": "berdasarkan Akta No. 146 tanggal 13 Desember 2018",
+     "berkas_lama": "S090__r3_lk_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Per 31 Desember 2022 dan 2021: Ooi Chuan Hock 7.504 saham (72%), Satriya Putra 2.883 saham (28%).",
+     "kutipan": "Susunan pemegang saham Perusahaan pada tanggal",
+     "berkas_lama": "S090__r3_lk_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Beranda resmi (7 Des 2026): 2.43 Juta penerima dana sejak awal berdiri, 447.27 Ribu tahun berjalan, pendanaan tersalurkan 24.83 Triliun sejak awal berdiri (3.46 Triliun tahun berjalan), pendanaan belum dibayar 484 Miliar, 5 entitas pemberi dana.",
+     "kutipan": "Jumlah Pendanaan yang Tersalurkan",
+     "berkas_lama": "S090__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 100% (rasio pembayaran tepat waktu) pada beranda resmi diakses 7 Des 2026.",
+     "kutipan": "Rasio pembayaran tepat waktu",
+     "berkas_lama": "S090__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Beranda menampilkan label 'Information Security Management System' (logo sertifikasi tidak terbaca sebagai teks; standar tidak disebut).",
+     "kutipan": "Information Security Management System :",
+     "berkas_lama": "S090__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Sarana pengaduan pengguna: pengaduan@bantusaku.id; cs@bantusaku.id; telepon 1500-006; WhatsApp 0889-1500-006 (Senin-Minggu 08:00-16:30 WIB).",
+     "kutipan": "Sarana Pengaduan Pengguna: pengaduan@bantusaku.id",
+     "berkas_lama": "S090__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk",
+     "isi": "Layanan Bantu Belanja, Bantu Liburan, dan Bantu Usaha (tambahan modal) melalui aplikasi BantuSaku; limit tertinggi Rp50.000.000, tenor hingga 90 hari, bunga per hari 0.3%.",
+     "kutipan": "Membeli kebutuhan bulanan tanpa pusing dengan BantuSaku...Mantapkan keinginan berbisnismu sekarang dengan tambahan modal dari BantuSaku.",
+     "berkas_lama": "S090__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Laporan keuangan 2022: Komisaris Alan Yazid; Direktur Utama Ooi Chuan Hock; Direktur Arnoldyth Rodes dan Satriya Putra; karyawan tetap 5 (2022) dan 4 (2021), tidak diaudit.",
+     "kutipan": "Komisaris, Direksi dan Karyawan",
+     "berkas_lama": "S090__r3_lk_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "modal_disetor_aktual",
+     "isi": "Modal ditempatkan dan disetor penuh 10.387 saham (nilai nominal Rp1.000.000 per saham) = Rp10.387.000.000 pada 31 Desember 2022 (7.417 saham pada 31 Desember 2021).",
+     "kutipan": "Modal ditempatkan dan...disetor penuh - 10.387",
+     "berkas_lama": "S090__r3_lk_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S043",
+   "label": "sukses",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "aplikasi": "KlikA2C",
+   "situs": "https://klika2c.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S037",
+   "label": "sukses",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "aplikasi": "Amartha",
+   "situs": "https://amartha.com/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Arsip situs 2016 (usang): pinjaman mulai Rp. 2 juta, tanpa jaminan, tenor fleksibel 3, 6, dan 12 bulan, pelunasan awal tanpa penalti.",
+     "kutipan": "Meminjam mulai dari Rp. 2 juta, tanpa jaminan, dan tenor fleksibel 3, 6, dan 12 bulan.",
+     "berkas_lama": "S037__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon_lengkap",
+     "isi": "Arsip Juli 2026: modal kerja mulai dari Rp3 juta untuk segmen ultra mikro pedesaan; arsip 2016 membagi peminjam IDR 1-20 juta dan IDR 20-200 juta.",
+     "kutipan": "Amartha adalah pionir P2P yang yang memberikan modal kerja mulai dari Rp3 juta dengan segment ultra mikro pedesaan",
+     "berkas_lama": "S037__r3_hal_8.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Arsip 2016: pembiayaan berbasis kelompok (group lending) dengan tanggung renteng antar anggota untuk memitigasi risiko; pertemuan kelompok mingguan dengan field officer.",
+     "kutipan": "melalui pembiayaan berbasis kelompok (group lending), kami memitigasi risiko dengan cara tanggung renteng antar sesama anggota.",
+     "berkas_lama": "S037__r3_hal_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Arsip 3 Agustus 2025: lebih dari Rp 35 triliun modal usaha disalurkan dan lebih dari 3.3 juta usaha mikro diberdayakan.",
+     "kutipan": "Lebih dari Rp 35 triliunModal Usaha Disalurkan...Lebih dari 3.3 jutaUsaha Mikro Diberdayakan",
+     "berkas_lama": "S037__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "Arsip 3 Agustus 2025: TKB 95.98% Total TKB90.",
+     "kutipan": "TKB 95.98%Total TKB90",
+     "berkas_lama": "S037__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S050",
+   "label": "sukses",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "aplikasi": "Pinjam Gampang",
+   "situs": "http://www.kreditplusteknologi.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "Halaman menampilkan TKB90 = 100% (tanpa tanggal; diakses 7 Des 2026).",
+     "kutipan": "TKB90 = 100%...Halaman Utama",
+     "berkas_lama": "S050__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S027",
+   "label": "sukses",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "aplikasi": "ETHIS",
+   "situs": "ethis.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "alamat_kantor",
+     "isi": "Arsip Google Play 30 Mei 2021: PT Ethis Fintek Indonesia, Jl. Lingkar Luar Barat Puri Kembangan, Rukan Puri Mansion Blok B No.7, Jakarta Barat 11610 (alamat situs live tidak ada).",
+     "kutipan": "Jl. Lingkar Luar Barat Puri Kembangan",
+     "berkas_lama": "S027__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 = 32.23% (TKB60 98.23%, TKB30 91.77%, TKB0 77.78%); situs dibuka 7 Des 2026, tanggal pembaruan tidak tertulis.",
+     "kutipan": "TKB90 = 32.23% ... TKB60 = 98.23%",
+     "berkas_lama": "S027__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Deskripsi aplikasi (arsip 2021) menyatakan bersertifikat ISO 27001; halaman GCG mencantumkan ISO 27001/2022.",
+     "kutipan": "Ethis is also ISO 27001 certified.",
+     "berkas_lama": "S027__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S084",
+   "label": "sukses",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "aplikasi": "KawanCicil",
+   "situs": "kawancicil.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S061",
+   "label": "sukses",
+   "nama_pt": "PT Progo Puncak Group",
+   "aplikasi": "Pinjamin",
+   "situs": "https://pinjamwinwin.com/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "alamat_kantor",
+     "isi": "Menara Caraka, Jl. Mega Kuningan Barat Blok E.4.7 No.1, Kuningan Timur, Setiabudi, Jakarta Selatan 12950.",
+     "kutipan": "Menara Caraka, Jl. Mega Kuningan Barat Blok E.4.7 No.1",
+     "berkas_lama": "S061__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Beranda: pendanaan tersalurkan sejak usaha Rp. 7,24 Triliun; tahun berjalan Rp. 2,45 Triliun; pendanaan berjalan Rp. 358,12 Miliar; penerima dana sejak usaha 1.063.191 (tahun berjalan 223.655; aktif 62.569); pemberi dana sejak usaha 8 (aktif 7).",
+     "kutipan": "Rp. 7,24 Triliun... Rp. 2,45 Triliun... Rp. 358,12 Miliar... 1.063.191... Jumlah Pemberi Dana Sejak Melakukan Kegiatan Usaha",
+     "berkas_lama": "S061__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 : 100% pada arsip halaman 1 Februari 2023 (halaman terbaru hanya menampilkan 'Diragukan : 0.01%').",
+     "kutipan": "TKB90 : 100%",
+     "berkas_lama": "S061__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G001",
+   "label": "gagal",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "aplikasi": "UANGTEMAN",
+   "situs": "https://uangteman.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_2",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_2",
+    "mitra_kerja_sama_lengkap",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "rencana_sdm_lengkap_2",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah",
+    "wilayah_lengkap"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S063",
+   "label": "sukses",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "aplikasi": "DanaKredi",
+   "situs": "https://www.danakredi.com/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_data_lengkap",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 = 97.09% (TKB60 91.84%, TKB30 86.62%, TKB0 81.16%); arsip halaman 21 Juli 2026.",
+     "kutipan": "TKB90 = 97.09%",
+     "berkas_lama": "S063__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S048",
+   "label": "sukses",
+   "nama_pt": "PT Kreasi Anak Indonesia",
+   "aplikasi": "GandengTangan",
+   "situs": "www.gandengtangan.co.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "rencana_sdm",
+     "isi": "Halaman tentang kami memuat tim, termasuk Co-Founder & Chief of Operation & Community.",
+     "kutipan": "Co-Founder & Chief of Operation & Community",
+     "berkas_lama": "S048__r3_hal_1.txt",
+     "url_lama": "https://web.archive.org/web/20190802044413/https://gandengtangan.co.id/about",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S031",
+   "label": "sukses",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "aplikasi": "UATAS",
+   "situs": "www.uatas.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "asuransi_info",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Contoh dalam deskripsi Google Play (2022): pinjaman tunai Rp 1.000.000 tenor 91 hari dengan bunga 14% per tahun dan biaya 2%. Aplikasi menyatakan durasi tenor tertera di aplikasi.",
+     "kutipan": "Contoh: Jika Anda pilih pinjaman tunai Rp 1.000.000 tenor 91 hari",
+     "berkas_lama": "S031__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  }
+ ]
+}

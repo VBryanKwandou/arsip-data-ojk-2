@@ -1,0 +1,610 @@
+{
+ "batch": "P3_9",
+ "entitas": [
+  {
+   "kode": "G026",
+   "nama_pt": "PT Serba Digital Teknologi",
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Newall Network (pembacaan 91 edisi daftar OJK): terdaftar OJK 20 Desember 2019 dengan surat S-734/NB.213/2019; terakhir tercantum edisi 2 September 2021; tidak lagi tercantum sejak edisi 8 September 2021; sumber itu tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "Pertama tercantum, terdaftar dengan surat S-734/NB.213/2019 tanggal 20 Desember 2019 ... Terakhir tercantum di edisi 2 September 2021 ... Tidak lagi tercantum di daftar OJK sejak edisi 8 September 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+     "berkas": "G026__p2_newall.txt",
+     "url": "https://newall.network/cek-pinjol-legal/serbadigitalteknologi/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "layanan": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "wilayah": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "pendapatan": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "biaya": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "tenor_dan_plafon": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "rencana_sdm": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "tahun_berdiri": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ]
+   },
+   "catatan": "Situs pinjamindo.co.id: url di isian 'situs' tertulis 'https//' (tanpa titik dua) dan arsip_situs di pemberi tugas (web.archive.org/web/20230606000231/http://www.https/) rusak, sehingga tidak dipakai. Arsip 2020 (G026__tambahan_1.txt) memuat angka 'RP.0' sebagai placeholder dashboard, tidak dipakai sebagai data. Tanggal daftar OJK berasal dari sumber pihak ketiga (Newall), bukan dokumen OJK langsung."
+  },
+  {
+   "kode": "G001",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Halaman arsip UangTeman (2019): bagian dari PT Digital Alpha Indonesia dan Digital Alpha Grup Pte Ltd, menyediakan pinjaman jangka pendek untuk keperluan konsumsi atau bisnis.",
+     "kutipan": "UangTeman adalah bagian dari PT Digital Alpha Indonesia dan Digital Alpha Grup Pte Ltd, salah satu perusahaan digital keuangan di wilayah Asia Tenggara yang menyediakan pinjaman jangka pendek baik untuk keperluan konsumsi atau bisnis.",
+     "berkas": "G001__p2_uji_91508621.txt",
+     "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan pinjaman jangka pendek untuk keperluan konsumsi atau bisnis (halaman arsip 2019).",
+     "kutipan": "menyediakan pinjaman jangka pendek baik untuk keperluan konsumsi atau bisnis",
+     "berkas": "G001__p2_uji_91508621.txt",
+     "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya layanan UangTeman (FAQ arsip 2019): 0.5% sampai 0.8% per hari, dihitung setiap akhir hari sejak pencairan; batas maksimum 0.8% per hari.",
+     "kutipan": "Besaran biaya layanan yang diberlakukan oleh UangTeman adalah 0.5% sampai dengan 0.8% per hari ... Penetapan besaran biaya layanan sebesar maksimum 0.8% per hari",
+     "berkas": "G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt",
+     "url": "https://web.archive.org/web/20190723054226/https://uangteman.com/faq/berapa-biaya-layanan-yang-diberlakukan-uang-teman",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Akta Perusahaan No.01 tanggal 19 Oktober 2016 (dikutip halaman arsip UangTeman 2019): tahun berdiri 2016.",
+     "kutipan": "Berdasarkan Akta Perusahaan No.01, tanggal 19 Oktober 2016",
+     "berkas": "G001__p2_uji_91508621.txt",
+     "url": "https://web.archive.org/web/20190722210344/https://uangteman.com/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Menurut CNN Indonesia (2022), OJK mencabut izin usaha PT Digital Alpha Indonesia (Uangteman) melalui Keputusan DK OJK KEP-14/D.05/2022 tertanggal 2 Maret 2022; OJK menyebut satu pencabutan izin fintech lending hingga tanggal itu.",
+     "kutipan": "Pencabutan izin itu tertuang dalam Keputusan DK OJK Nomor KEP-14/D.05/2022 tertanggal 2 Maret 2022 ... Terdapat 1 (satu) pencabutan izin usaha fintech lending, yaitu PT Digital Alpha Indonesia (Uangteman)",
+     "berkas": "G001__p2_media_cnn.txt",
+     "url": "https://www.cnnindonesia.com/ekonomi/20220517105806-78-797473/uangteman-gugat-ojk-usai-izin-usaha-pinjol-dicabut",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "periksa.py grep G001 (syarat|persyaratan|usia|KTP): tidak ada kriteria peminjam awal yang eksplisit di 17 berkas entitas; halaman live_01..04 dan FAQ tidak memuatnya"
+    ],
+    "modal_disetor_aktual": [
+     "grep G001 (modal disetor|modal ditempatkan): tidak ditemukan angka modal disetor di berkas entitas"
+    ],
+    "kinerja_penyaluran": [
+     "grep G001 (penyaluran|total pinjaman): hanya angka 2018 dari berita Kontan (p2_uji_27f6ce35: 193.000 pinjaman, Rp430 miliar); tidak dipakai karena bukan dari laporan resmi dan sudah tua"
+    ],
+    "tkb90": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep G001 (AFPI|asosiasi): hanya penyebutan AFPI pada FAQ biaya layanan sebagai dasar kode etik, bukan bukti keanggotaan langsung"
+    ],
+    "laporan_keuangan": [
+     "grep G001 (laporan keuangan|neraca|laba rugi): tidak ada laporan keuangan publikasi di berkas entitas"
+    ]
+   },
+   "catatan": "Akun situs uangteman.com kini tidak memberi info profil (live_01..04 berisi halaman umum). Sumber 2019 dari arsip Wayback. Pencabutan izin dikonfirmasi berita (CNN, Detik) yang mengutip OJK, bukan halaman OJK langsung."
+  },
+  {
+   "kode": "S090",
+   "nama_pt": "PT Smartec Teknologi Indonesia",
+   "fakta": {
+    "layanan": {
+     "isi": "Halaman lender (arsip Wayback 2022) BantuSaku: menyatakan layanan ini adalah Layanan Pinjam Meminjam Berbasis Teknologi Informasi, kesepakatan perdata antara pemberi dan penerima pinjaman.",
+     "kutipan": "Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata",
+     "berkas": "S090__lender.txt",
+     "url": "https://web.archive.org/web/20220520010937/https://www.bantusaku.id/lender",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "grep S090 (syarat|persyaratan|calon|usia|KTP): tidak ada kriteria peminjam pada about.txt, lender.txt, live_01"
+    ],
+    "produk": [
+     "grep S090 (produk|layanan|pinjaman): hanya kategori navigasi 'Layanan Pinjaman / Pendanaan' tanpa rincian produk"
+    ],
+    "wilayah": [
+     "grep S090 (provinsi|seluruh Indonesia|wilayah): tidak ada; hanya acara HIPMI Kepulauan Riau di about.txt sebagai kegiatan, bukan wilayah layanan"
+    ],
+    "pendapatan": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "biaya": [
+     "grep S090 (biaya|bunga): hanya disclaimer 'tingkat bunga pinjaman dan biaya lainnya' tanpa angka"
+    ],
+    "tenor_dan_plafon": [
+     "grep S090 (tenor|plafon|limit): tidak ditemukan di 4 berkas entitas; arsip lender menyebut bunga tanpa angka"
+    ],
+    "tahun_berdiri": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "grep S090 (modal disetor|modal ditempatkan): nihil"
+    ],
+    "kinerja_penyaluran": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "kontak_pengaduan": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas S090: tidak ada berkas laporan keuangan; grep (laporan keuangan|jumlah aset|total aset) nihil"
+    ]
+   },
+   "catatan": "Entitas sukses berizin (KEP-91/D.05/2021). Arsip about dan lender berasal dari 2022; live_01 (bantusaku.id) dipakai hanya untuk pengecekan."
+  },
+  {
+   "kode": "S047",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "fakta": {
+    "tenor_dan_plafon_lengkap": {
+     "isi": "RIPLAY Tokomodal (Pembiayaan Modal Usaha, tipe pinjaman produktif): jumlah pinjaman Rp 300.000 sampai Rp 10.000.000 dengan tenor 7 hari.",
+     "kutipan": "Rp 300.000 - Rp 10.000.000 Jumlah Pinjaman 7 Hari Tenor Pinjaman",
+     "berkas": "S047__live_pdf_01.txt",
+     "url": "https://storage.googleapis.com/gcs-asia-southeast2-public-tokomodal-prd/web_assets/RIPLAY-Tokomodal-V2.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "grep S047 (pendapatan|bunga|platform): tidak ada angka pendapatan; RIPLAY dan halaman live_01 memuat total pembiayaan saja"
+    ],
+    "biaya": [
+     "grep S047 (biaya|provisi|administrasi): RIPLAY tidak memuat rincian biaya ('Metode Pembayaran', 'Risiko' tanpa angka); live_pdf_01 nihil"
+    ],
+    "rencana_sdm": [
+     "grep S047 (karyawan|direksi|komisaris): nihil di berkas entitas"
+    ],
+    "pemegang_saham": [
+     "grep S047 (pemegang saham|kepemilikan): nihil"
+    ],
+    "modal_disetor_aktual": [
+     "grep S047 (modal disetor|modal ditempatkan): nihil"
+    ],
+    "sertifikasi": [
+     "grep S047 (ISO|sertifikat): nihil"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S047 (AFPI|asosiasi): nihil"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas S047 (6 berkas): tidak ada laporan keuangan publikasi"
+    ]
+   },
+   "catatan": "RIPLAY (S047__live_pdf_01) menyebut izin KEP-49/D.05/2019 tanggal 24 Mei 2019 dan berdiri 23 Oktober 2017; tahun berdiri ini tidak ditambahkan karena isian tahun_berdiri sudah ada."
+  },
+  {
+   "kode": "S007",
+   "nama_pt": "PT JULO Teknologi Finansial",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "RIPLAY JULO versi umum borrower (arsip Wayback 2026): pinjaman dana tanpa jaminan melalui aplikasi JULO.",
+     "kutipan": "Nikmati mudahnya proses pengajuan pinjaman dana dengan JULO",
+     "berkas": "S007__r3_dok_riplay_1.txt",
+     "url": "https://web.archive.org/web/20260717091330/https://www.julo.co.id/sites/default/files/pdf/RIPLAY-Umum-Borrower.pdf",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "RIPLAY JULO (simulasi pokok Rp 1.000.000): biaya administrasi 7% (Rp 78.000, +11% pajak) dan biaya tanda tangan digital Rp 2.000.",
+     "kutipan": "Biaya Administrasi 7% : Rp 78.000,- (+11% Tax) ... Biaya Tanda Tangan Digital : Rp 2.000,-",
+     "berkas": "S007__r3_dok_riplay_1.txt",
+     "url": "https://web.archive.org/web/20260717091330/https://www.julo.co.id/sites/default/files/pdf/RIPLAY-Umum-Borrower.pdf",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon_lengkap": {
+     "isi": "RIPLAY JULO versi umum borrower: limit maksimal sampai dengan Rp50 juta dan durasi tenor maksimal sampai dengan 9 bulan.",
+     "kutipan": "Limit maksimal sampai dengan Rp50 juta ... Durasi tenor maksimal sampai dengan 9 bulan",
+     "berkas": "S007__r3_dok_riplay_1.txt",
+     "url": "https://web.archive.org/web/20260717091330/https://www.julo.co.id/sites/default/files/pdf/RIPLAY-Umum-Borrower.pdf",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "grep S007 (modal disetor|modal ditempatkan): nihil di berkas entitas; laporan keuangan tidak tersedia"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas S007 (32 berkas): tidak ada laporan keuangan publikasi yang terbaca (grep jumlah aset|total aset|jumlah ekuitas nihil)"
+    ]
+   },
+   "catatan": "Berkas S007 yang dipakai adalah RIPLAY versi umum (arsip 2026). Tidak ada laporan keuangan terbaca, sehingga modal dan laporan keuangan tidak diisi."
+  },
+  {
+   "kode": "S009",
+   "nama_pt": "PT Mediator Komunitas Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Situs resmi Crowdo: fintech P2P lending berizin OJK dengan No KEP-133/D.05/2019.",
+     "kutipan": "Crowdo adalah Fintech P2P Lending berizin OJK dengan No KEP-133/D.05/2019",
+     "berkas": "S009__live_05.txt",
+     "url": "https://crowdo.co.id/information/riplay",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Sasaran pasar Crowdo: usaha mikro, kecil, dan menengah (UMKM) di negara berkembang (situs resmi).",
+     "kutipan": "membantu usaha Mikro, Kecil dan Menengah (UMKM) di Negara Berkembang",
+     "berkas": "S009__live_05.txt",
+     "url": "https://crowdo.co.id/information/riplay",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "grep S009 (biaya|provisi|administrasi|%): tidak ada rincian biaya pada 14 berkas entitas"
+    ],
+    "modal_disetor_aktual": [
+     "grep S009 (modal disetor|modal ditempatkan|jumlah aset): nihil"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas S009 (14 berkas): tidak ada laporan keuangan publikasi terbaca"
+    ]
+   },
+   "catatan": "Situs crowdo.co.id dipakai untuk isian deskripsi dan segmen. Tidak ada angka keuangan terbaca."
+  },
+  {
+   "kode": "S033",
+   "nama_pt": "PT Satustop Finansial Solusi",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2022 (dengan 2021, Rupiah): modal Rp7.000.000.000; pendapatan operasional 2022 Rp16.301.338.943; laba berjalan 2022 Rp5.672.728.754 (2021: Rp242.379.297); jumlah kewajiban dan ekuitas 2022 Rp11.513.070.126.",
+     "kutipan": "Modal 17 7.000.000.000 ... Pendapatan Operasional 2i, 18 16.301.338.943 ... Laba berjalan 5.672.728.754 242.379.297 ... JUMLAH KEWAJIBAN DAN EKUITAS 11.513.070.126",
+     "berkas": "S033__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20240714143209/https://sanders.co.id/uploads/laporan-keuangan-2021-2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "grep S033 (pendapatan|bunga|platform|jasa): hanya baris 'Pendapatan Operasional' di laporan keuangan 2022; sumber pendapatan (bunga/biaya platform) tidak dirinci"
+    ],
+    "pemegang_saham": [
+     "grep S033 (pemegang saham|kepemilikan): nihil di laporan keuangan 2022 dan berkas live"
+    ],
+    "kinerja_penyaluran": [
+     "grep S033 (penyaluran|total pinjaman|outstanding): nihil"
+    ],
+    "mitra_kerja_sama": [
+     "grep S033 (mitra|kerja sama): nihil pada berkas entitas yang terbaca"
+    ]
+   },
+   "catatan": "Laporan keuangan 2022 dan 2021 diambil dari arsip Wayback (sanders.co.id, 2024). arsip_situs di pemberi tugas kosong."
+  },
+  {
+   "kode": "S034",
+   "nama_pt": "PT Trust Teknologi Finansial",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2024 (Rupiah; kolom pertama 2024, kedua 2023): jumlah aset Rp14.899.667.710 (2024) dan Rp10.701.567.638 (2023); jumlah ekuitas 2024 Rp14.220.227.379.",
+     "kutipan": "JUMLAH ASET 14.899.667.710 10.701.567.638 ... JUMLAH EKUITAS 14.220.227.379",
+     "berkas": "S034__live_pdf_02.txt",
+     "url": "https://danaku.id/uploads/laporan/2025-1778472518426-bvkujba5z2o.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "wilayah"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "grep S034 (wilayah|provinsi|seluruh Indonesia|jangkauan): tidak ada cakupan wilayah spesifik; hanya kalimat umum 'perluasan jangkauan layanan'"
+    ]
+   },
+   "catatan": "Entitas punya PDF laporan keuangan 2023-2025 (live_pdf_01..06). Pemilik 99.3% saham TTF oleh PT Arthatama Nusa Sejahtera tercantum di S034__live_01 (baris 311), belum dipakai karena pemegang_saham sudah ada. live_pdf_01 (2025) hanya memuat judul (gambar)."
+  },
+  {
+   "kode": "S022",
+   "nama_pt": "PT Lentera Dana Nusantara",
+   "fakta": {
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan tahunan 2025 (jutaan rupiah; kolom pertama 2025, kedua 2024): pendapatan usaha 611.292 (2025) dan 405.618 (2024); jumlah aset 193.465 (2025); jumlah ekuitas 77.757 (2025); laba tahun berjalan 57.793 (2025).",
+     "kutipan": "PENDAPATAN USAHA 611.292 2g,16 405.618 ... JUMLAH ASET 193.465 107.532 ... JUMLAH EKUITAS 77.757 42.197 ... LABA TAHUN BERJALAN 57.793 90.886",
+     "berkas": "S022__live_pdf_01.txt",
+     "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "kinerja_penyaluran",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "grep S022 (wilayah|provinsi|seluruh Indonesia|jangkauan): nihil; hanya alamat kantor"
+    ],
+    "kinerja_penyaluran": [
+     "grep S022 (penyaluran|total pinjaman|outstanding): nihil di berkas entitas (live_01..05, products_spinjam, LK)"
+    ],
+    "tkb90": [
+     "grep S022 (TKB ?90|TKB90): nihil di berkas entitas"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 dan 2024 terbaca dari PDF (live_pdf_01) dan arsip Wayback 2024/2025 (r3_dok_lk_1/2). Isian laporan_keuangan lama tetap; versi 2025 ditulis sebagai _lengkap."
+  },
+  {
+   "kode": "G030",
+   "nama_pt": "PT Pendanaan Gotong Royong",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "grep G030 (wilayah|provinsi|seluruh Indonesia): nihil di 4 berkas entitas"
+    ],
+    "pendapatan": [
+     "grep G030 (pendapatan|bunga|platform): nihil (hanya 'Total Akumulasi Pinjaman Tahun 2020' tanpa angka)"
+    ],
+    "biaya": [
+     "grep G030 (biaya|provisi|administrasi): nihil"
+    ],
+    "rencana_sdm": [
+     "grep G030 (karyawan|direksi|komisaris): nihil"
+    ],
+    "tahun_berdiri": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "alamat_kantor": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "pemegang_saham": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "modal_disetor_aktual": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas G030 (4 berkas): tidak ada laporan keuangan"
+    ],
+    "riwayat_perusahaan": [
+     "grep G030 (dicabut|dibatalkan|berhenti|berdiri): nihil; arsip_situs 2021 di pemberi tugas tidak dibuka ulang"
+    ]
+   },
+   "catatan": "Empat berkas G030 (live_01, live_02, tambahan) tidak memuat profil perusahaan. Entitas gagal dengan sedikit bukti; isian dibiarkan kosong daripada ditebak."
+  },
+  {
+   "kode": "G016",
+   "nama_pt": "PT Newline Fintech Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "grep G016 (wilayah|provinsi|seluruh Indonesia|jangkauan): nihil; tentang_html memuat teks tanpa cakupan wilayah yang bisa dikutip"
+    ],
+    "tahun_berdiri": [
+     "grep G016 (berdiri|didirikan|tahun 20): hanya baris panjang di tentang_html yang tidak bisa dikutip dengan benar"
+    ],
+    "pemegang_saham": [
+     "grep G016 (pemegang saham|kepemilikan): nihil"
+    ],
+    "modal_disetor_aktual": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "tkb90": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "sertifikasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "mitra_kerja_sama": [
+     "berkas entitas yang sudah ada diperiksa (periksa.py berkas); tidak ditemukan info untuk isian ini"
+    ],
+    "laporan_keuangan": [
+     "periksa.py berkas G016 (6 berkas): tidak ada laporan keuangan"
+    ]
+   },
+   "catatan": "Enam berkas G016 terbatas. Baris panjang di tentang_html dilewati (tidak bisa dikutip persis). Tidak ada sumber OJK baru."
+  },
+  {
+   "kode": "S015",
+   "nama_pt": "PT KrediFazz Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "grep S015 (berdiri|didirikan): nihil di berkas entitas yang terbaca"
+    ],
+    "pemegang_saham": [
+     "grep S015 (pemegang saham): live_04 memuat 'Susunan Pemegang Saham' tanpa tabel yang terbaca"
+    ],
+    "modal_disetor_aktual": [
+     "grep S015 (modal disetor|modal ditempatkan): nihil; laporan keuangan 2022 (live_pdf_05) hanya memuat jumlah ekuitas 88.601, bukan modal disetor"
+    ],
+    "kinerja_penyaluran": [
+     "grep S015 (penyaluran|total pinjaman): nihil"
+    ],
+    "tkb90": [
+     "grep S015 (TKB ?90): nihil"
+    ],
+    "sertifikasi": [
+     "grep S015 (ISO|sertifikat): nihil"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S015 (AFPI|asosiasi): nihil"
+    ],
+    "mitra_kerja_sama": [
+     "grep S015 (mitra|kerja sama): nihil"
+    ]
+   },
+   "catatan": "Isian inti sudah lengkap (isian_kosong kosong). Laporan keuangan 2022 (live_pdf_02..05) dan RIPLAY terbaca; isian tambahan tidak tercakup di bagian itu."
+  }
+ ]
+}

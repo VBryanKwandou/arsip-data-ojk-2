@@ -1,0 +1,954 @@
+{
+ "batch": "P2_3",
+ "entitas": [
+  {
+   "kode": "S062",
+   "label": "sukses",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "aplikasi": "iGrow",
+   "situs": "igrow.asia",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "alamat_kantor",
+     "isi": "PT iGrow Resources Indonesia, GKM Green Tower Lt. 5, Jl. TB Simatupang Kav. 89G, Jakarta Selatan 12520 (alamat di situs resmi).",
+     "kutipan": "GKM Green Tower Lt. 5",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "info@igrow.asia; telepon 021 - 3115 1841; halaman Pengaduan Pengguna tersedia.",
+     "kutipan": "021 - 3115 1841",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Situs (7 Des 2026): total outstanding pendanaan Rp 315.9 Miliar; total pendanaan tersalurkan Rp 653.9 Miliar; 220 penerima pendanaan aktif, 1062 total penerima; klaim lebih dari 7.000+ pemberi pendanaan.",
+     "kutipan": "Total Pendanaan Tersalurkan",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "Situs menampilkan 'TKB0 19.82%' di header dan label Tingkat Keberhasilan 90 (TKB90) pada bagian statistik (angka TKB90 tidak terbaca jelas).",
+     "kutipan": "Tingkat Keberhasilan 90 (TKB90)",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "segmen",
+     "isi": "Pendanaan sektor pertanian: petani yang punya kemampuan bertani dan lahan tetapi tidak punya modal; pemberi pendanaan yang punya dana.",
+     "kutipan": "Mendukung Ketahanan Pangan",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Mitra petani (perorangan atau badan usaha) yang mengajukan proyek pendanaan; klaim lebih dari 10.000+ petani.",
+     "kutipan": "Ajukan proyek pendanaan untuk mengembangkan usaha Anda.",
+     "berkas_lama": "S062__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "produk",
+     "isi": "Pendanaan pertanian berbasis proyek: iGrow meluncurkan proyek terpilih dalam bentuk unit pendanaan; dana disalurkan bertahap sesuai kebutuhan proyek; margin dibagi sesuai periode proyek.",
+     "kutipan": "iGrow akan meluncurkan proyek terpilih dalam bentuk unit pendanaan untuk mengumpulkan dana proyek.",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "layanan",
+     "isi": "Aplikasi untuk membeli unit pendanaan, memantau perkembangan proyek (laporan foto dan detail proyek secara berkala), hingga pencairan dana.",
+     "kutipan": "iGrow menyampaikan laporan perkembangan proyek, berupa foto dan detail proyek, secara berkala kepada para pemberi pendanaan.",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Rata-rata margin 12-18% (untuk pemberi pendanaan); 'Total Biaya 0.06%' ditampilkan di statistik situs.",
+     "kutipan": "Pemberi pendanaan akan menerima pembagian margin sesuai dengan periode masing-masing proyek.",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Pendanaan Berasuransi (disebut sebagai fitur utama situs).",
+     "kutipan": "Pendanaan Berasuransi",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Data diri dijamin aman dan digunakan sebagaimana mestinya; wajib mengunggah KTP dan NPWP.",
+     "kutipan": "Data Anda dijamin aman dan digunakan dengan sebagaimana mestinya",
+     "berkas_lama": "S062__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S040",
+   "label": "sukses",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "aplikasi": "Indodana",
+   "situs": "https://www.indodanafintech.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S082",
+   "label": "sukses",
+   "nama_pt": "PT Kuaikuai Tech Indonesia",
+   "aplikasi": "Pinjamyuk",
+   "situs": "https://www.pinjamyuk.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "calon_pelanggan_awal",
+    "layanan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Situs menampilkan tonggak Perjalanan Pinjam Yuk mulai 2018 dan '8 Tahun Setia Menemani'; izin OJK KEP-2/D.05/2021.",
+     "kutipan": "Selama 8 tahun terakhir, Pinjam Yuk telah tumbuh bersama jutaan pengguna di seluruh Indonesia.",
+     "berkas_lama": "S082__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "APL Tower Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28, Petamburan, Grogol, Jakarta Barat 11470.",
+     "kutipan": "APL Tower, Lantai 22 Unit T9, Jl. Letjen S. Parman Kav.28",
+     "berkas_lama": "S082__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Kuaikuai Belt and Road Holdings Pte. Ltd. (Singapura, didirikan 11 Maret 2017) dan PT Lawyerindo Integrasi Jasapro.",
+     "kutipan": "Kuaikuai Belt and Road Holdings Pte. Ltd. (KBRH) adalah perusahaan asal Singapura yang didirikan pada 11 Maret 2017.",
+     "berkas_lama": "S082__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "Hanya arsip 26 Juni 2022: TKB90 = 92.08%. Situs live menampilkan 'TKB90: ...' tanpa angka.",
+     "kutipan": "TKB90 = 92.08%",
+     "berkas_lama": "S082__r3_hal_3.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "ISO 9001:2015 (manajemen mutu) dan ISO/IEC 27001:2022 (keamanan informasi).",
+     "kutipan": "Tersertifikasi dengan",
+     "berkas_lama": "S082__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "keanggotaan_asosiasi",
+     "isi": "Anggota AFPI.",
+     "kutipan": "Berizin & diawasi OJK, Anggota AFPI, berkomitmen penuh menjaga data pribadi Anda.",
+     "berkas_lama": "S082__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Telepon 0804-168-1900, email cs@pinjamyuk.co.id, live chat aplikasi, Senin-Minggu 09.00-18.00 WIB; WBS wbs@pinjamyuk.co.id.",
+     "kutipan": "Laporan dapat disampaikan melalui email wbs@pinjamyuk.co.id",
+     "berkas_lama": "S082__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm_lengkap",
+     "isi": "Komisaris Agung Hari Pamuji; Direktur Utama Leonard Timothy; Direktur Ao Liu.",
+     "kutipan": "Agung Hari Pamuji ... Leonard Timothy ... Ao Liu",
+     "berkas_lama": "S082__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S026",
+   "label": "sukses",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "aplikasi": "Alami",
+   "situs": "https://alamisharia.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "biaya",
+     "isi": "Laporan keuangan PT Alami Fintek Sharia tahun 2025 (dalam jutaan rupiah): pendapatan jasa neto 26.752 dan beban operasional (36.127), rugi usaha (9.375), rugi tahun berjalan (9.175); rincian per pos beban tidak ditampilkan.",
+     "kutipan": "Beban Operasional\t(36.127)",
+     "berkas_lama": "S026__live_06.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya_lengkap",
+     "isi": "Pendapatan jasa neto 2025 sebesar 26.752 juta rupiah; beban pajak penghasilan neto (364) juta rupiah; total aset 21.506 dan ekuitas 15.133 juta rupiah.",
+     "kutipan": "Pendapatan Jasa - Neto\t26.752",
+     "berkas_lama": "S026__live_06.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Perjalanan ALAMI Group dimulai April 2019 saat terdaftar di OJK sebagai platform P2P syariah; tanda berizin OJK Mei 2020 (tahun akta pendirian tidak disebut).",
+     "kutipan": "Perjalanan ALAMI Group dimulai pada April 2019, ketika kami secara resmi terdaftar di Otoritas Jasa Keuangan sebagai platform pendanaan peer-to-peer (P2P) syariah",
+     "berkas_lama": "S026__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Alami Technologies Pte. Ltd. (badan hukum asing) 85% dan PT Alami Teknologi Sharia 15%.",
+     "kutipan": "Alami Technologies Pte. Ltd.(Badan Hukum Asing) adalah pemegang saham mayoritas Alami Fintek Sharia dengan kepemilikan 85%.",
+     "berkas_lama": "S026__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham_lain",
+     "isi": "PT Alami Teknologi Sharia (badan hukum Indonesia) memegang 15%.",
+     "kutipan": "PT Alami Teknologi Sharia (Badan Hukum Indonesia) adalah pemegang saham Alami Fintek Sharia dengan kepemilikan 15%.",
+     "berkas_lama": "S026__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm_lengkap",
+     "isi": "Dima Djani (Pendiri dan Komisaris), Ary Dwi Prasetyo Murtopo (Direktur Utama), Adi Jayadianto (Direktur); Dewan Pengawas Syariah: Drs. Sirril Wafa, MA dan Abdul Mughni, M.H.I.",
+     "kutipan": "Dima Djani...Pendiri & Komisaris...Ary Dwi Prasetyo Murtopo...Direktur Utama Alami Fintek Sharia...Adi Jayadianto...Direktur Alami Fintek Sharia",
+     "berkas_lama": "S026__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Akumulasi pembiayaan Rp 8,05T sejak berdiri (Rp 938,07M tahun 2026); penerima pembiayaan 2266 sejak berdiri; pendana aktif 12126 sejak berdiri; outstanding Rp 167,42M (halaman 7 Des 2026).",
+     "kutipan": "Rp 8,05T...Rp 938,07M di Tahun 2026...Rp 167,42M",
+     "berkas_lama": "S026__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 97,62% pada total outstanding pembiayaan (halaman live 7 Des 2026); arsip 29 Agustus 2026 menampilkan TKB90 97,54%.",
+     "kutipan": "dengan TKB90 97,62%",
+     "berkas_lama": "S026__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Menerapkan standar ISO 27001:2013 untuk keamanan informasi dan data pribadi; situs menyebut \"Terserfitikasi ISO\".",
+     "kutipan": "ALAMI telah menerapkan standar ISO 27001:2013 sebagai bentuk komitmen dalam melindungi dan mempertahankan keamanan informasi dan Data Pribadi Pengguna.",
+     "berkas_lama": "S026__live_12.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Mitra penunjang dalam kebijakan privasi: perbankan, payment gateway, rekening khusus pembiayaan, e-KYC, pemeriksaan mutasi rekening, penilai kredit, jasa hukum, validasi kontak untuk penagihan, asuransi pembiayaan, dan Fintech Data Center AFPI (tanpa nama perusahaan).",
+     "kutipan": "Asuransi pembiayaan;",
+     "berkas_lama": "S026__live_12.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_afpi",
+     "isi": "Data disampaikan ke Fintech Data Center yang dikelola AFPI.",
+     "kutipan": "Penyampaian data kepada Fintech Data Center yang dikelola oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI); dan",
+     "berkas_lama": "S026__live_12.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Call center (021) 31116191, email support@alamisharia.co.id, live chat Mina, media sosial @alamisharia, setiap hari 08.00-17.00 WIB, ditambah whistleblowing system; pengaduan tidak berbiaya.",
+     "kutipan": "Saluran pengaduan ALAMI tersedia setiap hari mulai pukul 08.00 - 17.00 WIB.",
+     "berkas_lama": "S026__live_09.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kualitas_pembiayaan",
+     "isi": "Situs menampilkan kualitas pembiayaan: Lancar 95,71%, DPK 0,26%, Kurang Lancar 0,22%, Diragukan 0,00%, Macet 3,81%.",
+     "kutipan": "Lancar 95,71% ",
+     "berkas_lama": "S026__live_06.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S047",
+   "label": "sukses",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "aplikasi": "Tokomodal",
+   "situs": "https://www.tokomodal.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_2",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "calon_pelanggan_awal_2",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kinerja_penyaluran_2",
+    "kinerja_penyaluran_lengkap",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "layanan_2",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tahun_berdiri_2",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_2",
+    "wilayah",
+    "wilayah_2"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "pendapatan",
+     "isi": "Catatan laporan keuangan 2025: pendapatan perusahaan berasal dari komisi dari pemberi dan peminjam modal (nilai tidak terbaca karena tabel tidak berteks).",
+     "kutipan": "",
+     "berkas_lama": "S047__lk2_06.txt",
+     "url_lama": "",
+     "pola": [
+      "^Pendapatan Perusahaan berasal dari komisi dari pemberi dan peminjam modal"
+     ]
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Pemanfaatan data pribadi pengguna dilakukan dengan persetujuan setiap pengguna dan diinformasikan terlebih dahulu (tujuan, batasan, mekanisme).",
+     "kutipan": "",
+     "berkas_lama": "S047__live_pdf_01.txt",
+     "url_lama": "",
+     "pola": [
+      "^dengan persetujuan dari setiap Pengguna \\(baik sebagai Pemberi",
+      "^Segala pemanfaatan data akan"
+     ]
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Kerja sama pembiayaan dengan PT Sumber Trijaya Lestari (Aksesmu); pemberi dana wajib memiliki akun Bank Sinarmas.",
+     "kutipan": "",
+     "berkas_lama": "S047__live_pdf_01.txt",
+     "url_lama": "",
+     "pola": [
+      "^PT Sumber Trijaya",
+      "^• Memiliki Akun Bank Sinarmas"
+     ]
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Laporan keuangan 2025 catatan 11: pendapatan perusahaan berasal dari komisi dari pemberi dan peminjam modal.",
+     "kutipan": "Pendapatan Perusahaan berasal dari komisi dari pemberi dan peminjam modal.",
+     "berkas_lama": "S047__lk2_06.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Laporan keuangan 2025 mencantumkan pos beban umum dan administrasi (catatan 12); angka pos tidak terbaca dari teks. Pos terkait lain: penyusutan aset tetap, liabilitas imbalan kerja (pasca kerja), liabilitas sewa.",
+     "kutipan": "BEBAN UMUM DAN ADMINISTRASI",
+     "berkas_lama": "S047__lk2_06.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Arsip Des 2017: fasilitas kredit dijamin asuransi kredit; bila bermasalah/macet asuransi membayar 70% dari pinjaman.",
+     "kutipan": "bila kredit tersebut bermasalah atau macet maka asuransi akan membayar 70% dari pinjaman",
+     "berkas_lama": "S047__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar_lengkap",
+     "isi": "Arsip Des 2017: Tokomodal memakai sistem penilaian untuk setiap calon peminjam; hanya yang lulus yang ditampilkan untuk didanai.",
+     "kutipan": "menggunakan sistem penilaian untuk setiap calon Peminjamnya",
+     "berkas_lama": "S047__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G030",
+   "label": "gagal",
+   "nama_pt": "PT Pendanaan Gotong Royong",
+   "aplikasi": "Pinjam Disini",
+   "situs": "www.pinjamdisini.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S035",
+   "label": "sukses",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "aplikasi": "LAHAN SIKAM",
+   "situs": "www.lahansikam.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah",
+    "wilayah_lengkap"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 98,07% pada arsip situs 23 Mei 2025 (angka sama di arsip 22 Mei 2024).",
+     "kutipan": "TKB90 : 98.07%",
+     "berkas_lama": "S035__informasi_syarat_dan_ketentuan.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G010",
+   "label": "gagal",
+   "nama_pt": "PT Dana Aguna Nusantara",
+   "aplikasi": "DANAMART",
+   "situs": "http://danamart.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "izin_usaha",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "wilayah",
+     "isi": "Tekad pemerataan ekonomi secara digital di seluruh Indonesia (halaman arsip 2020/2019).",
+     "kutipan": "melakukan pemerataan ekonomi secara digital di seluruh Indonesia",
+     "berkas_lama": "G010__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S012",
+   "label": "sukses",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "aplikasi": "RupiahCepat",
+   "situs": "https://www.rupiahcepat.co.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "sertifikasi",
+     "isi": "Situs menampilkan \"Kebijakan SMKI\" (sistem manajemen keamanan informasi) di footer; sertifikat ISO tidak disebut.",
+     "kutipan": "",
+     "berkas_lama": "S012__about.txt",
+     "url_lama": "",
+     "pola": [
+      "^Kebijakan SMKI$"
+     ]
+    },
+    {
+     "isian": "kinerja_pengaduan",
+     "isi": "Jumlah pengaduan konsumen yang ditangani: 123.664 (2023), 131.671 (2024) dan 189.367 (2025); semua berstatus selesai. Kategori terbanyak 2025 mencakup informasi pengajuan, informasi pembayaran, denda, dan permasalahan lainnya.",
+     "kutipan": "pengaduan sebanyak 123.664 ... pengaduan sebanyak 131.671 ... pengaduan sebanyak 189.367",
+     "berkas_lama": "S012__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan_kategori",
+     "isi": "Laporan Publikasi Penanganan Pengaduan memuat kategori Penagihan, Informasi Pembayaran, Informasi Pengajuan, Pembatalan Pinjaman, Informasi Tenor, Denda, Informasi Tagihan, Permintaan Kode OTP, Kendala Pencairan, Discount / Pemutihan, dan Penipuan.",
+     "kutipan": "Discount / Pemutihan ... Permintaan Kode OTP ... Kendala Pencairan",
+     "berkas_lama": "S012__lk2_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S049",
+   "label": "sukses",
+   "nama_pt": "PT Mapan Global Reksa",
+   "aplikasi": "Findaya",
+   "situs": "https://www.findaya.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 94,63% (arsip 20 Sep 2021) dan 94,44% (arsip 17 Mei 2022) pada header situs; situs langsung 7 Des 2026 hanya menampilkan kolektibilitas Lancar 89.44%, Macet 0.68%.",
+     "kutipan": "TKB90: 94.63%",
+     "berkas_lama": "S049__kebijakan_privasi.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "GoPay Pinjam: bunga cicilan mulai 1,11%* per bulan, biaya layanan mulai 1,95%* per bulan, biaya provisi 1,00% - 5,30%, denda 0,3% per hari. GoPay Pinjam Modal: bunga mulai 0,03% per hari, biaya administrasi 0,00-3,00% dipotong dari pencairan, denda 0,1% per hari.",
+     "kutipan": "Biaya layanan mulai dari 1,95%* per bulan menyesuaikan dengan pilihan tenor pinjaman....Biaya provisi 1,00% - 5,30% berdasarkan hasil penilaian risiko kredit.",
+     "berkas_lama": "S049__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S060",
+   "label": "sukses",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "aplikasi": "Danai",
+   "situs": "Danai.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan"
+   ],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Data per 06 Desember 2026: nilai pendanaan tersalurkan sejak berdiri Rp 996 Milyar, tahun berjalan Rp 97 Milyar, bulan berjalan Rp 3 Milyar, outstanding Rp 95 Milyar; jumlah penerima dana 6.355 dan pemberi dana 138 (angka tambahan 60/129/11 tanpa label jelas).",
+     "kutipan": "Rp 996 Milyar ... Sejak Tahun Berdiri ... *Data diambil per tanggal 06 December 2026",
+     "berkas_lama": "S060__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S008",
+   "label": "sukses",
+   "nama_pt": "PT Klikcair Magga Jaya",
+   "aplikasi": "KlikCair",
+   "situs": "klikcair.com",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 = 98.35% pada halaman dibuka 7 Desember 2026.",
+     "kutipan": "TKB90 = 98.35%",
+     "berkas_lama": "S008__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  }
+ ]
+}

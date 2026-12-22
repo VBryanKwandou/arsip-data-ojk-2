@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-088
+
+Deskripsi singkat: [platform] adalah platform peer to peer (P2P) lending yang menyediakan pinjaman tanpa agunan dengan pembayaran angsuran; dapat diakses seluruh pengguna aplikasi di Android dan iOS (halaman RIPLAY).
+
+Segmen pelanggan: Perorangan berusia di atas 18 tahun dan/atau memiliki KTP, WNI, berdomisili di Indonesia.
+
+Calon pelanggan awal: Syarat peminjam: WNI, perorangan di atas 18 tahun dan/atau memiliki KTP, berdomisili di wilayah Indonesia, memiliki e-KTP asli, email pribadi, dan penghasilan minimal Rp4.000.000.
+
+Produk: Pinjaman tanpa agunan atau jaminan fisik dengan limit hingga Rp45.000.000, proses cepat dan mudah.
+
+Layanan: Pengajuan diproses dengan cepat; setelah disetujui dana dapat dicairkan sekitar 5 menit. Layanan pelanggan: telepon 021-31161588 dan email cs@[platform].[situs].
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: Peminjam harus berdomisili di wilayah Indonesia; cakupan provinsi tidak dirinci di halaman.
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Sumber pendapatan utama dari bunga pinjaman maksimal 0,3% per hari; bunga keterlambatan maksimal 0,2% per hari; biaya [produk] dan pihak ketiga diinformasikan di aplikasi.
+
+Struktur biaya: Laporan laba rugi tahun buku 2025 (rupiah): beban pokok pendapatan (49.116.321.508) pada 2025 dan (21.213.483.380) pada 2024; beban administrasi dan umum (28.504.533.004) pada 2025 dan (8.694.773.218) pada 2024.
+
+Tenor dan plafon: Tenor 30, 60, 90, 120, 150, dan 180 hari; tenor 30 dan 60 hari dengan cicilan rata setiap 15 hari; limit hingga Rp45.000.000.
+
+Penanganan gagal bayar: [kalimat tentang status regulator disamarkan] Asuransi dan mekanisme penagihan tidak dirinci.
+
+Perlindungan data: Penyelenggara mengakses, memperoleh, menyimpan, dan memanfaatkan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.
+
+SDM: Dewan Komisaris: [nama] (Pendiri, Komisaris Utama & [nama]), [nama] (Co-Founder & Komisaris). Dewan Direksi: [nama] (Presiden Direktur), [nama] (Direktur). Jumlah karyawan tidak disebut.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor Rp19.200.000.000 per 1 Januari 2024 (modal dasar 20.200 lembar saham nominal Rp1.000.000); pada 2025 terdapat arus kas [platform] dari modal ditempatkan dan disetor Rp1.000.000.000.
+

@@ -1,0 +1,1669 @@
+{
+ "batch": "P3_12",
+ "entitas": [
+  {
+   "kode": "A002",
+   "nama_pt": "PT Pendanaan Teknologi Nusa",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara yang menjalankan aplikasi KTA Kilat; menurut halaman Tentang Kami, usaha dimulai sejak 2017 dan menawarkan layanan pinjaman melalui aplikasi ponsel KTA Kilat.",
+     "kutipan": "kami menawarkan layanan pinjaman yang terjangkau, cepat, dan aman melalui aplikasi ponsel KTA Kilat kami",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "segmen": {
+     "isi": "Sasaran pasar: masyarakat yang sebelumnya kurang terlayani layanan finansial di Indonesia, dan masyarakat yang belum terjangkau layanan perbankan (RIPLAY).",
+     "kutipan": "dedikasikan untuk memberikan kemudahan akses layanan finansial bagi masyarakat yang sebelumnya kurang terlayani di Indonesia",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat pengajuan awal: WNI, berusia 18 sampai 60 tahun, tinggal di Indonesia, mengunggah KTP dan verifikasi wajah, serta memiliki rekening bank atas nama peminjam.",
+     "kutipan": "Berusia antara 18 sampai 60 tahun. ... Mengunggah Kartu Identitas (KTP) dan melakukan Verifikasi Wajah.",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "produk": {
+     "isi": "Pinjaman Dana Tunai atau Pinjaman Personal KTA Kilat: layanan pengajuan pinjaman dana tunai tanpa agunan atau jaminan dengan pembayaran angsuran (RIPLAY September 2024).",
+     "kutipan": "layanan pengajuan pinjaman dana tunai tanpa agunan/jaminan dengan pembayaran secara angsuran",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "layanan": {
+     "isi": "Layanan pinjaman dana tunai secara daring melalui aplikasi KTA Kilat, dengan layanan pelanggan melalui email, hotline, dan WhatsApp.",
+     "kutipan": "Layanan Online melalui Aplikasi KTA Kilat",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "saluran": {
+     "isi": "Saluran utama aplikasi KTA Kilat yang diunduh dari Google Play Store (Android) dan App Store (iOS).",
+     "kutipan": "dapat diakses secara online dengan cara mengunduh aplikasi KTA Kilat di Google Play Store",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "wilayah": {
+     "isi": "Wilayah layanan: pengguna yang tinggal di Indonesia (syarat RIPLAY).",
+     "kutipan": "Tinggal di Indonesia.",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman konsumtif (untuk pemenuhan kebutuhan konsumtif) dengan bunga flat per hari; jenis usaha konvensional menurut Direktori OJK.",
+     "kutipan": "digunakan oleh pengguna untuk pemenuhan kebutuhan konsumtif",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan: bunga atau manfaat ekonomi maksimal 0,3% flat per hari, serta biaya jasa pemberi dana, jasa layanan, dan jasa pembayaran yang masuk ke dalam bunga dan manfaat ekonomi.",
+     "kutipan": "Untuk Biaya Jasa Pemberi Dana, Jasa Layanan, dan Jasa Pembayaran, akan masuk ke dalam bunga dan manfaat ekonomi.",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "biaya": {
+     "isi": "Biaya bagi pengguna: bunga maksimal 0,3% flat per hari, PPN, dan denda keterlambatan maksimal 0,3% flat per hari yang tidak melebihi 100% dari pokok pinjaman.",
+     "kutipan": "Biaya denda keterlambatan maksimal 0,3% flat per hari dan tidak akan melebihi 100% dari pokok pinjaman.",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Maksimum limit pinjaman Rp 9.000.000 dengan jangka waktu mulai dari 30 hari (RIPLAY September 2024).",
+     "kutipan": "Maksimum limit Rp 9.000.000 ... Mulai dari 30 hari",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Konsekuensi gagal bayar yang diterangkan RIPLAY: denda akibat keterlambatan angsuran dan catatan kredit buruk di laporan regulator. RIPLAY tidak menguraikan rencana penagihan atau asuransi secara rinci.",
+     "kutipan": "Adanya biaya denda yang harus dibayarkan oleh Peminjam Dana akibat keterlambatan pembayaran ... Menjadi catatan kredit buruk di laporan regulator.",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_data": {
+     "isi": "Akses data: dengan persetujuan pengguna, penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai pengguna.",
+     "kutipan": "Penyelenggara, dengan persetujuan Pengguna, hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna.",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tahun_berdiri": {
+     "isi": "Usaha dimulai sejak tahun 2017 (Tentang Kami); izin OJK sejak 2019 menurut situs yang sama.",
+     "kutipan": "PT Pendanaan Teknologi Nusa memulai bisnis sejak tahun 2017",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor: Foresta Business Loft 3 No. 30 & 31, Jl. BSD Raya Utama, Kec. Pagedangan, Tangerang, Banten 15331.",
+     "kutipan": "Foresta Business Loft 3 No. 30 & 31, Jl. BSD Raya Utama, Kec. Pagedangan, Tangerang, Banten 15331.",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Hadoop Fintech (Hong Kong) Limited memiliki 85% saham dan PT Martin Inovasi Digital memiliki 15% saham.",
+     "kutipan": "Hadoop Fintech (Hong Kong) Limited memiliki 85% kepemilikan saham mayoritas di PT Pendanaan Teknologi Nusa ... PT Martin Inovasi Digital memiliki kepemilikan saham sebesar 15% di PT Pendanaan Teknologi Nusa",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak pengaduan: email customer@pendanaan.com dan telepon 021 - 5020 1919 (Tentang Kami).",
+     "kutipan": "customer@pendanaan.com ... 021 - 5020 1919",
+     "berkas": "A002__p2_tentang_kami.txt",
+     "url": "https://www.pendanaan.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Mitra penyedia dana pinjaman menurut RIPLAY: Hadoop Fintech (Hong Kong) Limited, PT Bank Perkreditan Rakyat Duta Pakuan Mandiri, dan PT Bank Perekonomian Rakyat Dassa.",
+     "kutipan": "PT Bank Perkreditan Rakyat Duta Pakuan Mandiri, dan PT Bank Perekonomian Rakyat Dassa",
+     "berkas": "A002__p2_riplay_2026.txt",
+     "url": "https://www.pendanaan.com/assets/documents/riplay-2026-kta-kilat-v2.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "A002__p2_tentang_kami.txt (tidak ada daftar direksi atau komisaris dalam teks; bagian Jajaran Direksi dan Komisaris hanya tombol tanpa isi)",
+     "A002__p2_wb_20260101_privasi.txt (kebijakan privasi, tidak memuat jumlah karyawan atau direksi)",
+     "https://web.archive.org/web/20260810130936/https://www.pendanaan.com/ (arsip beranda: halaman JavaScript tanpa teks, 1451 byte)",
+     "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada hasil mengenai jumlah karyawan)"
+    ],
+    "modal_disetor_aktual": [
+     "https://www.pendanaan.com/static/pdf/LAPORAN_%20TAHUNAN_2020.pdf (Wayback 20210726234947: berkas PDF rusak, ekstraksi teks gagal dengan error zlib, tidak dipakai)",
+     "A002__p2_tentang_kami.txt (laporan audit 2020-2025 hanya tombol tanpa URL)"
+    ],
+    "kinerja_penyaluran": [
+     "A002__p2_tentang_kami.txt (tidak ada angka penyaluran)",
+     "A002__p2_riplay_2026.txt (tidak ada angka penyaluran)",
+     "https://web.archive.org/web/20260810130516id_/https://www.pendanaan.com/llms.txt (arsip hanya halaman JavaScript 1451 byte)"
+    ],
+    "tkb90": [
+     "A002__p2_tentang_kami.txt (hanya tombol Periksa TKB, tanpa angka TKB90)"
+    ],
+    "sertifikasi": [
+     "A002__p2_tentang_kami.txt (judul Tersertifikasi oleh dan Terdaftar di hanya berisi logo gambar tanpa nama lembaga dalam teks)"
+    ],
+    "keanggotaan_asosiasi": [
+     "A002__p2_tentang_kami.txt (judul Menjadi Anggota hanya berisi logo gambar; nama AFPI tidak tertulis dalam teks)"
+    ],
+    "laporan_keuangan": [
+     "A002__p2_tentang_kami.txt (daftar Laporan Audit Keuangan Pendanaan 2020 sampai 2025 berbentuk tombol tanpa URL)",
+     "https://www.pendanaan.com/static/pdf/LAPORAN_%20TAHUNAN_2020.pdf (arsip Wayback rusak, tidak terbaca)",
+     "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada tautan PDF laporan keuangan)"
+    ]
+   },
+   "catatan": "Dokumen RIPLAY menyebut izin OJK melalui Surat Keputusan Nomor 028/ID/27.VI/2018 tanggal 27 Juni 2018, sedangkan Direktori OJK mencatat izin usaha KEP-82/D.05/2019 2019-09-30; perbedaan ini tidak diselesaikan dan dicatat apa adanya. Halaman beranda dan llms.txt di arsip Wayback Agustus 2026 hanya berisi kerangka JavaScript. Pengumuman laporan keuangan tidak tersedia sebagai berkas. Halaman Wayback 2021 yang memuat laporan tahunan 2020 rusak. Pencarian web menemukan berita Pikiran Rakyat dan toko aplikasi (Google Play dan App Store), tetapi belum diunduh sehingga tidak dipakai sebagai kutipan."
+  },
+  {
+   "kode": "X003",
+   "nama_pt": "PT Artha Simo Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Brand CANKUL (Candak Kulak) dari PT Artha Simo Indonesia, layanan pinjaman online berbasis teknologi informasi untuk pelaku usaha kecil dan industri rumahan.",
+     "kutipan": "Brand CANKUL dari PT. ARTHA SIMO INDONESIA bergerak di bidang financial berbasis teknologi informasi",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: pelaku usaha kecil dan industri rumahan, serta kalangan non bankable (misi perusahaan dalam arsip situs 2021).",
+     "kutipan": "Memberikan fasilitas pinjaman dengan mudah kepada kalangan non bankable.",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Calon peminjam: pengusaha kecil yang membutuhkan modal usaha; pada 2019 penilaian dana bergantung pada credit scoring.",
+     "kutipan": "Modal CANKUL adalah Pinjaman Tunai yang diberikan khusus untuk membantu modal usaha dan hal hal lain yang dibutuhkan oleh pengusaha kecil",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk Modal CANKUL berupa pinjaman tunai untuk modal usaha (arsip situs 2021).",
+     "kutipan": "Modal CANKUL adalah Pinjaman Tunai yang diberikan khusus untuk membantu modal usaha",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Seluruh pinjaman dan pengajuan dilakukan secara daring melalui situs atau aplikasi Cankul (arsip situs 2021).",
+     "kutipan": "Seluruh aktivitas pinjam-meminjam baik pendanaan maupun pengajuan pinjaman hanya dapat dilakukan secara online melalui Cankul",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran: situs www.cankul.com dan aplikasi Cankul; pada 2019 pembayaran dapat dilakukan lewat minimarket dan ATM terdekat atau agen Cankul.",
+     "kutipan": "hanya dapat diakses melalui www.cankul.com / Mobile aplikasi Cankul",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Target wilayah: usaha kecil dan menengah di daerah tingkat II dan III (arsip situs 2021), dengan skala nasional.",
+     "kutipan": "guna mengembangkan usaha kecil / menengah di daerah2 tingkat II dan III pedaerahan",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman produktif untuk modal usaha (situs 2019 mendefinisikan pinjaman produktif). Jenis usaha konvensional menurut daftar OJK.",
+     "kutipan": "Pinjaman produktif adalah pinjaman yang tujuan peminjamannya adalah untuk mendapatkan manfaat finansial dan menjadi modal usaha",
+     "berkas": "X003__p2_wb_20190131_beranda_2019.txt",
+     "url": "https://web.archive.org/web/20190131024410/http://cankul.com:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan dari biaya administrasi 10% dari nilai dana yang didapat peminjam (situs 2019).",
+     "kutipan": "kami mengenakan biaya untuk administrasi 10% dari nilai yang anda dapatkan",
+     "berkas": "X003__p2_wb_20190131_beranda_2019.txt",
+     "url": "https://web.archive.org/web/20190131024410/http://cankul.com:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya bagi pengguna: administrasi 10% dari nilai dana yang didapat, untuk perhitungan credit scoring, koneksi ke bank, asuransi kredit, dan operasional CanKul (situs 2019).",
+     "kutipan": "kami mengenakan biaya untuk administrasi 10% dari nilai yang anda dapatkan untuk biaya perhitungan credit scoring, biaya koneksi ke bank, biaya asuransi kredit dan biaya operasional CanKul",
+     "berkas": "X003__p2_wb_20190131_beranda_2019.txt",
+     "url": "https://web.archive.org/web/20190131024410/http://cankul.com:80/index.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Disclaimer situs menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman; tidak diuraikan mekanisme penagihan, asuransi, atau mitigasi oleh penyelenggara.",
+     "kutipan": "Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman.",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer situs 2021).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola, dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor di Jakarta Pusat (situs 2021): Jl Asia Afrika no 1-41, lt 3 kav 178B, Gelora, Jakarta Pusat 10270.",
+     "kutipan": "Jl Asia Afrika no 1-41, lt 3 kav 178B, Gelora, Jakarta Pusat 10270",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak customer service: email cs@cankul.co.id, jam operasional Senin-Jumat pukul 9.00-18.00 (situs 2021).",
+     "kutipan": "Email: cs@cankul.co.id",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Situs menyatakan CANKUL terdaftar sebagai anggota AFPI (Asosiasi Fintech Pendanaan Indonesia).",
+     "kutipan": "CANKUL telah terdaftar dalam Anggota AFPI (Asosiasi Fintech Pendanaan Indonesia)",
+     "berkas": "X003_pt_artha_simo_indonesia.txt",
+     "url": "https://web.archive.org/web/20210125080509/http://www.cankul.com/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Terdaftar dalam daftar OJK per 10 Januari 2021 sebagai nomor 139 CANKUL, PT Artha Simo Indonesia, surat S -724/NB.213/2019 tanggal 20 Desember 2019. Menurut ringkasan pihak ketiga newall.network, tidak lagi tercantum sejak edisi 10 Juni 2021 (terakhir tercantum edisi 24 Mei 2021); pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "139. CANKUL www.cankul.com PT Artha Simo Indonesia S -724/NB.213/2019 20 Desember 2019",
+     "berkas": "X003__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tenor_dan_plafon": [
+     "X003__p2_wb_20190131_beranda_2019.txt (tidak ada tenor atau plafon; hanya proses verifikasi maksimal 2 jam dan pencairan maksimal 24 jam)",
+     "X003_pt_artha_simo_indonesia.txt (tidak ada tenor atau plafon)",
+     "http://cankul.com:80/index.html (arsip 2019, tidak memuat angka plafon)"
+    ],
+    "rencana_sdm": [
+     "X003_pt_artha_simo_indonesia.txt (tidak ada direksi, komisaris, atau jumlah karyawan)",
+     "grep X003 \"direktur|komisaris|karyawan|pemegang|saham\" (tidak ada baris cocok)"
+    ],
+    "tahun_berdiri": [
+     "X003_pt_artha_simo_indonesia.txt (tidak ada tahun berdiri; kata sejarah tidak disertai tanggal)",
+     "grep X003 \"tahun|berdiri|sejak|didirikan\" (hanya tanggal edisi daftar OJK di halaman newall)"
+    ],
+    "pemegang_saham": [
+     "grep X003 \"pemegang|saham\" (tidak ada baris cocok)",
+     "X003__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "X003_pt_artha_simo_indonesia.txt (tidak ada laporan keuangan atau modal disetor)",
+     "grep X003 \"modal\" (hanya kata modal usaha)"
+    ],
+    "kinerja_penyaluran": [
+     "X003_pt_artha_simo_indonesia.txt (tidak ada angka penyaluran)",
+     "X003__p2_wb_20190131_beranda_2019.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "X003_pt_artha_simo_indonesia.txt (tidak ada angka TKB90)"
+    ],
+    "sertifikasi": [
+     "grep X003 \"ISO|sertifikasi\" (tidak ada baris cocok)"
+    ],
+    "mitra_kerja_sama": [
+     "X003__p2_wb_20190131_beranda_2019.txt (hanya menyebut koneksi ke bank tanpa nama mitra)",
+     "grep X003 \"mitra|kerja sama|bekerja sama\" (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "arsip cankul.com (arsip.py daftar, 9 tangkapan 2011 sampai 2019, tidak ada laporan keuangan)",
+     "grep X003 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Situs cankul.com di arsip Wayback hanya memiliki tangkapan 2011 sampai Juli 2019; tangkapan 2021 dari berkas dossier dipakai sebagai sumber beranda. Riwayat OJK diambil dari halaman pihak ketiga newall.network yang membaca daftar OJK (direktori_pihak_ketiga), bukan dari dokumen OJK langsung; dokumen daftar OJK 24 Mei 2021 tidak diunduh. Beberapa kutipan dari berkas dossier X003_pt_artha_simo_indonesia.txt diambil dari arsip Wayback 2021 yang disimpan di dataset_90_30. Pencarian web untuk nama PT dan OJK (\"PT Artha Simo Indonesia CANKUL OJK dicabut\") menghasilkan newall.network, LinkedIn, dan portal OJK umum tanpa pengumuman pencabutan. Riwayat diperbarui memakai daftar OJK resmi 10 Januari 2021; tanggal penghapusan tetap dari newall.network."
+  },
+  {
+   "kode": "X008",
+   "nama_pt": "PT Bole Cicil Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "BOCIL (bocil.id) adalah platform keuangan internet untuk layanan pinjaman keuangan di Indonesia (situs arsip 2020).",
+     "kutipan": "BOCIL adalah platform keuangan internet yang didedikasikan untuk menyediakan layanan pinjaman keuangan inovatif di Indonesia.",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: peminjam yang memenuhi syarat di Indonesia untuk kebutuhan perputaran modal, bisnis, pendidikan, kesehatan, produksi, dan konsumsi (situs 2020).",
+     "kutipan": "membantu peminjam yang memenuhi syarat di Indonesia untuk memenuhi kebutuhan mereka akan perputaran modal, bisnis, pendidikan, perawatan kesehatan",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat awal: cukup nomor telepon untuk registrasi dan sedikit profil; situs menyatakan tidak ada profil yang dibutuhkan dalam jumlah besar.",
+     "kutipan": "Dengan sangat sedikit profil yang diperlukan untuk mendapatkan uang Anda dengan pinjaman kami.",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pinjaman tunai dari Rp 1 juta sampai Rp 5 juta untuk jangka 30 atau 60 hari (situs 2020).",
+     "kutipan": "Ajukan pinjaman dari 1 juta rupiah sampai dengan 5 juta rupiah selama 30 hari atau 60 hari",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan online 24 jam sehari melalui aplikasi seluler dan pusat bantuan (situs 2020).",
+     "kutipan": "Kami terhubung 24 jam sehari, dapatkan dukungan keuangan Anda kapan saja di mana saja.",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran pendaftaran melalui aplikasi seluler; pembayaran melalui e-banking, mobile banking, ATM, dan minimarket (situs 2020).",
+     "kutipan": "cukup instal Aplikasi Seluler kami untuk mendaftar",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Syarat alamat tempat tinggal pemohon harus berada di wilayah DKI Jakarta (kebijakan privasi dan perjanjian arsip 2019); situs 2020 menyebut peminjam di Indonesia.",
+     "kutipan": "Alamat tempat tinggal pemohon pinjaman harus berada di dalam wilayah DKI Jakarta.",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman konsumtif untuk keperluan pribadi, seperti pendidikan dan kesehatan (perjanjian arsip 2019); jenis usaha konvensional menurut daftar OJK.",
+     "kutipan": "yang hanya akan digunakan untuk keperluan pribadi, seperti pendidikan, kesehatan dll.",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan: biaya layanan yang dibebankan perusahaan kepada peminjam atas layanan perusahaan (perjanjian arsip 2019).",
+     "kutipan": "Perusahaan akan berhak untuk membebankan biaya kepada Peminjam",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya bagi peminjam: bunga hanya 0,1% per hari (situs 2020); biaya administrasi meliputi biaya pemeliharaan, biaya risiko, biaya manajemen, dan biaya transfer (perjanjian arsip 2019).",
+     "kutipan": "biaya administrasi (biaya pemeliharaan, biaya resiko, biaya manajemen dan biaya transfer)",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Plafon pinjaman Rp 1 juta sampai Rp 5 juta dengan tenor 30 atau 60 hari, bunga 0,1% per hari (situs 2020).",
+     "kutipan": "Ajukan pinjaman dari 1 juta rupiah sampai dengan 5 juta rupiah selama 30 hari atau 60 hari",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Rencana penagihan: penyedia mengawasi penagihan utang jumlah penuh saat jatuh tempo, termasuk surat peringatan, pesan teks, dan panggilan telepon kepada peminjam (perjanjian arsip 2019).",
+     "kutipan": "mengawasi penagihan Utang Jumlah Penuh pada saat jatuh tempo serta biaya yang terkait dengan hal tersebut termasuk namun tidak terbatas pada penerbitan surat peringatan dan pesan teks ke, dan panggilan telepon ke Peminjam",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Perusahaan berjanji pengumpulan dan pengolahan data peminjam sesuai hukum dan peraturan yang berlaku di Indonesia (perjanjian arsip 2019).",
+     "kutipan": "Perusahaan berjanji bahwa pengumpulan dan pengolahan Data Peminjam akan sesuai dengan hukum dan peraturan yang berlaku di Indonesia.",
+     "berkas": "X008__privacy.txt",
+     "url": "https://web.archive.org/web/20190812003947/http://bocil.id:80/privacy",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Situs hanya menyebut anggota tim dengan pengalaman lebih dari 10 tahun di bidang keuangan; tidak ada rencana SDM rinci.",
+     "kutipan": "Anggota tim kami memiliki lebih dari 10 tahun pengalaman terkait di bidang Keuangan.",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: email cs@bocil.id dan situs https://bocil.id (arsip 2020).",
+     "kutipan": "E-mail : cs@bocil.id",
+     "berkas": "X008_pt_bole_cicil_indonesia.txt",
+     "url": "https://web.archive.org/web/20200203133332/http://bocil.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Pertama tercantum di daftar OJK pada edisi 15 Mei 2019 dengan surat S-293/NB.213/2019 tanggal 30 April 2019; tidak lagi tercantum sejak edisi 26 Juni 2020 (terakhir tercantum edisi 11 Juni 2020). Pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 26 Juni 2020",
+     "berkas": "X008__p2_riwayat_newall.txt",
+     "url": "https://newall.network/cek-pinjol-legal/bolecicilindonesia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "X008_pt_bole_cicil_indonesia.txt (tidak ada tahun berdiri)",
+     "X008__privacy.txt (tidak ada tahun berdiri)",
+     "grep X008 \"didirikan|berdiri|tahun 20\" (tidak ada baris cocok)",
+     "cari.py \"PT Bole Cicil Indonesia bocil pinjol OJK\" (hasil berupa daftar pinjol Kompas dan Metro TV, tidak memuat profil perusahaan ini)"
+    ],
+    "alamat_kantor": [
+     "X008_pt_bole_cicil_indonesia.txt (tidak ada alamat kantor, hanya situs dan email)",
+     "grep X008 \"alamat|jakarta\" (hanya alamat domisili peminjam di DKI Jakarta dan alamat kantor newall)"
+    ],
+    "pemegang_saham": [
+     "grep X008 \"pemegang|saham\" (tidak ada baris cocok)",
+     "X008__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X008 \"modal\" (hanya kata perputaran modal dan tanpa angka modal disetor)"
+    ],
+    "kinerja_penyaluran": [
+     "X008_pt_bole_cicil_indonesia.txt (menyebut Aplikasi 25897 dan Pengguna 19304, dan Total Pengunjung 563,600, tanpa angka penyaluran rupiah; tidak dipakai sebagai kinerja_penyaluran)"
+    ],
+    "tkb90": [
+     "grep X008 \"TKB|tkb\" (tidak ada baris cocok)"
+    ],
+    "sertifikasi": [
+     "grep X008 \"ISO|sertifikasi\" (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X008 \"AFPI|asosiasi\" (hanya klausul asosiasi umum dalam perjanjian, tidak ada keanggotaan)"
+    ],
+    "mitra_kerja_sama": [
+     "grep X008 \"mitra|kerja sama|bekerja sama\" (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "X008_pt_bole_cicil_indonesia.txt (tidak ada laporan keuangan)",
+     "arsip bocil.id (arsip.py daftar bocil.id, 17 tangkapan 2019 sampai 2021, tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Situs bocil.id hanya memiliki arsip 2019 sampai 2021 di Wayback; tangkapan 2020 dari dossier dipakai sebagai beranda. Kebijakan privasi 2019 dipakai untuk perjanjian pinjaman. Riwayat OJK diambil dari newall.network (direktori_pihak_ketiga) yang membaca daftar OJK. Pencarian web untuk nama PT dan pinjol OJK tidak menemukan profil perusahaan."
+  },
+  {
+   "kode": "X013",
+   "nama_pt": "PT Digilend Mobile Nusantara",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Digilend adalah platform keuangan berbasis digital di Indonesia yang menyediakan layanan pinjaman mikro untuk perorangan dan usaha kecil menengah (arsip situs 2021).",
+     "kutipan": "Digilend adalah platform Finansial berbasis digital di Indonesia yang menyediakan layanan pinjaman mikro untuk perorangan dan usaha kecil menengah.",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: orang yang belum mendapatkan layanan perbankan, perorangan, dan usaha kecil menengah (arsip situs 2021).",
+     "kutipan": "bagi orang-orang yang belum mendapatkan layanan perbankan",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat usia peminjam minimal 21 sampai 50 tahun (FAQ arsip Desember 2019).",
+     "kutipan": "Berusia minimal 21 – 50 tahun",
+     "berkas": "X013__p2_wb_20191214_faq_2019.txt",
+     "url": "https://web.archive.org/web/20191214015951/https://www.digilend.id/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pinjaman personal dan pinjaman produktif (arsip situs 2021).",
+     "kutipan": "Pinjaman Personal ... Pinjaman Produktif",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan pengajuan pinjaman lewat aplikasi, kapan saja dan di mana saja hanya dengan kartu identitas (arsip situs 2021).",
+     "kutipan": "ajukan pinjaman kapan saja dimana saja hanya dengan kartu identitas",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran utama aplikasi Digilend yang diunduh dari Google Play Store (arsip situs 2021).",
+     "kutipan": "Download aplikasi kami di Google Play Store",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Layanan keuangan berbasis digital di Indonesia (arsip situs 2021).",
+     "kutipan": "Digilend adalah platform Finansial berbasis digital di Indonesia",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman personal (konsumtif) dan pinjaman produktif; jenis usaha konvensional menurut daftar OJK (arsip situs 2021).",
+     "kutipan": "Pinjaman Personal ... Pinjaman Produktif",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan dari biaya layanan, yaitu biaya risiko dan biaya operasional yang digunakan perusahaan (FAQ arsip Desember 2019).",
+     "kutipan": "Biaya layanan adalah biaya resiko dan biaya operasional yang kami gunakan",
+     "berkas": "X013__p2_wb_20191214_faq_2019.txt",
+     "url": "https://web.archive.org/web/20191214015951/https://www.digilend.id/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya bagi peminjam: biaya layanan (biaya risiko dan operasional), dan biaya keterlambatan yang otomatis ditambahkan pada tagihan (FAQ arsip Desember 2019).",
+     "kutipan": "Biaya layanan adalah biaya resiko dan biaya operasional yang kami gunakan",
+     "berkas": "X013__p2_wb_20191214_faq_2019.txt",
+     "url": "https://web.archive.org/web/20191214015951/https://www.digilend.id/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Simulasi di situs 2021: nominal pinjaman Rp 500.000 atau Rp 1.000.000 dengan tenor 60 atau 90 hari. FAQ 2019 menyebut nominal Rp 500.000 atau Rp 1.000.000 dengan tenor 7 atau 14 hari.",
+     "kutipan": "Rp 500,000 Rp 1,000,000 untuk 60 Hari 90 Hari",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Biaya keterlambatan otomatis ditambahkan pada tagihan jika pelanggan tidak melunasi kewajiban pada tanggal jatuh tempo (FAQ arsip 2019). Tidak ada rencana penagihan atau asuransi yang diuraikan.",
+     "kutipan": "Biaya keterlambatan akan berlaku pada saat pelanggan tidak melunasi ... kewajiban untuk membayar pada tanggal jatuh tempo",
+     "berkas": "X013__p2_wb_20191214_faq_2019.txt",
+     "url": "https://web.archive.org/web/20191214015951/https://www.digilend.id/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Komitmen melindungi kerahasiaan dan keamanan informasi seluruh data pribadi pengguna (situs 2021).",
+     "kutipan": "Melindungi Kerahasiaan dan keamanan Informasi seluruh data pribadi pengguna",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pengurus yang disebut di situs 2021: Komisioner Utama Otto Satrya Djauhari, Direktur Utama Achmad Riyandi, dan Komisioner Ihwansyah Arrafi Udaya.",
+     "kutipan": "Otto Satrya Djauhari ... Ihwansyah Arrafi Udaya",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor di Graha XL (Gedung CoHive 101) Lantai 6 Ruang 11, Kawasan Mega Kuningan, Jakarta Selatan (situs 2021).",
+     "kutipan": "Jl. Dr Ide Anak Agung Gede no. 1, Jakarta Selatan",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak: email cs@digilend.id, WhatsApp 082114516282, jam kerja 09.00 - 18.00 WIB (situs 2021).",
+     "kutipan": "cs@digilend.id WA: 082114516282",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Situs 2021 mencantumkan TKB90 sebesar 96,36%.",
+     "kutipan": "TKB90 96.36%\nNikmati pinjaman lebih mudah dari sebelumnya",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Situs 2021 mencantumkan total nominal penyaluran pinjaman sebesar 609 tanpa keterangan satuan; angka ini tidak diberi satuan di sumber.",
+     "kutipan": "Total Nominal Penyaluran Pinjaman\n609",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "sertifikasi": {
+     "isi": "Situs menyatakan perusahaan memenuhi persyaratan Sistem Manajemen Keamanan Informasi berdasarkan standar ISO 27001:2013; situs tidak menyebut nomor atau lembaga sertifikasi.",
+     "kutipan": "memenuhi persyaratan Sistem Manajemen Keamanan Informasi berdasarkan standar ISO 27001:2013",
+     "berkas": "X013_pt_digilend_mobile_nusantara.txt",
+     "url": "https://web.archive.org/web/20210418033137/https://www.digilend.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Limit peminjaman ditentukan oleh mitra kerja sama perusahaan (FAQ arsip 2019); nama mitra tidak disebut.",
+     "kutipan": "kerja sama dengan Mitra kami yang menentukan limit peminjaman",
+     "berkas": "X013__p2_wb_20191214_faq_2019.txt",
+     "url": "https://web.archive.org/web/20191214015951/https://www.digilend.id/faq.html",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Terdaftar dalam daftar OJK per 10 Januari 2021 sebagai nomor 98 Digilend, PT Digilend Mobile Nusantara, surat S-290/NB.213/2019 tanggal 30 April 2019. Menurut ringkasan pihak ketiga newall.network, pertama tercantum edisi 15 Mei 2019 dan tidak lagi tercantum sejak edisi 4 Mei 2021 (terakhir tercantum edisi 21 April 2021); pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "98. Digilend www.digilend.id PT Digilend Mobile Nusantara S-290/NB.213/2019 30 April 2019",
+     "berkas": "X013__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "X013_pt_digilend_mobile_nusantara.txt (tertulis Total akumulasi pinjaman sejak berdiri tanpa tahun)",
+     "grep X013 \"didirikan|berdiri|tahun\" (tidak ada tahun berdiri)",
+     "https://web.archive.org/web/20250331132913/https://digilend.id/about/ (arsip 2025 berisi konten situs lain tentang slot online, tidak dipakai)"
+    ],
+    "pemegang_saham": [
+     "grep X013 \"pemegang|saham\" (tidak ada baris cocok)",
+     "X013__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X013 \"modal|laporan keuangan\" (tidak ada angka modal disetor)",
+     "arsip digilend.id (arsip.py daftar digilend.id, 21 tangkapan 2019 sampai 2025, tidak ada laporan keuangan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X013 \"AFPI|asosiasi\" (tidak ada baris cocok)",
+     "X013__p2_wb_20191214_faq_2019.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "laporan_keuangan": [
+     "arsip digilend.id (21 tangkapan, tidak ada laporan keuangan atau PDF)",
+     "grep X013 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Halaman X013__contact.txt dalam dossier dan tangkapan Wayback about 2025 (20250331132913) memuat konten situs judi slot online (farcast.id) di domain digilend.id; keduanya tidak dipakai sebagai sumber dan tidak ada kutipan dari sana. Tangkapan 2021 dari dossier (X013_pt_digilend_mobile_nusantara.txt) dipakai sebagai beranda. Angka kinerja penyaluran 609 tidak mencantumkan satuan di sumber. Riwayat OJK diambil dari newall.network (direktori_pihak_ketiga). Pencarian web untuk X013 belum dilakukan dan dapat ditambah. Riwayat diperbarui memakai daftar OJK resmi 10 Januari 2021; tanggal penghapusan tetap dari newall.network."
+  },
+  {
+   "kode": "X018",
+   "nama_pt": "PT Empat Kali Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "EMPATKALI (empatkali.co.id) adalah layanan pembayaran cicil tanpa bunga untuk belanja di merchant mitra; situs 2021 menyatakan terdaftar dan diawasi OJK.",
+     "kutipan": "EMPATKALI adalah fintech (finance technology) yang telah terdaftar dan diawasi oleh OJK (Otoritas Jasa Keuangan)",
+     "berkas": "X018__p2_wb_20210118_faq.txt",
+     "url": "https://empatkali.co.id/faq/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: konsumen yang ingin berbelanja barang favoritnya di merchant mitra, baik online maupun offline (halaman Tentang Kami arsip 2021).",
+     "kutipan": "para konsumen yang ingin berbelanja barang-barang favoritnya hari ini juga",
+     "berkas": "X018__p2_wb_20210118_about.txt",
+     "url": "https://empatkali.co.id/about/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat awal: berusia 21 tahun ke atas saat mendaftar, berpenghasilan tetap setiap bulan, memiliki KTP yang sah, dan kartu 3D Secure untuk transaksi online (arsip situs 2021).",
+     "kutipan": "Berusia 21 tahun keatas pada saat mendaftar ... Berpenghasilan tetap setiap bulannya",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk Buy Now Pay Later: cicil 4 kali tanpa bunga, dengan pembayaran 25% pertama saat checkout (arsip situs 2021).",
+     "kutipan": "Bayar 25% pertama saat checkout. Bayar 75% sisanya dalam tempo 42 hari atau 90 hari",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Pengajuan daftar akun tanpa kartu kredit, dan belanja setelah verifikasi (arsip situs 2021).",
+     "kutipan": "Gak perlu kartu kredit, cuma butuh 2 menit untuk mendaftar.",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran: aplikasi EMPATKALI dan merchant mitra online maupun offline yang memilih EMPATKALI sebagai metode pembayaran; tagihan dibayar lewat Virtual Account (FAQ arsip 2021).",
+     "kutipan": "Pilih EMPATKALI sebagai metode pembayaranmu.",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Layanan ditawarkan di Indonesia (situs 2021 menyebut solusi cicilan gratis di Indonesia); kantor di Jakarta Selatan.",
+     "kutipan": "free to use instalment solution",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Cicilan tanpa bunga untuk belanja konsumtif; jenis usaha konvensional menurut daftar OJK.",
+     "kutipan": "Bebas bunga untuk setiap transaksi",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan dari biaya layanan sekali bayar per transaksi (Rp 10.000 pada contoh FAQ) dan denda keterlambatan.",
+     "kutipan": "kamu hanya akan dikenakan satu kali biaya layanan senilai Rp 10,000",
+     "berkas": "X018__p2_wb_20210118_faq.txt",
+     "url": "https://empatkali.co.id/faq/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Biaya bagi pengguna: biaya layanan Rp 10.000 sekali per transaksi; biaya keterlambatan awal Rp 25.000 sehari setelah jatuh tempo, dan tambahan Rp 25.000 setelah tiga hari (halaman Tentang Kami arsip 2021).",
+     "kutipan": "Biaya keterlambatan awal sebesar Rp 25.000 akan diterapkan sehari setelah tanggal jatuh tempo",
+     "berkas": "X018__p2_wb_20210118_about.txt",
+     "url": "https://empatkali.co.id/about/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Tenor cicilan 42 hari atau 90 hari, dengan empat kali cicilan (situs 2021). Plafon tidak disebut dalam angka.",
+     "kutipan": "Bayar 75% sisanya dalam tempo 42 hari atau 90 hari",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Jika cicilan terlambat atau tidak dibayar, akun dibekukan dan biaya keterlambatan dikenakan; pada 2021 perusahaan menyatakan masih berhak menghubungi pelanggan untuk memproses transaksi yang belum selesai.",
+     "kutipan": "Dan pihak EmpatKali masih memiliki hak untuk menghubungi para pelanggan untuk memproses segala transaksi yang belum selesai.",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Perusahaan menyatakan mengenkripsi semua data sensitif dan melindungi informasi pribadi pengguna (FAQ arsip 2021).",
+     "kutipan": "Kami mengenkripsi semua data sensitif",
+     "berkas": "X018__p2_wb_20210118_faq.txt",
+     "url": "https://empatkali.co.id/faq/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "PT Empat Kali Indonesia: Jl. Bungur II Ruko No. 6A/B, RT/RW 6/2, Kebayoran Lama Selatan, Jakarta Selatan 12240 (halaman Kontak Kami arsip 2021).",
+     "kutipan": "Jl. Bungur II Ruko No. 6A/B, RT/RW 6/2, Kebayoran Lama Selatan, Jakarta Selatan, Indonesia 12240",
+     "berkas": "X018__p2_wb_20210118_contact_us.txt",
+     "url": "https://empatkali.co.id/contact-us/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon atau WhatsApp +62 21 5086 1545; hari operasional Senin sampai Minggu pukul 09.00 sampai 21.00 (Kontak Kami arsip 2021).",
+     "kutipan": "Telepon/Whatsapp +62 21 5086 1545",
+     "berkas": "X018__p2_wb_20210118_contact_us.txt",
+     "url": "https://empatkali.co.id/contact-us/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Beranda arsip Mei 2021 mencantumkan TKB90 sebesar 98,73%.",
+     "kutipan": "EmpatKali | Bayar Belakangan, Bunga 0% TKB90: 98.73%",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Partner merchant yang tercantum di situs 2021 antara lain Mrjn Store, Saturdays, Surfer Girl, Happyfit Indonesia, dan Molay Tactical.",
+     "kutipan": "PARTNER MERCHANTS Mrjn Store Saturdays Visit partner",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Menurut pengumuman di situs, PT Empat Kali Indonesia tidak lagi mendapatkan perizinan penuh untuk beroperasi di Indonesia terhitung 8 Mei 2021. Daftar OJK (diringkas pihak ketiga newall.network) mencatat pertama tercantum edisi 8 April 2019 dan tidak lagi tercantum sejak edisi 10 Juni 2021.",
+     "kutipan": "tidak lagi mendapatkan perizinan penuh untuk beroperasi di Indonesia terhitung pada tanggal 8 Mei 2021",
+     "berkas": "X018_pt_empat_kali_indonesia.txt",
+     "url": "https://web.archive.org/web/20210518051817/https://www.empatkali.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "rencana_sdm",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "X018__p2_wb_20210118_about.txt (tidak ada tahun berdiri)",
+     "grep X018 \"tahun|didirikan|berdiri\" (tidak ada tahun berdiri perusahaan)",
+     "X018__p2_riwayat_newall.txt (tanggal 8 April 2019 adalah edisi pertama daftar OJK, bukan tahun berdiri)"
+    ],
+    "rencana_sdm": [
+     "X018__p2_wb_20210118_about.txt (tidak ada nama direksi atau komisaris)",
+     "X018__p2_wb_20210118_contact_us.txt (tidak ada jumlah karyawan)",
+     "grep X018 \"direktur|komisaris|karyawan\" (tidak ada baris cocok)"
+    ],
+    "pemegang_saham": [
+     "grep X018 \"saham|pemegang\" (tidak ada baris cocok)",
+     "X018__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X018 \"modal|laporan keuangan\" (tidak ada angka modal)",
+     "arsip empatkali.co.id (arsip.py daftar, 165 tangkapan, tidak ada halaman laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "grep X018 \"penyaluran|Rp.*miliar|juta\" (tidak ada angka penyaluran)",
+     "X018__p2_wb_20210118_about.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "grep X018 \"ISO|sertifikasi\" (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X018 \"AFPI|asosiasi\" (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "arsip empatkali.co.id (arsip.py daftar, tidak ada tangkapan laporan keuangan)",
+     "grep X018 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Perusahaan ini tidak lagi berizin sejak 8 Mei 2021 menurut pengumuman di situs arsip 18 Mei 2021 (jenis_sumber situs_resmi). Daftar OJK diringkas pihak ketiga newall.network (direktori_pihak_ketiga) dan hanya dipakai sebagai konteks dalam isi riwayat_perusahaan. Halaman FAQ dan Tentang Kami 2021 dipakai untuk produk dan biaya. Angka TKB90 98,73 persen dari beranda Mei 2021; halaman 2021 Januari mencantumkan 95,2 persen. Pencarian web untuk X018 belum dilakukan dan dapat ditambah jika perlu."
+  },
+  {
+   "kode": "X023",
+   "nama_pt": "PT Kapital Boost Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Kapital Boost adalah platform peer-to-peer pembiayaan syariah yang membantu usaha kecil menengah (situs 2019 dan 2021).",
+     "kutipan": "Penyelenggara peer-to-peer kami yang berdomisli di Indonesia berprinsip sesuai syariah",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: Usaha Kecil Menengah (UKM) dan masyarakat kurang mampu (situs 2019).",
+     "kutipan": "membantu Usaha Kecil Menengah tumbuh besar",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat penerima pembiayaan UKM (situs 2019): pendapatan tahunan lebih dari Rp 1 miliar dan arus kas positif dalam 12 bulan terakhir.",
+     "kutipan": "Pendapatan Tahunan : Lebih dari IDR 1 Miliar ... Arus kas yang positif dalam 12 bulan terakhir",
+     "berkas": "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt",
+     "url": "https://web.archive.org/web/20191210215224/https://kapitalboost.co.id/pembiayaan-syariah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Produk pembiayaan syariah (akad murabahah) untuk pembelian barang kebutuhan proyek berdasarkan Surat Perintah Kerja (situs 2019).",
+     "kutipan": "Pembiayaan pembelian barang untuk memenuhi kebutuhan proyek yang berdasarkan SPK",
+     "berkas": "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt",
+     "url": "https://web.archive.org/web/20191210215224/https://kapitalboost.co.id/pembiayaan-syariah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan platform peer-to-peer pendanaan dan pembiayaan dengan prinsip syariah secara daring (situs 2021).",
+     "kutipan": "Platform peer-to-peer pendanaan dan pembiayaan dengan prinsip syariah.",
+     "berkas": "X023_pt_kapital_boost_indonesia.txt",
+     "url": "https://web.archive.org/web/20210911165438/https://kapitalboost.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Proses pendanaan dilakukan sepenuhnya daring (100% online) melalui situs dan aplikasi (situs 2021).",
+     "kutipan": "Proses pendanaan mudah dan 100% online.",
+     "berkas": "X023_pt_kapital_boost_indonesia.txt",
+     "url": "https://web.archive.org/web/20210911165438/https://kapitalboost.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Penyelenggara berdomisili di Indonesia; kantor operasional di Jakarta Selatan (situs 2019 dan 2021).",
+     "kutipan": "Penyelenggara peer-to-peer kami yang berdomisli di Indonesia berprinsip sesuai syariah",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pembiayaan syariah tanpa riba dengan akad murabahah untuk UKM; jenis usaha syariah menurut daftar OJK.",
+     "kutipan": "Setiap pembiayaan tanpa riba serta bebas dari transaksi yang dilarang oleh syariat Islam.",
+     "berkas": "X023_pt_kapital_boost_indonesia.txt",
+     "url": "https://web.archive.org/web/20210911165438/https://kapitalboost.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Sumber pendapatan platform: biaya platform 5 persen per kampanye pembiayaan (situs 2019).",
+     "kutipan": "Biaya Platform : 5% / kampanye",
+     "berkas": "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt",
+     "url": "https://web.archive.org/web/20191210215224/https://kapitalboost.co.id/pembiayaan-syariah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Margin untuk pemberi pembiayaan setara 1,17 sampai 1,8 persen per bulan (situs 2019); situs 2021 menyebut tidak ada biaya administrasi.",
+     "kutipan": "Margin untuk Pemberi Pembiayaan : setara 1,17 - 1,8% / bulan",
+     "berkas": "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt",
+     "url": "https://web.archive.org/web/20191210215224/https://kapitalboost.co.id/pembiayaan-syariah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Maksimal limit IDR 2 miliar per perusahaan dengan jangka waktu 1 bulan sampai 12 bulan (situs 2019).",
+     "kutipan": "Maksimal limit : IDR 2 Miliar / Perusahaan ... Jangka Waktu : 1 bulan s/d 12 bulan",
+     "berkas": "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt",
+     "url": "https://web.archive.org/web/20191210215224/https://kapitalboost.co.id/pembiayaan-syariah",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Situs menyatakan risiko pembiayaan atau gagal bayar sepenuhnya ditanggung pemberi modal; tidak ada mekanisme penagihan atau asuransi yang diuraikan oleh penyelenggara.",
+     "kutipan": "Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pemberi Modal.",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (situs 2019).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Modal dan/atau Penerima Modal) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pengurus yang tercantum di situs 2019: Ronald Wijaya (Direktur Utama), Erly Witoyo (Komisaris), dan Fachri Kardiman (Direktur).",
+     "kutipan": "Ronald Wijaya Direktur Utama ... Erly Witoyo Komisaris ... Fachri Kardiman Direktur",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Kapital Boost Operational Office: Jl. Bangka VIII A No.22, Pela Mampang, Jakarta Selatan 12720 (situs 2021).",
+     "kutipan": "Jl. Bangka VIII A No.22, RT.1/RW.12, Pela Mampang, Kec. Mampang Prpt., Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12720",
+     "berkas": "X023_pt_kapital_boost_indonesia.txt",
+     "url": "https://web.archive.org/web/20210911165438/https://kapitalboost.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak pengaduan dan privasi: email support@kapitalboost.co.id (situs 2019).",
+     "kutipan": "silakan kirimkan email ke support@kapitalboost.co.id",
+     "berkas": "X023__p2_wb_20190917_tentang_kami_2019.txt",
+     "url": "https://web.archive.org/web/20190917070713/https://kapitalboost.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Beranda arsip September 2021 mencantumkan TKB90 sebesar 100 persen.",
+     "kutipan": "TKB90: 100% IDN Indonesia",
+     "berkas": "X023_pt_kapital_boost_indonesia.txt",
+     "url": "https://web.archive.org/web/20210911165438/https://kapitalboost.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Kapital Boost menyatakan OJK membatalkan pendaftarannya sebagai platform P2P; perusahaan mengembalikan tanda daftar, menghentikan sementara operasional (November 2021). Daftar OJK (diringkas newall.network) mencatat pertama tercantum edisi 30 Oktober 2019 dan tidak lagi tercantum sejak edisi 25 Oktober 2021.",
+     "kutipan": "Pendaftaran kami sebagai platform P2P telah dibatalkan oleh OJK",
+     "berkas": "X023__p2_media_kumparan.txt",
+     "url": "https://kumparan.com/kumparanbisnis/tak-lagi-masuk-dalam-daftar-pinjol-resmi-di-ojk-kapital-boost-buka-suara-1wsYFTzfSbS",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "X023__p2_wb_20190917_tentang_kami_2019.txt (hanya Copyright 2019, tanpa tahun berdiri)",
+     "grep X023 \"didirikan|berdiri|tahun 20\" (tidak ada tahun berdiri perusahaan)",
+     "X023__p2_wb_20190917_tentang_kami_2019.txt (tidak ada sejarah perusahaan)"
+    ],
+    "pemegang_saham": [
+     "grep X023 \"saham|pemegang\" (tidak ada pemegang saham di situs 2019 dan 2021)",
+     "X023__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X023 \"modal\" (hanya istilah pemberi modal, tanpa angka modal disetor)",
+     "arsip kapitalboost.co.id (arsip.py daftar, 21 tangkapan; tidak ada laporan keuangan atau laporan audit)"
+    ],
+    "kinerja_penyaluran": [
+     "X023_pt_kapital_boost_indonesia.txt (tidak ada angka penyaluran)",
+     "X023__p2_wb_20191210_pembiayaan_syariah_2019.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "X023_pt_kapital_boost_indonesia.txt (tercantum Terdaftar resmi dan diawasi langsung oleh OJK dan DSN MUI; ini klaim pengawasan dan bukan sertifikat, tidak dipakai sebagai sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X023 \"AFPI|asosiasi|ISO\" (tidak ada keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X023__p2_wb_20190917_tentang_kami_2019.txt (judul Mitra hanya berisi logo, tanpa nama mitra dalam teks)",
+     "grep X023 \"mitra\" (tidak ada nama mitra)"
+    ],
+    "laporan_keuangan": [
+     "arsip kapitalboost.co.id (tidak ada laporan keuangan)",
+     "https://kapitalboost.co.id/ (beranda live saat diambil 22 Desember 2026 menjawab 503 Service Unavailable; berkas dibuang)",
+     "https://www.kapitalboost.co.id/lp/tentang-kami (arsip 2024 ada di daftar Wayback, belum diunduh)"
+    ]
+   },
+   "catatan": "Beranda live kapitalboost.co.id menjawab 503 Service Unavailable saat diambil pada 22 Desember 2026, berkas dibuang. Dossier X023__lp_syarat_dan_ketentuan.txt rusak (data biner, bukan teks), tidak dipakai. Pengumuman penghentian dan pembatalan OJK diambil dari artikel kumparan (8 November 2021, jenis media); riwayat OJK dari newall.network (direktori_pihak_ketiga) hanya sebagai konteks. Halaman beranda 2021 mencatat TKB90 100 persen dan keterangan operasional. Tidak ada pengumuman resmi perusahaan sendiri yang diunduh."
+  },
+  {
+   "kode": "X028",
+   "nama_pt": "PT Mitra Pendanaan Mandiri",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "MITRA P2P Lending, layanan fintech peer to peer lending yang memakai saham dalam rekening efek borrower sebagai acuan risiko (situs arsip 2020).",
+     "kutipan": "MITRA P2P Lending adalah Fintech Peer to Peer Lending pertama di Indonesia yang menyediakan layanan pinjam meminjam dana",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: pemilik saham yang menjadi borrower dengan saham tercatat di Bursa Efek Indonesia (situs 2020).",
+     "kutipan": "Saham yang dapat digunakan untuk melakukan pinjaman adalah saham yang listed di Bursa Efek Indonesia",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Syarat awal: borrower harus memiliki akun terlebih dahulu di broker yang bekerja sama dengan Mitra P2P Lending (situs 2020).",
+     "kutipan": "Ya, Borrower harus memiliki account terlebih dahulu di Broker yang telah bekerjasama dengan Mitra P2P Lending.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Tiga jenis pinjaman: S-Loan berdasarkan likuiditas portofolio saham, M+ untuk melunasi pembelian saham, dan Sell+ setelah penjualan saham (situs 2020).",
+     "kutipan": "S-Loan yaitu pinjaman yang berdasarkan nilai likuiditas portofolio saham milik Borrower. ... M+ yaitu pinjaman yang digunakan untuk melunasi transaksi pembelian saham oleh Borrower.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Proses pinjaman cepat, memakai tanda tangan elektronik, tanpa tatap muka, dan sepenuhnya daring (situs 2020).",
+     "kutipan": "MITRA P2P Lending memberikan proses yang cepat, menggunakan tanda-tangan elektronik, tanpa tatap muka, full online digital",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "saluran": {
+     "isi": "Saluran pinjaman melalui broker mitra, yaitu Erdikha Elit Sekuritas dan Mega Capital Sekuritas, serta situs dan aplikasi (situs 2020).",
+     "kutipan": "Erdikha Elit Sekuritas. ... Mega Capital Sekuritas.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Layanan P2P lending pertama di Indonesia, berkantor di Jakarta (situs 2020).",
+     "kutipan": "Fintech Peer to Peer Lending pertama di Indonesia",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman berbasis nilai saham (S-Loan, M+, Sell+); jenis usaha konvensional menurut daftar OJK.",
+     "kutipan": "Sell+ yaitu pinjaman yang diberikan setelah Borrower melakukan penjualan saham.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "pendapatan": {
+     "isi": "Situs hanya menyebut suku bunga terbaik dan transparan; sumber pendapatan tidak dirinci.",
+     "kutipan": "Suku Bunga Terbaik dan Transparan",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Situs menyebut biaya yang transparan dan murah; besaran biaya tidak dirinci.",
+     "kutipan": "biaya yang transparan dan murah",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Pinjaman minimal Rp 1.000.000 dan maksimal Rp 2.000.000.000 (situs 2020); jangka waktu tidak disebut.",
+     "kutipan": "Minimal Rp. 1,000,000. ... Maksimal Rp. 2,000,000,000.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Jika borrower tidak dapat melunasi pinjaman, sistem broker yang memiliki fitur Auto Sell menjual saham sesuai persetujuan awal borrower (situs 2020).",
+     "kutipan": "memiliki fitur Auto Sell. ... Auto Sell jika Borrower dalam kondisi tidak dapat melunasi pinjaman ke Lender",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (situs 2020).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pengurus yang tercantum di situs 2020: Didik Hariadi (Direktur Utama), Johannes C. Leuwol (Direktur), Basuki Setio (Komisaris Utama), dan Herry Harto (Komisaris).",
+     "kutipan": "Didik Hariadi Direktur Utama ... Johannes C. Leuwol Direktur ... Basuki Setio Komisaris Utama ... Herry Harto Komisaris",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "PT Mitra Pendanaan Mandiri berkantor di Jl. Alaydrus 71, Jakarta 10130 (situs 2020).",
+     "kutipan": "Jl. Alaydrus 71 Jakarta 10130 Indonesia",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Kontak dukungan: email support@mitrapendanaan.co.id; help desk (021) 63858581 (situs 2020).",
+     "kutipan": "Email : support@mitrapendanaan.co.id",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Situs 2020 mencantumkan TKB sebesar 100 persen.",
+     "kutipan": "TKB=100% Phone: (800) 154 2545",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "mitra_kerja_sama": {
+     "isi": "Broker mitra yang disebut situs 2020: Erdikha Elit Sekuritas dan Mega Capital Sekuritas, serta S-TRADE Online Trading.",
+     "kutipan": "Erdikha Elit Sekuritas. ... Mega Capital Sekuritas.",
+     "berkas": "X028_pt_mitra_pendanaan_mandiri.txt",
+     "url": "https://web.archive.org/web/20200928190058/https://mitrapendanaan.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Daftar OJK per 10 Januari 2021 mencantumkan nomor 136 MITRA P2P LENDING, PT Mitra Pendanaan Mandiri, surat S-721/NB.213/2019 tanggal 20 Desember 2019. Menurut pembaca daftar OJK (newall.network), tidak lagi tercantum sejak edisi 4 Mei 2021 (terakhir tercantum edisi 21 April 2021); pengumuman OJK tentang alasannya tidak ditemukan.",
+     "kutipan": "136. MITRA P2P LENDING http://mitrapendanaan.co.id PT Mitra Pendanaan Mandiri S -721/NB.213/2019 20 Desember 2019",
+     "berkas": "X028__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "X028_pt_mitra_pendanaan_mandiri.txt (tidak ada tahun berdiri; tertulis pengalaman 20 tahun pengurus, bukan tahun berdiri)",
+     "grep X028 \"didirikan|berdiri|tahun 20\" (tidak ada tahun berdiri perusahaan)",
+     "https://mitrapendanaan.co.id/2018/04/04/grand-launching-mitra/ (arsip 2021 di daftar Wayback, hanya berisi kabar grand launching, tidak diunduh)"
+    ],
+    "pemegang_saham": [
+     "grep X028 \"saham|pemegang\" (hanya saham yang dapat digunakan sebagai jaminan, tanpa pemegang saham perusahaan)",
+     "X028__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X028 \"modal|laporan keuangan\" (tidak ada angka modal disetor)",
+     "arsip mitrapendanaan.co.id (arsip.py daftar, 5 tangkapan 2020 sampai 2021; tidak ada laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "X028_pt_mitra_pendanaan_mandiri.txt (tidak ada angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "grep X028 \"ISO|sertifikasi\" (tidak ada baris cocok)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X028 \"AFPI|asosiasi\" (tidak ada baris cocok)"
+    ],
+    "laporan_keuangan": [
+     "arsip mitrapendanaan.co.id (tidak ada laporan keuangan)",
+     "grep X028 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Beranda 2020 memuat alamat email contoh (noanet@example.com) yang bukan alamat resmi; tidak dipakai, dipakai support@mitrapendanaan.co.id dari halaman yang sama. Kategori 3G dan 4G di X028__category_3g4g_service.txt tidak relevan dan tidak dipakai. Riwayat ditopang daftar OJK resmi per 10 Januari 2021 dan ringkasan pihak ketiga newall.network."
+  },
+  {
+   "kode": "X033",
+   "nama_pt": "PT Prima Fintech Indonesia",
+   "fakta": {
+    "saluran": {
+     "isi": "Aplikasi TEMAN PRIMA berjalan pada sistem operasi Android (daftar OJK 10 Januari 2021).",
+     "kutipan": "S-615/NB.213/2019 30 Oktober 2019 Konvensional Android",
+     "berkas": "X033__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "jenis_pendanaan": {
+     "isi": "Jenis usaha konvensional menurut daftar OJK 10 Januari 2021; jenis konsumtif atau produktif tidak tercantum.",
+     "kutipan": "S-615/NB.213/2019 30 Oktober 2019 Konvensional Android",
+     "berkas": "X033__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Tercantum dalam daftar OJK per 10 Januari 2021 sebagai nomor 117 TEMAN PRIMA, PT Prima Fintech Indonesia, surat S-615/NB.213/2019 tanggal 30 Oktober 2019. Menurut ringkasan pihak ketiga newall.network, tidak lagi tercantum sejak edisi 8 September 2021 (terakhir tercantum edisi 2 September 2021); pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "117. TEMAN PRIMA https://www.temanprima.co.id PT Prima Fintech Indonesia S-615/NB.213/2019 30 Oktober 2019",
+     "berkas": "X033__p2_daftar_ojk_10jan2021.txt",
+     "url": "https://www.ojk.go.id/id/kanal/iknb/financial-technology/Documents/FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%2010%20JANUARI%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "X033_pt_prima_fintech_indonesia.txt (dosir hanya memuat judul TEMAN PRIMA, tanpa deskripsi)",
+     "https://web.archive.org/web/20191207095456/https://www.temanprima.co.id/ (arsip beranda 2019, unduhan gagal: 11 karakter)",
+     "https://web.archive.org/web/20210922085755/http://temanprima.co.id/ (arsip beranda 2021, unduhan gagal: 11 karakter)",
+     "https://www.temanprima.co.id/privacy-policy/ (arsip Desember 2022, situs APK dan panduan pihak lain, tidak dipakai)",
+     "arsip temanprima.co.id (arsip.py daftar, 58 tangkapan 2019 sampai 2024; hampir seluruhnya konten APK dan game dari 2022 sampai 2024, tidak dipakai)",
+     "cari.py \"PT Prima Fintech Indonesia TEMAN PRIMA pinjol OJK\" (hasil: newall.network, CNBC, Kompas, dan portal OJK; tidak ada profil perusahaan)"
+    ],
+    "segmen": [
+     "sama dengan deskripsi_singkat: tidak ada halaman situs resmi yang dapat diakses"
+    ],
+    "calon_pelanggan_awal": [
+     "sama dengan deskripsi_singkat: tidak ada syarat pengguna yang dapat diakses"
+    ],
+    "produk": [
+     "sama dengan deskripsi_singkat: tidak ada produk yang dapat diakses"
+    ],
+    "layanan": [
+     "sama dengan deskripsi_singkat: tidak ada informasi layanan yang dapat diakses"
+    ],
+    "wilayah": [
+     "daftar OJK 10 Januari 2021 (X033__p2_daftar_ojk_10jan2021.txt) tidak memuat wilayah"
+    ],
+    "pendapatan": [
+     "tidak ada sumber pendapatan yang dapat diakses; situs 2019 dan 2021 gagal diunduh"
+    ],
+    "biaya": [
+     "tidak ada informasi biaya yang dapat diakses"
+    ],
+    "tenor_dan_plafon": [
+     "tidak ada informasi tenor atau plafon yang dapat diakses"
+    ],
+    "rencana_gagal_bayar": [
+     "tidak ada kebijakan gagal bayar yang dapat diakses"
+    ],
+    "rencana_data": [
+     "tidak ada kebijakan data yang dapat diakses; halaman privasi 2022 bukan milik perusahaan"
+    ],
+    "rencana_sdm": [
+     "tidak ada data pengurus yang dapat diakses"
+    ],
+    "tahun_berdiri": [
+     "newall.network (edisi pertama daftar OJK 30 Oktober 2019, bukan tahun berdiri)",
+     "tidak ada tahun berdiri di sumber yang dapat diakses"
+    ],
+    "alamat_kantor": [
+     "daftar OJK 10 Januari 2021 tidak memuat alamat",
+     "tidak ada alamat lain yang dapat diakses"
+    ],
+    "pemegang_saham": [
+     "tidak ada data pemegang saham yang dapat diakses"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada data modal yang dapat diakses"
+    ],
+    "kinerja_penyaluran": [
+     "tidak ada angka penyaluran yang dapat diakses"
+    ],
+    "tkb90": [
+     "tidak ada angka TKB90 yang dapat diakses"
+    ],
+    "sertifikasi": [
+     "tidak ada sertifikasi yang dapat diakses"
+    ],
+    "keanggotaan_asosiasi": [
+     "tidak ada keanggotaan asosiasi yang dapat diakses"
+    ],
+    "mitra_kerja_sama": [
+     "tidak ada mitra kerja sama yang dapat diakses"
+    ],
+    "kontak_pengaduan": [
+     "tidak ada kontak resmi yang dapat diakses; situs temanprima.co.id yang aktif sekarang memuat konten APK pihak lain"
+    ],
+    "laporan_keuangan": [
+     "arsip temanprima.co.id tidak memuat laporan keuangan",
+     "cari.py tidak menemukan laporan keuangan"
+    ]
+   },
+   "catatan": "Dosir X033 memuat hanya judul TEMAN PRIMA. Domain temanprima.co.id sejak 2022 dipakai situs APK dan game pihak lain (Temanprima.co.id Menu Apk Game Panduan), sehingga seluruh arsip 2022 sampai 2024 tidak dipakai sebagai sumber perusahaan. Isian kosong hampir seluruhnya karena tidak ada halaman perusahaan yang dapat diakses; hanya daftar OJK resmi dan ringkasan newall.network yang dipakai. Riwayat ditopang daftar OJK resmi 10 Januari 2021."
+  },
+  {
+   "kode": "X038",
+   "nama_pt": "PT Seva Kreasi Digital",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "DanaLaut, layanan peer-to-peer lending untuk ekonomi kelautan Indonesia (arsip beranda danalaut.id 2020).",
+     "kutipan": "DanaLaut | Peer-to-Peer Lending bagi Ekonomi Kelautan Indonesia",
+     "berkas": "X038_pt_seva_kreasi_digital.txt",
+     "url": "https://web.archive.org/web/20201020143447/https://danalaut.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Sasaran: ekonomi kelautan Indonesia (arsip beranda danalaut.id 2020).",
+     "kutipan": "Peer-to-Peer Lending bagi Ekonomi Kelautan Indonesia",
+     "berkas": "X038_pt_seva_kreasi_digital.txt",
+     "url": "https://web.archive.org/web/20201020143447/https://danalaut.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Berita Kontan (4 Maret 2019) menyebut DanaLaut beroperasi sejak Juni 2018; tahun pendirian badan usaha tidak disebut dalam sumber ini.",
+     "kutipan": "Sejak beroperasi Juni 2018 hingga saat ini",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Menurut berita Kontan 4 Maret 2019, jumlah penyaluran pinjaman DanaLaut sejak beroperasi Juni 2018 sampai saat itu sekitar Rp 1,5 miliar; target tahun 2019 Rp 50 miliar.",
+     "kutipan": "Sejak beroperasi Juni 2018 hingga saat ini, jumlah penyaluran pinjaman Danalaut adalah sekitar Rp 1,5 miliar.",
+     "berkas": "X038__p2_kontan_penyaluran.txt",
+     "url": "https://keuangan.kontan.co.id/news/bidik-penyaluran-pinjaman-rp-50-miliar-tahun-ini-berikut-strategi-danalaut",
+     "jenis_sumber": "media"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat terdaftar menurut profil companyhouse.id: Creohouse, Gedung Kemang 15 lantai 3, Jl. Kemang Raya No. 15, Jakarta Selatan (sumber pihak ketiga, bukan situs perusahaan).",
+     "kutipan": "Creohouse, Gedung Kemang 15 lantai 3, Jl. Kemang Raya No. 15, Jakarta Selatan, Indonesia",
+     "berkas": "X038__p2_companyhouse.txt",
+     "url": "https://companyhouse.id/seva-kreasi-digital",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Tercantum pertama kali di daftar OJK pada edisi 8 Juni 2018 dengan surat S-383/NB.213/2018 tanggal 8 Juni 2018 (catatan newall: edisi pertama 8 Juni 2018); tidak lagi tercantum sejak edisi 22 Desember 2020 (terakhir tercantum edisi 15 Desember 2020). Pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 22 Desember 2020",
+     "berkas": "X038__p2_riwayat_newall.txt",
+     "url": "https://newall.network/cek-pinjol-legal/sevakreasidigital/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tkb90",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "calon_pelanggan_awal"
+   ],
+   "penelusuran": {
+    "produk": [
+     "X038_pt_seva_kreasi_digital.txt (tidak ada produk)",
+     "https://web.archive.org/web/20191118164123/https://danalaut.id/ (arsip beranda 2019, unduhan gagal: 84 karakter)",
+     "arsip danalaut.id (arsip.py daftar, 115 tangkapan; halaman 2022 sampai 2025 berupa blog artikel umum dan tidak dipakai sebagai sumber perusahaan)"
+    ],
+    "layanan": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi layanan)"
+    ],
+    "saluran": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi saluran)"
+    ],
+    "wilayah": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi wilayah)"
+    ],
+    "jenis_pendanaan": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi jenis pendanaan)"
+    ],
+    "pendapatan": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi pendapatan)"
+    ],
+    "biaya": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi tenor dan plafon)"
+    ],
+    "rencana_gagal_bayar": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi rencana gagal bayar)"
+    ],
+    "rencana_data": [
+     "X038_pt_seva_kreasi_digital.txt (dosir hanya memuat judul beranda, tanpa informasi rencana data)"
+    ],
+    "rencana_sdm": [
+     "tidak ada nama pengurus di sumber yang dapat diakses"
+    ],
+    "tkb90": [
+     "tidak ada angka TKB90 yang dapat diakses"
+    ],
+    "pemegang_saham": [
+     "companyhouse.id/seva-kreasi-digital (profil ringkas tanpa pemegang saham yang terbaca)",
+     "X038__p2_riwayat_newall.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "companyhouse.id/seva-kreasi-digital (tidak ada angka modal yang terbaca)"
+    ],
+    "sertifikasi": [
+     "tidak ada sertifikasi yang dapat diakses"
+    ],
+    "keanggotaan_asosiasi": [
+     "tidak ada keanggotaan asosiasi yang dapat diakses"
+    ],
+    "mitra_kerja_sama": [
+     "berita Kontan 4 Maret 2019 menyebut rencana kerja sama penjaminan dengan Jaskrindo (judul berita, belum diunduh isinya)"
+    ],
+    "kontak_pengaduan": [
+     "tidak ada kontak resmi yang dapat diakses"
+    ],
+    "laporan_keuangan": [
+     "arsip danalaut.id tidak memuat laporan keuangan",
+     "grep X038 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ],
+    "calon_pelanggan_awal": [
+     "tidak ada syarat pengguna yang dapat diakses"
+    ]
+   },
+   "catatan": "Dosir X038 memuat hanya judul beranda 2020. Arsip beranda danalaut.id 2019 gagal diunduh. Berita Kontan (4 Maret 2019) dipakai untuk penyaluran dan tahun operasi, berita tersebut bukan dokumen resmi. Alamat diambil dari companyhouse.id (pihak ketiga). Daftar OJK per 10 Januari 2021 tidak memuat DanaLaut, konsisten dengan delisting 22 Desember 2020. Pencarian web menemukan newall.network, Kontan, dan companyhouse.id."
+  },
+  {
+   "kode": "X043",
+   "nama_pt": "PT Syarfi Teknologi Finansial",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Syarfi adalah perusahaan swasta yang mengkhususkan diri pada layanan Islamic Crowdfunding yang berbasis syariah (halaman Tentang Kami arsip 2019).",
+     "kutipan": "PT Syarfi Teknologi Finansial (Syarfi) adalah perusahaan swasta yang mengkhususkan pada layanan Islamic Crowdfunding dan berbasis Syariah",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Menghubungkan pemilik dana dari berbagai negara dengan masyarakat Indonesia yang membutuhkan dana untuk pembiayaan (halaman Tentang Kami arsip 2019).",
+     "kutipan": "masyarakat Indonesia yang membutuhkan dana untuk pembiayaan yang baik",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "calon_pelanggan_awal": {
+     "isi": "Pembiayaan dapat diajukan oleh satu individu atau perusahaan bisnis (halaman Tentang Kami arsip 2019).",
+     "kutipan": "baik untuk satu individu atau perusahaan bisnis",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "produk": {
+     "isi": "Dua produk: Pembiayaan Barang dan Pembiayaan Jasa (halaman Tentang Kami arsip 2019).",
+     "kutipan": "Pembiayaan Barang Pembiayaan Jasa",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan pendanaan (memulai pendanaan) dan pembiayaan (ajukan pembiayaan) secara daring (beranda arsip 2020).",
+     "kutipan": "memulai PENDANAAN ... ajukan PEMBIAYAAN",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "wilayah": {
+     "isi": "Pemilik dana dari berbagai negara dan masyarakat Indonesia sebagai pengguna (halaman Tentang Kami arsip 2019).",
+     "kutipan": "pemilik dana dari berbagai negara dan masyarakat Indonesia",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pembiayaan syariah dengan skema bagi hasil, margin, dan ujroh (disclaimer arsip 2020); jenis usaha syariah menurut daftar OJK.",
+     "kutipan": "Pengguna Dana wajib mempertimbangkan tingkat bagi hasil / margin / ujroh serta biaya - biaya lainnya sesuai dengan kemampuan dalam melunasi pembiayaan.",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_gagal_bayar": {
+     "isi": "Risiko pembiayaan atau gagal bayar sepenuhnya ditanggung pemilik dana; tidak ada mekanisme penagihan atau asuransi yang diuraikan (disclaimer arsip 2020).",
+     "kutipan": "Risiko Pembiayaan atau gagal bayar sepenuhnya tanggungjawab oleh Pemilik Dana.",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_data": {
+     "isi": "Penyelenggara mengakses dan mengelola data pribadi pengguna dengan persetujuan masing-masing pengguna (disclaimer arsip 2020).",
+     "kutipan": "Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemilik Dana dan/atau Pengguna Dana) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "rencana_sdm": {
+     "isi": "Pengurus di halaman tim arsip 2019: Syauki sebagai CEO, Ratih Nuralitha Pratika sebagai CFRO, dan Dr. Endy M. Astiwara di Sharia Advisory Board.",
+     "kutipan": "Ratih Nuralitha Pratika CFRO ... Dr. Endy M. Astiwara memegang gelar Magister Ekonomi Islam",
+     "berkas": "X043__tim.txt",
+     "url": "https://web.archive.org/web/20191020034237/http://www.syarfi.id:80/tim",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Syarfi didirikan pada 4 April 2017 oleh Syauki, Kuseryansyah dan Krisna Satria Gunawan (halaman Tentang Kami arsip 2019).",
+     "kutipan": "Syarfi didirikan pada 4 April 2017 oleh Syauki, Kuseryansyah dan Krisna Satria Gunawan",
+     "berkas": "X043__tentang.txt",
+     "url": "https://web.archive.org/web/20191020034233/http://www.syarfi.id:80/tentang",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor di Sinpasa Commercial Block C 07, Jl. Bulevar Selatan Kav 5, Summarecon Bekasi 17143 (footer situs arsip 2020). Profil companyhouse.id mencatat alamat berbeda di Menara MTH, Jl. MT. Haryono.",
+     "kutipan": "Sinpasa Commercial Block C 07 ... Jl. Bulevar Selatan Kav 5 ... Summarecon Bekasi 17143",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon (+62) 21 8378 2337 dan email salam@syarfi.id (footer situs arsip 2020).",
+     "kutipan": "(+62) 21 8378 2337 ... salam@syarfi.id",
+     "berkas": "X043_pt_syarfi_teknologi_finansial.txt",
+     "url": "https://web.archive.org/web/20200522122958/http://syarfi.id:80/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Tercantum di daftar OJK dengan edisi pertama 15 Mei 2019 (surat S-289/NB.213/2019 tanggal 30 April 2019); tidak lagi tercantum sejak edisi 11 Juni 2020 (terakhir tercantum edisi 27 Mei 2020). Pembaca daftar tidak menemukan pengumuman OJK tentang alasannya.",
+     "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 11 Juni 2020",
+     "berkas": "X043__p2_riwayat_newall.txt",
+     "url": "https://newall.network/cek-pinjol-legal/syarfiteknologifinansial/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "saluran",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "X043_pt_syarfi_teknologi_finansial.txt (beranda 2020 tanpa keterangan saluran selain situs)",
+     "X043__tentang.txt (tidak ada saluran)",
+     "grep X043 \"aplikasi|saluran|mobile\" (tidak ada baris yang menjelaskan saluran)"
+    ],
+    "pendapatan": [
+     "X043__tentang.txt (tidak ada sumber pendapatan)",
+     "X043__tim.txt (tidak ada sumber pendapatan)"
+    ],
+    "biaya": [
+     "grep X043 \"biaya\" (hanya kalimat umum biaya-biaya lainnya, tanpa rincian)"
+    ],
+    "tenor_dan_plafon": [
+     "grep X043 \"tenor|plafon|jangka|bulan\" (tidak ada baris cocok)"
+    ],
+    "pemegang_saham": [
+     "companyhouse.id/syarfi-teknologi-finansial (profil tanpa rincian pemegang saham yang terbaca)",
+     "grep X043 \"pemegang|saham\" (hanya kata pemegang saham umum pada surat CEO)"
+    ],
+    "modal_disetor_aktual": [
+     "grep X043 \"modal|laporan keuangan\" (tidak ada angka modal)",
+     "X043__p2_wb_20191020_investor_2019.txt (halaman Investor 2019 tanpa angka modal atau laporan keuangan)",
+     "arsip syarfi.id (arsip.py daftar, 22 tangkapan 2017 sampai 2025, tidak ada laporan keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "X043_pt_syarfi_teknologi_finansial.txt (label Dana Tersalurkan dan Pengguna Aktif tanpa angka dalam teks yang tersimpan)",
+     "arsip syarfi.id (22 tangkapan, tidak ada halaman penyaluran)"
+    ],
+    "tkb90": [
+     "grep X043 \"TKB\" (tidak ada baris cocok)"
+    ],
+    "sertifikasi": [
+     "grep X043 \"ISO|sertifikasi\" (hanya sertifikat pribadi anggota tim, bukan sertifikasi perusahaan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep X043 \"AFPI|asosiasi\" (tidak ada baris cocok)"
+    ],
+    "mitra_kerja_sama": [
+     "grep X043 \"mitra|bekerja\" (hanya istilah Mitra Lapangan umum, tanpa nama mitra)"
+    ],
+    "laporan_keuangan": [
+     "arsip syarfi.id (arsip.py daftar, 22 tangkapan 2017 sampai 2025, tidak ada laporan keuangan atau PDF)",
+     "X043__p2_wb_20191020_investor_2019.txt (halaman Investor 2019 hanya memuat keunggulan dan produk)",
+     "grep X043 \"laporan|keuangan\" (tidak ada laporan keuangan)"
+    ]
+   },
+   "catatan": "Alamat kantor dari footer situs arsip 2020 (Sinpasa, Bekasi). Profil companyhouse.id mencantumkan alamat berbeda (Menara MTH Lantai 10, Jl. MT. Haryono Kav. 23), sehingga keduanya dicatat dan belum diselesaikan. Dosir X043 memuat dua halaman arsip 2019 (tentang, tim) dan beranda 2020. Pencarian web menemukan newall.network, companyhouse.id, Jobstreet, dan portal OJK. Halaman Investor 2019 (investor) dipakai sebagai konteks produk dan dewan penasihat syariah, tidak sebagai kutipan isian."
+  }
+ ]
+}

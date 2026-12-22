@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-109
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Pebisnis atau pelaku usaha yang membutuhkan modal tambahan.
+
+Calon pelanggan awal: Pebisnis yang mendaftar sebagai peminjam.
+
+Produk: Pinjaman produktif (modal kerja UMKM, Modal Invoice berbasis tagihan pembelian), dan pinjaman tunai tanpa agunan multiguna lewat aplikasi Fazza.
+
+Layanan: Pencairan modal dalam waktu lima hari kerja bagi peminjam.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Produktif (modal usaha).
+
+Sumber pendapatan: Biaya ke peminjam: bunga 15-20% per tahun, provisi, administrasi (plus PPN), biaya akad, denda keterlambatan; contoh pinjaman tunai 30 hari: biaya pencairan 2,5% dan bunga 6,5% dari pokok.
+
+Struktur biaya: Bunga pinjaman berkisar 15-20% per tahun; provisi dapat berupa potongan pencairan, ditentukan saat penilaian risiko (halaman borrow).
+
+Tenor dan plafon: Pinjaman tunai Fazza: tenor 14-360 hari, Rp100.000 s.d Rp100.000.000; pinjaman produktif invoice: tenor 30-120 hari dengan plafon kredit berjangka 1 tahun.
+
+Penanganan gagal bayar: Pinjaman produktif invoice dijamin personal guarantee dan fidusia piutang/inventory 125% dari plafon, tanpa jaminan aset tetap.
+
+Perlindungan data: Tata kelola mengikuti sertifikasi ISO 27001; terdapat halaman Komitmen ISO 27001 dan Kebijakan Privasi.
+
+SDM: Komisaris Utama Wafa Taftazani; Direktur Utama Christian Hanggra; Direktur Marthin Simanjuntak.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

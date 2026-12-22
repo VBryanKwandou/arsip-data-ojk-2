@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-094
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Peminjam individu berpenghasilan tetap yang memiliki KTP dan telepon; ada juga sisi pemberi dana (investor) dengan imbal hasil hingga 14% per tahun.
+
+Calon pelanggan awal: Pemohon wajib memiliki E-KTP, rekening bank atas nama pribadi, dan nomor handphone aktif; limit mulai Rp400.000.
+
+Produk: [kalimat tentang status regulator disamarkan]
+
+Layanan: Pinjaman tunai lewat aplikasi (cair dalam 1 menit, tanpa agunan) dengan alur registrasi, penilaian kredit, persetujuan, pembayaran kembali; layanan pelanggan 24/7 dan layanan pengaduan.
+
+Saluran: Layanan diakses melalui aplikasi resmi [platform]; pengguna diminta tidak percaya penawaran di luar aplikasi resmi.
+
+Wilayah: [platform] disebut produk fintech di Indonesia; kantor pusat, operasional, dan pelayanan pelanggan semuanya di DKI Jakarta (pembatasan wilayah layanan tidak dirinci).
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Pendapatan platform berupa bunga dan komisi partisipasi yang dibebankan ketika peminjam memperoleh pinjaman.
+
+Struktur biaya: Beban usaha tahun buku 2025 (vs 2024, rupiah): gaji dan tunjangan 3.556.690.826 (3.913.289.531); umum dan administrasi 9.034.858.165 (4.668.808.652); pemasaran 99.741.593 (3.211.605); jumlah beban usaha 12.691.290.584 (8.585.309.788); pendapatan jasa pinjam-meminjam 7.027.567.815 (1.390.289.650); rugi usaha (5.663.722.769).
+
+Tenor dan plafon: Simulasi di halaman produk menampilkan rentang jumlah pinjaman dari Rp400.000 sampai Rp10.000.000.
+
+Penanganan gagal bayar: Penilaian kredit (periksa dan verifikasi informasi) sebelum persetujuan, hasil simulasi bergantung analisis kredit dan kebijakan platform; pembayaran tepat waktu memperbaiki catatan/skor kredit; ada kegiatan penagihan (berita "[platform] [nama]"). Asuransi tidak disebut.
+
+Perlindungan data: Platform [platform] memiliki sertifikasi ISO/IEC 27001:2022 untuk sistem manajemen keamanan informasi.
+
+SDM: [nama] ditunjuk sebagai Direktur Utama melalui RUPS pada 25 Januari 2021; [nama] ditunjuk sebagai Direktur melalui RUPS yang sama.
+
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 15.200 saham (nilai nominal Rp1.000.000) = Rp15.200.000.000 pada laporan keuangan 31 Desember 2025 (modal dasar 60.000 saham); tambahan uang muka setoran modal Rp12.733.911.079.
+

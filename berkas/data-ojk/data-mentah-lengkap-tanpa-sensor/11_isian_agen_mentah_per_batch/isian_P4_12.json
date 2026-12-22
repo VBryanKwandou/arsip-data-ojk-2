@@ -1,0 +1,1104 @@
+{
+ "batch": "P4_12",
+ "entitas": [
+  {
+   "kode": "X042",
+   "nama_pt": "PT Solusi Finansial Inklusif Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "segmen": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "produk": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "layanan": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "biaya": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
+     "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
+     "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
+     "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ]
+   },
+   "catatan": "Sumber terbatas: companyhouse (pihak ketiga, hanya alamat dan status), direktori OJK 15 Des 2020 tanpa profil, arsip Wayback 2020 hanya halaman login. Tidak ada isi yang bisa dikutip."
+  },
+  {
+   "kode": "X041",
+   "nama_pt": "PT Solusi Bijak Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "produk": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "layanan": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "biaya": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tenor_dan_plafon": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_data": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
+     "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
+     "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
+     "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+    ]
+   },
+   "catatan": "Sumber terbatas: companyhouse, jobstreet (profil pencari kerja), newall (direktori pihak ketiga). Tidak ada profil bisnis, direksi, atau wilayah yang bisa dikutip."
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "biaya": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S066__live_01.txt, S066__p2_faq.txt",
+     "https://www.bantufazz.id/home dan https://www.bantufazz.id/faq (tidak ada angka atau wilayah)",
+     "periksa.py grep S066 'wilayah|Indonesia|biaya|Direktur|Komisaris|karyawan|Pendapatan' (tidak ada info relevan)",
+     "putaran 2: bantufazz.id/tentang-kami dan /syarat-dan-ketentuan kosong (terlalu pendek)"
+    ]
+   },
+   "catatan": "Sumber hanya situs live (beranda dan FAQ BantuFazz). Tidak ada angka pendapatan, biaya, wilayah, atau direksi yang tersimpan. Isian yang ada tetap kosong."
+  },
+  {
+   "kode": "X022",
+   "nama_pt": "PT Indo Fintek Digital",
+   "fakta": {},
+   "masih_kosong": [
+    "layanan",
+    "wilayah",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "layanan": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "wilayah": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
+     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
+     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
+    ]
+   },
+   "catatan": "Sumber FAQ, kontak, privasi (arsip Wayback), companyhouse, dan OJK. Tidak ada wilayah, layanan, atau rencana yang bisa dikutip. Pencarian putusan pengadilan dicoba (lihat penelusuran)."
+  },
+  {
+   "kode": "G012",
+   "nama_pt": "PT Anantara Digital Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman About Modal Antara (arsip Wayback 19 Juli 2019) mencantumkan Made Adi Wibawa sebagai Komisaris Utama, Ketut Andi Setiawan sebagai Komisaris, O.M. Dana Karseno sebagai Direktur Utama, dan Krisna Sudiro sebagai Direktur.",
+     "kutipan": "Made Adi Wibawa Komisaris Utama ... O.M. Dana Karseno Direktur Utama ... Krisna Sudiro Direktur",
+     "berkas": "G012__menu_page_about.txt",
+     "url": "https://web.archive.org/web/20190719130821/https://modalantara.id/menu/page/about",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G012__menu_page_about.txt, G012__menu_page_faq.txt, G012__menu_page_general_terms_condition.txt, G012__p2_newall_dir.txt",
+     "periksa.py grep G012 'seluruh (wilayah )?Indonesia|wilayah|Provinsi|Jakarta|kota' (tidak ada wilayah layanan)",
+     "cari: \"PT Anantara Digital Indonesia\" putusan pailit (TIDAK ADA HASIL)",
+     "putaran 2: modalantara.id/menu/page/faq tersimpan (891 karakter), tidak memuat isian"
+    ]
+   },
+   "catatan": "Arsip about (Wayback 2019) memuat nama direksi dan komisaris. Wilayah tidak ada di berkas. Pencarian putusan pailit tidak menghasilkan apa pun."
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami kawancicil.co.id (diakses 19 Des 2026) mencantumkan Yoel Setiawan Iskandar sebagai Komisaris, serta Wenny Marlina Siahaan dan Nehru Sanjaya sebagai Direktur.",
+     "kutipan": "Yoel Setiawan Iskandar Komisaris ... Wenny Marlina Siahaan Direktur ... Nehru Sanjaya Direktur",
+     "berkas": "S084__live_05.txt",
+     "url": "https://kawancicil.co.id/about-us/kancil",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "pendapatan": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S084__live_01.txt sampai S084__live_05.txt, S084__laporan_keuangan.txt, S084__r3_dok_lk_1.txt (171 B, tidak ada isi)",
+     "periksa.py grep S084 'seluruh (wilayah )?Indonesia|wilayah|pendapatan|Akta|Komisaris' (tidak ada info wilayah atau pendapatan)",
+     "putaran 2: kawancicil.co.id/about-us tersimpan (sudah dipakai), /faq kosong"
+    ]
+   },
+   "catatan": "Halaman kawancicil.co.id tidak menyebut nama PT di bagian tim, tetapi halaman itu situs resmi KawanCicil dan entitas ini punya aplikasi tersebut. Wilayah dan pendapatan tidak ditemukan di berkas."
+  },
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "biaya": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "tkb90": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S037__live_01.txt sampai S037__live_06.txt, S037__p2_laporan_keuangan.txt, S037__r3_dok_tahunan_1_ocr.txt",
+     "periksa.py grep S037 'Rp [0-9]|Pendapatan|pendapatan|Karyawan|karyawan' (tidak ada pendapatan atau biaya perusahaan)",
+     "putaran 2: amartha.com/faq tersimpan (752 karakter), tidak memuat pendapatan atau biaya"
+    ]
+   },
+   "catatan": "Berkas resmi Amartha (tentang kami, karir, siaran pers, kebijakan privasi, laporan keberlanjutan) tidak memuat pendapatan atau biaya perusahaan PT Amartha Mikro Fintek. Nama komisaris dalam siaran pers milik grup Amartha Financial, bukan PT ini, sehingga ditolak."
+  },
+  {
+   "kode": "G007",
+   "nama_pt": "PT Ringan Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "tkb90": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "mitra_kerja_sama": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "kontak_pengaduan": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: G007__p2_ojk_peng22_cabut.txt, G007__p2_uji_be0f38a0.txt, G007__p2_uji_f03e8d9e.txt",
+     "periksa.py grep G007 'Direktur|Komisaris|Akta|Pegawai|biaya|Biaya' (hanya pengumuman OJK tanpa direksi)",
+     "cari: \"PT Ringan Teknologi Indonesia\" putusan pailit (hanya PDF penelitian akademik, bukan putusan)",
+     "putaran 2: ringan.co.id dan /tentang-kami hanya 104 karakter, tidak memuat isi"
+    ]
+   },
+   "catatan": "Pengumuman OJK PENG-22/PL.02/2025 tersimpan, tetapi hanya memuat aturan pencabutan izin tanpa direksi. Halaman perbandingan produk pihak ketiga tidak dipakai untuk isian biaya. Tidak ada isian kosong inti."
+  },
+  {
+   "kode": "S060",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami danai.id (diakses 19 Des 2026) mencantumkan Adimukyo Mardjikoen sebagai Komisaris, Irianto Gunawan sebagai Direktur Utama, dan Edwin Tanu Teintang sebagai Direktur.",
+     "kutipan": "Adimukyo Mardjikoen Komisaris ... Irianto Gunawan Direktur Utama ... Edwin Tanu Teintang Direktur",
+     "berkas": "S060__live_02.txt",
+     "url": "https://www.danai.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pendapatan": {
+     "isi": "Laporan laba rugi komprehensif tahun 2025 yang dimuat di halaman Tentang Kami danai.id mencatat pendapatan 12.236.508.201 (angka tercantum tanpa satuan di halaman).",
+     "kutipan": "Laporan Laba Rugi Komprehensif Tahun 2025 ... Pendapatan 12.236.508.201",
+     "berkas": "S060__live_02.txt",
+     "url": "https://www.danai.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+     "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+     "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+     "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+     "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+    ]
+   },
+   "catatan": "Isian inti pendapatan diambil dari halaman Tentang Kami resmi (laba rugi 2025). Direksi tercantum di halaman yang sama. Akta pendirian tidak ditemukan di berkas."
+  },
+  {
+   "kode": "X021",
+   "nama_pt": "PT Glotech Prima Vista",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ],
+    "putusan_pengadilan": [
+     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+    ]
+   },
+   "catatan": "Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas."
+  },
+  {
+   "kode": "S044",
+   "nama_pt": "PT Pohon Dana Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman About pohondana.id (diakses 19 Des 2026) mencantumkan Victoria Tahir sebagai Presiden Komisaris, Suwito sebagai Komisaris, dan Fina Valentin sebagai Presiden Direktur.",
+     "kutipan": "Victoria Tahir Presiden Komisaris ... Suwito Komisaris ... Fina Valentin Presiden Direktur",
+     "berkas": "S044__live_02.txt",
+     "url": "https://www.pohondana.id/about",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
+     "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
+     "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
+     "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+    ]
+   },
+   "catatan": "Isian inti sudah lengkap. Nama direksi diambil dari halaman About resmi pohondana.id."
+  },
+  {
+   "kode": "S049",
+   "nama_pt": "PT Mapan Global Reksa",
+   "fakta": {},
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
+     "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
+     "putaran 2: tidak ada unduhan baru"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
+     "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
+     "putaran 2: tidak ada unduhan baru"
+    ],
+    "akta_pendirian": [
+     "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
+     "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
+     "putaran 2: tidak ada unduhan baru"
+    ]
+   },
+   "catatan": "Isian inti lengkap. Halaman tentang dan laporan keuangan sudah ada. Nama direksi dan komisaris tidak tercantum di berkas."
+  }
+ ]
+}

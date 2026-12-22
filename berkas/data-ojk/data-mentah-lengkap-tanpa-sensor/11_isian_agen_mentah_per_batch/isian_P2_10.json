@@ -1,0 +1,357 @@
+{
+ "batch": "P2_10",
+ "entitas": [
+  {
+   "kode": "G022",
+   "nama_pt": "PT Finlink Technology Indonesia",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara fintech lending konvensional dengan aplikasi Rupiah One, terdaftar di OJK dengan surat S-627/NB.213/2018 tanggal 31 Agustus 2018 (tercantum dalam daftar OJK edisi 6 April 2021).",
+     "kutipan": "PT Finlink Technology Indonesia ... S-627/NB.213/2018",
+     "berkas": "G022__p2_ojk_daftar_6apr2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/financial-technology/Documents/PERUSAHAAN%20FINTECH%20LENDING%20BERIZIN%20DAN%20TERDAFTAR%20DI%20OJK%20PER%206%20APRIL%202021.pdf",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    },
+    "riwayat_perusahaan": {
+     "isi": "Tercantum di daftar OJK dengan surat S-627/NB.213/2018 (31 Agustus 2018). Terakhir tercantum di edisi 21 April 2021 dan tidak lagi tercantum sejak edisi 4 Mei 2021. Menurut penelusuran pihak ketiga, pengumuman OJK tentang alasannya tidak ditemukan.",
+     "kutipan": "Terakhir tercantum di edisi 21 April 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya",
+     "berkas": "G022__p2_newall_status.txt",
+     "url": "https://newall.network/cek-pinjol-legal/finlinktechnologyindonesia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "G022_pt_finlink_technology_indonesia.txt (tidak ada informasi wilayah)",
+     "G022__p2_ojk_daftar_6apr2021.txt (hanya nama platform, situs, perusahaan, surat, jenis usaha, sistem operasi)"
+    ],
+    "riwayat_perusahaan": [
+     "G022__p2_cnbc_dicabut_2021.txt (Rupiah One tidak termasuk 7 pinjol yang dicabut tanda terdaftarnya)",
+     "pencarian web: newall.network dan ojk.go.id"
+    ],
+    "tahun_berdiri": [
+     "pencarian web: companyhouse.id dan verif.com (direktori pihak ketiga, tanggal berdiri tidak dipastikan, tidak dipakai)"
+    ]
+   },
+   "catatan": "Domain rupiahone.co.id (dataset dan arsip Wayback 2021) berisi situs berita game dan teknologi, bukan halaman penyelenggara, sehingga tidak dipakai sebagai sumber isian (berkas G022_pt_finlink_technology_indonesia.txt dan G022__privacy_policy.txt). Isian operasional (segmen, produk, layanan, biaya, dll.) tidak punya sumber penyelenggara di disk maupun dari OJK, sehingga dibiarkan kosong. Dokumen OJK hanya memuat identitas dan status daftar."
+  },
+  {
+   "kode": "S080",
+   "nama_pt": "PT Berdayakan Usaha Indonesia",
+   "fakta": {
+    "calon_pelanggan_awal": {
+     "isi": "Pemohon pembiayaan wajib menyerahkan dokumen identitas (KTP untuk perorangan, akta pendirian beserta pengesahan Kemenkumham untuk perusahaan), dokumen perizinan usaha, NPWP dan SPT, serta dokumen underlying pinjaman berupa invoice atau kontrak kerja. Pembiayaan supplier khusus untuk supplier dalam jaringan perdagangan.",
+     "kutipan": "Dokumen Identitas, berupa KTP untuk perorangan ... Dokumen Underlying Pinjaman, yaitu dokumen pembuktian kebutuhan pembiayaan berupa invoice",
+     "berkas": "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt",
+     "url": "https://web.archive.org/web/20200810061703/https://batumbu.id/faq-items/apa-syarat-pengajuan-pembiayaan-di-batumbu/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Layanan pembiayaan supplier hingga Rp2 miliar untuk membantu arus kas, memenuhi pesanan, dan memperluas jangkauan bisnis pemasok (halaman produk, arsip Wayback 16 Juli 2026).",
+     "kutipan": "Dapatkan kemudahan pembiayaan hingga Rp2 miliar dari Batumbu",
+     "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+     "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Bunga pembiayaan mulai dari 15% per tahun (FAQ arsip Agustus 2020). Besarnya bergantung pada tingkat risiko usaha dan profil pengguna, jenis produk, dan jangka waktu pembiayaan.",
+     "kutipan": "Bunga pembiayaan di Batumbu mulai dari 15% per tahun",
+     "berkas": "S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt",
+     "url": "https://web.archive.org/web/20200810061049/https://batumbu.id/faq-items/berapa-bunga-pembiayaan-di-batumbu/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tenor_dan_plafon": {
+     "isi": "Plafon pembiayaan supplier hingga Rp2 miliar. Produk berupa pinjaman jangka pendek dengan suku bunga terjangkau; angka tenor tidak tercantum pada halaman produk (arsip 16 Juli 2026).",
+     "kutipan": "Pinjaman Jangka Pendek dengan Suku Bunga yang Terjangkau ... Dapatkan kemudahan pembiayaan hingga Rp2 miliar",
+     "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+     "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Batumbu didirikan pada tahun 2018 (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "Sejak didirikan pada tahun 2018",
+     "berkas": "S080__p2_live_tentang_kami.txt",
+     "url": "https://batumbu.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Validus Investment Holdings Pte. Ltd. 84.81%; pemegang saham dalam negeri 15.19% (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "Validus Investment Holdings Pte. Ltd. ... 84.81 % ... Pemegang Saham Dalam Negeri ... 15.19 %",
+     "berkas": "S080__p2_live_tentang_kami.txt",
+     "url": "https://batumbu.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Komisaris Utama Manggi Taruna Habir; Presiden Direktur Reza Perazi Armadi (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "Manggi Taruna Habir ... Komisaris Utama ... Reza Perazi Armadi ... Presiden Direktur",
+     "berkas": "S080__p2_live_tentang_kami.txt",
+     "url": "https://batumbu.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Sejak didirikan pada 2018, Batumbu telah mendukung lebih dari 3.500 usaha (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "telah mendukung lebih dari 3.500 usaha",
+     "berkas": "S080__p2_live_tentang_kami.txt",
+     "url": "https://batumbu.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kontak_pengaduan": {
+     "isi": "Telepon (021) 30022706; email pengaduan tersedia di situs (disamarkan pada salinan arsip). Hari operasional Senin sampai Jumat, pukul 08.30 sampai 17.30 WIB.",
+     "kutipan": "Telepon : (021) 30022706",
+     "berkas": "S080__id_produk_kami_pembiayaan_supplier.txt",
+     "url": "https://web.archive.org/web/20260716103646/https://batumbu.id/id/produk-kami/pembiayaan-supplier",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "rencana_data",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S080__id_produk_kami_pembiayaan_supplier.txt (hanya alamat kantor Jakarta Selatan, bukan wilayah layanan)",
+     "S080__p2_live_tentang_kami.txt (tidak ada informasi wilayah layanan)",
+     "S080__faq_items_berapa_bunga_pembiayaan_di_batumbu.txt (tidak ada informasi wilayah)"
+    ],
+    "rencana_data": [
+     "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt (hanya klausul pemanfaatan data pribadi, tidak ada rencana perlindungan data)",
+     "pencarian kata ISO 27001 pada berkas S080 yang tersedia: tidak ditemukan"
+    ],
+    "laporan_keuangan": [
+     "ambil arsip laporan keuangan audit 2022 (web.archive.org, batumbu.id/wp-content/uploads/2023/05/20230502-AUDITED-FS-DEC-22-1.pdf): unduhan gagal, 0 karakter"
+    ],
+    "modal_disetor_aktual": [
+     "S080__p2_live_tentang_kami.txt (tidak tercantum)"
+    ]
+   },
+   "catatan": "Halaman Tentang Kami dan produk diambil langsung pada 19 Des 2026 atau dari arsip Wayback. Berkas sumber lama dari fakta_belum_cocok (S080__r3_hal_1/2/4/5.txt, S080__r3_lk_1.txt) tidak ada di disk, sehingga kutipan lama tidak bisa dicek ulang. Isi lama yang sudah dicocokkan ulang: calon pelanggan, layanan, bunga, pemegang saham, pengurus, kontak. Yang tidak ditemukan sumber barunya dan tidak diisi: rencana ISO 27001 (rencana_data), angka laporan keuangan 2022 (pendapatan, beban, laba, ekuitas), dan riplay resmi (tidak terunduh). Keterangan bunga berasal dari FAQ arsip 2020 dan mungkin tidak berlaku lagi."
+  },
+  {
+   "kode": "S023",
+   "nama_pt": "PT Bursa Akselerasi Indonesia",
+   "fakta": {
+    "biaya": {
+     "isi": "Indofund.id mengenakan biaya admin 3% sampai 5% per pendanaan, hanya berlaku saat pendanaan berhasil didanai. Pendaftaran pemberi maupun penerima dana tidak dikenakan biaya. Total biaya bagi penerima dana tidak melebihi bunga tetap 0,40% per hari (kode etik AFPI).",
+     "kutipan": "Indofund.id hanya mengenakan Biaya admin sebesar 3% - 5% ... tingkat bunga tetap sebesar 0,40% per hari",
+     "berkas": "S023__live_05.txt",
+     "url": "https://indofund.id/tentang-sukubunga",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Per 31 Desember 2022 (laporan keuangan 2022): Komisaris Utama Arwani Pranajaya, Komisaris Marianto, Direktur Utama Ryan Filbert Wijaya, Direktur Fandy Gunawan. Rata-rata karyawan 14 orang (tidak diaudit).",
+     "kutipan": "Arwani Pranajaya ... Marianto ... Ryan Filbert Wijaya ... Fandy Gunawan ... Jumlah rata-rata karyawan Perusahaan",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "alamat_kantor": {
+     "isi": "Kantor pusat di Satrio Tower Lt. 14, Jl. Prof. Dr. Satrio Kav. 1-4 Blok C4 Karet Kuningan, Setiabudi, Jakarta Selatan 12950 (laporan keuangan 2022).",
+     "kutipan": "pusat Perusahaan beralamat di Satrio ... Jl. Prof. Dr. Satrio Kav. 1-4",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan berdasarkan Akta No. 2 tanggal 5 Oktober 2017 di hadapan Notaris Rini Yulianti, S.H. (laporan keuangan 2022).",
+     "kutipan": "Akta No. 2 tanggal 5 Oktober 2017",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Per 31 Desember 2022: PT Digitalisasi Perangkat Indonesia 14.999 saham (99,99%) dan Ryan Filbert Wijaya 1 saham (0,01%) dari modal ditempatkan dan disetor 15.000 saham.",
+     "kutipan": "PT Digitalisasi Perangkat Indonesia 14.999 ... 99,99% ... Ryan Filbert Wijaya 1 ... 0,01%",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor 15.000 saham per 31 Desember 2022 (modal dasar 28.000 saham dengan nilai nominal Rp1.000.000 per saham), menurut laporan keuangan 2022.",
+     "kutipan": "Modal dasar - 28.000 saham ... 15.000 saham pada tanggal ... 31 Desember 2022",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Tahun buku 31 Desember 2022: pendapatan usaha Rp1.774.478.011 (2021: Rp1.100.307.401); beban umum dan administrasi Rp4.642.125.051 (2021: Rp4.050.215.194). Laba rugi lengkap tidak diambil dari potongan yang diperiksa.",
+     "kutipan": "PENDAPATAN USAHA ... 1.774.478.011 ... Umum dan administrasi ... (4.642.125.051 )",
+     "berkas": "S023__p2_lk_s3_2022.txt",
+     "url": "https://indofund-laporan-keuangan.s3.ap-southeast-1.amazonaws.com/2022/laporan-keuangan/20230414_3_laporan_keuangan_laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S023__p2_profil_www.txt dan S023__live_04.txt (memuat TKP lancar 52.22%, macet 35.68%, tetapi nilai persentase berada di baris terpisah sehingga tidak lolos kutipan minimal 15 karakter; total penyaluran tidak ditampilkan)"
+    ],
+    "tkb90": [
+     "S023__live_01.txt sampai S023__live_13.txt (tidak memuat angka TKB90)"
+    ]
+   },
+   "catatan": "Isian rencana_sdm, pemegang_saham, modal_disetor_aktual, dan laporan_keuangan memakai laporan keuangan 2022 (tahun buku 31 Desember 2022), bukan data 2025. Berkas lk2_01 dan lk2_06 yang dipakai di fakta lama tidak ada di disk, jadi angka 2025 lama tidak bisa dicek ulang. Nama direksi dari arsip 2019 (Ryan Filbert, Fanny, Steffen) tidak dipakai karena tidak bisa dibuktikan untuk kondisi terbaru. Biaya dari halaman tentang-sukubunga yang diambil 19 Des 2026 (biaya admin 3%-5%)."
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {
+    "produk": {
+     "isi": "Pinjaman beragunan emas atau perhiasan dengan bunga terjangkau (halaman beranda, diakses 19 Des 2026).",
+     "kutipan": "Dapatkan pinjaman dengan bunga terjangkau dengan agunan emas atau perhiasan Anda",
+     "berkas": "S032__live_01.txt",
+     "url": "https://www.danain.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    },
+    "alamat_kantor": {
+     "isi": "Rukan Kirana Boutique Office Blok D2 No 7-8, Jln. Kirana Avenue II, Kel. Kelapa Gading Timur, Kec. Kelapa Gading, Kota Administrasi Jakarta Utara (halaman beranda, 19 Des 2026).",
+     "kutipan": "Rukan Kirana Boutique Office Blok D2 No 7-8, Jln. Kirana Avenue II",
+     "berkas": "S032__live_01.txt",
+     "url": "https://www.danain.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tahun_berdiri": {
+     "isi": "Beroperasi sejak bulan Juli 2018 (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "beroperasi sejak bulan Juli 2018",
+     "berkas": "S032__p2_live_tentang_kami.txt",
+     "url": "https://www.danain.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Induk perusahaan adalah Serba Mulia Group; profil pemegang saham tercantum PT SMART MULIA (SERBA MULIA GROUP) (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "PT SMART MULIA (SERBA MULIA GROUP)",
+     "berkas": "S032__p2_live_tentang_kami.txt",
+     "url": "https://www.danain.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Per 10 Desember 2026, total penyaluran pendanaan Rp 2.13 T (halaman beranda; angka pemberi dana sejak awal berdiri 3.765 dan pendanaan terlayani 375.828 ada di halaman yang sama).",
+     "kutipan": "Total Penyaluran Pendanaan ... Rp 2.13 T",
+     "berkas": "S032__live_01.txt",
+     "url": "https://www.danain.co.id/beranda",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "pendapatan",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "S032__live_01.txt (tidak ada angka biaya bagi peminjam; angka 8-9% p.a. adalah imbal hasil bagi pendana, bukan biaya)",
+     "https://www.danain.co.id/syarat-dan-ketentuan (S032__p2_live_syarat_dan_ketentuan.txt, tidak memuat biaya)",
+     "https://www.danain.co.id/riplay (S032__p2_live_riplay.txt, halaman 404)"
+    ],
+    "pendapatan": [
+     "https://www.danain.co.id/laporan-keuangan (S032__p2_live_laporan_keuangan.txt, halaman 404)",
+     "pencarian web: laporan keuangan PT Mulia Inovasi Digital (tidak ada PDF danain yang ditemukan)"
+    ],
+    "modal_disetor_aktual": [
+     "S032__p2_live_tentang_kami.txt (tidak tercantum)"
+    ],
+    "tkb90": [
+     "S032__live_01.txt dan S032__p2_live_tentang_kami.txt memuat TKB 30/60/90 dengan nilai 100% tetapi terpecah per baris, tidak memenuhi kutipan minimal"
+    ]
+   },
+   "catatan": "Riplay (danain.co.id/riplay) dan laporan keuangan (danain.co.id/laporan-keuangan) mengembalikan halaman 404 saat diakses 19 Des 2026, sehingga biaya dan pendapatan dibiarkan kosong. Dokumen fakta lama (asuransi_agunan, tenor 120 hari, plafon) berasal dari arsip 2019 dan 2020 yang tidak ada lagi di disk dan tidak dicocokkan ulang. Tanggal izin OJK diambil dari berkas dataset (S-280/NB.213/2018), bukan dari halaman live."
+  },
+  {
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "fakta": {
+    "biaya": {
+     "isi": "Bunga pinjaman tunai maksimal 0,3% per hari; angsuran tunai mulai dari 0,2% per hari sampai maksimal 0,3% per hari. Denda keterlambatan maksimal 0,3% per hari dari pokok yang tertunggak (RIPLAY versi 2.0, tanggal efektif 2 Juni 2026).",
+     "kutipan": "Bunga Maksimal 0,3% per hari ... Maksimal 0,3% per hari dari pokok pinjaman yang tertunggak",
+     "berkas": "S072__live_pdf_05.txt",
+     "url": "https://www.asetku.co.id/static/ASETKU_Riplay_Loan-df78b3ac1078173015c9301b33482f3c.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
+    "rencana_sdm": {
+     "isi": "Chief Executive Officer Kokko V. Cattaka; Chief Technology Officer Zainal Arifin; Chief Financial Officer Steven Hamonangan; Komisaris Ferdinand L.Tobing (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "Kokko V. Cattaka ... Chief Executive Officer ... Zainal Arifin adalah Chief Technology Officer di AsetKu ... Steven Hamonangan",
+     "berkas": "S072__p2_about_live.txt",
+     "url": "https://www.asetku.co.id/aboutUs/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tahun_berdiri": {
+     "isi": "PT Pintar Inovasi Digital (AsetKu) berdiri sejak tahun 2017 sebagai platform LPBBTI (halaman Tentang Kami, diakses 19 Des 2026).",
+     "kutipan": "berdiri sejak tahun 2017",
+     "berkas": "S072__p2_about_live.txt",
+     "url": "https://www.asetku.co.id/aboutUs/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Halaman Tentang Kami mencantumkan PT. Akulaku Silvrr Indonesia pada bagian Pemegang Saham (tanpa persentase kepemilikan pada halaman).",
+     "kutipan": "PT. Akulaku Silvrr Indonesia",
+     "berkas": "S072__p2_about_live.txt",
+     "url": "https://www.asetku.co.id/aboutUs/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Jumlah penerima dana sejak melakukan kegiatan usaha 25.984.833 pengguna dan pemberi dana 196.159 pengguna (halaman beranda, diakses 19 Des 2026). Nilai pendanaan tersalurkan tidak tercantum pada salinan halaman ini.",
+     "kutipan": "Jumlah penerima dana sejak melakukan kegiatan usaha ... 25.984.833 Users ... 196.159 Users",
+     "berkas": "S072__live_01.txt",
+     "url": "https://www.asetku.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "S072__p2_about_live.txt (tidak tercantum)",
+     "S072__live_pdf_05.txt (RIPLAY, tidak memuat modal)"
+    ],
+    "laporan_keuangan": [
+     "S072__p2_about_live.txt memuat tautan Laporan Keuangan, tetapi berkas PDF laporan tidak ada di disk dan tidak diunduh"
+    ],
+    "tkb90": [
+     "S072__lender.txt (arsip 20 April 2024) memuat TKB90 = 100 %, tetapi kutipan terpecah per baris dan arsip sudah lama; tidak dipakai"
+    ],
+    "keanggotaan_asosiasi": [
+     "S072__live_pdf_05.txt menyebut kepatuhan terhadap ketentuan AFPI, tetapi tidak menyatakan keanggotaan; tidak dipakai"
+    ]
+   },
+   "catatan": "Riplay yang dipakai adalah versi 2.0 tanggal efektif 2 Juni 2026 (S072__live_pdf_05.txt). Angka penerima dana 25.984.833 pada halaman beranda live berbeda dari angka lama 25.883.905 di fakta lama, sehingga angka yang dipakai adalah yang sekarang. Pemegang saham dari arsip lama (Akulaku Silvrr dan Martha) hanya tercantum sebagai PT Akulaku Silvrr Indonesia di halaman Tentang Kami tanpa persentase; nama Martha tidak dipakai karena konteksnya tidak jelas. Sumber lama (S072__r3_hal_1.txt, S072__r3_play_1.txt) tidak ada di disk."
+  }
+ ]
+}

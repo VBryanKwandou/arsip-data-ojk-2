@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-064
+
+Deskripsi singkat: Situs [platform] mempertemukan wiraswasta mikro (UMKM) dengan pemberi modal.
+
+Segmen pelanggan: Wiraswasta mikro (UMKM).
+
+Calon pelanggan awal: Target pengguna adalah wiraswasta mikro (UMKM) yang membutuhkan modal usaha (beranda arsip Wayback 9 Agustus 2020).
+
+Produk: Produk pinjaman produktif (menu situs).
+
+Layanan: Menu layanan di situs: pinjaman, pinjaman produktif, dan [platform], dengan pusat bantuan dan FAQ (arsip 9 Agustus 2020).
+
+Saluran: Pengguna mengunduh aplikasi lewat tombol DOWNLOAD APLIKASINYA SEKARANG.
+
+Wilayah: Layanan dapat diakses di seluruh Indonesia.
+
+Jenis pendanaan: [platform] produktif untuk wiraswasta mikro (UMKM).
+
+Sumber pendapatan: (tidak ada data publik)
+
+Struktur biaya: (tidak ada data publik)
+
+Tenor dan plafon: (tidak ada data publik)
+
+Penanganan gagal bayar: Tidak ada rencana mitigasi gagal bayar di halaman; disclaimer menyatakan risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Pinjaman (arsip 2020).
+
+Perlindungan data: Penyelenggara mengakses dan menggunakan data pribadi pengguna hanya dengan persetujuan masing-masing pengguna.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

@@ -1,0 +1,127 @@
+{"batch": "P2_7", "entitas": [
+  {"kode": "S039", "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {
+     "biaya": {"isi": "Halaman simulasi Avantee (arsip situs 6 Des 2025) menampilkan 'Biaya Komisi dll' dan menyatakan biaya tersebut termasuk biaya komisi, biaya admin, dan lain-lain.", "kutipan": "Termasuk biaya Komisi, Biaya Admin, dan lain lain.", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "tenor_dan_plafon": {"isi": "Simulasi pendanaan Avantee menyediakan pilihan jangka waktu 1 sampai 6 bulan (arsip situs 6 Des 2025).", "kutipan": "Jangka Waktu 1 Bulan 2 Bulan 3 Bulan 4 Bulan 5 Bulan 6 Bulan", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "calon_pelanggan_awal": {"isi": "Pemberi dana tidak menyalurkan dana kepada calon penerima dana yang tidak memenuhi syarat POJK; penyelenggara menolak calon yang masih memiliki pendanaan dari 3 perusahaan LPBBTI lain.", "kutipan": "Pemberi Dana tidak akan menyalurkan dana kepada Calon Penerima Dana yang tidak memenuhi syarat ... akan menolak Calon Penerima Dana yang telah dan masih terdapat pendanaan dari 3 (tiga) Perusahaan", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "produk": {"isi": "Avantee menyediakan pendanaan UMKM dengan sistem peer-to-peer.", "kutipan": "Avantee siap menjadi sarana pendanaan UMKM dengan sistem peer-to-peer", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "rencana_gagal_bayar": {"isi": "Halaman menyebut perlindungan asuransi kredit bagi pemberi dana; risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi dana.", "kutipan": "Aman dengan Perlindungan Asuransi Kredit ... Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh Pemberi Dana.", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "rencana_data": {"isi": "Pemrosesan data pribadi dilakukan sesuai prinsip pelindungan data pada UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.", "kutipan": "Tindakan pemrosesan data pribadi dilakukan sesuai dengan dengan prinsip-prinsip pelindungan data", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"},
+     "alamat_kantor": {"isi": "PT Grha Dana Bersama beralamat di ATRIA @ SUDIRMAN Lt 10, Jl Jend. Sudirman Kav 33A, Jakarta 10220 (arsip situs 6 Des 2025).", "kutipan": "ATRIA @ SUDIRMAN Lt 10 Jl Jend. Sudirman Kav 33A Jakarta 10220", "berkas": "S039_pt_grha_dana_bersama.txt", "url": "https://web.archive.org/web/20251206022913/https://avantee.co.id/", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["layanan", "wilayah", "pendapatan", "rencana_sdm"],
+   "penelusuran": {
+     "wilayah": ["S039_pt_grha_dana_bersama.txt (tidak ada cakupan wilayah)", "S039__blog_detail_cara_mengatasi_utang_dan_meningkatkan_.txt (tidak ada cakupan wilayah)"],
+     "pendapatan": ["S039_pt_grha_dana_bersama.txt (hanya biaya komisi dll tanpa sumber pendapatan)", "S039__blog_detail_memahami_risiko_dan_manfaat_investasi_.txt (umum, bukan Avantee)"],
+     "rencana_sdm": ["S039_pt_grha_dana_bersama.txt (tidak ada nama direksi atau komisaris)"],
+     "layanan": ["S039_pt_grha_dana_bersama.txt (tidak ada rincian layanan selain simulasi)"]
+   },
+   "catatan": "Berkas lama r3_hal_1 sampai r3_hal_8 tidak ada di sumber_halaman, jadi kutipan lamanya dibuang. Tidak ada halaman live untuk S039. Kutipan diambil dari dataset_90_30\\entitas\\S039_pt_grha_dana_bersama.txt, yang tidak punya baris Sumber; url memakai baris 'Arsip situs' di berkas itu. Alamat kantor memakai Lt 10 (berkas tersimpan), bukan Lt 16 seperti versi lama."},
+
+  {"kode": "G026", "nama_pt": "PT Serba Digital Teknologi",
+   "fakta": {
+     "produk": {"isi": "Menu Produk di situs (arsip Wayback 14 Agu 2020) hanya menampilkan Pinjaman Usaha.", "kutipan": "Produk Pinjaman Usaha", "berkas": "G026__tambahan_1.txt", "url": "https://web.archive.org/web/20200814001828/https://www.pinjamindo.co.id/", "jenis_sumber": "arsip_wayback"},
+     "riwayat_perusahaan": {"isi": "Pinjamindo (PT Serba Digital Teknologi) terdaftar di OJK dengan surat S-734/NB.213/2019 (20 Desember 2019) dan terakhir tercantum di daftar OJK edisi 2 September 2021; tidak lagi tercantum sejak edisi 8 September 2021. Pengumuman OJK tentang alasannya tidak ditemukan.", "kutipan": "Tidak lagi tercantum di daftar OJK sejak edisi 8 September 2021 ... Kami tidak menemukan pengumuman OJK tentang alasannya", "berkas": "G026__p2_newall.txt", "url": "https://newall.network/cek-pinjol-legal/serbadigitalteknologi/", "jenis_sumber": "direktori_pihak_ketiga"}
+   },
+   "masih_kosong": ["segmen", "calon_pelanggan_awal", "layanan", "wilayah", "pendapatan", "biaya", "tenor_dan_plafon", "rencana_gagal_bayar", "rencana_sdm"],
+   "penelusuran": {
+     "biaya": ["G026__tambahan_1.txt (arsip 2020, hanya beranda tanpa angka biaya)", "G026__p2_newall.txt (tidak ada biaya)"],
+     "tenor_dan_plafon": ["G026__tambahan_1.txt (tidak ada tenor)"],
+     "rencana_gagal_bayar": ["G026__tambahan_1.txt (hanya disclaimer risiko gagal bayar, bukan rencana penagihan atau asuransi)"],
+     "wilayah": ["G026__tambahan_1.txt (alamat Tangerang, bukan cakupan wilayah layanan)"],
+     "rencana_sdm": ["G026__tambahan_1.txt (tidak ada nama pengurus)"]
+   },
+   "catatan": "Penelusuran: satu pencarian web (cari.py) dan satu unduhan newall (direktori pihak ketiga, bukan OJK). Halaman OJK pengumuman pencabutan belum diunduh. Berkas lama r3_hal_2 tidak ada di sumber_halaman. Sumber riwayat yang ada hanya direktori pihak ketiga; alasan berhenti belum diketahui. Situs pinjamindo.co.id tidak diarsipkan di berkas lain."},
+
+  {"kode": "S011", "nama_pt": "PT Gradana Teknoruci Indonesia",
+   "fakta": {
+     "calon_pelanggan_awal": {"isi": "Sudah ada peminjam yang membutuhkan pembiayaan dan sudah diakurasi oleh Gradana (beranda).", "kutipan": "Sudah ada peminjam yang membutuhkan pembiayaan, dan sudah di akurasi oleh Gradana.", "berkas": "S011__live_01.txt", "url": "https://gradana.co.id/beranda", "jenis_sumber": "situs_resmi"},
+     "wilayah": {"isi": "Layanan pembiayaan sewa GraSewa ditujukan untuk kebutuhan sewa rumah atau kantor di wilayah Jabodetabek.", "kutipan": "untuk kebutuhan sewa rumah atau kantor Anda di Jabodetabek", "berkas": "S011__live_03.txt", "url": "https://gradana.co.id/grasewa-grarenov?scrollTo=faq#faqPinjam", "jenis_sumber": "situs_resmi"},
+     "pendapatan": {"isi": "Provisi 3% dipotong dari pencairan (GraSewa dan GraRenov).", "kutipan": "Provisi senilai 3% dipotong dari pencairan.", "berkas": "S011__live_03.txt", "url": "https://gradana.co.id/grasewa-grarenov?scrollTo=faq#faqPinjam", "jenis_sumber": "situs_resmi"},
+     "biaya": {"isi": "Biaya layanan 1x sudah termasuk dalam paket pembiayaan, ditambah biaya Rp10.000 untuk pencairan ke rekening.", "kutipan": "Hanya 1x biaya layanan yang sudah termasuk dalam paket pembiayaan dan biaya Rp. 10.000 untuk pencairan ke rekening Anda.", "berkas": "S011__live_04.txt", "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman", "jenis_sumber": "situs_resmi"},
+     "tenor_dan_plafon": {"isi": "Simulasi pendanaan Gradana menyediakan pilihan tenor 1 sampai 6 bulan.", "kutipan": "Pilih Tenor 1 bulan 2 bulan 3 bulan 4 bulan 5 bulan 6 bulan", "berkas": "S011__live_04.txt", "url": "https://gradana.co.id/beri-pinjaman?scrollTo=faq#faqBeriPinjaman", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["rencana_sdm"],
+   "penelusuran": {
+     "rencana_sdm": ["S011__live_01.txt, live_02.txt, live_03.txt, live_04.txt (tidak ada nama direksi atau komisaris)"]
+   },
+   "catatan": "Kutipan lama GraKarya (provisi dan plafon 70% dari SPK/Invoice/PO) tidak ditemukan persis di berkas live yang tersimpan, jadi dibuang. Halaman beri-pinjaman dan grasewa dipakai sebagai sumber biaya dan tenor."},
+
+  {"kode": "S005", "nama_pt": "PT Indonesia Fintopia Technology",
+   "fakta": {
+     "deskripsi_singkat": {"isi": "Easycash adalah layanan pendanaan bersama berbasis teknologi informasi (LPBBTI) yang berizin dan diawasi OJK, menghubungkan pemberi dana dan penerima dana lewat platform online.", "kutipan": "Sebagai Layanan Pendanaan Bersama Berbasis Teknologi Informasi yang berizin dan diawasi OJK, Easycash menghubungkan Pemberi Dana & Penerima Dana lewat platform online.", "berkas": "S005__live_01.txt", "url": "https://www.easycash.id/", "jenis_sumber": "situs_resmi"},
+     "calon_pelanggan_awal": {"isi": "Persyaratan dasar pengajuan Easycash mencakup dokumen identitas yang sah (KTP), foto diri untuk verifikasi wajah, dan rekening bank atas nama peminjam sendiri (halaman blog resmi Easycash, 2026).", "kutipan": "Pada RIPLAY Umum Easycash, persyaratan dasar pengajuan mencakup dokumen identitas yang sah seperti KTP, foto diri (verifikasi wajah), dan rekening bank atas nama peminjam sendiri.", "berkas": "S005__live_07.txt", "url": "https://www.easycash.id/blog/top-10-ojk-legal-pinjol-yg-gampang-cair-2026", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["pendapatan", "biaya"],
+   "penelusuran": {
+     "pendapatan": ["S005__live_01.txt sampai live_07.txt (hanya kalimat umum 'bunga dan biaya layanan', tanpa angka atau sumber pendapatan)"],
+     "biaya": ["S005__live_01.txt sampai live_07.txt (tidak ada angka biaya admin atau layanan)"]
+   },
+   "catatan": "Kutipan lama dari r3_lk_1 dan r3_hal_4 (RIPLAY 2024, biaya admin 10%) tidak ada di sumber_halaman, jadi tidak dipakai. Biaya Easycash yang tercantum di RIPLAY lama tidak bisa diverifikasi dari berkas tersimpan."},
+
+  {"kode": "S041", "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+     "biaya": {"isi": "Simulasi pinjaman UangMe mencantumkan biaya layanan 0,266% per hari dan biaya keterlambatan 0,199% per hari pada hari ke 1-3.", "kutipan": "Biaya Layanan 0,266% / hari ... Biaya Keterlambatan Hari ke 1-3: 0,199% / hari", "berkas": "S041__live_02.txt", "url": "https://www.uangme.id/borrower", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["calon_pelanggan_awal", "rencana_sdm"],
+   "penelusuran": {
+     "calon_pelanggan_awal": ["S041__live_01.txt sampai live_05.txt (tidak ada daftar syarat pemohon; kutipan lama r3_play_1 tidak ada di sumber_halaman)"],
+     "rencana_sdm": ["S041__live_01.txt sampai live_05.txt (tidak ada nama direksi atau komisaris)"]
+   },
+   "catatan": "Kutipan lama dari r3_play_1 (syarat WNI usia 18 tahun dan suku bunga APR 109.5%) tidak ada di berkas yang tersimpan, jadi dibuang."},
+
+  {"kode": "S015", "nama_pt": "PT Kredifazz Digital Indonesia",
+   "fakta": {
+     "biaya": {"isi": "Biaya administrasi 6% dari total pinjaman dana tunai, dipotong langsung dari jumlah yang akan dikirim ke rekening penerima dana (RIPLAY Umum).", "kutipan": "6% dari total pinjaman dana tunai yang dipotong langsung dari jumlah yang akan dikirim ke rekening Penerima Dana.", "berkas": "S015__live_pdf_01.txt", "url": "https://www.kredifazz.id/docs/id/riplay-kredifazz.pdf", "jenis_sumber": "situs_resmi"},
+     "laporan_keuangan": {"isi": "Laporan keuangan tahunan 2025 (dalam jutaan rupiah): total aset 470.416; jumlah pendapatan 1.059.751; jumlah beban 1.309.297; laba bersih tahun berjalan 26.765.", "kutipan": "Total Aset 470,416 ... Jumlah Pendapatan 1,059,751 ... Jumlah Beban 1,309,297 ... Laba bersih tahun berjalan 26,765", "berkas": "S015__live_pdf_02.txt", "url": "https://www.kredifazz.id/docs/FinancialReporting2025.pdf", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Biaya dari RIPLAY Umum yang tersimpan (live_pdf_01). Kutipan lama dari r3_lk_1, r3_hal_8, lk2_01 tidak ada di sumber_halaman dan dibuang. Pendapatan dan tenor di isian yang sudah ada tidak diubah."},
+
+  {"kode": "S016", "nama_pt": "PT Finansia Aira Teknologi",
+   "fakta": {},
+   "masih_kosong": ["rencana_sdm"],
+   "penelusuran": {
+     "rencana_sdm": ["S016__live_02.txt (hanya heading Direksi dan Dewan Komisaris tanpa nama)", "S016__kontak.txt, S016__live_01.txt sampai live_07.txt, S016__services_faq.txt (tidak ada nama pengurus)"]
+   },
+   "catatan": "Nama direksi dan komisaris dari kutipan lama (r3_hal_1) tidak ada di berkas tersimpan, jadi dibuang. Halaman perusahaan merender nama pengurus lewat skrip sehingga tidak terbaca di teks tersimpan."},
+
+  {"kode": "S038", "nama_pt": "PT Inovasi Terdepan Nusantara",
+   "fakta": {},
+   "masih_kosong": ["wilayah", "pendapatan", "biaya"],
+   "penelusuran": {
+     "wilayah": ["S038__live_01.txt sampai live_08.txt (tidak ada cakupan wilayah)"],
+     "pendapatan": ["S038__live_07.txt (FAQ hanya menyebut judul 'Biaya' tanpa isi)"],
+     "biaya": ["S038__live_01.txt sampai live_08.txt (tidak ada angka biaya)"]
+   },
+   "catatan": "Halaman FAQ dan beranda menampilkan judul topik biaya tanpa isinya, jadi tidak ada kutipan yang bisa dipakai. Gateway privacy dari Wayback (S038__gateway_idn_app_server_agreement_privacy_ios.txt) tidak dipakai karena bukan halaman produk."},
+
+  {"kode": "S083", "nama_pt": "PT Doeku Peduli Indonesia",
+   "fakta": {
+     "biaya": {"isi": "Manfaat ekonomi yang dibebankan maksimal 0,3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan.", "kutipan": "Manfaat ekonomi yang dibebankan maksimal 0.3% flat per hari meliputi bunga dan biaya lain selain denda keterlambatan", "berkas": "S083__live_08.txt", "url": "https://vidno.kreditok.id/pub/protocol?name=productAndServiceInformation", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Kutipan lama dari r3_play_1 (Google Play) tidak ada di sumber_halaman. Biaya dari informasi produk resmi (protokol vidno.kreditok.id). Tidak ada isian kosong lain."},
+
+  {"kode": "S055", "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {},
+   "masih_kosong": ["wilayah"],
+   "penelusuran": {
+     "wilayah": ["S055__live_01.txt sampai live_07.txt, S055__tentanguku.txt, S055__kontakkami.txt (tidak ada cakupan wilayah; alamat kontak Kota Malang bukan cakupan layanan)"]
+   },
+   "catatan": "Tidak ada sumber yang menyebut cakupan wilayah layanan. Angka kinerja dan TKB dari berkas lama (live_02, live_pdf) tidak diisi karena tidak lolos ketentuan tanpa kutipan."},
+
+  {"kode": "S024", "nama_pt": "PT Harapan Fintech Indonesia",
+   "fakta": {},
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Tidak ada isian inti yang kosong untuk entitas ini; isian tambahan belum dikerjakan dalam batch ini."},
+
+  {"kode": "S052", "nama_pt": "PT Sejahtera Sama Kita",
+   "fakta": {},
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Tidak ada isian inti yang kosong untuk entitas ini; isian tambahan belum dikerjakan dalam batch ini."}
+]}

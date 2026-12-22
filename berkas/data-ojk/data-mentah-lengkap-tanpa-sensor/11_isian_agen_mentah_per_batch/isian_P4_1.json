@@ -1,0 +1,552 @@
+{
+ "batch": "P4_1",
+ "entitas": [
+  {
+   "kode": "X035",
+   "nama_pt": "PT Qreditt Indonesia Satu",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi (fintech lending) PT Qreditt Indonesia Satu, platform Qreditt; pengumuman OJK tahun 2017 menyebut pemberian surat tanda bukti terdaftar.",
+     "kutipan": "Otoritas Jasa Keuangan telah memberikan surat tanda bukti terdaftar bagi PT Qreditt Indonesia Satu sebagai penyelenggara layanan pinjam meminjam uang berbasis teknologi informasi",
+     "berkas": "X035__p2_ojk_pengumuman.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/Pemberian-Surat-Tanda-Bukti-Terdaftar-PT-Qreditt-Indonesia-Satu-sebagai-Penyelenggara-Layanan-Pinjam-Meminjam-Uang-.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X035_pt_qreditt_indonesia_satu.txt (tidak ada info segmen; tanpa teks arsip situs)",
+     "X035__p2_direktori_okt2018.txt (hanya nama, situs, nomor tanda, tanggal)",
+     "X035__p2_ojk_pengumuman.txt (hanya pemberian tanda terdaftar)"
+    ],
+    "calon_pelanggan_awal": [
+     "X035_pt_qreditt_indonesia_satu.txt (tidak ada)",
+     "X035__p2_ojk_pengumuman.txt (tidak ada)"
+    ],
+    "layanan": [
+     "X035_pt_qreditt_indonesia_satu.txt (tidak ada)",
+     "X035__p2_direktori_okt2018.txt (tidak ada)"
+    ],
+    "wilayah": [
+     "X035_pt_qreditt_indonesia_satu.txt (tidak ada)",
+     "X035__p2_ojk_pengumuman.txt (tidak ada)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Qreditt Indonesia Satu\" putusan pailit (hasil: hanya pengumuman OJK 2017 dan berita terdaftar; tidak ada putusan)"
+    ],
+    "_umum": [
+     "produk, saluran, jenis_pendanaan, pendapatan, biaya, tenor_dan_plafon, rencana_*: berkas X035 yang ada tidak memuat informasi tersebut (direktori 2018 hanya nama, situs, tanda, tanggal)",
+     "kontak_pengaduan, alamat_kantor, direksi_komisaris, akta_pendirian, laporan_keuangan, pemegang_saham: tidak ada berkas resmi; web situs qreditt.com belum diunduh karena situs sudah tidak aktif di arsip tanpa teks"
+    ]
+   },
+   "catatan": "Status keluar (tanda terdaftar berakhir sebelum izin usaha). Nomor tanda S-5039/NB.111/2017 tercantum di direktori OJK per Oktober 2018 (X035__p2_direktori_okt2018.txt), tidak dijadikan isian. Berkas pengumuman OJK diunduh (ambil.py) dan dipakai untuk deskripsi."
+  },
+  {
+   "kode": "X019",
+   "nama_pt": "PT Evian Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "X019_pt_evian_teknologi_indonesia.txt (teks arsip beranda 2021: tidak ada info pelanggan)",
+     "X019__p2_econopost_optima.txt (berita pembubaran; tidak ada info pelanggan)"
+    ],
+    "wilayah": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada)",
+     "X019__p2_econopost_optima.txt (tidak ada)"
+    ],
+    "pendapatan": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada angka pendapatan)",
+     "X019__p2_econopost_optima.txt (tidak ada)"
+    ],
+    "tenor_dan_plafon": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada)"
+    ],
+    "rencana_gagal_bayar": [
+     "X019_pt_evian_teknologi_indonesia.txt (hanya rumus TKB90, tanpa rencana)",
+     "X019__p2_econopost_optima.txt (tidak ada)"
+    ],
+    "rencana_data": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada)"
+    ],
+    "rencana_sdm": [
+     "X019_pt_evian_teknologi_indonesia.txt (tidak ada)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Evian Teknologi Indonesia\" putusan pailit (hasil: hanya berita pembubaran dan likuidasi 2022 dari theeconopost.com, yang bukan putusan pengadilan)"
+    ],
+    "_umum": [
+     "tahun_berdiri, alamat_kantor, pemegang_saham, direksi_komisaris, akta_pendirian, laporan_keuangan, kontak_pengaduan: berkas X019 yang ada tidak memuat; berita econopost memuat akta risalah RUPS luar biasa (pembubaran) yang bukan akta pendirian, tidak dipakai"
+    ]
+   },
+   "catatan": "Berita econopost (media) memuat pembubaran PT Evian Teknologi Indonesia sejak 13 April 2022 dan likuidasi; ini bukan putusan pengadilan. Isian deskripsi dan riwayat sudah ada."
+  },
+  {
+   "kode": "X024",
+   "nama_pt": "PT Kas Wagon Indonesia",
+   "fakta": {
+    "segmen": {
+     "isi": "Cashwagon menyasar segmen yang kurang terlayani (underserved) di Indonesia dan menyediakan akses keuangan online yang mudah dan cepat (blog Cashwagon, arsip 2020).",
+     "kutipan": "Cashwagon memahami adanya gap atau underserved segment yang ada di Indonesia, maka dari itu Cashwagon hadir untuk menyediakan akses keuangan online yang mudah dan cepat bagi semua orang.",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "layanan": {
+     "isi": "Pengajuan pinjaman dilakukan melalui form yang disediakan Cashwagon di website (blog Cashwagon, arsip 2020).",
+     "kutipan": "Anda cukup mengajukan pinjaman melalui form yang disediakan Cashwagon di website atau",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat perusahaan PT Kas Wagon Indonesia: Oleos 2 Building, Jl. Kebagusan I Kav. 6, Jakarta Selatan, 12520 (halaman kontak blog, arsip 2020).",
+     "kutipan": "Alamat perusahaan\nPT Kas Wagon Indonesia\nOleos 2 Building, Jl. Kebagusan I Kav. 6,\nJakarta Selatan, 12520",
+     "berkas": "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt",
+     "url": "https://web.archive.org/web/20200804195031/https://cashwagon.id/blog/how-to-get-0-interest-loans-from-cashwagon/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "X024_pt_kas_wagon_indonesia.txt (tidak ada informasi wilayah operasi selain alamat)",
+     "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt (tidak ada wilayah layanan)",
+     "X024__p2_ojk_pengumuman_terdaftar.txt (hanya pengumuman terdaftar)"
+    ],
+    "pendapatan": [
+     "X024_pt_kas_wagon_indonesia.txt (tidak ada angka pendapatan)",
+     "X024__p2_ojk_pengumuman_terdaftar.txt (tidak ada)",
+     "cari: \"PT Kas Wagon Indonesia\" laporan keuangan (hasil: EMIS dan Finaton, berbayar atau tanpa angka yang bisa diunduh; tidak diambil)"
+    ],
+    "rencana_gagal_bayar": [
+     "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt (hanya keterangan risiko gagal bayar ditanggung pemberi pinjaman, bukan rencana perusahaan)"
+    ],
+    "rencana_data": [
+     "X024__blog_how_to_get_0_interest_loans_from_cashwagon.txt (tidak ada rencana data)",
+     "X024_pt_kas_wagon_indonesia.txt (tidak ada)"
+    ],
+    "rencana_sdm": [
+     "X024_pt_kas_wagon_indonesia.txt (tidak ada rencana SDM)"
+    ],
+    "putusan_pengadilan": [
+     "cari: \"PT Kas Wagon Indonesia\" putusan pengadilan (hasil: OJK pengumuman terdaftar, EMIS, Finaton, CB Insights; tidak ada putusan)",
+     "cari: \"PT Kas Wagon Indonesia\" putusan pailit (tidak diunduh; hasil pencarian umum tidak memuat putusan)"
+    ],
+    "_umum": [
+     "tahun_berdiri, pemegang_saham, modal_disetor_aktual, kinerja_penyaluran, tkb90, sertifikasi, keanggotaan_asosiasi, mitra_kerja_sama, kontak_pengaduan, laporan_keuangan, direksi_komisaris, akta_pendirian: berkas X024 yang ada (blog 2020, OJK pengumuman, KSP Pangestu, Akulaku) tidak memuat isi tersebut untuk perusahaan ini; daftar direksi di X024_pt_kas_wagon_indonesia.txt tidak punya sumber URL sehingga tidak dikutip"
+    ]
+   },
+   "catatan": "Halaman blog Cashwagon arsip 2020 dipakai sebagai sumber. X024__cara_melihat_kontak_darurat_di_akulaku.txt dan X024__syarat_pinjaman_ksp_pangestu.txt tidak dipakai karena bukan halaman perusahaan ini."
+  },
+  {
+   "kode": "S050",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "wilayah",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S050__live_01.txt (tidak ada info pelanggan)"
+    ],
+    "wilayah": [
+     "S050__live_01.txt (daftar kota hanya jadwal seminar dan sosialisasi 2018, bukan wilayah layanan)"
+    ],
+    "rencana_sdm": [
+     "S050__live_01.txt (tidak ada)"
+    ],
+    "_umum": [
+     "S050__live_01.txt dan S050__tambahan_1.txt tidak memuat direksi, akta, laporan keuangan, sertifikasi, asosiasi, mitra, modal disetor, atau tahun berdiri"
+    ]
+   },
+   "catatan": "Berkas S050 hanya beranda situs (S050__live_01.txt) dan arsip beranda 2018 (S050__tambahan_1.txt). Daftar kota pada beranda hanya jadwal seminar dan sosialisasi (Bandung, Jakarta, Surabaya, 2018), bukan wilayah operasi, sehingga tidak dikutip untuk wilayah."
+  },
+  {
+   "kode": "S062",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S062__live_01.txt (hanya alamat Jakarta Selatan 12520, bukan wilayah layanan)",
+     "S062__live_02.txt (sama)",
+     "S062__p2_tentang.txt (sama)"
+    ],
+    "tenor_dan_plafon": [
+     "S062__live_01.txt, S062__live_02.txt, S062__live_03.txt (tidak ada tenor dan plafon yang bisa dikutip)"
+    ],
+    "rencana_sdm": [
+     "S062__p2_tentang.txt (tidak ada)"
+    ],
+    "_umum": [
+     "S062__live_01.txt, S062__live_02.txt, S062__live_03.txt, S062__p2_tentang.txt tidak memuat direksi, akta, laporan keuangan, sertifikasi, asosiasi, mitra, atau modal disetor"
+    ]
+   },
+   "catatan": "Berkas S062 (beranda, pendanaan, register borrower, tentang) hanya memuat alamat Jakarta Selatan dan ketentuan pinjaman; tidak ada wilayah operasi, tenor, atau data SDM/direksi yang dapat dikutip."
+  },
+  {
+   "kode": "S015",
+   "nama_pt": "PT Kredifazz Digital Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direksi PT Kredifazz Digital Indonesia: Anita (Direktur Utama) dan Joelian Samuel (Direktur). Dewan Komisaris: Umang Rustagi (Komisaris Utama) dan Masa Paskalis Lingga (Komisaris). Data halaman disclosure diakses 2026-12-19; tidak memuat tanggal jabatan.",
+     "kutipan": "Profil Direksi PT Kredifazz Digital Indonesia\nAnita\nDirektur Utama\nLihat Profil\nJoelian Samuel\nDirektur\nLihat Profil\nProfil Dewan Komisaris PT Kredifazz Digital Indonesia\nUmang Rustagi\nKomisaris Utama\nLihat Profil\nMasa Paskalis Lingga\nKomisaris",
+     "berkas": "S015__live_04.txt",
+     "url": "https://www.kredifazz.id/disclosure.html",
+     "jenis_sumber": "situs_resmi"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Nilai penyaluran pendanaan sejak berdiri Rp 103,12 triliun (tertulis Rp 103.12 T); tahun berjalan Rp 19,72 triliun; bulan berjalan Rp 1,91 triliun (statistik situs diakses 2026-12-19).",
+     "kutipan": "Rp 103.12 T\n\nNilai Penyaluran Pendanaan Sejak Berdiri",
+     "berkas": "S015__live_04.txt",
+     "url": "https://www.kredifazz.id/disclosure.html",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S015__live_04.txt (ada judul 'Susunan Pemegang Saham PT Kredifazz Digital Indonesia' tanpa daftar nama di teks)",
+     "S015__live_09.txt (laporan keuangan situs, tidak memuat pemegang saham)"
+    ],
+    "tahun_berdiri": [
+     "S015__live_01.txt, S015__live_03.txt, S015__live_04.txt (tidak ada tahun berdiri)"
+    ],
+    "modal_disetor_aktual": [
+     "S015__live_pdf_02.txt sampai S015__live_pdf_05.txt (tautan laporan keuangan 2022-2025 berisi sedikit teks, tidak memuat modal disetor)"
+    ],
+    "tkb90": [
+     "S015 seluruh berkas: kata TKB90 tidak ditemukan"
+    ],
+    "sertifikasi": [
+     "S015 seluruh berkas: tidak ditemukan sertifikasi (ISO, dsb.)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S015__live_01.txt, S015__live_02.txt, S015__live_03.txt, S015__live_05.txt: hanya tertulis pelaporan data ke OJK dan AFPI, bukan keanggotaan; tidak dikutip"
+    ],
+    "mitra_kerja_sama": [
+     "S015 seluruh berkas: tidak ditemukan daftar mitra"
+    ],
+    "akta_pendirian": [
+     "S015 seluruh berkas: tidak ditemukan akta pendirian atau nomor AHU"
+    ],
+    "_umum": [
+     "cari: tidak dilakukan tambahan karena berkas S015 sudah 20 berkas"
+    ]
+   },
+   "catatan": "Entitas sukses dengan isian inti lengkap. Dua isian tambahan diisi dari halaman disclosure dan statistik situs, bukan dari laporan keuangan."
+  },
+  {
+   "kode": "S016",
+   "nama_pt": "PT Finansia Aira Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "pemegang_saham"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "S016__live_02.txt (tidak ada rencana SDM)"
+    ],
+    "kinerja_penyaluran": [
+     "S016__live_01.txt sampai S016__live_07.txt (tidak ada angka penyaluran)"
+    ],
+    "direksi_komisaris": [
+     "S016__live_02.txt (judul 'Direksi' dan 'Dewan Komisaris' tanpa nama di teks)",
+     "S016__kontak.txt (tidak ada nama)"
+    ],
+    "pemegang_saham": [
+     "S016__live_02.txt (judul 'Pemegang Saham' tanpa nama di teks)"
+    ],
+    "modal_disetor_aktual": [
+     "S016__live_pdf_01.txt sampai S016__live_pdf_06.txt dan S016__r3_dok_lk_1.txt sampai S016__r3_dok_lk_3.txt (tidak memuat modal disetor)"
+    ],
+    "_umum": [
+     "sertifikasi, keanggotaan_asosiasi, mitra_kerja_sama, akta_pendirian: tidak ditemukan di berkas S016"
+    ]
+   },
+   "catatan": "Berkas S016 memuat PDF laporan keuangan 2020-2025 dalam bentuk teks pendek yang tidak memuat modal disetor atau akta. Nama direksi dan komisaris pada halaman perusahaan hanya judul bagian tanpa daftar nama (isi berupa gambar). Alamat Jakarta Selatan dan TKB90 98,05% sudah ada di isian lama."
+  },
+  {
+   "kode": "S083",
+   "nama_pt": "PT Doeku Peduli Indonesia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direksi: Xie Jiarui (Presient Director, tertulis demikian di situs) dan Martwita Hardi (Director). Dewan Komisaris: Imelda Sari Dewi (Presient Commissioner) dan Edwin Hosan (Commissioner). Halaman About tanpa tanggal data; diakses 2026.",
+     "kutipan": "Direksi\nXie Jiarui\nPresient Director\nDireksi\nMartwita Hardi\nDirector\nDewan Komisaris\nImelda Sari Dewi\nPresient Commissioner\nDewan Komisaris\nEdwin Hosan\nCommissioner",
+     "berkas": "S083__live_03.txt",
+     "url": "https://kreditok.id/about/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S083__live_03.txt (tidak ada tahun berdiri)",
+     "S083__faq.txt (tidak ada)"
+    ],
+    "laporan_keuangan": [
+     "S083__p2_laporan_keuangan.txt dan S083__p2_laporan_keuangan_2.txt (hanya tautan daftar laporan 2023-2025 tanpa angka; PDF tidak diunduh)",
+     "S083__live_03.txt (tautan Laporan Keuangan 2023, 2024, 2025 tanpa isi)"
+    ],
+    "modal_disetor_aktual": [
+     "S083 seluruh berkas: tidak ditemukan modal disetor"
+    ],
+    "sertifikasi": [
+     "S083 seluruh berkas: tidak ditemukan sertifikasi"
+    ],
+    "keanggotaan_asosiasi": [
+     "S083 seluruh berkas: tidak ditemukan keanggotaan asosiasi"
+    ],
+    "mitra_kerja_sama": [
+     "S083 seluruh berkas: tidak ditemukan daftar mitra"
+    ],
+    "akta_pendirian": [
+     "S083 seluruh berkas: tidak ditemukan akta pendirian"
+    ]
+   },
+   "catatan": "Nama PT Doeku Peduli Indonesia tercantum di situs S083__live_03.txt sebagai penyelenggara KreditOK. Laporan keuangan 2023-2025 hanya berupa tautan; isinya belum diunduh."
+  },
+  {
+   "kode": "S089",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Dewan Komisaris Boost (halaman Tentang Kami, tanpa tanggal data): Sheyantha Abeykoon (Komisaris Utama) dan Viperi Limiardi (Komisaris, Boost Indonesia).",
+     "kutipan": "Sheyantha Abeykoon\n\nKomisaris Utama ... Viperi Limiardi\n\nKomisaris",
+     "berkas": "S089__live_03.txt",
+     "url": "https://myboost.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S089__live_03.txt (menyebut Akta Pendirian No. 70 tanggal 22 Februari 2016 untuk PT Monetrans Mitra Indonesia, perusahaan lain, DITOLAK)",
+     "S089__live_pdf_01.txt dan S089__live_pdf_02.txt (dokumen ABAC dan whistleblowing milik perusahaan lain, DITOLAK)"
+    ],
+    "tahun_berdiri": [
+     "S089__index_php_contact_us.txt (tanpa tahun berdiri)",
+     "S089__live_01.txt (tanpa tahun berdiri)"
+    ],
+    "modal_disetor_aktual": [
+     "S089 seluruh berkas: tidak ditemukan modal disetor"
+    ],
+    "kinerja_penyaluran": [
+     "S089__live_01.txt sampai S089__live_04.txt (tidak ada angka penyaluran)"
+    ],
+    "tkb90": [
+     "S089 seluruh berkas: kata TKB90 tidak ditemukan"
+    ],
+    "sertifikasi": [
+     "S089 seluruh berkas: tidak ditemukan sertifikasi"
+    ],
+    "laporan_keuangan": [
+     "S089 seluruh berkas: tidak ditemukan laporan keuangan dengan angka"
+    ]
+   },
+   "catatan": "Halaman Boost Indonesia memuat dewan komisaris. Nama PT Creative Mobile Adventure tercantum di halaman kontak arsip dan halaman situs. Dokumen Akta Pendirian No. 70 di S089__live_03.txt milik PT Monetrans Mitra Indonesia, bukan entitas ini, sehingga ditolak. Dokumen Axiata (S089__live_pdf_02.txt) juga ditolak."
+  },
+  {
+   "kode": "S019",
+   "nama_pt": "PT Indosaku Digital Teknologi",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direktur PT Indosaku Digital Teknologi yang menandatangani surat pernyataan direksi atas laporan keuangan per 31 Desember 2024: Yulvina Maulita Napitupulu (Direktur).",
+     "kutipan": "Yulvina Maulita Napitupulu ... Direktur / Director",
+     "berkas": "S019__live_pdf_01_ocr.txt",
+     "url": "https://indosaku.id/assets/laporan%20keuangan/PT_Indosaku_Digital_Teknologi_TB%202024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S019__r3_dok_lk_2.txt dan S019__r3_dok_lk_3.txt (akta notaris dan AHU untuk PT Sens Teknologi Indonesia, nama PT berbeda; DITOLAK menurut aturan nama PT berbeda)",
+     "S019__live_03.txt (menyebut berdiri 2019 sebagai PT Sens Teknologi Indonesia, tanpa nomor akta)"
+    ],
+    "pemegang_saham": [
+     "S019__live_03.txt (judul PEMEGANG SAHAM tanpa nama di teks)",
+     "S019__live_pdf_01_ocr.txt (pemegang saham hanya judul di halaman LK)"
+    ],
+    "tkb90": [
+     "S019__live_0*.txt (tidak ditemukan nilai TKB90 di berkas situs; nilai 100% hanya ada di berkas entitas tanpa URL sumber, tidak dikutip)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S019 seluruh berkas: tidak ditemukan keanggotaan AFPI/AFSI atau asosiasi lain"
+    ]
+   },
+   "catatan": "Nama PT Indosaku Digital Teknologi dipakai dari LK 2024 (OCR). Akta dan LK milik PT Sens Teknologi Indonesia (nama lama) ditolak sesuai aturan nama PT berbeda. Nama Komisaris pada LK tidak terbaca dari OCR."
+  },
+  {
+   "kode": "S024",
+   "nama_pt": "PT Harapan Fintech Indonesia",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Total akumulasi pencairan sejak didirikan Rp 6.543.705.795.530; pencairan tahun berjalan Rp 169.061.718.135 (statistik situs terakhir diperbarui 14 Desember 2026).",
+     "kutipan": "Rp 6.543.705.795.530\nTotal Akumulasi Pencairan Sejak Didirikan",
+     "berkas": "S024__live_01.txt",
+     "url": "https://www.klikkami.co.id/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Direktur Utama PT Harapan Fintech Indonesia: Sally. Komisaris: I Dewa Gde Suthapa (halaman About arsip 2022, tanpa tanggal jabatan).",
+     "kutipan": "Sally, warga negara Indonesia dan berkedudukan di Jakarta menjabat sebagai Direktur Utama di PT. Harapan Fintech Indonesia ... I Dewa Gde Suthapa, warga negara Indonesia dan berkedudukan di Jakarta menjabat sebagai Komisaris di PT. Harapan Fintech Indonesia",
+     "berkas": "S024__about.txt",
+     "url": "https://web.archive.org/web/20220817053346/https://www.klikkami.co.id/about",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S024__live_pdf_01_ocr.txt sampai S024__live_pdf_03_ocr.txt (laporan keuangan dan audit 2023-2025, tanpa nomor akta)",
+     "S024__about.txt dan S024__contact.txt (tanpa akta)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S024 seluruh berkas: tidak ditemukan AFPI/AFSI atau asosiasi lain"
+    ],
+    "mitra_kerja_sama": [
+     "S024__live_01.txt, S024__about.txt (judul 'Mitra Kami' tanpa nama mitra di teks)"
+    ]
+   },
+   "catatan": "Halaman About menyebut pemegang saham CIL 85% dan Komisaris 15%, tetapi isian pemegang_saham sudah ada sehingga tidak diulang. Laporan audit 2023-2025 (OCR) tidak dikutip untuk isian ini karena isian laporan_keuangan sudah ada."
+  }
+ ]
+}

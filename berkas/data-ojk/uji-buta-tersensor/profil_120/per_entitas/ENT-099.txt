@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-099
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Peminjam (borrower) pelaku usaha yang tampil di marketplace dengan data usaha dan lokasi usahanya.
+
+Calon pelanggan awal: Pemberi dana ([produk]) yang memperoleh suku bunga 11,5% sampai 15% flat per tahun.
+
+Produk: [platform] [produk] dengan angsuran pokok dan bunga dari borrower.
+
+Layanan: Marketplace [platform] P2P; saldo angsuran dapat dipakai untuk [platform] kembali.
+
+Saluran: Aplikasi [platform] dapat diunduh.
+
+Wilayah: Mitra PT Esta Dana Ventura menyalurkan pinjaman modal usaha kepada pelaku UMKM di berbagai daerah di Indonesia; cakupan provinsi tidak dirinci di halaman tentang kami.
+
+Jenis pendanaan: Produktif: [platform] kepada pelaku usaha.
+
+Sumber pendapatan: Biaya provisi dan premi perlindungan asuransi pada produk [platform] tertentu, hingga 1% dari nilai [platform].
+
+Struktur biaya: Biaya-biaya (flat per tahun) menurut halaman FAQ arsip 16 Februari 2025: bunga bersih 8-12%, biaya jasa platform 1%, collection fee 10-14%, admin fee 8-10%, training fee 8-13%.
+
+Tenor dan plafon: Tenor [platform] 20 minggu sampai 18 bulan.
+
+Penanganan gagal bayar: Besaran suku bunga peminjam ditentukan [platform] berdasarkan Credit Score hasil analisis risiko dan kelayakan.
+
+Perlindungan data: Penyelenggara menggunakan data pribadi pengguna setelah memperoleh persetujuan pengguna.
+
+SDM: Dewan Komisaris: [nama] (lahir 1977). Direksi: [nama] (Direktur Utama, lahir 1991, berdomisili di Jakarta Barat) dan TH [nama] (Direktur Operasional, lahir 1978). Jumlah karyawan tidak disebut.
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

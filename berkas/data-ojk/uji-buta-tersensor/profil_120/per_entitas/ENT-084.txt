@@ -1,0 +1,32 @@
+Ringkasan ide usaha ENT-084
+
+Deskripsi singkat: [kalimat tentang status regulator disamarkan]
+
+Segmen pelanggan: Warga negara Indonesia berusia 21 tahun ke atas dengan penghasilan stabil.
+
+Calon pelanggan awal: (tidak ada data publik)
+
+Produk: [nama] di aplikasi [platform], pinjaman hingga Rp9.000.000.
+
+Layanan: Perusahaan menyediakan layanan interfacing sebagai penghubung pemberi dan peminjam; pengisian data dan pengajuan hanya lewat aplikasi Android [platform] di Google Play dengan verifikasi 3 langkah.
+
+Saluran: Platform daring (aplikasi dan/atau situs).
+
+Wilayah: (tidak ada data publik)
+
+Jenis pendanaan: Konvensional
+
+Sumber pendapatan: Bunga mulai 0.1% hingga 0.3% per hari, ditambah biaya depan (E-KYC, tanda tangan digital, SMS, pengecekan kredit scoring); simulasi Rp5.000.000 tenor 60 hari: total bunga dan biaya Rp2.415.643.
+
+Struktur biaya: Biaya di depan terdiri dari biaya E-KYC, tanda tangan digital, SMS, dan pengecekan kredit scoring (nominal tidak tertulis).
+
+Tenor dan plafon: Plafon hingga Rp9.000.000, tenor 60 hari.
+
+Penanganan gagal bayar: Risiko kredit/gagal bayar ditanggung sepenuhnya pemberi pinjaman; ada pengecekan kredit scoring di biaya depan; pembayaran hanya lewat [nama] atas nama peminjam.
+
+Perlindungan data: Pengguna memberi persetujuan sebelum penyelenggara mengakses dan mengelola data pribadi, dengan pemberitahuan tujuan, batasan, dan mekanisme.
+
+SDM: (tidak ada data publik)
+
+Modal disetor (laporan keuangan): (tidak ada data publik)
+

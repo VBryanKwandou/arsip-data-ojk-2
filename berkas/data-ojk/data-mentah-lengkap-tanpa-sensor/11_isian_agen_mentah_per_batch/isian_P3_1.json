@@ -1,0 +1,892 @@
+{
+ "batch": "P3_1",
+ "entitas": [
+  {
+   "kode": "G024",
+   "nama_pt": "PT Teknologi Finansial Asia",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Direktori pihak ketiga Newall Network mencatat PiNBee (PT Teknologi Finansial Asia) dengan nomor surat S-727/NB.213/2019 tanggal 20 Desember 2019, jenis bisnis konvensional. Pencabutan dan status akhir tidak tercantum di kutipan ini.",
+     "kutipan": "Lender name PiNBee Company PT Teknologi Finansial Asia Status in that edition Registered Letter number and date S-727/NB.213/2019, 20 December 2019",
+     "berkas": "G024__p2_direktori_newall.txt",
+     "url": "https://newall.network/en/check-lender/teknologifinansialasia/",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "deskripsi_singkat": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "deskripsi_singkat: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "segmen": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "segmen: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "calon_pelanggan_awal": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "calon_pelanggan_awal: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "produk": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "produk: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "layanan": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "layanan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "wilayah": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "wilayah: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pendapatan": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "biaya": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "biaya: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tenor_dan_plafon": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "tenor_dan_plafon: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "rencana_gagal_bayar: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_data": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "rencana_data: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_sdm": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "alamat_kantor": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "alamat_kantor: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kontak_pengaduan": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "kontak_pengaduan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+     "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+     "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Halaman about_us (arsip 2011, tfa.co.id) berisi profil PT Teleforindo Asia yang bergerak di VSAT, bukan PiNBee. Halaman itu ditolak sebagai sumber. Domain tfa.co.id kemungkinan dimiliki pihak lain. Situs resmi PiNBee tidak ditemukan di berkas yang tersimpan."
+  },
+  {
+   "kode": "G023",
+   "nama_pt": "PT Digital Yinshan Technology",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Dokumen OJK (direktori penyelenggara fintech lending per 4 Mei 2021) mencatat pembatalan tanda bukti terdaftar PT Digital Yinshan Technology (LadangModal) karena penyelenggara mengembalikan tanda terdaftar. Daftar pembatalan memuat delapan penyelenggara.",
+     "kutipan": "karena penyelenggara tersebut mengembalikan tanda terdaftar, yaitu PT Arga Berkah Sejahtera, PT Berkah Kelola Dana, PT Danon Digital Nusantara, PT Mitra Pendanaan Mandiri, PT Amanah Karyananta Nusantara, PT Digilend Mobile Nusantara, PT Digital Yinshan Technology",
+     "berkas": "G023__p2_ojk_direktori_4mei2021.txt",
+     "url": "https://ojk.go.id/id/kanal/iknb/data-dan-statistik/direktori/fintech/Pages/Penyelenggara-Fintech-Lending-Berizin-di-OJK-per-4-Mei-2021.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "biaya": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "biaya: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tenor_dan_plafon": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "tenor_dan_plafon: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_sdm": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "alamat_kantor": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "alamat_kantor: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas G023 (2): G023__p2_ojk_direktori_4mei2021.txt dicari 'dicabut|dibatalkan|alamat|pengaduan|Ladang|Yinshan': hanya daftar OJK umum dan daftar pembatalan (sudah dikutip)",
+     "arsip_situs www.ladangmodal.com (Wayback 2020-08-09) tercatat di daftar tetapi belum diambil dalam sesi ini",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Tanda terdaftar S-443/NB.213/2019 tercatat 2019-08-07 (dari berkas penugasan). Arsip situs www.ladangmodal.com (Wayback 2020-08-09) belum diambil dalam sesi ini."
+  },
+  {
+   "kode": "G020",
+   "nama_pt": "PT Digital Tunai Kita",
+   "fakta": {
+    "riwayat_perusahaan": {
+     "isi": "Menurut berita Bisnis.com (4 November 2021), tanda bukti terdaftar PT Digital Tunai Kita (TunaiKita) dibatalkan. OJK menyebut penyebabnya adalah ketidakmampuan penyelenggara meneruskan kegiatan operasional.",
+     "kutipan": "Tanda bukti terdaftar dua platform, yaitu PT Digital Tunai Kita (TunaiKita - tunaikita.com) dan PT Kapital Boost Indonesia (KAPITALBOOST - kapitalboost.co.id) dibatalkan",
+     "berkas": "G020__p2_media_bisnis_2021.txt",
+     "url": "https://finansial.bisnis.com/read/20211104/563/1462226/dua-pinjol-dicabut-daftar-fintech-p2p-lending-resmi-jadi-104-platform",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "biaya",
+    "rencana_sdm",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "biaya: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_sdm": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "alamat_kantor": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "alamat_kantor: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kontak_pengaduan": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "kontak_pengaduan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas G020 (7): cari 'Digital Tunai|Tunaikita|TunaiKita' -> hanya en_about (2018) dan berita Bisnis.com (sudah dikutip)",
+     "G020__kontak_backup.txt (arsip 2020-06-07) dibaca: hanya menu layanan pengaduan tanpa nomor atau email, tidak dikutip",
+     "G020__p2_ojk_batal5.txt dibaca: pembatalan 5 penyelenggara tahun 2018, tidak memuat PT Digital Tunai Kita",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Penyebab 'ketidakmampuan meneruskan operasional' dan tanggal pembatalan hanya dari berita media; surat OJK asli tidak tersimpan."
+  },
+  {
+   "kode": "G015",
+   "nama_pt": "PT PAM Finansial Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "biaya",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "biaya": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "biaya: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas G015 (10): cari 'biaya|bunga|admin|fee|provisi' -> hanya kalimat suku bunga di about_us, tidak ada struktur biaya",
+     "G015__p2 'Transparansi Laporan Keuangan KONTANKU' hanya judul tautan tanpa angka",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Halaman about_us (arsip 2021) hanya memuat tim dan misi. Tidak ada berkas OJK yang memuat pembatalan PT ini, meskipun status penugasan menyebut hilang dari Direktori OJK pada 2021-07-27."
+  },
+  {
+   "kode": "S004",
+   "nama_pt": "PT Duha Madani Syariah",
+   "fakta": {
+    "produk": {
+     "isi": "Berita Republika: Duha Syariah tidak memberikan pinjaman tunai. Jenis pembiayaan yang ditawarkan adalah pembiayaan multiguna untuk pembelian barang atau jasa, pembiayaan perjalanan umroh-wisata halal, dan pembiayaan produktif.",
+     "kutipan": "Adapun jenis pembiayaan yang ditawarkan yaitu pembiayaan multiguna untuk pembelian barang atau jasa, pembiayaan perjalanan umroh- wisata halal, dan pembiayaan produktif.",
+     "berkas": "S004__p2_uji_e999fd67.txt",
+     "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba",
+     "jenis_sumber": "media"
+    },
+    "layanan": {
+     "isi": "Berita Republika: Duha Syariah menawarkan layanan pembiayaan daring berdasarkan prinsip syariah.",
+     "kutipan": "Duha Syariah menawarkan layanan pembiayaan daring berdasarkan prinsip syariah.",
+     "berkas": "S004__p2_uji_e999fd67.txt",
+     "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "pendapatan",
+    "tenor_dan_plafon",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tenor_dan_plafon": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "tenor_dan_plafon: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_sdm": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "alamat_kantor": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "alamat_kantor: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S004 (6): cari 'didirikan|berdiri|pemegang saham|modal disetor|alamat kantor|penyaluran|AFPI|asosiasi' -> tidak ada hasil relevan untuk PT ini",
+     "cari 'tenor|plafon|jangka waktu' -> hanya plafon pembiayaan umum di berita Republika, tanpa angka tenor",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Sumber produk dan layanan adalah berita media (republika.co.id), bukan situs resmi. Pada berita itu tidak ada angka tenor atau plafon."
+  },
+  {
+   "kode": "S041",
+   "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+    "sertifikasi": {
+     "isi": "Halaman blog uangme.id (arsip Wayback 7 Agustus 2026) menyatakan 'Perlindungan data bersertifikat ISO 27001'.",
+     "kutipan": "Perlindungan data bersertifikat ISO 27001",
+     "berkas": "S041__explore_blog_detail_cara_cek_data_mahasiswa_pddikt.txt",
+     "url": "https://web.archive.org/web/20260807154505/https://www.uangme.id/explore/blog/detail/cara-cek-data-mahasiswa-pddikti",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "calon_pelanggan_awal: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_sdm": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S041 (10): cari 'TKB|ISO|sertifikasi|karyawan|calon peminjam' -> hanya ISO 27001 (sudah dikutip)",
+     "S041__explore_about_financial_report.txt: daftar nama file Laporan Keuangan 2020-2024 tanpa isi angka, PDF tidak tersimpan",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Halaman explore_about_financial_report menampilkan nama file Laporan Keuangan 2020-2024 tanpa isi angka. PDF-nya tidak tersimpan, jadi tidak dikutip."
+  },
+  {
+   "kode": "S010",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "fakta": {
+    "deskripsi_singkat": {
+     "isi": "Situs resmi Danamas menyatakan bahwa Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
+     "kutipan": "Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
+     "berkas": "S010__live_01.txt",
+     "url": "https://danamas.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "rencana_gagal_bayar",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "berkas S010 (31): cari 'wilayah|pendapatan|gagal bayar' -> hanya penjelasan umum gagal bayar, tanpa data wilayah atau pendapatan",
+     "S010__live_pdf_01.txt (Pernyataan Keuangan 2025, danamas.co.id) dibaca: tahun buku 2025 dan 2024, kolom total aset tidak jelas",
+     "wilayah: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pendapatan": [
+     "berkas S010 (31): cari 'wilayah|pendapatan|gagal bayar' -> hanya penjelasan umum gagal bayar, tanpa data wilayah atau pendapatan",
+     "S010__live_pdf_01.txt (Pernyataan Keuangan 2025, danamas.co.id) dibaca: tahun buku 2025 dan 2024, kolom total aset tidak jelas",
+     "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "rencana_gagal_bayar": [
+     "berkas S010 (31): cari 'wilayah|pendapatan|gagal bayar' -> hanya penjelasan umum gagal bayar, tanpa data wilayah atau pendapatan",
+     "S010__live_pdf_01.txt (Pernyataan Keuangan 2025, danamas.co.id) dibaca: tahun buku 2025 dan 2024, kolom total aset tidak jelas",
+     "rencana_gagal_bayar: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S010 (31): cari 'wilayah|pendapatan|gagal bayar' -> hanya penjelasan umum gagal bayar, tanpa data wilayah atau pendapatan",
+     "S010__live_pdf_01.txt (Pernyataan Keuangan 2025, danamas.co.id) dibaca: tahun buku 2025 dan 2024, kolom total aset tidak jelas",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Pernyataan Keuangan 2025 (danamas.co.id, S010__live_pdf_01.txt) memuat tahun buku 31 Desember 2025 dan 2024. Namun kolom total aset (669.315.870.400 dan 667.525.886.699) tidak jelas urutannya dari teks, jadi tidak dikutip. Laporan tahunan 2020 (S010__r3_dok_tahunan_2.txt) belum diperiksa angkanya."
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "fakta": {
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan tahun buku 31 Desember 2024 (dalam jutaan rupiah) menurut PDF Samir: total aset 23.259, jumlah penghasilan 132.381, dan jumlah beban (137.803).",
+     "kutipan": "Total Aset / Total Assets 23.259 ... Jumlah Penghasilan / Amount of income 132.381 ... Jumlah Beban / Amount of expense (137.803)",
+     "berkas": "S029__live_pdf_02.txt",
+     "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2024_lengkap.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "rencana_sdm: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tahun_berdiri": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas S029 (19): cari 'Tersertifikasi|AFPI' -> 'Tersertifikasi dengan' tanpa nama sertifikasi, tidak dikutip",
+     "S029__live_pdf_01.txt (Laporan Keuangan 2023) tersimpan, tahun 2024 dipilih karena lebih baru",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Laporan keuangan 2024 dipilih sebagai versi yang lebih kuat dari 2023 (S029__live_pdf_01.txt, total aset 28.565). Label 'Tersertifikasi dengan' di beranda tidak menyebut nama sertifikasi, jadi tidak dikutip."
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "Beranda akseleran.co.id saat diakses (19 Desember 2026) menampilkan label 'TKB 90' dengan nilai 0%. Periode dan definisi nilai tidak tercantum pada kutipan.",
+     "kutipan": "Daftar TKB 90 0% Peluang Pendanaan yang Sedang Berlangsung",
+     "berkas": "S030__live_01.txt",
+     "url": "https://www.akseleran.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "pemegang_saham": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "keanggotaan_asosiasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+     "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+     "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Nilai TKB 90 0% hanya tampilan beranda saat diakses, jadi perlu dibaca hati-hati. S030__live_13.txt menyebut FDC didirikan AFPI, itu bukan Akseleran, tidak dikutip."
+  },
+  {
+   "kode": "S089",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "sertifikasi": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S089 (8): cari 'didirikan|berdiri|tahun' -> PT Creative Mobile Adventure tanpa tahun pendirian",
+     "S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai",
+     "S089__live_03.txt daftar Laporan Keuangan 2020-2025 hanya judul tautan tanpa angka",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "S089__live_03.txt baris 65-70 memuat Boost Holding dan PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai. Daftar Laporan Keuangan 2020-2025 hanya judul tautan."
+  },
+  {
+   "kode": "S018",
+   "nama_pt": "PT Fintech Bina Bangsa",
+   "fakta": {},
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "berkas S018 (11): cari 'didirikan|berdiri' -> hanya induk PT Akasia Mas Investama (2016), tidak dipakai",
+     "S018 'Laporan keuangan tahunan Edufund' hanya judul tautan tanpa angka",
+     "cari 'TKB ?90|tingkat' -> tidak ada hasil",
+     "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "modal_disetor_aktual": [
+     "berkas S018 (11): cari 'didirikan|berdiri' -> hanya induk PT Akasia Mas Investama (2016), tidak dipakai",
+     "S018 'Laporan keuangan tahunan Edufund' hanya judul tautan tanpa angka",
+     "cari 'TKB ?90|tingkat' -> tidak ada hasil",
+     "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "kinerja_penyaluran": [
+     "berkas S018 (11): cari 'didirikan|berdiri' -> hanya induk PT Akasia Mas Investama (2016), tidak dipakai",
+     "S018 'Laporan keuangan tahunan Edufund' hanya judul tautan tanpa angka",
+     "cari 'TKB ?90|tingkat' -> tidak ada hasil",
+     "kinerja_penyaluran: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "tkb90": [
+     "berkas S018 (11): cari 'didirikan|berdiri' -> hanya induk PT Akasia Mas Investama (2016), tidak dipakai",
+     "S018 'Laporan keuangan tahunan Edufund' hanya judul tautan tanpa angka",
+     "cari 'TKB ?90|tingkat' -> tidak ada hasil",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "laporan_keuangan": [
+     "berkas S018 (11): cari 'didirikan|berdiri' -> hanya induk PT Akasia Mas Investama (2016), tidak dipakai",
+     "S018 'Laporan keuangan tahunan Edufund' hanya judul tautan tanpa angka",
+     "cari 'TKB ?90|tingkat' -> tidak ada hasil",
+     "laporan_keuangan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "S018__live_03.txt 'didirikan pada tahun 2016' tentang induk PT Akasia Mas Investama, tidak dipakai untuk tahun berdiri PT Fintech Bina Bangsa."
+  },
+  {
+   "kode": "S074",
+   "nama_pt": "PT Lumbung Dana Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "berkas S074 (13): cari 'TKB ?90' -> tidak ada hasil",
+     "cari 'mitra|kerja sama' -> hanya kalimat umum tanpa nama mitra, tidak dikutip",
+     "S074__live_04.txt 'Klik untuk melihat laporan keuangan' hanya tautan tanpa angka",
+     "tkb90: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ],
+    "mitra_kerja_sama": [
+     "berkas S074 (13): cari 'TKB ?90' -> tidak ada hasil",
+     "cari 'mitra|kerja sama' -> hanya kalimat umum tanpa nama mitra, tidak dikutip",
+     "S074__live_04.txt 'Klik untuk melihat laporan keuangan' hanya tautan tanpa angka",
+     "mitra_kerja_sama: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+    ]
+   },
+   "catatan": "Arsip situs kosong. Sertifikasi ISO dan keanggotaan AFPI sudah ada di isian_sudah_ada, jadi tidak diulang."
+  }
+ ]
+}

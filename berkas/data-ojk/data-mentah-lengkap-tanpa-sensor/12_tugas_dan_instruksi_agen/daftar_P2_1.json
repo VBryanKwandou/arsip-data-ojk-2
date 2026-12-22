@@ -1,0 +1,1038 @@
+{
+ "batch": "P2_1",
+ "entitas": [
+  {
+   "kode": "S074",
+   "label": "sukses",
+   "nama_pt": "PT Lumbung Dana Indonesia",
+   "aplikasi": "RpDana",
+   "situs": "http://rpdana.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "deskripsi_singkat",
+     "isi": "RpDana adalah platform P2P lending yang menyediakan pinjaman tanpa agunan dengan pembayaran angsuran; dapat diakses seluruh pengguna aplikasi di Android dan iOS.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^RpDana adalah platform peer to peer"
+     ]
+    },
+    {
+     "isian": "segmen",
+     "isi": "Perorangan (WNI, usia di atas 18 tahun dan/atau punya KTP) berpenghasilan minimal Rp4.000.000; komitmen inklusi keuangan juga mencakup UMKM dan individu yang belum terjangkau perbankan.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^Perorangan dengan usia di atas 18 tahun",
+      "^Memiliki penghasilan minimal"
+     ]
+    },
+    {
+     "isian": "calon_pelanggan_awal",
+     "isi": "Persyaratan peminjam: WNI, berdomisili Indonesia, memiliki e-KTP asli, email pribadi, penghasilan minimal Rp4.000.000.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^Warga Negara Indonesia \\(WNI\\)",
+      "^Berdomisili wilayah Indonesia",
+      "^Memiliki bukti identitas asli berupa e-KTP",
+      "^Memiliki penghasilan minimal"
+     ]
+    },
+    {
+     "isian": "produk",
+     "isi": "Pinjaman tanpa agunan/jaminan fisik cukup dengan KTP, limit hingga Rp45.000.000, dengan angsuran; tenor 30-180 hari.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^Dapatkan pinjaman hingga Rp45\\.000\\.000",
+      "^Ajukan pinjaman dengan mudah cukup menggunakan KTP"
+     ]
+    },
+    {
+     "isian": "layanan",
+     "isi": "Pengajuan lewat aplikasi (unduh, verifikasi nomor telepon, unggah e-KTP, verifikasi wajah, info rekening); dana cair sekitar 5 menit setelah disetujui; layanan pelanggan 021-31161588, Senin-Minggu 08.00-18.00 WIB, email cs@rpdana.co.id.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^Pengajuan diproses dengan cepat",
+      "^021-31161588",
+      "^cs@rpdana\\.co\\.id",
+      "^08\\.00.18\\.00 WIB"
+     ]
+    },
+    {
+     "isian": "wilayah",
+     "isi": "Peminjam harus berdomisili di wilayah Indonesia (cakupan provinsi tidak dirinci).",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^Berdomisili wilayah Indonesia"
+     ]
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Bunga pinjaman maksimal 0,3% per hari; bunga keterlambatan maksimal 0,2% per hari (tidak melebihi 100% pokok); biaya eSign/pihak ketiga diinformasikan di aplikasi. \"Manfaat\" per pokok Rp1.000.000: Rp90.000 (30 hari), Rp180.000 (60), Rp270.000 (90), Rp360.000 (120), Rp450.000 (150), Rp540.000 (180).",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^IDR 540\\.000,-",
+      "^Bunga pinjaman maksimal 0,3% per hari",
+      "^Bunga keterlambatan maksimal 0,2% per hari",
+      "^Biaya eSign dan/atau biaya pihak ketiga"
+     ]
+    },
+    {
+     "isian": "biaya",
+     "isi": "Laporan laba rugi tahun buku 2025 (rupiah, 2025 vs 2024): pendapatan 83.709.353.062 (30.281.239.191); beban pokok pendapatan 49.116.321.508 (21.213.483.380); beban administrasi dan umum 28.504.533.004 (8.694.773.218); laba usaha 6.088.498.550 (372.982.593); beban cadangan kerugian piutang 165.316.628 pada 2025.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_pdf_06.txt",
+     "url_lama": "",
+     "pola": [
+      "^PENDAPATAN$",
+      "^83\\.709\\.353\\.062",
+      "^30\\.281\\.239\\.191",
+      "^BEBAN POKOK PENDAPATAN",
+      "^\\(49\\.116\\.321\\.508\\)",
+      "^\\(21\\.213\\.483\\.380\\)",
+      "^Beban administrasi dan umum",
+      "^\\(28\\.504\\.533\\.004\\)",
+      "^\\(8\\.694\\.773\\.218\\)",
+      "^Beban cadangan kerugian piutang",
+      "^\\(165\\.316\\.628\\)"
+     ]
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Tenor 30, 60, 90, 120, 150, dan 180 hari (30 dan 60 hari dengan cicilan rata tiap 15 hari); limit hingga Rp45.000.000.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^RpDana menyediakan pilihan tenor 30, 60, 90, 120, 150, dan 180 hari"
+     ]
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Verifikasi data (e-KTP, verifikasi wajah, rekening) untuk penilaian; RpDana berhak menolak pengajuan jika hasil verifikasi tidak sesuai; keterlambatan tercatat di SLIK OJK; risiko gagal bayar ditanggung pemberi pinjaman (tidak ada asuransi/penagihan yang dirinci).",
+     "kutipan": "",
+     "berkas_lama": "S074__live_02.txt",
+     "url_lama": "",
+     "pola": [
+      "^Isi informasi diri Anda, unggah foto e-KTP",
+      "^RpDana berhak menolak pengajuan pinjaman",
+      "^Jika kewajiban pelunasan tidak dipenuhi, pengguna akan tercatat pada SLIK OJK"
+     ]
+    },
+    {
+     "isian": "rencana_data",
+     "isi": "Penyelenggara mengakses, menyimpan, dan memproses data pribadi pengguna hanya dengan persetujuan masing-masing pengguna; transaksi melalui escrow account dan virtual account.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^Penyelenggara dengan persetujuan dari masing-masing Pengguna \\(Pemberi Pinjaman"
+     ]
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Komisaris: Rico Rustombi (Komisaris Utama, pendiri), Soeko Teguh Jektiadji (Co-Founder & Komisaris). Direksi: Yoga Mahesa (Presiden Direktur), Victor Laoh (Direktur). Jumlah karyawan tidak disebut.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_04.txt",
+     "url_lama": "",
+     "pola": [
+      "^Dewan Komisaris$",
+      "^Rico Rustombi$",
+      "^Soeko Teguh Jektiadji$",
+      "^Dewan Direksi$",
+      "^Yoga Mahesa$",
+      "^Victor Laoh$"
+     ]
+    },
+    {
+     "isian": "modal_disetor_aktual",
+     "isi": "Modal saham (ekuitas) Rp20.200.000.000 pada 31 Desember 2025 dibanding Rp19.200.000.000 pada 31 Desember 2024 (modal dasar 20.200 lembar saham nominal Rp1.000.000); pada 2025 terdapat penambahan modal ditempatkan dan disetor Rp1.000.000.000 (arus kas pendanaan).",
+     "kutipan": "",
+     "berkas_lama": "S074__live_pdf_06.txt",
+     "url_lama": "",
+     "pola": [
+      "^Modal saham untuk tahun 2025 dan 2024",
+      "^20\\.200\\.000\\.000",
+      "^19\\.200\\.000\\.000",
+      "^Modal ditempatkan dan disetor$",
+      "^1\\.000\\.000\\.000"
+     ]
+    },
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Pemegang saham Rico Rustombi mendirikan RpDana pada tahun 2017.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_04.txt",
+     "url_lama": "",
+     "pola": [
+      "mendirikan RpDana di tahun 2017"
+     ]
+    },
+    {
+     "isian": "alamat_kantor",
+     "isi": "Ruko Victoria Lane No.15, Jl. Lingkar Barat, Panunggangan, Kecamatan Pinang, Kota Tangerang, Banten 15143.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_06.txt",
+     "url_lama": "",
+     "pola": [
+      "^Ruko Victoria Lane No\\.15",
+      "^Jl\\. Lingkar Barat",
+      "^Kota Tangerang, Banten 15143"
+     ]
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Pemegang saham: Rico Rustombi (pendiri), Shelby Januar Reoli, Aloysius Nathan, M.Sc.; porsi tidak disebut.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_04.txt",
+     "url_lama": "",
+     "pola": [
+      "^Rico Rustombi$",
+      "^Shelby Januar Reoli$",
+      "^Aloysius Nathan, M\\.Sc\\.$"
+     ]
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Sejak memulai usaha: 465.8K penerima dana, 29 pemberi dana aktif; tahun berjalan: penyaluran 1.9T, 167.3K penerima dana, 8 pemberi dana aktif; posisi akhir 19.4K penerima dana, pendanaan outstanding 266.1B (halaman diakses 7 Des 2026; satuan rupiah tersirat).",
+     "kutipan": "",
+     "berkas_lama": "S074__live_04.txt",
+     "url_lama": "",
+     "pola": [
+      "^465\\.8K$",
+      "^Penerima dana sejak kami memulai usaha",
+      "^1\\.9T$",
+      "^Nilai pendanaan disalurkan di tahun berjalan",
+      "^266\\.1B$",
+      "^Nilai pendanaan outstanding"
+     ]
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Situs menampilkan lencana \"BERSERTIFIKASI ISO\" (jenis/nomor standar tidak disebut dalam teks) dan terdaftar sebagai Penyelenggara Sistem Elektronik.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^BERSERTIFIKASI ISO$",
+      "^TERDAFTAR SEBAGAI PENYELENGGARA SISTEM ELEKTRONIK"
+     ]
+    },
+    {
+     "isian": "keanggotaan_asosiasi",
+     "isi": "Anggota AFPI, anggota Fintech Indonesia, dan terdaftar sebagai anggota LAPS.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^ANGGOTA AFPI$",
+      "^ANGGOTA FINTECH INDONESIA$",
+      "^TERDAFTAR SEBAGAI ANGGOTA LAPS$"
+     ]
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Telepon 021-31161588; email cs@rpdana.co.id; Senin-Minggu 08.00-18.00 WIB; halaman Hubungi Kami memuat alur penanganan pengaduan.",
+     "kutipan": "",
+     "berkas_lama": "S074__live_03.txt",
+     "url_lama": "",
+     "pola": [
+      "^021-31161588$",
+      "^cs@rpdana\\.co\\.id$",
+      "^08\\.00.18\\.00 WIB$"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "G027",
+   "label": "gagal",
+   "nama_pt": "PT Amanah Karyananta Nusantara",
+   "aplikasi": "Mopinjam",
+   "situs": "Mopinjam.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "deskripsi_singkat",
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "wilayah",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "jenis_pendanaan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "saluran"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S086",
+   "label": "sukses",
+   "nama_pt": "PT Dana Bagus Indonesia",
+   "aplikasi": "DanaBagus",
+   "situs": "www.danabagus.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "wilayah",
+     "isi": "Syarat peminjam: mahasiswa aktif pada universitas resmi di Indonesia (cakupan nasional; kegiatan sosialisasi di banyak kota).",
+     "kutipan": "4. Berstatus sebagai Mahasiswa aktif yang terdaftar pada universitas resmi di Indonesia",
+     "berkas_lama": "S086__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya",
+     "isi": "Beban usaha tahun buku 2024 (Rp): beban penjualan dan pemasaran 774.555.849 (jamuan 446.822.546, iklan dan promosi 324.616.303); beban umum dan administrasi 4.230.808.767 (gaji dan tunjangan lain 2.020.457.361, jasa profesional 963.327.567, sewa kantor 411.833.333, layanan informasi teknologi 410.295.311); pendapatan 272.159.000; rugi operasi (4.243.193.723).",
+     "kutipan": "Gaji dan tunjangan lainnya...2.020.457.361...Jasa profesional...963.327.567...Sewa kantor...411.833.333...Layanan informasi teknologi...410.295.311...Iklan dan promosi...324.616.303",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "biaya_lengkap",
+     "isi": "Total beban penjualan dan pemasaran 774.555.849 dan beban umum dan administrasi 4.230.808.767 pada 2024 (2023: 794.016.245 dan 5.419.613.510); pendapatan 2024 Rp272.159.000 dari jasa aplikasi platform dan denda; rugi operasi 2024 (4.243.193.723).",
+     "kutipan": "(774.555.849)...(4.230.808.767)...(4.243.193.723)",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon",
+     "isi": "Dana Khusus UKT tenor 71 sampai 181 hari (maks. 6x cicilan); Pinjaman Siaga 71 sampai 91 hari (maks. 5x cicilan); besaran Rp 300.000 hingga Rp 15.000.000.",
+     "kutipan": "Dana Khusus UKT – 71 s/d 181 hari (maks. 6x cicilan)",
+     "berkas_lama": "S086__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tenor_dan_plafon_lengkap",
+     "isi": "Pinjaman Siaga Rp 300.000-Rp 2.000.000; Pinjaman UKT hingga Rp 15.000.000; pinjaman awal hingga Rp 300.000 (FAQ).",
+     "kutipan": "Produk Pinjaman UKT hingga Rp. 15.000.000*",
+     "berkas_lama": "S086__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan_lengkap",
+     "isi": "Suku bunga per bulan 2,9%-10% tergantung besaran dan tenor, APR maksimum 177% per tahun; biaya layanan dan biaya aplikasi dikenakan kepada peminjam (simulasi: biaya pencairan Rp 7.000, biaya bank Rp 3.000 per pengembalian).",
+     "kutipan": "Suku bunga perbulan: 2,9% - 10% tergantung besaran & tenor pinjaman...Maximum Annual Percentage Rate (APR) – 177% per year",
+     "berkas_lama": "S086__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "modal_disetor_aktual",
+     "isi": "Modal ditempatkan dan disetor penuh 29.820 lembar saham (nilai nominal Rp1.000.000 per saham) = Rp29.820.000.000 pada 31 Desember 2024 dan 2023 (modal dasar 29.820 saham).",
+     "kutipan": "Modal ditempatkan dan disetor...penuh - 29.820 lembar saham...29.820.000.000",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm",
+     "isi": "Per 31 Desember 2024: Komisaris Peterson Joe Handjaja; Direktur Utama Mario Iwan; Direktur Asep Supriatna; karyawan tetap 8 orang (2023: 11, tidak diaudit).",
+     "kutipan": "Perusahaan mempunyai masing-masing 8 dan...11 karyawan tetap (tidak diaudit).",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_sdm_lengkap",
+     "isi": "Struktur 31 Desember 2023: Komisaris Utama Norman Soelystio, Komisaris Selwin Wilopo Ong dan Peterson Joe Handjaja; Direktur Utama Mario Iwan, Direktur Dion Heru Soelystio, Moh. Ramdhan Komaruzaman, dan Asep Supriatna.",
+     "kutipan": "Norman Soelystio...Selwin Wilopo Ong...Dion Heru Soelystio...Moh. Ramdhan Komaruzaman",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Situs menyatakan PT Dana Bagus Indonesia berdiri sejak November 2017.",
+     "kutipan": "PT Dana Bagus Indonesia yang berdiri sejak November 2017",
+     "berkas_lama": "S086__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pemegang_saham",
+     "isi": "Per 31 Desember 2024 dan 2023: PT Bagus Bersama Indonesia 18.637 saham (62,50%, Rp18.637.000.000) dan PT Cipta Kawan Bersama 11.183 saham (37,50%, Rp11.183.000.000).",
+     "kutipan": "PT Bagus Bersama Indonesia...62,50...PT Cipta Kawan Bersama...37,50",
+     "berkas_lama": "S086__live_pdf_05.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Sejak berdiri: pinjaman tersalurkan Rp27.989.581.425, lunas Rp25.888.022.041, peminjam 1.707; tahun berjalan tersalurkan Rp2.967.385.000; outstanding Rp1.468.124.138 (halaman 7 Des 2026).",
+     "kutipan": "Rp27.989.581.425...Akumulasi Jumlah pinjaman tersalurkan...1.707...Akumulasi Jumlah peminjam aktif",
+     "berkas_lama": "S086__live_03.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kualitas_pendanaan",
+     "isi": "Tingkat kualitas pendanaan di situs: Lancar 96,58%, Dalam Perhatian Khusus 0,20%, Kurang Lancar 0,07%, Diragukan 0,00%, Macet 3,15% (bukan TKB90).",
+     "kutipan": "Lancar...96,58%...Macet...3,15%",
+     "berkas_lama": "S086__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Peminjam harus terdaftar di lembaga (kampus) yang telah bekerja sama dengan DanaBagus; DanaBagus membayar biaya semester langsung ke kampus; penagihan dapat melibatkan pihak lain sesuai aturan OJK.",
+     "kutipan": "Terdaftar di Lembaga yang telah bekerjasama dengan DanaBagus",
+     "berkas_lama": "S086__live_02.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Telepon 021 29585858, email hallo@danabagus.id (juga untuk pengaduan penipuan); 2025: 311 pengaduan diterima, seluruhnya kategori informasi pembayaran dan registrasi.",
+     "kutipan": "Hubungi Kami...021 29585858...hallo@danabagus.id",
+     "berkas_lama": "S086__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G015",
+   "label": "gagal",
+   "nama_pt": "PT PAM Finansial Teknologi",
+   "aplikasi": "kontanku",
+   "situs": "www.kontanku.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "wilayah",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S021",
+   "label": "sukses",
+   "nama_pt": "PT Esta Kapital Fintek",
+   "aplikasi": "Esta Kapital",
+   "situs": "www.estakapital.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "izin_dan_registrasi",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_lengkap",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "wilayah",
+     "isi": "Bermitra dengan PT Esta Dana Ventura menyalurkan modal usaha kepada ibu-ibu di wilayah Jabodetabek dan Indonesia bagian timur.",
+     "kutipan": "Esta Kapital bekerja sama dengan PT. Esta Dana Ventura sebagai mitra untuk menyalurkan modal usaha kepada ibu-ibu yang tersebar di wilayah Jabodetabek dan Indonesia bagian timur.",
+     "berkas_lama": "S021__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Mitra penyaluran modal usaha: PT Esta Dana Ventura.",
+     "kutipan": "Esta Kapital bekerja sama dengan PT. Esta Dana Ventura sebagai mitra untuk menyalurkan modal usaha",
+     "berkas_lama": "S021__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kontak_pengaduan",
+     "isi": "Email cs@estakapital.co.id, WhatsApp/telepon 0822-9898-3782, Senin-Jumat 08.00-17.00 WIB, formulir Hubungi Kami dan live chat (arsip Feb 2025).",
+     "kutipan": "Email: cs@estakapital.co.id",
+     "berkas_lama": "S021__r3_hal_4.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S085",
+   "label": "sukses",
+   "nama_pt": "PT Intekno Raya",
+   "aplikasi": "Danamerdeka",
+   "situs": "https://danamerdeka.co.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "wilayah",
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tenor_dan_plafon_lengkap",
+     "isi": "Tenor: 1 minggu sampai 7 bulan untuk kredit siklus singkat (FAQ arsip April 2018); minimal pinjaman Rp500.000.",
+     "kutipan": "Jangka waktu pinjaman bervariasi tergantung jenis kebutuhannya, untuk kredit dengan siklus singkat, mulai dari 1 minggu sampai 7 bulan.",
+     "berkas_lama": "S085__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "pendapatan",
+     "isi": "Biaya ke peminjam: biaya administrasi dan biaya bunga, atau biaya administrasi saja yang sudah termasuk bunga, tergantung jenis kredit; disampaikan di awal (FAQ arsip 2018).",
+     "kutipan": "Biaya yang dibebankan untuk pinjaman adalah biaya administrasi dan biaya bunga",
+     "berkas_lama": "S085__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 = 95.96% pada arsip situs 3 Juni 2019 (data lama).",
+     "kutipan": "TKB90 = 95.96% ... Siapa Kami?",
+     "berkas_lama": "S085__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "mitra_kerja_sama",
+     "isi": "Pembayaran melalui Virtual Account Peminjam pada Bank Sinarmas; pendanaan dijamin asuransi kredit yang membayar 70% bila kredit bermasalah (FAQ arsip 2018).",
+     "kutipan": "Pembayaran pinjaman baik secara sekaligus maupun angsuran, dapat dilakukan dengan membayar melalui Virtual Account Peminjam pada Bank Sinarmas.",
+     "berkas_lama": "S085__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "rencana_gagal_bayar",
+     "isi": "Asuransi kredit membayar 70% dari pinjaman bila kredit bermasalah/macet (FAQ arsip 2018).",
+     "kutipan": "fasilitas kredit yang bapak/ibu danai dijamin oleh asuransi kredit, bila kredit tersebut bermasalah atau macet maka asuransi akan membayar 70% dari pinjaman.",
+     "berkas_lama": "S085__r3_hal_6.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S068",
+   "label": "sukses",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "aplikasi": "DUMI",
+   "situs": "minjem.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "pendapatan",
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tahun_berdiri",
+     "isi": "Berdiri sejak Oktober 2017 di Bandung, Jawa Barat (arsip 2022); arsip 2023 menyebut operasional dimulai 2019.",
+     "kutipan": "perusahaan yang berdiri sejak Oktober 2017 di Bandung, Jawa Barat.",
+     "berkas_lama": "S068__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "tkb90",
+     "isi": "TKB90 99.89% (arsip 14 Nov 2024).",
+     "kutipan": "TKB90: 99.89%",
+     "berkas_lama": "S068__kontak_3_2.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "sertifikasi",
+     "isi": "Tersertifikasi ISO 27001 (arsip Jan 2022).",
+     "kutipan": "Tersertifikasi ISO 27001:",
+     "berkas_lama": "S068__r3_hal_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S057",
+   "label": "sukses",
+   "nama_pt": "PT Anugerah Digital Indonesia",
+   "aplikasi": "SOLUSIKU",
+   "situs": "www.solusi-ku.id",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya",
+    "rencana_sdm"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "tkb90",
+     "isi": "TKB90: 97,33% (situs dibuka 7 Des 2026, tanggal pembaruan tidak tertulis).",
+     "kutipan": "TKB90: 97,33% ... Masuk/Daftar",
+     "berkas_lama": "S057__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "G004",
+   "label": "gagal",
+   "nama_pt": "PT Akur Dana Abadi",
+   "aplikasi": "Jembatan Emas",
+   "situs": "www.jembatanemas.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "isian_sudah_ada": [
+    "alasan_keluar_resmi_ojk",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S025",
+   "label": "sukses",
+   "nama_pt": "PT Ammana Fintek Syariah",
+   "aplikasi": "Ammana",
+   "situs": "https://ammana.id/",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": []
+  },
+  {
+   "kode": "S087",
+   "label": "sukses",
+   "nama_pt": "PT Digital Micro Indonesia",
+   "aplikasi": "danabijak",
+   "situs": "danabijak.com",
+   "status_ojk": "",
+   "isian_kosong": [
+    "biaya"
+   ],
+   "isian_tambahan_belum_ada": [
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor",
+    "pendaftaran_pse",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "pemegang_saham",
+     "isi": "Pemegang saham: Finfra Tech Holdings Pte. Ltd. dan PT Infra Teknologi Indonesia.",
+     "kutipan": "Finfra Tech Holdings Pte. Ltd....PT. Infra Teknologi Indonesia",
+     "berkas_lama": "S087__live_04.txt",
+     "url_lama": "",
+     "pola": []
+    },
+    {
+     "isian": "kinerja_penyaluran",
+     "isi": "Situs live 7 Des 2026: teknologi mendukung 500K+ pinjaman, 3M+ skor kredit, lebih dari Rp 1 Triliun dicairkan di berbagai platform.",
+     "kutipan": "500K+...Pinjaman...Rp 1 Triliun+",
+     "berkas_lama": "S087__live_01.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  },
+  {
+   "kode": "S059",
+   "label": "sukses",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "aplikasi": "qazwa",
+   "situs": "qazwa.id",
+   "status_ojk": "",
+   "isian_kosong": [],
+   "isian_tambahan_belum_ada": [
+    "tahun_berdiri",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "badan_hukum",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "modal_disetor",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendaftaran_pse",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tanggal_izin_usaha",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah",
+    "wilayah_sosialisasi"
+   ],
+   "fakta_belum_cocok": [
+    {
+     "isian": "sertifikasi",
+     "isi": "ISO 27001 dan ISO 37001:2016 (anti-penyuapan).",
+     "kutipan": "Qazwa is ISO 27001 ISO 37001:2016 certified",
+     "berkas_lama": "S059__r3_play_1.txt",
+     "url_lama": "",
+     "pola": []
+    }
+   ]
+  }
+ ]
+}
