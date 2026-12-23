@@ -16,7 +16,7 @@ Wilayah: Halaman Perusahaan [platform] (diakses 19 Desember 2026) menyatakan jan
 
 Jenis pendanaan: produktif (pinjaman modal kerja)
 
-Sumber pendapatan: (tidak ada data publik)
+Sumber pendapatan: Laporan keuangan PT [platform] memuat pos pendapatan usaha 'Pendapatan jasa layanan' (nilai per tahun tidak dikutip karena kolom tahun pada berkas tidak terbaca jelas).
 
 Struktur biaya: Beban umum dan administrasi tahun 2017 sebesar Rp845.980.236 (kolom pertama laporan laba rugi pada hasil ekstraksi PDF)
 

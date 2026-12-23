@@ -2529,6 +2529,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S007/S007__p2_uji_079ff6b5.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S007/S007__p2_uji_079ff6b5__teks.pdf"
     },
+    "akta_pendirian": {
+     "isi": "Laporan JULO 2023 Impact Report (profil perusahaan PT JULO Teknologi Finansial): akta pendirian tanggal 3 Mei 2017 No. 5, disetujui Kemenkumham (MOLHR) dengan keputusan tanggal 4 Mei 2017, Nomor AHU0020628.AH.01.01. Tahun 2017.",
+     "kutipan": "Deed of Establishment dated May 3, 2017, No. 5 with MOLHR Approval in decree dated May 4, 2017, Number:AHU0020628.AH.01.01.Year 2017.",
+     "url": "https://cdnc.heyzine.com/flip-book/pdf/91a7d6bc76a07c54ab8cde63db9c7deeecdcb153.pdf",
+     "berkas": "sumber_halaman/S007__p2_uji_18cc0c87.txt",
+     "asal": "halaman diakses langsung (2026-12-19 (pdf); bahan mentah: mentah/S) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S007__p2_uji_18cc0c87.txt",
+     "sha256_txt": "2057d5465fac3a2cd03ccccc1f3dc193ebd722c7ec93146e259af6d1d1baadbe",
+     "bukti_pdf": "mentah/S007/S007__p2_uji_18cc0c87.pdf",
+     "bukti_pdf_asli": "mentah/S007/S007__p2_uji_18cc0c87.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S007/S007__p2_uji_18cc0c87__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tim JULO di situs resmi (tanpa tanggal data): Harri Suhendra (President Director), Martijn Wieriks (Director), Adrianus Hitijahubessy (komisaris; ditulis 'COMMISIONER' di situs).",
      "kutipan": "Harri Suhendra PRESIDENT DIRECTOR ... Martijn Wieriks DIRECTOR ... Adrianus Hitijahubessy COMMISIONER",
@@ -3869,6 +3883,20 @@
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__live_pdf_01__teks.pdf"
     },
+    "pendapatan": {
+     "isi": "Laporan keuangan PT Pasar Dana Pinjaman memuat pos pendapatan usaha 'Pendapatan jasa layanan' (nilai per tahun tidak dikutip karena kolom tahun pada berkas tidak terbaca jelas).",
+     "kutipan": "Pendapatan jasa layanan",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__live_pdf_01.txt",
+     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__live_pdf_01.txt",
+     "sha256_txt": "5855f5f4643a4b896e295b25765455dd449704f1842f3bf60e7c7a4d3c04d6c7",
+     "bukti_pdf": "dokumen_resmi/S010/live_01_pernyataan-keuangan-2025.pdf",
+     "bukti_pdf_asli": "dokumen_resmi/S010/live_01_pernyataan-keuangan-2025.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__live_pdf_01__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "Situs resmi Danamas menyatakan bahwa Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
      "kutipan": "Danamas adalah platform P2P lending pertama di Indonesia yang berizin dan diawasi OJK sejak 2017.",
@@ -4079,66 +4107,8 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "pendapatan"
-   ],
-   "penelusuran_isian_kosong": {
-    "pendapatan": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 39,
-     "daftar_berkas": [
-      "S010__cms_aboutusaction_borrower_action.txt",
-      "S010__cms_aboutusaction_lender_action.txt",
-      "S010__cms_lenderregistrationaction_addcorporate_action.txt",
-      "S010__live_01.txt",
-      "S010__live_02.txt",
-      "S010__live_03.txt",
-      "S010__live_04.txt",
-      "S010__live_05.txt",
-      "S010__live_06.txt",
-      "S010__live_07.txt",
-      "S010__live_08.txt",
-      "S010__live_09.txt",
-      "S010__live_10.txt",
-      "S010__live_11.txt",
-      "S010__live_12.txt",
-      "S010__live_13.txt",
-      "S010__live_14.txt",
-      "S010__live_pdf_01.txt",
-      "S010__live_pdf_01_ocr.txt",
-      "S010__live_pdf_02.txt",
-      "S010__live_pdf_02_ocr.txt",
-      "S010__live_pdf_03.txt",
-      "S010__live_pdf_03_ocr.txt",
-      "S010__live_pdf_04.txt",
-      "S010__live_pdf_04_ocr.txt",
-      "S010__live_pdf_05.txt",
-      "S010__live_pdf_05_ocr.txt",
-      "S010__live_pdf_06.txt",
-      "S010__live_pdf_06_ocr.txt",
-      "S010__live_pdf_07.txt",
-      "S010__live_pdf_07_ocr.txt",
-      "S010__live_pdf_08.txt",
-      "S010__live_pdf_08_ocr.txt",
-      "S010__p2_uji_16a617c1.txt",
-      "S010__p2_uji_5df97de1.txt",
-      "S010__p2_uji_5e5c5a08.txt",
-      "S010__r3_dok_tahunan_1.txt",
-      "S010__r3_dok_tahunan_2.txt",
-      "S010_pt_pasar_dana_pinjaman.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S010__live_pdf_01.txt (Pernyataan Keuangan 2025, danamas.co.id) dibaca: tahun buku 2025 dan 2024, kolom total aset tidak jelas",
-      "arsip.py daftar danamas.co.id: dijalankan, hasil tidak dicatat pada log, tidak dipakai",
-      "berkas S010 (31): cari 'wilayah|pendapatan|gagal bayar' -> hanya penjelasan umum gagal bayar, tanpa data wilayah atau pendapatan",
-      "berkas diperiksa: S010__live_01.txt sampai live_14.txt (halaman situs), S010__live_pdf_01.txt (LK 2025, OCR dan non-OCR), S010__live_pdf_02.txt (LK 2024), S010__r3_dok_tahunan_1.txt, S010__r3_dok_tahunan_2.txt",
-      "grep 'Pendapatan' di live_01..14 dan LK: tidak ada ringkasan pendapatan perusahaan (model pendapatan) yang dapat dikutip",
-      "grep 'pendapatan (dari|layanan|platform)|jumlah pendapatan|total pendapatan|biaya layanan': hanya 'Pendapatan dari investasi' dan 'Pendapatan bunga' pada LK tanpa rincian kolom yang jelas (tata letak pdf terpecah), tidak dipakai",
-      "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
-      "putaran 6: ambil.py danamas.co.id/assets1/pdf/Pernyataan%20Keuangan%202023.pdf gagal (tidak ada berkas tersimpan); diminta unduh manual #22"
-     ]
-    }
-   },
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
    "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_10: Entitas Danamas = PT Pasar Dana Pinjaman. Komisaris Utama menurut situs resmi: Loa Johnny Mailoa (persetujuan OJK 19 Agustus 2025), belum dimasukkan karena isian direksi_komisaris hanya boleh satu berkas. Laporan keuangan 2025 tercantum sebagai isian; angka pokok neraca tidak dikutip karena tata letak pdf terpecah. Bukan entitas PT Pasar Dana Teknologi (X031). | 3_1: Pernyataan Keuangan 2025 (danamas.co.id, S010__live_pdf_01.txt) memuat tahun buku 31 Desember 2025 dan 2024. Namun kolom total aset (669.315.870.400 dan 667.525.886.699) tidak jelas urutannya dari teks, jadi tidak dikutip. Laporan tahunan 2020 (S010__r3_dok_tahunan_2.txt) belum diperiksa angkanya. | 2_4: Fakta lama (per 6 Desember 2026: TKB90 96,80%, penyaluran Rp11.913.476.073.040) tidak cocok dengan halaman yang diunduh; isi diperbarui dari beranda per 18 Desember 2026. Laporan keuangan belum diisi karena belum ditelusuri sampai angka pokok. | 1_pulih: R4_1: Sumber live danamas.co.id (7 Des 2026) dan laporan keuangan 2025. Direktur tidak disebut nama di halaman perusahaan (hanya judul)."
   },
   {
@@ -5616,6 +5586,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G004/G004__tentang_kami_2.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__tentang_kami_2__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan audit 2022 PT Akur Dana Abadi: modal ditempatkan dan disetor penuh Rp10.000.000.000 (10.000 lembar saham, nilai nominal Rp1.000.000 per lembar) berdasarkan akta No. 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief; pada 2020 modal disetor Rp5.000.000.000.",
+     "kutipan": "Berdasarkan akta Perusahaan, nomor 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief ... saham, dimana modal ditempatkan dan disetor penuh sebesar Rp10.000.000.000 atau",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "berkas": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
+     "sha256_txt": "c14a7571b4fa46686694031f8e99124854793cec14a80a04e1400b3e811e1d92",
+     "bukti_pdf": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_wb_20230610_lk_2022__teks.pdf"
     },
     "badan_hukum": {
      "isi": "PT Akur Dana Abadi, izin usaha KEP-87/D.05/2021 tanggal 2021-08-31",

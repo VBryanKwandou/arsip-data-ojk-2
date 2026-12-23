@@ -604,6 +604,13 @@
      "berkas": "S035__p2_wb_20240412_sejarah.txt",
      "url": "https://web.archive.org/web/20240412150126/https://lahansikam.co.id/sejarah",
      "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Blog Lahan Sikam (arsip Wayback 10 Feb 2025) menyebut Ade Sumaryadi sebagai Direktur Utama Lahan Sikam.",
+     "kutipan": "Direktur Utama Lahan Sikam, Ade Sumaryadi",
+     "berkas": "S035__p2_wb_20250210_blog_kickoff_2025.txt",
+     "url": "https://web.archive.org/web/20250210073513/https://lahansikam.co.id/blog/read/1738385414/lahan-sikam-gelar-kick-off-meeting-untuk-mengawali-langkah-optimis-di-tahun-2025",
+     "jenis_sumber": "situs_resmi"
     }
    },
    "masih_kosong": [
@@ -613,8 +620,7 @@
     "kinerja_penyaluran",
     "sertifikasi",
     "keanggotaan_asosiasi",
-    "mitra_kerja_sama",
-    "direksi_komisaris"
+    "mitra_kerja_sama"
    ],
    "penelusuran": {
     "pendapatan": [
@@ -641,10 +647,6 @@
      "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Putaran 6: tab.py buka laporan-keuangan (disimpan): opini audit saja, tanpa angka. PDF audit 2019-2024 gagal diambil (diminta unduh manual #32 dan #33): Wayback dan langsung mengembalikan teks kosong."
     ],
     "mitra_kerja_sama": [
-     "berkas sumber S035 diperiksa (13 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_lk_publikasi_live.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
-     "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Putaran 6: tab.py buka laporan-keuangan (disimpan): opini audit saja, tanpa angka. PDF audit 2019-2024 gagal diambil (diminta unduh manual #32 dan #33): Wayback dan langsung mengembalikan teks kosong."
-    ],
-    "direksi_komisaris": [
      "berkas sumber S035 diperiksa (13 berkas: S035__informasi_syarat_dan_ketentuan.txt, S035__live_01.txt, S035__menu_pendana_kebijakan_privasi.txt, S035__menu_pendana_syarat_ketentuan.txt, S035__p2_lk_publikasi_live.txt, S035__p2_wb_20191020_tentang_kami.txt, S035__p2_wb_20240412_about_2024.txt, S035__p2_wb_20240412_publikasi_lk.txt, S035__p2_wb_20240412_sejarah.txt, S035__p2_wb_20241208_blog_perlindungan_2024.txt, S035__p2_wb_20250210_blog_kickoff_2025.txt, S035__p2_wb_20250621_blog_detox_2025.txt, S035__pinjaman_tata_cara.txt), grep kata kunci terkait: tidak ada kutipan memadai",
      "Putaran 2: unduhan Wayback about 2024, blog perlindungan konsumen 2024, blog kick-off 2025, blog financial detox 2025. Putaran 6: tab.py buka laporan-keuangan (disimpan): opini audit saja, tanpa angka. PDF audit 2019-2024 gagal diambil (diminta unduh manual #32 dan #33): Wayback dan langsung mengembalikan teks kosong."
     ]

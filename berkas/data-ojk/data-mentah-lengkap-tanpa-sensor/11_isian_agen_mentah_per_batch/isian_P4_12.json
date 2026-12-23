@@ -531,7 +531,15 @@
   {
    "kode": "X022",
    "nama_pt": "PT Indo Fintek Digital",
-   "fakta": {},
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Registri pihak ketiga companyhouse.id mencatat PT. Indo Fintek Digital dengan nomor SK AHU-0044979.AH.01.02.TAHUN 2020, akta nomor 77 tanggal 30 Juni 2020; nama notaris tidak tercantum di halaman ini.",
+     "kutipan": "AHU-0044979.AH.01.02.TAHUN 2020 ... Deed Date 30 June 2020",
+     "berkas": "X022__p2_companyhouse.txt",
+     "url": "https://companyhouse.id/indo-fintek-digital",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
    "masih_kosong": [
     "layanan",
     "wilayah",
@@ -546,7 +554,6 @@
     "mitra_kerja_sama",
     "laporan_keuangan",
     "direksi_komisaris",
-    "akta_pendirian",
     "putusan_pengadilan"
    ],
    "penelusuran": {
@@ -623,12 +630,6 @@
      "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
     ],
     "direksi_komisaris": [
-     "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
-     "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
-     "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: modalusaha.id dan /tentang-kami berisi halaman domain parkir (tidak dipakai)"
-    ],
-    "akta_pendirian": [
      "berkas diperiksa: X022__faq.txt, X022__kontak.txt, X022__privasi.txt, X022__p2_companyhouse.txt, X022__p2_ojk_10jun2021.txt",
      "periksa.py grep X022 'wilayah|gagal bayar|karyawan|Direktur|Komisaris' (hanya ketentuan umum, tidak ada rencana)",
      "cari: \"PT Indo Fintek Digital\" putusan pailit (TIDAK ADA HASIL)",
@@ -995,12 +996,19 @@
   {
    "kode": "X021",
    "nama_pt": "PT Glotech Prima Vista",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman About do-it.id (arsip Wayback 6 Desember 2019) mencantumkan Winston Lays sebagai Direktur Utama dan Yenny Lukito sebagai Komisaris.",
+     "kutipan": "Winston Lays | Direktur Utama ... Yenny Lukito | Komisaris",
+     "berkas": "X021__about_html.txt",
+     "url": "https://web.archive.org/web/20191206131401/https://www.do-it.id/about.html",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
    "masih_kosong": [
     "pendapatan",
     "modal_disetor_aktual",
     "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian",
     "putusan_pengadilan"
    ],
@@ -1018,12 +1026,6 @@
      "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
-     "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
-     "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
-    ],
-    "direksi_komisaris": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
@@ -1083,19 +1085,28 @@
   {
    "kode": "S049",
    "nama_pt": "PT Mapan Global Reksa",
-   "fakta": {},
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Catatan modal saham pada laporan keuangan audit tahun 2025 mencatat modal dasar, ditempatkan dan disetor penuh 300.000 lembar saham dengan nilai nominal Rp1.000 per saham, dengan angka 300.000.000 pada kolom 2025.",
+     "kutipan": "penuh 300.000 lembar ... Rp1,000 per share",
+     "berkas": "S049__live_pdf_03_ocr.txt",
+     "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Surat pernyataan direksi dalam laporan keuangan audit tahunan 2025 PT Mapan Global Reksa mencantumkan Marcella Chandra Wijayanti dengan jabatan Direktur Utama (President Director).",
+     "kutipan": "Nama Marcella Chandra Wijayanti ... Jabatan Direktur Utama Title President Director",
+     "berkas": "S049__live_pdf_03_ocr.txt",
+     "url": "https://www.findaya.co.id/docs/financialReports/Laporan%20Keuangan%20Tahunan%202025%20Audited%20%E2%80%93%20PT%20Mapan%20Global%20Reksa.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "kinerja_penyaluran",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "kinerja_penyaluran": [
-     "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
-     "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
-     "putaran 2: tidak ada unduhan baru"
-    ],
-    "direksi_komisaris": [
      "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
      "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
      "putaran 2: tidak ada unduhan baru"

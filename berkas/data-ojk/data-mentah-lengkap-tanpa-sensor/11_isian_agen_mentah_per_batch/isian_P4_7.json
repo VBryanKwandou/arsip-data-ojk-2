@@ -465,6 +465,13 @@
    "kode": "S068",
    "nama_pt": "PT Fidac Inovasi Teknologi",
    "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami DUMI (arsip Wayback 8 Juni 2023) mencantumkan Arief Sugiyo sebagai Presiden Komisaris Independen, Harry Fardan Zaini sebagai Presiden Direktur, dan Bayu Sasongko sebagai Direktur.",
+     "kutipan": "Arief Sugiyo Presiden Komisaris Independen ... Harry Fardan Zaini Presiden Direktur ... Bayu Sasongko Direktur",
+     "berkas": "S068__p2_wb_20230608_tentang_wb.txt",
+     "url": "https://web.archive.org/web/20230608004903/https://minjem.com/tentang/",
+     "jenis_sumber": "arsip_wayback"
+    },
     "kinerja_penyaluran": {
      "isi": "Beranda DUMI (arsip Wayback 8 Juli 2025): Pendanaan Tahun Ini Rp 162 M.",
      "kutipan": "Rp 162 M Pendanaan Tahun Ini",
@@ -480,33 +487,29 @@
     "modal_disetor_aktual",
     "sertifikasi",
     "keanggotaan_asosiasi",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "pendapatan": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat pendapatan"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat pendapatan"
     ],
     "biaya": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat biaya"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat biaya"
     ],
     "pemegang_saham": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat pemegang_saham"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat pemegang_saham"
     ],
     "modal_disetor_aktual": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
     ],
     "sertifikasi": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat sertifikasi"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat sertifikasi"
     ],
     "keanggotaan_asosiasi": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
-    ],
-    "direksi_komisaris": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
     ],
     "akta_pendirian": [
-     "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep S068 atas 9 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
    "catatan": "Tab ke minjem.com gagal (chrome-error), tautan laporan tidak terbaca. Berkas sumber dibaca (kebijakan privasi, syarat dan ketentuan, artikel). Tidak ada keterangan biaya atau pendapatan. Angka penyaluran dan TKB90 di beranda hanya ada di berkas dataset_90_30 tanpa baris Sumber."
@@ -602,33 +605,37 @@
   {
    "kode": "S033",
    "nama_pt": "PT Satustop Finansial Solusi",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Jajaran Manajemen Sanders (diakses 23 Desember 2026) menyebut Syahrial Aziz, SH, M.M. sebagai Komisaris PT Satustop Finansial Solusi.",
+     "kutipan": "Syahrial Aziz, SH, M.M. menjabat sebagai Komisaris PT Satustop Finansial Solusi (Sanders)",
+     "berkas": "S033__p2_p8_manajemen.txt",
+     "url": "https://sanders.co.id/id/tentang-kami/manajemen",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
    "masih_kosong": [
     "pendapatan",
     "pemegang_saham",
     "kinerja_penyaluran",
     "mitra_kerja_sama",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "pendapatan": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat pendapatan"
+     "periksa.py grep S033 atas 25 berkas sumber: tidak ada baris yang memuat pendapatan"
     ],
     "pemegang_saham": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat pemegang_saham"
+     "periksa.py grep S033 atas 25 berkas sumber: tidak ada baris yang memuat pemegang_saham"
     ],
     "kinerja_penyaluran": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
+     "periksa.py grep S033 atas 25 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
     ],
     "mitra_kerja_sama": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat mitra_kerja_sama"
-    ],
-    "direksi_komisaris": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep S033 atas 25 berkas sumber: tidak ada baris yang memuat mitra_kerja_sama"
     ],
     "akta_pendirian": [
-     "periksa.py grep S033 atas 24 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep S033 atas 25 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
    "catatan": "Berkas sumber dibaca. 'Ekosistem Mitra' bersifat umum tanpa nama mitra kerja sama; tidak ada nama direksi atau komisaris, akta, atau data pemegang saham."
@@ -636,12 +643,19 @@
   {
    "kode": "S022",
    "nama_pt": "PT Lentera Dana Nusantara",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Surat pernyataan Dewan Direksi PT Lentera Dana Nusantara atas laporan keuangan 31 Desember 2025 mencantumkan nama Jonathan Christianto sebagai penandatangan.",
+     "kutipan": "Nama   Jonathan Christianto   Name",
+     "berkas": "S022__live_pdf_01_ocr.txt",
+     "url": "https://www.lenteradana.co.id/pdf/LaporanKeuanganTahunan_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "wilayah",
     "kinerja_penyaluran",
     "tkb90",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
@@ -654,9 +668,6 @@
     "tkb90": [
      "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat tkb90"
     ],
-    "direksi_komisaris": [
-     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
-    ],
     "akta_pendirian": [
      "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
@@ -667,6 +678,13 @@
    "kode": "S086",
    "nama_pt": "PT Dana Bagus Indonesia",
    "fakta": {
+    "akta_pendirian": {
+     "isi": "Laporan keuangan PT Dana Bagus Indonesia tahun 2019-2020: perusahaan didirikan berdasarkan Akta No. 118 tanggal 23 November 2017 dari notaris Humberg Lie, S.H., S.E., M.Kn., dengan Surat Keputusan AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017.",
+     "kutipan": "berdasarkan Akta No. 118 tanggal 23 November 2017 dari Humberg Lie, S.H., S.E., M.Kn., notaris ... Keputusannya No. AHU-0055045.AH.01.01 Tahun 2017 tanggal 5 Desember 2017",
+     "berkas": "S086__live_pdf_01.txt",
+     "url": "https://danabagus.id/media/annual_finance_report/DBI_report_2019_2020.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
     "direksi_komisaris": {
      "isi": "Halaman tentang kami DanaBagus (diakses 19 Desember 2026) mencantumkan Mario Iwan sebagai Direktur Utama PT. Dana Bagus Indonesia dan Peterson Joe H. sebagai Komisaris PT. Dana Bagus Indonesia.",
      "kutipan": "Mario Iwan Direktur Utama PT. Dana Bagus Indonesia ... Peterson Joe H. Komisaris PT. Dana Bagus Indonesia",
@@ -678,8 +696,7 @@
    "masih_kosong": [
     "tkb90",
     "sertifikasi",
-    "keanggotaan_asosiasi",
-    "akta_pendirian"
+    "keanggotaan_asosiasi"
    ],
    "penelusuran": {
     "tkb90": [
@@ -690,9 +707,6 @@
     ],
     "keanggotaan_asosiasi": [
      "periksa.py grep S086 atas 20 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
-    ],
-    "akta_pendirian": [
-     "periksa.py grep S086 atas 20 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
    "catatan": ""

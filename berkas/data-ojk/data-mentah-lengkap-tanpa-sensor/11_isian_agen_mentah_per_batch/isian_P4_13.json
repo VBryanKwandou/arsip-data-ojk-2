@@ -310,7 +310,22 @@
   {
    "kode": "A003",
    "nama_pt": "PT Pinduit Teknologi Indonesia",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Beranda/Tentang Kami pintek.id (diperbarui 7 Oktober 2026) mencantumkan Direksi: Tommy Yuwono (Co-Founder, Direktur), Christina Windy (Direktur); Dewan Komisaris: Dinesvara Airlangga (Komisaris).",
+     "kutipan": "Co-Founder, Direktur ... Christina Windy ... Dewan Komisaris ... Dinesvara Airlangga",
+     "berkas": "A003__p2_p8_perusahaan.txt",
+     "url": "https://pintek.id/perusahaan",
+     "jenis_sumber": "situs_resmi"
+    },
+    "sertifikasi": {
+     "isi": "Beranda pintek.id menyatakan berizin dan diawasi OJK serta tersertifikasi ISO/IEC 27001:2022.",
+     "kutipan": "Berizin & Diawasi oleh OJK,dan Tersertifikasi ISO/IEC 27001:2022",
+     "berkas": "A003__p2_p8_beranda.txt",
+     "url": "https://pintek.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
    "masih_kosong": [
     "calon_pelanggan_awal",
     "wilayah",
@@ -319,11 +334,9 @@
     "rencana_gagal_bayar",
     "rencana_data",
     "modal_disetor_aktual",
-    "sertifikasi",
     "keanggotaan_asosiasi",
     "kontak_pengaduan",
     "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
@@ -348,9 +361,6 @@
     "modal_disetor_aktual": [
      "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
-    "sertifikasi": [
-     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
     "keanggotaan_asosiasi": [
      "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
@@ -358,9 +368,6 @@
      "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "laporan_keuangan": [
-     "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
-    "direksi_komisaris": [
      "periksa.py grep A003 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "akta_pendirian": [
@@ -488,14 +495,21 @@
   {
    "kode": "S046",
    "nama_pt": "PT Fintek Digital Indonesia",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Surat pernyataan tanggung jawab laporan keuangan PT Fintek Digital Indonesia (publikasi FS audited 2021) ditandatangani Gomos Benjamin Silitonga sebagai Direktur Utama.",
+     "kutipan": "Direktur Utama/ ... Gomos Benjamin Silitonga",
+     "berkas": "S046__live_pdf_03_ocr.txt",
+     "url": "https://statics.kredito.id/xls/2021%20-%20Publikasi%20FS%20Audited%20-%20PT%20Fintek%20Digital%20Indonesia.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "wilayah",
     "rencana_sdm",
     "tahun_berdiri",
     "pemegang_saham",
     "sertifikasi",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
@@ -512,9 +526,6 @@
      "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "sertifikasi": [
-     "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
-    "direksi_komisaris": [
      "periksa.py grep S046 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "akta_pendirian": [
@@ -617,14 +628,21 @@
   {
    "kode": "A004",
    "nama_pt": "PT Simplefi Teknologi Indonesia",
-   "fakta": {},
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Catatan a. Pendirian dan informasi umum pada laporan keuangan audited 31 Desember 2025 PT SimpleFi Teknologi Indonesia: didirikan berdasarkan Akta Notaris No. 300 tanggal 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn., Notaris di Jakarta Utara; disahkan Menteri Hukum dan HAM dengan AHU-2444794.AH.01.01 Tahun 2015.",
+     "kutipan": "didirikan berdasarkan Akta Notaris No. 300 tanggal ... 22 Juni 2015 dari Yunita Aristina, S.H., M.Kn. Notaris ... No.AHU-2444794.AH.01.01. Tahun 2015 tanggal",
+     "berkas": "A004__p2_lk_2025.txt",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "pendapatan",
     "modal_disetor_aktual",
     "sertifikasi",
     "keanggotaan_asosiasi",
-    "direksi_komisaris",
-    "akta_pendirian"
+    "direksi_komisaris"
    ],
    "penelusuran": {
     "pendapatan": [
@@ -640,9 +658,6 @@
      "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "direksi_komisaris": [
-     "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
-    "akta_pendirian": [
      "periksa.py grep A004 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ]
    },
@@ -684,17 +699,21 @@
   {
    "kode": "S031",
    "nama_pt": "PT Plus Ultra Abadi",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan pengurus PT Plus Ultra Abadi pada catatan atas laporan keuangan tanggal 31 Desember 2023 dan 2022: Komisaris Utama Wikancahyo Wicaksono; Komisaris Bayu Pahala Radityo; Direktur Utama Iwan Setiawan; Direktur Taufiq Budiman.",
+     "kutipan": "Dewan Direksi : ... : Iwan Setiawan. ... : Wikancahyo Wicaksono.",
+     "berkas": "S031__r3_dok_lk_1.txt",
+     "url": "https://web.archive.org/web/20250809183412/https://www.uatas.id/webOfficial/assets/txt/2023.%20Laporan%20Audit%20-%20UATAS.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "tkb90",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "tkb90": [
-     "periksa.py grep S031 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
-    "direksi_komisaris": [
      "periksa.py grep S031 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "akta_pendirian": [

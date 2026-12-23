@@ -645,6 +645,13 @@
    "kode": "S021",
    "nama_pt": "PT Esta Kapital Fintek",
    "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Halaman FAQ arsip situs estakapital.co.id 23 Februari 2019: Esta Kapital bekerja sama dengan PT. Esta Dana Ventura sebagai mitra untuk menyalurkan modal usaha.",
+     "kutipan": "Esta Kapital bekerja sama dengan PT. Esta Dana Ventura sebagai mitra untuk menyalurkan modal usaha kepada ibu-ibu yang tersebar di wilayah Jabodetabek dan Indonesia bagian timur.",
+     "berkas": "S021__p2_wb_20190223_wb_faq.txt",
+     "url": "https://web.archive.org/web/20190223102653/https://estakapital.co.id/faq",
+     "jenis_sumber": "arsip_wayback"
+    },
     "direksi_komisaris_2019": {
      "isi": "Halaman Tentang Kami arsip situs estakapital.co.id 16 Desember 2019: Lukman Nelam (Komisaris Utama), Rony Harianto (Komisaris), Yefta Surya Gunawan (Direktur Utama).",
      "kutipan": "LUKMAN NELAM Komisaris Utama ... RONY HARIANTO Komisaris ... YEFTA SURYA GUNAWAN Direktur Utama",
@@ -665,7 +672,6 @@
     "tkb90",
     "sertifikasi",
     "keanggotaan_asosiasi",
-    "mitra_kerja_sama",
     "laporan_keuangan",
     "akta_pendirian"
    ],
@@ -685,10 +691,6 @@
     "keanggotaan_asosiasi": [
      "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'AFPI|AFSI|asosiasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
-    "mitra_kerja_sama": [
-     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
-     "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
      "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
@@ -791,6 +793,13 @@
    "kode": "S007",
    "nama_pt": "PT JULO Teknologi Finansial",
    "fakta": {
+    "akta_pendirian": {
+     "isi": "Laporan JULO 2023 Impact Report (profil perusahaan PT JULO Teknologi Finansial): akta pendirian tanggal 3 Mei 2017 No. 5, disetujui Kemenkumham (MOLHR) dengan keputusan tanggal 4 Mei 2017, Nomor AHU0020628.AH.01.01. Tahun 2017.",
+     "kutipan": "Deed of Establishment dated May 3, 2017, No. 5 with MOLHR Approval in decree dated May 4, 2017, Number:AHU0020628.AH.01.01.Year 2017.",
+     "berkas": "S007__p2_uji_18cc0c87.txt",
+     "url": "https://cdnc.heyzine.com/flip-book/pdf/91a7d6bc76a07c54ab8cde63db9c7deeecdcb153.pdf",
+     "jenis_sumber": "situs_resmi"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tim JULO di situs resmi (tanpa tanggal data): Harri Suhendra (President Director), Martijn Wieriks (Director), Adrianus Hitijahubessy (komisaris; ditulis 'COMMISIONER' di situs).",
      "kutipan": "Harri Suhendra PRESIDENT DIRECTOR ... Martijn Wieriks DIRECTOR ... Adrianus Hitijahubessy COMMISIONER",
@@ -801,8 +810,7 @@
    },
    "masih_kosong": [
     "modal_disetor_aktual",
-    "laporan_keuangan",
-    "akta_pendirian"
+    "laporan_keuangan"
    ],
    "penelusuran": {
     "modal_disetor_aktual": [
@@ -812,10 +820,6 @@
     "laporan_keuangan": [
      "berkas diperiksa (32): S007__blog_cara_kerja_pinjaman_online_langsung_cair.txt, S007__blog_cara_menghitung_bunga_pinjaman_online_yang_be.txt, S007__blog_daftar_pinjaman_bank_bni_produk_syarat_dan_ca.txt, S007__blog_pinjaman_bank_muamalat_produk_dan_syarat_peng.txt, S007__faq_faq_produk_dan_layanan.txt, S007__live_01.txt dan 26 lainnya",
      "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
-    "akta_pendirian": [
-     "berkas diperiksa (32): S007__blog_cara_kerja_pinjaman_online_langsung_cair.txt, S007__blog_cara_menghitung_bunga_pinjaman_online_yang_be.txt, S007__blog_daftar_pinjaman_bank_bni_produk_syarat_dan_ca.txt, S007__blog_pinjaman_bank_muamalat_produk_dan_syarat_peng.txt, S007__faq_faq_produk_dan_layanan.txt, S007__live_01.txt dan 26 lainnya",
-     "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
    "catatan": "Direksi diambil dari halaman tentang (live_10, tanpa tanggal). Akta pendirian PT JULO Teknologi Finansial tidak ditemukan; akta No. 47 tanggal 20 September 2016 di halaman yang sama milik PT Julo Teknologi Perdana (pemegang saham) dan ditolak. Wilayah dan kontak sudah ada di profil."

@@ -1,0 +1,58 @@
+{
+ "batch": "K7_koordinator",
+ "keterangan": "Fakta dari catatan Umum/Modal saham laporan keuangan audit yang sudah tersimpan, diperiksa koordinator 23 Des 2026 (nama PT di laporan dicocokkan dengan entitas; laporan PT Indodana Multi Finance untuk S040 dan PT Sens Teknologi Indonesia untuk S019 ditolak karena badan hukum berbeda atau belum ada bukti perubahan nama).",
+ "entitas": [
+  {
+   "kode": "G004",
+   "nama_pt": "PT Akur Dana Abadi",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan audit 2022 PT Akur Dana Abadi: modal ditempatkan dan disetor penuh Rp10.000.000.000 (10.000 lembar saham, nilai nominal Rp1.000.000 per lembar) berdasarkan akta No. 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief; pada 2020 modal disetor Rp5.000.000.000.",
+     "kutipan": "Berdasarkan akta Perusahaan, nomor 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief ... saham, dimana modal ditempatkan dan disetor penuh sebesar Rp10.000.000.000 atau",
+     "berkas": "G004__p2_wb_20230610_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   }
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Laporan audit 2025 PT Sahabat Mikro Fintek (Samir), teks hasil OCR: modal ditempatkan dan disetor penuh 12.500 saham dengan nilai nominal Rp1.000.000 per saham (Rp12.500.000.000); angka tahun sebelumnya Rp9.864.000.000.",
+     "kutipan": "Issued and fully paid capital 12.500 shares ... dan disetor penuh 12.500 saham",
+     "berkas": "S029__live_pdf_03_ocr.txt",
+     "url": "https://www.samir.co.id/surat/Laporan_Audit_Samir_2025_lengkap.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   }
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Laporan audit 2022 PT Plus Ultra Abadi (Uatas): semula bernama PT Fintech Uang Saku Indonesia, didirikan berdasarkan Akta Pendirian No. 15 tanggal 12 Maret 2018 oleh Notaris Suwanda, SH., MKn. di Cibinong, disahkan Menteri Hukum dan HAM dengan Surat Keputusan tanggal 16 Maret 2018 Nomor AHU-0014466.AH.01.01.Tahun 2018.",
+     "kutipan": "semula Perusahaan bernama PT. Fintech Uang Saku Indonesia yang didirikan berdasarkan Akta ... Pendirian tanggal 12 Maret 2018, Oleh Notaris Suwanda, SH., MKn. No. 15 ... Nomor AHU-0014466.AH.01.01.Tahun 2018",
+     "berkas": "S031__r3_dok_lk_3.txt",
+     "url": "https://web.archive.org/web/20250727054051/https://www.uatas.id/webOfficial/assets/txt/2022.%20Laporan%20Audit%20-%20UATAS.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   }
+  },
+  {
+   "kode": "A001",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2016: halaman Tentang Kami koinp2p.com (arsip Wayback 4 Agustus 2020) menyatakan KoinWorks didirikan pada tahun 2016 sebagai perusahaan peer-to-peer lending; KoinP2P dikembangkan dan dimiliki PT Lunaria Annua Teknologi.",
+     "kutipan": "KoinWorks didirikan pada tahun 2016 sebagai perusahaan Peer-to-Peer Lending. ... KoinP2P adalah produk yang dikembangkan dan dimiliki oleh PT Lunaria Annua Teknologi",
+     "berkas": "A001__p2_wb_20200804_r3_tentang_kami_2020.txt",
+     "url": "https://web.archive.org/web/20200804195930/https://koinp2p.com/tentang-kami/",
+     "jenis_sumber": "situs_resmi_arsip"
+    }
+   }
+  }
+ ]
+}

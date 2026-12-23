@@ -689,6 +689,13 @@
    "kode": "S079",
    "nama_pt": "PT Finansial Integrasi Teknologi",
    "fakta": {
+    "direksi_komisaris": {
+     "isi": "Laporan keuangan 31 Desember 2025 PT Finansial Integrasi Teknologi mencantumkan Ichwan Peryana sebagai Presiden Direktur (pernyataan tanggung jawab direksi).",
+     "kutipan": "Presiden Direktur/President Director Ichwan Peryana",
+     "berkas": "S079__p2_lk2025_pdf.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1rinZ1_cE8xHG1Ayk3eCOuRf1qS27XZoI&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    },
     "akta_pendirian": {
      "isi": "Didirikan berdasarkan Akta Notaris No. 04 tanggal 15 September 2017 di hadapan Herna Gunawan, S.H., M.Kn. (Kabupaten Tangerang); disahkan Menkumham dengan SK AHU-0043022.AH.01.01.Tahun 2017 tanggal 29 September 2017 (LK 2025).",
      "kutipan": "didirikan berdasarkan Akta Notaris No. 04 tanggal 15 September 2017 dibuat di hadapan Herna Gunawan, S.H., M.Kn. ... AHU-0043022.AH.01.01.Tahun 2017",
@@ -701,8 +708,7 @@
     "calon_pelanggan_awal",
     "wilayah",
     "tenor_dan_plafon",
-    "keanggotaan_asosiasi",
-    "direksi_komisaris"
+    "keanggotaan_asosiasi"
    ],
    "penelusuran": {
     "calon_pelanggan_awal": [
@@ -723,11 +729,6 @@
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
      "periksa.py grep S079 \"AFPI|AFSI|asosiasi\": tidak ada kutipan yang memenuhi isi",
-     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
-    ],
-    "direksi_komisaris": [
-     "berkas diperiksa: S079__p2_beranda.txt, S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_lk2025_pdf.txt, S079__p2_lk2025_pdf_ocr.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt, S079_pt_finansial_integrasi_teknologi.txt",
-     "periksa.py grep S079 \"Direktur Utama|Komisaris Utama\": tidak ada kutipan yang memenuhi isi",
      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
     ]
    },
@@ -905,6 +906,13 @@
    "kode": "S074",
    "nama_pt": "PT Lumbung Dana Indonesia",
    "fakta": {
+    "akta_pendirian": {
+     "isi": "Laporan keuangan PT Lumbung Dana Indonesia (audit 2021): didirikan berdasarkan Akta Pendirian No. 5 tanggal 13 September 2017 dibuat di hadapan Edwar, SH, Notaris di Kota Jakarta Barat; disahkan dengan Surat Keputusan No. AHU-0040784.AH.01.01.Tahun 2017.",
+     "kutipan": "PT. LUMBUNG DANA INDONESIA (Perusahaan) didirikan berdasarkan Akta Pendirian No. 5 tanggal 13 September 2017, yang dibuat dihadapan Edwar, SH, Notaris di Kota Jakarta Barat",
+     "berkas": "S074__live_pdf_02.txt",
+     "url": "https://rpdana.co.id/audit/audit2021.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami RpDana: Rico Rustombi (Pendiri, Komisaris Utama & Pemegang Saham); Yoga Mahesa (Presiden Direktur); Victor Laoh (Direktur).",
      "kutipan": "Rico Rustombi Pendiri, Komisaris Utama & Pemegang Saham ... Yoga Mahesa Presiden Direktur",
@@ -915,8 +923,7 @@
    },
    "masih_kosong": [
     "tkb90",
-    "mitra_kerja_sama",
-    "akta_pendirian"
+    "mitra_kerja_sama"
    ],
    "penelusuran": {
     "tkb90": [
@@ -927,11 +934,6 @@
     "mitra_kerja_sama": [
      "berkas diperiksa: S074__live_01.txt, S074__live_02.txt, S074__live_03.txt, S074__live_04.txt, S074__live_05.txt, S074__live_06.txt, S074__live_pdf_01.txt, S074__live_pdf_01_ocr.txt, S074__live_pdf_02.txt, S074__live_pdf_02_ocr.txt, S074__live_pdf_03.txt, S074__live_pdf_04.txt ...",
      "periksa.py grep S074 \"mitra|kerja sama\": tidak ada kutipan yang memenuhi isi",
-     "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
-    ],
-    "akta_pendirian": [
-     "berkas diperiksa: S074__live_01.txt, S074__live_02.txt, S074__live_03.txt, S074__live_04.txt, S074__live_05.txt, S074__live_06.txt, S074__live_pdf_01.txt, S074__live_pdf_01_ocr.txt, S074__live_pdf_02.txt, S074__live_pdf_02_ocr.txt, S074__live_pdf_03.txt, S074__live_pdf_04.txt ...",
-     "periksa.py grep S074 \"Akta|Notaris\": tidak ada kutipan yang memenuhi isi",
      "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini"
     ]
    },

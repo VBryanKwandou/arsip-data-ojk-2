@@ -317,6 +317,15 @@
    "jumlah_entitas": 2
   },
   {
+   "kata": "Oktober",
+   "jumlah": 2,
+   "entitas": [
+    "ENT-004",
+    "ENT-016"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
    "kata": "Fokus",
    "jumlah": 2,
    "entitas": [
@@ -1473,14 +1482,6 @@
   },
   {
    "kata": "Rencana",
-   "jumlah": 1,
-   "entitas": [
-    "ENT-016"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Oktober",
    "jumlah": 1,
    "entitas": [
     "ENT-016"

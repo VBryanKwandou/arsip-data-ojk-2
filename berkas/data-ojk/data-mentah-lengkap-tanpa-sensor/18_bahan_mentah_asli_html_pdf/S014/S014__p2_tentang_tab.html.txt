@@ -1,0 +1,2797 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+    <meta charset="utf-8">
+    <title>Tentang Kami | Modalku</title>
+    <link rel="shortcut icon" href="https://modalku.co.id/hubfs/favicon-32x32%20(1).png">
+    <meta name="description" content="Modalku adalah perusahaan rintisan (startup) teknologi keuangan berbasis di DKI Jakarta, Indonesia.
+">
+    
+    
+    
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta property="og:description" content="Modalku adalah perusahaan rintisan (startup) teknologi keuangan berbasis di DKI Jakarta, Indonesia.
+">
+    <meta property="og:title" content="Tentang Kami | Modalku">
+    <meta name="twitter:description" content="Modalku adalah perusahaan rintisan (startup) teknologi keuangan berbasis di DKI Jakarta, Indonesia.
+">
+    <meta name="twitter:title" content="Tentang Kami | Modalku">
+
+    
+
+    
+    <style>
+a.cta_button{-moz-box-sizing:content-box !important;-webkit-box-sizing:content-box !important;box-sizing:content-box !important;vertical-align:middle}.hs-breadcrumb-menu{list-style-type:none;margin:0px 0px 0px 0px;padding:0px 0px 0px 0px}.hs-breadcrumb-menu-item{float:left;padding:10px 0px 10px 10px}.hs-breadcrumb-menu-divider:before{content:'›';padding-left:10px}.hs-featured-image-link{border:0}.hs-featured-image{float:right;margin:0 0 20px 20px;max-width:50%}@media (max-width: 568px){.hs-featured-image{float:none;margin:0;width:100%;max-width:100%}}.hs-screen-reader-text{clip:rect(1px, 1px, 1px, 1px);height:1px;overflow:hidden;position:absolute !important;width:1px}
+</style>
+
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/template_assets/1/177918938478/1795576569142/template_main.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/template_assets/1/177918938489/1795576569987/template_theme-overrides.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/183846346520/1744486718168/module_FS_-_Global_Header_V4-_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177918938520/1744486610782/module_FS_Banner_With_Button_Module.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/182348016298/1744486671474/module_FS_Product_Module_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/183179125041/1744486711088/module_FS_Image-Content_Module_-_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/182708380182/1744486683149/module_FS_Logo_Module_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177918938526/1744486617184/module_FS_Logo_Module.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/182707573659/1744486676967/module_FS_-_Number_Card_3_Column_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/182349513524/1744486675922/module_FS_Team_Module_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177574452347/1744486581579/module_Accordion_Toggle.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/182349513520/1743144173098/module_FS_Finance_Card_Module_Indonesia.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177918938523/1744486614100/module_FS_Heading_Content_Module.min.css">
+<link rel="stylesheet" href="https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-130792639785/1797283965869/module_logo_grid.min.css">
+
+  <style>
+  @layer module {
+  #hs_cos_wrapper_widget_1733923159710 .hs-logo-grid { gap:30px; }
+
+#hs_cos_wrapper_widget_1733923159710 .hs-logo-grid__logo-wrapper {
+  flex:0 1 calc(25.0% - 22.5px);
+  max-width:calc(25.0% - 22.5px);
+  padding:0px;
+}
+
+#hs_cos_wrapper_widget_1733923159710 .hs-logo-grid__logo { max-height:150px; }
+
+  }
+  </style>
+
+
+  <style>
+  @layer module {
+  #hs_cos_wrapper_widget_1733923224744 .hs-logo-grid { gap:30px; }
+
+#hs_cos_wrapper_widget_1733923224744 .hs-logo-grid__logo-wrapper {
+  flex:0 1 calc(25.0% - 22.5px);
+  max-width:calc(25.0% - 22.5px);
+  padding:0px;
+}
+
+#hs_cos_wrapper_widget_1733923224744 .hs-logo-grid__logo { max-height:150px; }
+
+  }
+  </style>
+
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177919442353/1744486646224/module_FS_Heading_Button_Module.min.css">
+<link rel="stylesheet" href="https://modalku.co.id/hubfs/hub_generated/module_assets/1/183178744902/1741338204343/module_FS_-_Modalku_referral_-_Footer_-_Indonesia.min.css">
+<style>
+  @font-face {
+    font-family: "Inter";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Inter/regular.woff2") format("woff2"), url("/_hcms/googlefonts/Inter/regular.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Inter";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Inter/700.woff2") format("woff2"), url("/_hcms/googlefonts/Inter/700.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Poppins";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Poppins/700.woff2") format("woff2"), url("/_hcms/googlefonts/Poppins/700.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Poppins";
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Poppins/500.woff2") format("woff2"), url("/_hcms/googlefonts/Poppins/500.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Poppins";
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Poppins/600.woff2") format("woff2"), url("/_hcms/googlefonts/Poppins/600.woff") format("woff");
+  }
+  @font-face {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("/_hcms/googlefonts/Poppins/regular.woff2") format("woff2"), url("/_hcms/googlefonts/Poppins/regular.woff") format("woff");
+  }
+</style>
+
+<!-- Editor Styles -->
+<style id="hs_editor_style" type="text/css">
+.dnd_area_header-row-0-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-0-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-2-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-3-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-4-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-5-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-6-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-7-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-8-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-9-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-10-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area-row-11-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+.dnd_area_footer-row-0-force-full-width-section > .row-fluid {
+  max-width: none !important;
+}
+/* HubSpot Styles (default) */
+.dnd_area_header-row-0-padding {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area_header-column-1-padding {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-0-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-1-padding {
+  padding-top: 20px !important;
+}
+.dnd_area-row-1-background-layers {
+  background-image: linear-gradient(rgba(255, 255, 255, 1), rgba(255, 255, 255, 1)) !important;
+  background-position: left top !important;
+  background-size: auto !important;
+  background-repeat: no-repeat !important;
+}
+.dnd_area-row-2-padding {
+  padding-top: 20px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-3-padding {
+  padding-top: 20px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-4-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-5-padding {
+  padding-top: 20px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-5-background-layers {
+  background-image: linear-gradient(rgba(255, 255, 255, 1), rgba(255, 255, 255, 1)) !important;
+  background-position: left top !important;
+  background-size: auto !important;
+  background-repeat: no-repeat !important;
+}
+.dnd_area-row-6-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-7-padding {
+  padding-top: 20px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-8-padding {
+  padding-top: 20px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-9-padding {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-10-padding {
+  padding-top: 20px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area-row-11-padding {
+  padding-top: 20px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17326208370892-padding {
+  padding-top: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17327076796562-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17338939984532-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17326214784412-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17326235920682-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17338942472732-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17338944896152-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17338944896152-background-layers {
+  background-image: linear-gradient(rgba(255, 255, 255, 1), rgba(255, 255, 255, 1)) !important;
+  background-position: left top !important;
+  background-size: auto !important;
+  background-repeat: no-repeat !important;
+}
+.cell_17326241456862-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17326824958452-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17338935077392-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.cell_17326848101162-padding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area_footer-row-0-padding {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+.dnd_area_footer-column-1-padding {
+  padding-top: 0px !important;
+  padding-bottom: 0px !important;
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+</style>
+    
+
+    
+<!--  Added by GoogleAnalytics4 integration -->
+<script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/identify_acc0a459.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1OQ.js" data-id="C6A5QM1O8QD6LKH42UI0"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js" data-id="C8GSPE65JLPVEHN4M26G"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/static/main.MWRmN2RiOGY1MQ.js" data-id="C8GSPE65JLPVEHN4M26G"></script><script async="" crossorigin="anonymous" src="https://edge.fullstory.com/s/fs.js"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C8GSPE65JLPVEHN4M26G&amp;lib=ttq"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C8GSPE65JLPVEHN4M26G&amp;lib=ttq"></script><script type="text/javascript" async="" src="https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C6A5QM1O8QD6LKH42UI0&amp;lib=ttq"></script><script src="https://connect.facebook.net/signals/config/574577494131985?v=2.9.451&amp;r=stable&amp;domain=modalku.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAGQD_8_cAAfBEFpDqAAAH___vB_cAABBP__IE" async=""></script><script src="https://connect.facebook.net/signals/config/1192301495021219?v=2.9.451&amp;r=stable&amp;domain=modalku.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAGQD_8_MAAfBEFpDqAAAAAAAPB_cAABBP__IE" async=""></script><script src="https://connect.facebook.net/signals/config/493577805504622?v=2.9.451&amp;r=stable&amp;domain=modalku.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAGQD_8_MAAfBEFpDqAAAAAAAPB_cAABBP__IE" async=""></script><script src="https://connect.facebook.net/signals/config/737451097001626?v=2.9.451&amp;r=stable&amp;domain=modalku.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAGQD_8_MAAfBEFpDqAAAAAAAPB_cAABBP__IE" async=""></script><script src="https://connect.facebook.net/signals/config/559000477604393?v=2.9.451&amp;r=stable&amp;domain=modalku.co.id&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script type="text/javascript" async="" src="https://snap.licdn.com/li.lms-analytics/insight.min.js"></script><script type="text/javascript" async="" src="https://snap.licdn.com/li.lms-analytics/insight.min.js"></script><script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-KL3HMW"></script><script src="https://js.hs-banner.com/v2/46262753/banner.js" type="text/javascript" id="cookieBanner-46262753" data-cookieconsent="ignore" data-hs-ignore="true" data-loader="hs-scriptloader" data-hsjs-portal="46262753" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hubspot.com/web-interactives-embed.js" type="text/javascript" id="hubspot-web-interactives-loader" crossorigin="anonymous" data-loader="hs-scriptloader" data-hsjs-portal="46262753" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="https://js.hs-analytics.net/analytics/1798000200000/46262753.js" type="text/javascript" id="hs-analytics"></script><script data-cookieconsent="ignore">
+var _hsp = window._hsp = window._hsp || [];
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+
+var useGoogleConsentModeV2 = true;
+var waitForUpdateMillis = 1000;
+
+
+if (!window._hsGoogleConsentRunOnce) {
+  window._hsGoogleConsentRunOnce = true;
+
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'analytics_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'wait_for_update': waitForUpdateMillis
+  });
+
+  if (useGoogleConsentModeV2) {
+    _hsp.push(['useGoogleConsentModeV2'])
+  } else {
+    _hsp.push(['addPrivacyConsentListener', function(consent){
+      var hasAnalyticsConsent = consent && (consent.allowed || (consent.categories && consent.categories.analytics));
+      var hasAdsConsent = consent && (consent.allowed || (consent.categories && consent.categories.advertisement));
+
+      gtag('consent', 'update', {
+        'ad_storage': hasAdsConsent ? 'granted' : 'denied',
+        'analytics_storage': hasAnalyticsConsent ? 'granted' : 'denied',
+        'ad_user_data': hasAdsConsent ? 'granted' : 'denied',
+        'ad_personalization': hasAdsConsent ? 'granted' : 'denied'
+      });
+    }]);
+  }
+}
+
+gtag('js', new Date());
+gtag('set', 'developer_id.dZTQ1Zm', true);
+gtag('config', 'G-GKELF3N4MP');
+</script>
+<script data-cookieconsent="ignore" async="" src="https://www.googletagmanager.com/gtag/js?id=G-GKELF3N4MP"></script>
+
+<!-- /Added by GoogleAnalytics4 integration -->
+
+<!--  Added by GoogleTagManager integration -->
+<script data-cookieconsent="ignore">
+var _hsp = window._hsp = window._hsp || [];
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+
+var useGoogleConsentModeV2 = true;
+var waitForUpdateMillis = 1000;
+
+if (useGoogleConsentModeV2) {
+
+  gtag('set','developer_id.dZTQ1Zm',true);
+
+  gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'analytics_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'wait_for_update': waitForUpdateMillis
+  });
+}
+
+var hsLoadGtm = function loadGtm() {
+    if(window._hsGtmLoadOnce) {
+      return;
+    }
+
+    if (useGoogleConsentModeV2) {
+      _hsp.push(['useGoogleConsentModeV2'])
+    }
+
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-KL3HMW');
+
+    window._hsGtmLoadOnce = true;
+};
+
+_hsp.push(['addPrivacyConsentListener', function(consent){
+  if(consent.allowed || (consent.categories && consent.categories.analytics)){
+    hsLoadGtm();
+  }
+}]);
+
+</script>
+
+<!-- /Added by GoogleTagManager integration -->
+
+    <link rel="canonical" href="https://modalku.co.id/tentang-kami">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FinancialService",
+      "@id": "https://modalku.co.id/#organization",
+      "name": "Modalku",
+      "legalName": "PT Mitrausaha Indonesia Grup",
+      "alternateName": "Funding Societies Indonesia",
+      "url": "https://modalku.co.id/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://modalku.co.id/hubfs/Funding-Societies-2024/Modalku-Logo.svg"
+      },
+      "description": "Platform pendanaan digital untuk UMKM di Indonesia. Modalku menyediakan Invoice Financing, Purchase Order Financing, dan Kredit Usaha (Term Loan) bagi usaha kecil dan menengah.",
+      "foundingDate": "2016",
+      "currenciesAccepted": "IDR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Unifam Tower, Jl. Panjang Raya Blok A3 No.1, Kedoya Utara, Kebon Jeruk",
+        "addressLocality": "Jakarta Barat",
+        "addressRegion": "DKI Jakarta",
+        "postalCode": "11520",
+        "addressCountry": "ID"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Indonesia"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+62-877-7873-6144",
+          "email": "info@modalku.co.id",
+          "availableLanguage": ["id", "en"],
+          "areaServed": "ID"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+62-877-3751-1114",
+          "email": "layanan@modalku.co.id",
+          "availableLanguage": ["id", "en"],
+          "areaServed": "ID"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/modalkuid/",
+        "https://www.facebook.com/modalkuid/",
+        "https://www.linkedin.com/company/modalku",
+        "https://twitter.com/modalkuid",
+        "https://www.youtube.com/channel/UCGVXAIgxMlPi_tl_5t1B9wA"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Funding Societies",
+        "url": "https://fundingsocieties.com/"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "license",
+        "name": "Izin Otoritas Jasa Keuangan (OJK) No. KEP-81/D.05/2019",
+        "recognizedBy": {
+          "@type": "GovernmentOrganization",
+          "name": "Otoritas Jasa Keuangan"
+        }
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Produk Pendanaan Modalku",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Invoice Financing",
+              "url": "https://modalku.co.id/modalusaha/invoice-financing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Purchase Order Financing",
+              "url": "https://modalku.co.id/modalusaha/purchase-order-payable-financing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Kredit Usaha (Term Loan)",
+              "url": "https://modalku.co.id/modalusaha/kredit-usaha-term-loan"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Pinjaman Mikro",
+              "url": "https://modalku.co.id/pinjaman-mikro"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Pinjaman Institusi",
+              "url": "https://modalku.co.id/modalusaha/institusi"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://modalku.co.id/#website",
+      "url": "https://modalku.co.id/",
+      "name": "Modalku",
+      "inLanguage": "id-ID",
+      "publisher": { "@id": "https://modalku.co.id/#organization" }
+    }
+  ]
+}
+</script>
+<meta property="og:url" content="https://modalku.co.id/tentang-kami">
+<meta name="twitter:card" content="summary">
+<meta http-equiv="content-language" content="id">
+
+
+
+
+
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <meta name="generator" content="HubSpot"><style id="_goober"> .go2933276541{position:fixed;display:block;width:100%;height:0px;margin:0px;padding:0px;overflow:visible;transform-style:preserve-3d;background:transparent;backface-visibility:hidden;pointer-events:none;left:0px;z-index:9998;}.go2369186930{top:0px;z-index:9999;height:100%;width:100%;}.go1348078617{bottom:0px;}.go2417249464{position:fixed;z-index:9989;}.go3921366393{left:0;bottom:0;}.go3967842156{right:0;bottom:0;}.go613305155{left:0;top:0;}.go471583506{right:0;top:0;}.go3670563033{position:relative;overflow:hidden;display:none;}.go1041095097{display:block;}.go1632949049{position:absolute;pointer-events:none;width:101vw;height:101vh;background:rgba(0,0,0,0.7);opacity:0;z-index:-1;}.go2512015367{z-index:99998;opacity:0.8;visibility:visible;pointer-events:all;cursor:pointer;}.go1432718904{overflow:hidden;}.go812842568{display:block !important;position:static !important;box-sizing:border-box !important;background:transparent !important;border:none;min-height:0px !important;max-height:none !important;margin:0px;padding:0px !important;height:100% !important;width:1px !important;max-width:100% !important;min-width:100% !important;}.go722322694{transition:none !important;}.go3064412225{z-index:99999;visibility:hidden;position:absolute;inset:50vh auto auto 50%;left:50%;top:50%;transform:translate(-50%,-50%) translateY(100vh);pointer-events:none;max-height:95%;max-width:95%;}.go1656994552{pointer-events:auto !important;visibility:visible;transform:translate(-50%,-50%) translateY(0);transition:transform 0.75s linear(0,0.006,0.023 2.2%,0.096 4.8%,0.532 15.4%,0.72 21%,0.793,0.853 26.7%,0.902,0.941,0.968 36.2%,0.987 39.7%,1 43.7%,1.007 48.3%,1.009 55.3%,1.002 78.2%,1 );}.go456419034{transition:opacity 0.3s ease-in;}.go3128134379{pointer-events:auto !important;visibility:visible !important;max-height:95vh !important;transition:max-height 1s ease-in;}.go494047706{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;}.go2481764524{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;bottom:0px;}.go2685733372{visibility:hidden;}.go2985984737{visibility:visible !important;}.go3281949485{pointer-events:auto !important;visibility:visible !important;max-height:95vh !important;transform:none !important;}.go3508454897{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;transition:transform 1s linear(0,0.006,0.022 2.3%,0.091 5.1%,0.18 7.6%,0.508 16.3%,0.607,0.691,0.762,0.822 28.4%,0.872,0.912 35.1%,0.944 38.9%,0.968 43%,0.985 47.6%,0.996 53.1%,1.001 58.4%,1.003 65.1%,1 );}.go988075951{z-index:9999;position:fixed;left:10px;top:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go2699082514{z-index:9999;position:fixed;right:10px;top:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go1595992025{z-index:9999;position:fixed;left:10px;bottom:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go1222083472{z-index:9999;position:fixed;right:10px;bottom:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go26732895{cursor:pointer;}.go2083580917{display:flex;justify-content:center;align-items:center;}</style><script data-fs-namespace="FS" data-fs-integrations="" async="" src="https://rs.fullstory.com/rec/integrations?OrgId=61M42&amp;isInFrame=false&amp;isNative=false"></script></head>
+  <body><div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+<!--  Added by GoogleTagManager integration -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KL3HMW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- /Added by GoogleTagManager integration -->
+
+    <div class="body-wrapper   hs-content-id-183266450452 hs-site-page page ">
+      
+
+
+
+      
+
+      <main id="main-content" class="body-container-wrapper">
+        
+<div class="container-fluid headerContainer">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 dnd_area_header-row-0-padding dnd_area_header-row-0-force-full-width-section dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd_area_header-column-1-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1734090121477" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><!-- Desktop Menu--------------------------------------------->
+<div class="fs-header-desktop-outer">
+  <div class="fs-header-sticky">
+    <div class="fs-header-inner">
+      <div class="fs-header-left">
+        <div class="fs-logo">
+          
+          
+          <a href="https://modalku.co.id/">
+            <!--Logo-------------------->
+            
+            
+            
+            
+            
+            
+            <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Modalku-Logo.svg" alt="Modalku-Logo" loading="lazy" width="170" height="45" style="max-width: 100%; height: auto;">
+            
+            <!---->
+          </a>
+        </div>
+      </div>
+      <div class="fs-header-right">
+        <div class="fs-navigation">
+          <span id="hs_cos_wrapper_widget_1734090121477_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="menu"><div id="hs_menu_wrapper_widget_1734090121477_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="default" data-menu-id="183259367577" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="ajukan-pinjaman"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="ajukan-pinjaman">Ajukan Pinjaman</a>
+   <ul role="menu" class="hs-menu-children-wrapper">
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/pinjaman-mikro?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Pinjaman Mikro</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/institusi?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Pinjaman Institusi</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/kredit-usaha-term-loan?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Term Loan (Kredit Usaha)</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/invoice-financing?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Invoice Financing</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/purchase-order-payable-financing?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Purchase Order Financing</a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="beri-pendanaan"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="beri-pendanaan">Beri Pendanaan</a>
+   <ul role="menu" class="hs-menu-children-wrapper">
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/invest" role="menuitem">Informasi Pendanaan <br> <span>Pendanaan dengan bunga yang menguntungkan</span></a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="mitra"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="mitra">Mitra</a>
+   <ul role="menu" class="hs-menu-children-wrapper">
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/mitra" role="menuitem">Mitra <br> <span>Daftar Program Referensi</span></a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none" id="statistik"><a href="https://modalku.co.id/progress" role="menuitem" id="statistik">Statistik</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none" id="bantuan"><a href="https://intercom.help/modalku-help/id" role="menuitem" id="bantuan">Bantuan</a></li>
+ </ul>
+</div></span>
+        </div>
+        
+        <div class="fs-button">
+          
+          
+          <a class="blue-button" href="https://modalku.co.id/log-in">
+            Masuk
+          </a>
+        </div>
+        
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mega Menu Desktop--------------------------------------------->
+
+
+<!-- Mobile Menu --------------------------------------------->
+<div class="header-mobile-menu-outer">
+  <div class="header-mobile-menu">
+    <div class="mobileMenu-logo">
+      
+      
+      <a href="https://modalku.co.id/">
+        <!--Logo-------------------->
+        
+        
+        
+        
+        
+        
+        <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Modalku-Logo.svg" alt="Modalku-Logo" loading="lazy" width="170" height="45" style="max-width: 100%; height: auto;">
+        
+        <!---->
+      </a>
+    </div>
+    
+    <div class="screen viewMobile">
+      <nav>
+        <div class="toggle"><span>Menu</span></div>
+        <div class="menu-container">      
+          <span id="hs_cos_wrapper_widget_1734090121477_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="menu"><div id="hs_menu_wrapper_widget_1734090121477_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="default" data-menu-id="183259367577" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="ajukan-pinjaman"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="ajukan-pinjaman">Ajukan Pinjaman<span class="arrow">(More info)</span></a>
+   <ul role="menu" class="hs-menu-children-wrapper"><div class="hide-submenu"></div>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/pinjaman-mikro?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Pinjaman Mikro</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/institusi?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Pinjaman Institusi</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/kredit-usaha-term-loan?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Term Loan (Kredit Usaha)</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/invoice-financing?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Invoice Financing</a></li>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/modalusaha/purchase-order-payable-financing?utm_source=website&amp;utm_medium=menu&amp;utm_campaign=bar" role="menuitem">Purchase Order Financing</a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="beri-pendanaan"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="beri-pendanaan">Beri Pendanaan<span class="arrow">(More info)</span></a>
+   <ul role="menu" class="hs-menu-children-wrapper"><div class="hide-submenu"></div>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/invest" role="menuitem">Informasi Pendanaan <br> <span>Pendanaan dengan bunga yang menguntungkan</span></a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1 hs-item-has-children" role="none" id="mitra"><a href="javascript:;" aria-haspopup="true" aria-expanded="false" role="menuitem" id="mitra">Mitra<span class="arrow">(More info)</span></a>
+   <ul role="menu" class="hs-menu-children-wrapper"><div class="hide-submenu"></div>
+    <li class="hs-menu-item hs-menu-depth-2" role="none"><a href="https://modalku.co.id/mitra" role="menuitem">Mitra <br> <span>Daftar Program Referensi</span></a></li>
+   </ul></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none" id="statistik"><a href="https://modalku.co.id/progress" role="menuitem" id="statistik">Statistik</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none" id="bantuan"><a href="https://intercom.help/modalku-help/id" role="menuitem" id="bantuan">Bantuan</a></li><div class="mobile-button">
+            
+            
+            <a class="blue-button" href="https://modalku.co.id/log-in">
+              Masuk
+            </a>
+          </div>
+ </ul>
+</div></span>
+          
+          
+          
+        </div>
+      </nav>
+    </div>
+  </div>
+  <!-- Mega Menu Mobile--------------------------------------------->
+  
+
+</div></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div>
+</div>
+</div>
+
+
+<div class="container-fluid body-container body-container--about">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 dnd_area-row-0-force-full-width-section dnd-section dnd_area-row-0-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17326208370892-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762312709292" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div id="sustainabilitywidget_1762312709292" class="banner-with-button-module-outer widget_1762312709292">
+  <div class="page-center">
+    <div class="banner-with-button-module-inner">
+      <div class="banner-with-button-wrap">
+        
+        <div class="banner-with-button-heading">
+          <h2>
+            Tentang Modalku
+          </h2>
+        </div>
+        
+        
+        <div class="banner-with-button-content">
+          <p>
+            </p><div style="text-align: justify;">Modalku adalah platform pendanaan digital berbasis teknologi finansial di Indonesia. Modalku fokus membantu UKM Indonesia untuk mendapatkan akses pendanaan lebih mudah untuk menjalankan dan mengembangkan bisnis ataupun perusahaan dalam rangka mendukung pertumbuhan ekonomi Indonesia dan membentuk dunia keuangan yang lebih inklusif.</div>
+          <p></p>
+          
+        </div>
+        
+
+      </div>
+      <div class="banner-with-button-btns-outer">
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<style>
+  #hs_cos_wrapper_widget_1762312709292 .banner-with-button-module-outer {
+  padding-top:50px;
+  padding-bottom:50px;
+  background-image:url(https://modalku.co.id/hubfs/CD-2333%20-%20Tentang%20modalku.png);
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+}
+
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-wrap { max-width:520px; }
+
+#hs_cos_wrapper_widget_1762312709292 #sustainabilitywidget_1762312709292 .banner-with-button-wrap { background-color:#ffffff; }
+
+#hs_cos_wrapper_widget_1762312709292 a.banner-cntButton {
+  color:#fff;
+  background-color:#2c50ff;
+}
+
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h1,
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h2,
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h3,
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h4,
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h5,
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-heading h6 {
+  color:#333;
+  font-size:40px;
+}
+
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-repeater-1 a {
+  color:#fff;
+  background-color:#2c50ff;
+  display:inline-block;
+  font-size:16px;
+  font-weight:500;
+  line-height:1.5;
+  padding:12px 16px;
+  text-decoration:none;
+  border-radius:4px;
+  box-shadow:0 2px 4px rgba(0,0,0,.2);
+  transition:box-shadow .2s cubic-bezier(0,0,.2,1),transform .2s cubic-bezier(0,0,.2,1),background-color .2s cubic-bezier(0,0,.2,1),color .2s cubic-bezier(0,0,.2,1),-webkit-transform .2s cubic-bezier(0,0,.2,1);
+  font-family:"Poppins",sans-serif !important;
+}
+
+#hs_cos_wrapper_widget_1762312709292 .banner-with-button-repeater-1 a:hover {
+  transform:translateY(-3px);
+  transition:.4s;
+}
+
+@media (max-width:600px) {
+  #hs_cos_wrapper_widget_1762312709292 .banner-with-button-repeater-1 {
+    flex:0 48%;
+    margin-bottom:15px;
+  }
+}
+  
+</style>
+
+<script>
+  document.querySelectorAll('.banner-btn-link').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      //                 e.preventDefault();
+      const targetId = this.getAttribute('href').substring(1);
+      const targetElement = document.getElementById(targetId);
+      const headerOffset = 0;  // Adjust this value if you have a fixed header
+      const elementPosition = targetElement.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    });
+  });
+</script></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-3 dnd_area-row-1-padding dnd_area-row-1-background-color dnd-section dnd_area-row-1-background-layers">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17327076796562-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-4 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1732707679177" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="product-module-outer widget_1732707679177" id="" style=" 
+                                                                               
+                                                                               background-color:#FFFFFF;
+                                                                               
+                                                                               padding-top:20px;
+                                                                               padding-bottom:px; 
+                                                                               ">
+
+  <div class="page-center">
+    <div class="product-module-inner">
+      
+      <div class="product-heading">
+        <h2 style="text-align:center;">Lokasi Modalku</h2>
+      </div>
+      
+      
+      
+      <div class="product-repeater ">
+        
+        <div class="product-repeater-wrap product-1" style="background-color:#ffffff; ">
+          <div class="productRepCard" style=" padding: 20px;  ">
+            
+            
+            
+            <div class="product-repeater-content left" style="color:#333333;">
+              <p></p><p style="font-size: 20px;"><strong>Jakarta</strong></p>
+<p>Unifam Tower Lt. 6, Perkantoran Sunrise Garden, Jl. Panjang Blok A3 No 1-7, Kota Adm. Jakarta Barat</p>
+<p>11520<br><br><a href="https://goo.gl/maps/2L1PW64cWVNXjUdk7">Lokasi &gt;</a></p><p></p>
+            </div>
+            
+            
+          </div>
+        </div>
+        
+        <div class="product-repeater-wrap product-2" style="background-color:#ffffff; ">
+          <div class="productRepCard" style=" padding: 20px;  ">
+            
+            
+            
+            <div class="product-repeater-content left" style="color:#333333;">
+              <p></p><p style="font-size: 20px;"><strong>Surabaya</strong></p>
+<p><span style="color: #1f1f1f; background-color: #ffffff;">VieLoft Ciputra World Surabaya Lt.23 Unit 2310, Jl. Mayjend Sungkono 89, Surabaya, Jawa Timur</span></p>
+<p><span style="color: #1f1f1f; background-color: #ffffff;">60224</span></p>
+<p><a href="https://share.google/f7VJCnwXmwn4c1HGB" rel="noopener" target="_blank">Lokasi &gt;</a></p><p></p>
+            </div>
+            
+            
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+<style>
+
+  .product-module-outer {
+    background-repeat: no-repeat;    
+  }
+  .product-heading h1,.product-heading h2,.product-heading h3,.product-heading h4,.product-heading h5,.product-heading h6{
+    color:#333;
+    text-align:center;
+    font-size:40px;
+  }
+  
+  .product-repeater .product-repeater-wrap {
+    position: relative;
+    padding-bottom: 75px;
+  }
+  .product-repeater-button {
+    position: absolute;
+    width: calc(100% - 40px);
+    bottom: 20px;
+  }
+  
+
+
+
+
+
+  @media(max-width:1240px){
+    .product-module-inner .product-heading h1,.product-module-inner .product-heading h2,.product-module-inner .product-heading h3,.product-module-inner .product-heading h4, .product-module-inner .product-heading h5,.product-module-inner .product-heading h6 {
+      /*     font-size: 30px; */
+      line-height: 40px;
+    }
+  }
+  @media(max-width:600px){
+    .product-module-inner .product-heading h1, .product-module-inner .product-heading h2, .product-module-inner .product-heading h3, .product-module-inner .product-heading h4,.product-module-inner .product-heading h5,.product-module-inner .product-heading h6 {
+      font-size: 28px;
+      line-height: 38px;
+    }
+  }
+  
+
+
+  
+  
+  .product-repeater-wrap.product-1 .product-repeater-heading h5{ 
+    font-size:24px;
+    line-height: normal;
+    font-weight:500 !important;
+  }
+  
+  
+  .product-repeater-wrap.product-2 .product-repeater-heading h5{ 
+    font-size:24px;
+    line-height: normal;
+    font-weight:500 !important;
+  }
+  
+
+  
+  .product-module-outer.widget_1732707679177 .page-center {
+    max-width:100%;
+    padding:0 20px;
+  }
+  
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-5 dnd_area-row-2-force-full-width-section dnd_area-row-2-padding dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-6 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1732685632394" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+<div class="fs_imageContent_outer_wrap">
+  <div class="page-center">
+    <div class="fs_imageContent_inner_wrap">
+      
+      <div class="fs_imageContent_heading">
+        <h2>
+          Dipercaya Oleh
+        </h2>
+      </div>
+
+      
+
+      <div class="repeaterImageText-outer">
+        
+
+        <div class="repeaterImageText-inner repeater-image">
+          
+          
+          
+          
+          
+          
+          
+          <img src="https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=500&amp;height=161&amp;name=afpi_Logo.webp" alt="afpi_Logo" loading="lazy" width="500" height="161" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=250&amp;height=81&amp;name=afpi_Logo.webp 250w, https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=500&amp;height=161&amp;name=afpi_Logo.webp 500w, https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=750&amp;height=242&amp;name=afpi_Logo.webp 750w, https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=1000&amp;height=322&amp;name=afpi_Logo.webp 1000w, https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=1250&amp;height=403&amp;name=afpi_Logo.webp 1250w, https://modalku.co.id/hs-fs/hubfs/Funding-Societies-2024/afpi_Logo.webp?width=1500&amp;height=483&amp;name=afpi_Logo.webp 1500w" sizes="(max-width: 500px) 100vw, 500px">
+          
+
+          
+        </div>
+        
+
+        <div class="repeaterImageText-inner repeater-image">
+          
+          
+          
+          
+          
+          
+          
+          <img src="https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=176&amp;height=200&amp;name=Stamp%20Pindar%20Legal-1.png" alt="Stamp Pindar Legal-1" loading="lazy" width="176" height="200" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=88&amp;height=100&amp;name=Stamp%20Pindar%20Legal-1.png 88w, https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=176&amp;height=200&amp;name=Stamp%20Pindar%20Legal-1.png 176w, https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=264&amp;height=300&amp;name=Stamp%20Pindar%20Legal-1.png 264w, https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=352&amp;height=400&amp;name=Stamp%20Pindar%20Legal-1.png 352w, https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=440&amp;height=500&amp;name=Stamp%20Pindar%20Legal-1.png 440w, https://modalku.co.id/hs-fs/hubfs/Stamp%20Pindar%20Legal-1.png?width=528&amp;height=600&amp;name=Stamp%20Pindar%20Legal-1.png 528w" sizes="(max-width: 176px) 100vw, 176px">
+          
+
+          
+        </div>
+        
+
+        <div class="repeaterImageText-inner repeater-text">
+          
+          <p>
+            Modalku berizin dan diawasi oleh OJK
+          </p>
+          
+        </div>
+        
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<style>
+  #hs_cos_wrapper_widget_1732685632394 .fs_imageContent_outer_wrap {
+  padding-top:px;
+  padding-bottom:px;
+  background-color:#FFFFFF;
+}
+
+#hs_cos_wrapper_widget_1732685632394 .fs_imageContent_heading h2 {
+  font-size:40px;
+  color:#333333;
+  text-align:center;
+  font-weight:600 !important;
+}
+
+#hs_cos_wrapper_widget_1732685632394 .repeaterImageText-inner.repeater-text p {
+  font-size:24px;
+  line-height:inherit;
+  color:rgba(117,117,117,1.0);
+}
+ 
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-7 dnd-section dnd_area-row-3-padding dnd_area-row-3-force-full-width-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column cell_17338939984532-padding" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-8 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17338935077394" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="logo-module-outer module_17338935077394">
+  <div class="page-center">
+    <div class="logo-module-inner">
+      
+      <div class="logo-heading">
+        <h2 style="color:#333;text-align:center;">Telah Hadir di</h2>
+      </div>
+      
+      
+      <div class="logo-repeater">
+        
+        <div class="logo-repeater-wrap">
+
+          <div class="logo-repeater-image">
+
+            
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img class="center" src="https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=87&amp;height=100&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp" alt="singapore-flag" loading="lazy" width="87" height="100" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=44&amp;height=50&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 44w, https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=87&amp;height=100&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 87w, https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=131&amp;height=150&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 131w, https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=174&amp;height=200&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 174w, https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=218&amp;height=250&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 218w, https://modalku.co.id/hs-fs/hubfs/c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp?width=261&amp;height=300&amp;name=c69ba75e403eb5793f59e6aa59c26665fd2bc63c8bad0ea8d57b13a6519cdcf7.webp 261w" sizes="(max-width: 87px) 100vw, 87px">
+              
+            </a>
+            
+            
+            
+            
+            
+            <span class="sliderLogoContent" style="color:#333333;text-align:center;">
+              <h5>Singapura</h5>
+<p>Sejak 2015</p>
+            </span>
+            
+          </div>
+        </div>
+        
+        <div class="logo-repeater-wrap">
+
+          <div class="logo-repeater-image">
+
+            
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img class="center" src="https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=87&amp;height=100&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp" alt="1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1" loading="lazy" width="87" height="100" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=44&amp;height=50&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 44w, https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=87&amp;height=100&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 87w, https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=131&amp;height=150&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 131w, https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=174&amp;height=200&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 174w, https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=218&amp;height=250&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 218w, https://modalku.co.id/hs-fs/hubfs/1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp?width=261&amp;height=300&amp;name=1680478ddbcb6545b904688d466368c9b8612f25204c783043821bb0edcc76e6-1.webp 261w" sizes="(max-width: 87px) 100vw, 87px">
+              
+            </a>
+            
+            
+            
+            
+            
+            <span class="sliderLogoContent" style="color:#333333;text-align:center;">
+              <h5>Indonesia</h5>
+<p>Sejak 2016</p>
+            </span>
+            
+          </div>
+        </div>
+        
+        <div class="logo-repeater-wrap">
+
+          <div class="logo-repeater-image">
+
+            
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img class="center" src="https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=87&amp;height=100&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp" alt="dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1" loading="lazy" width="87" height="100" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=44&amp;height=50&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 44w, https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=87&amp;height=100&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 87w, https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=131&amp;height=150&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 131w, https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=174&amp;height=200&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 174w, https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=218&amp;height=250&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 218w, https://modalku.co.id/hs-fs/hubfs/dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp?width=261&amp;height=300&amp;name=dc73b689a890c1568e37b005bcbc0799ba3edc98273e2c4e76afa2f156503968-1.webp 261w" sizes="(max-width: 87px) 100vw, 87px">
+              
+            </a>
+            
+            
+            
+            
+            
+            <span class="sliderLogoContent" style="color:#333333;text-align:center;">
+              <h5>Malaysia</h5>
+<p>Sejak 2017</p>
+            </span>
+            
+          </div>
+        </div>
+        
+        <div class="logo-repeater-wrap">
+
+          <div class="logo-repeater-image">
+
+            
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img class="center" src="https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=87&amp;height=100&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp" alt="8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9" loading="lazy" width="87" height="100" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=44&amp;height=50&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 44w, https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=87&amp;height=100&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 87w, https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=131&amp;height=150&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 131w, https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=174&amp;height=200&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 174w, https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=218&amp;height=250&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 218w, https://modalku.co.id/hs-fs/hubfs/8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp?width=261&amp;height=300&amp;name=8e70cdbcdb3bc641cdebc2dc303af672e81b65b5aff9cbac5331fb58decb0fb9.webp 261w" sizes="(max-width: 87px) 100vw, 87px">
+              
+            </a>
+            
+            
+            
+            
+            
+            <span class="sliderLogoContent" style="color:#333333;text-align:center;">
+              <h5>Thailand</h5>
+<p>Sejak 2020</p>
+            </span>
+            
+          </div>
+        </div>
+        
+        <div class="logo-repeater-wrap">
+
+          <div class="logo-repeater-image">
+
+            
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img class="center" src="https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=85&amp;height=90&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp" alt="c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1" loading="lazy" width="85" height="90" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=43&amp;height=45&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 43w, https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=85&amp;height=90&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 85w, https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=128&amp;height=135&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 128w, https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=170&amp;height=180&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 170w, https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=213&amp;height=225&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 213w, https://modalku.co.id/hs-fs/hubfs/c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp?width=255&amp;height=270&amp;name=c885aa723fa34ae92c672961d77ed69cafffb528067c62ed41f9486fd880d5b1.webp 255w" sizes="(max-width: 85px) 100vw, 85px">
+              
+            </a>
+            
+            
+            
+            
+            
+            <span class="sliderLogoContent" style="color:#333333;text-align:center;">
+              <h5>Vietnam</h5>
+<p>Sejak 2022</p>
+            </span>
+            
+          </div>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<style>
+  #hs_cos_wrapper_module_17338935077394 .logo-module-outer {
+  padding-top:50px;
+  padding-bottom:50px;
+  background-color:#FAFAFA;
+}
+
+#hs_cos_wrapper_module_17338935077394 .logo-heading h1,
+#hs_cos_wrapper_module_17338935077394 .logo-heading h2,
+#hs_cos_wrapper_module_17338935077394 .logo-heading h3,
+#hs_cos_wrapper_module_17338935077394 .logo-heading h4,
+#hs_cos_wrapper_module_17338935077394 .logo-heading h5,
+#hs_cos_wrapper_module_17338935077394 .logo-heading h6 {
+  color:#333;
+  font-size:40px;
+  font-weight:600 !important;
+}
+ 
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-9 dnd-section dnd_area-row-4-force-full-width-section dnd_area-row-4-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17326214784412-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-10 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733893469935" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+<style>
+  #hs_cos_wrapper_widget_1733893469935 .logo-module-outer {
+  padding-top:px;
+  padding-bottom:px;
+  background-color:#fff;
+}
+
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h1,
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h2,
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h3,
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h4,
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h5,
+#hs_cos_wrapper_widget_1733893469935 .logo-heading h6 {
+  color:#333;
+  font-size:40px;
+}
+ 
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-11 dnd-section dnd_area-row-5-background-layers dnd_area-row-5-padding dnd_area-row-5-background-color dnd_area-row-5-force-full-width-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17326235920682-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-12 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733894188572" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="widget_1733894188572 fs-num-card-outer">
+  <div class="page-center">
+    <div class="fs-num-card-inner">
+      
+      <div class="fs-num-card-heading ">
+        
+        
+        <span id="hs_cos_wrapper_widget_1733894188572_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_header" style="" data-hs-cos-general-type="widget" data-hs-cos-type="header"><h2>Nilai-Nilai Modalku</h2></span>        
+      </div> 
+      
+      
+      
+      <div class="number-card">
+        
+        <div class="number-card-inner center" style="background-color:;color:#333333;text-align:center;">
+          <div class="numConPadding" style="">
+            
+            
+            <h5>Test | Measure | Act</h5>
+<p>Selalu miliki rasa ingin tahu dan perbarui diri sendiri melalui inovasi dan eksperimen</p>
+            
+          </div>
+        </div>
+        
+        <div class="number-card-inner center" style="background-color:;color:#333333;text-align:center;">
+          <div class="numConPadding" style="">
+            
+            
+            <h5>Serve with Obsession</h5>
+<p>Dengan obsesi terhadap pelanggan, kita akan membangun hubungan jangka panjang yang sama-sama menguntungkan.</p>
+            
+          </div>
+        </div>
+        
+        <div class="number-card-inner center" style="background-color:;color:#333333;text-align:center;">
+          <div class="numConPadding" style="">
+            
+            
+            <h5>Enable Teamwork, Disable Politics</h5>
+<p>Kita hanya akan sukses bila berhasil membangun kebersamaan.</p>
+            
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<style>
+  .widget_1733894188572.fs-num-card-outer {
+    padding-top: 72px;
+padding-right: 0px;
+padding-bottom: 10px;
+padding-left: 0px;
+;
+    background-color:#FFFFFF;
+  }
+  .widget_1733894188572 .fs-num-card-heading h1,
+  .widget_1733894188572 .fs-num-card-heading h2,
+  .widget_1733894188572 .fs-num-card-heading h3,
+  .widget_1733894188572 .fs-num-card-heading h4,
+  .widget_1733894188572 .fs-num-card-heading h5,
+  .widget_1733894188572 .fs-num-card-heading h6 {
+    font-size:40px;
+    color:#333333;
+    text-align:center;
+    margin:0px;
+    margin-bottom:40px;
+  } 
+
+  @media (max-width: 767px) {  
+    .widget_1733894188572 .fs-num-card-heading h1,
+    .widget_1733894188572 .fs-num-card-heading h2,
+    .widget_1733894188572 .fs-num-card-heading h3,
+    .widget_1733894188572 .fs-num-card-heading h4,
+    .widget_1733894188572 .fs-num-card-heading h5,
+    .widget_1733894188572 .fs-num-card-heading h6 {
+      font-size:32px;
+    }
+  }
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-13 dnd_area-row-6-padding dnd-section dnd_area-row-6-force-full-width-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column cell_17338942472732-padding" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-14 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17338942472734" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="module_17338942472734 fs-num-card-outer">
+  <div class="page-center">
+    <div class="fs-num-card-inner">
+      
+      
+      
+      <div class="number-card">
+        
+        <div class="number-card-inner center" style="background-color:;color:#333333;text-align:center;">
+          <div class="numConPadding" style="">
+            
+            
+            <h5>Grow Relentlessly</h5>
+<p>Capai potensi terbaik yang ada dalam diri Anda.</p>
+            
+          </div>
+        </div>
+        
+        <div class="number-card-inner center" style="background-color:;color:#333333;text-align:center;">
+          <div class="numConPadding" style="">
+            
+            
+            <h5>Focus on Impact</h5>
+<p>Ciptakan dampak dengan aksi yang nyata dan hasil yang jelas</p>
+            
+          </div>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<style>
+  .module_17338942472734.fs-num-card-outer {
+    padding-top: 10px;
+padding-right: 50px;
+padding-bottom: 72px;
+padding-left: 50px;
+;
+    background-color:#FFFFFF;
+  }
+  .module_17338942472734 .fs-num-card-heading h1,
+  .module_17338942472734 .fs-num-card-heading h2,
+  .module_17338942472734 .fs-num-card-heading h3,
+  .module_17338942472734 .fs-num-card-heading h4,
+  .module_17338942472734 .fs-num-card-heading h5,
+  .module_17338942472734 .fs-num-card-heading h6 {
+    font-size:40px;
+    color:#333333;
+    text-align:center;
+    margin:0px;
+    margin-bottom:40px;
+  } 
+
+  @media (max-width: 767px) {  
+    .module_17338942472734 .fs-num-card-heading h1,
+    .module_17338942472734 .fs-num-card-heading h2,
+    .module_17338942472734 .fs-num-card-heading h3,
+    .module_17338942472734 .fs-num-card-heading h4,
+    .module_17338942472734 .fs-num-card-heading h5,
+    .module_17338942472734 .fs-num-card-heading h6 {
+      font-size:32px;
+    }
+  }
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-15 dnd-section dnd_area-row-7-force-full-width-section dnd_area-row-7-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17338944896152-padding cell_17338944896152-background-color dnd-column cell_17338944896152-background-layers" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-16 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733894489239" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div id="" class="team-module-outer widget_1733894489239">
+  <div class="page-center">
+    <div class="team-module-inner">
+      
+      <div class="team-heading">
+        <h2>Meet Our Leaders</h2>
+      </div>
+      
+      
+      <div class="team-repeater card-count-four">
+        
+        <div class="team-repeater-wrap" style="background-color:#ffffff;">
+         <div class="teamRepInnerBlock">
+          
+          <div class="team-repeater-image">
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img src="https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=295&amp;height=448&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp" alt="5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec" loading="lazy" width="295" height="448" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=148&amp;height=224&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 148w, https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=295&amp;height=448&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 295w, https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=443&amp;height=672&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 443w, https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=590&amp;height=896&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 590w, https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=738&amp;height=1120&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 738w, https://modalku.co.id/hs-fs/hubfs/5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp?width=885&amp;height=1344&amp;name=5420b043ab3b839610ac7310f706df72de138198ae258d33e532114ffcdcaaec.webp 885w" sizes="(max-width: 295px) 100vw, 295px">
+              
+            </a>
+          </div>
+          
+          
+          <div class="team-repeater-designation desig1">
+            <p>Arthur Adisusanto</p> 
+          </div>
+          
+          
+          <div class="team-repeater-name name1">
+            <p>Direktur Utama</p>
+          </div>
+          
+          
+          </div>
+        </div>
+        
+        <div class="team-repeater-wrap" style="background-color:#ffffff;">
+         <div class="teamRepInnerBlock">
+          
+          <div class="team-repeater-image">
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img src="https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=295&amp;height=448&amp;name=yuddi%20yustian.webp" alt="yuddi yustian" loading="lazy" width="295" height="448" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=148&amp;height=224&amp;name=yuddi%20yustian.webp 148w, https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=295&amp;height=448&amp;name=yuddi%20yustian.webp 295w, https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=443&amp;height=672&amp;name=yuddi%20yustian.webp 443w, https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=590&amp;height=896&amp;name=yuddi%20yustian.webp 590w, https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=738&amp;height=1120&amp;name=yuddi%20yustian.webp 738w, https://modalku.co.id/hs-fs/hubfs/yuddi%20yustian.webp?width=885&amp;height=1344&amp;name=yuddi%20yustian.webp 885w" sizes="(max-width: 295px) 100vw, 295px">
+              
+            </a>
+          </div>
+          
+          
+          <div class="team-repeater-designation desig2">
+            <p>Yuddi Yustian</p> 
+          </div>
+          
+          
+          <div class="team-repeater-name name2">
+            <p>Direktur</p>
+          </div>
+          
+          
+          </div>
+        </div>
+        
+        <div class="team-repeater-wrap" style="background-color:#ffffff;">
+         <div class="teamRepInnerBlock">
+          
+          <div class="team-repeater-image">
+            
+            
+            <a href="">
+              
+              
+              
+              
+              
+              
+              <img src="https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=295&amp;height=448&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp" alt="a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516" loading="lazy" width="295" height="448" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=148&amp;height=224&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 148w, https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=295&amp;height=448&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 295w, https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=443&amp;height=672&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 443w, https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=590&amp;height=896&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 590w, https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=738&amp;height=1120&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 738w, https://modalku.co.id/hs-fs/hubfs/a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp?width=885&amp;height=1344&amp;name=a42849035187d6cc0180e0f0a4697687d73c52045489b8931d7230c13ab78516.webp 885w" sizes="(max-width: 295px) 100vw, 295px">
+              
+            </a>
+          </div>
+          
+          
+          <div class="team-repeater-designation desig3">
+            <p>Steven Gunawan</p> 
+          </div>
+          
+          
+          <div class="team-repeater-name name3">
+            <p>Komisaris</p>
+          </div>
+          
+          
+          </div>
+        </div>
+        
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<style>
+
+  .team-module-outer{
+    padding-top:50px;
+    padding-bottom:0px;
+    
+    background-color:#FFFFFF;
+    
+  }
+  .team-heading h1,.team-heading h2,.team-heading h3,.team-heading h4,.team-heading h5,.team-heading h6{
+    color:#333;
+  }
+  
+  .widget_1733894489239 .team-repeater-designation.desig1 p  {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-name.name1 p {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-content.content1 {
+    color:#333333;
+    text-align:center;
+  }
+  
+  .widget_1733894489239 .team-repeater-designation.desig2 p  {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-name.name2 p {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-content.content2 {
+    color:#333333;
+    text-align:center;
+  }
+  
+  .widget_1733894489239 .team-repeater-designation.desig3 p  {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-name.name3 p {
+    color:#333333;
+    text-align:center;
+  }
+  .widget_1733894489239 .team-repeater-content.content3 {
+    color:#333333;
+    text-align:center;
+  }
+   
+  .team-heading h1,
+  .team-heading h2,
+  .team-heading h3,
+  .team-heading h4,
+  .team-heading h5,
+  .team-heading h6 {
+    text-align:center;
+  }
+
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-17 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1760684297233" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><div class="sg_accordian">
+  <div class="page-center">
+  <div class="section-padding">
+    <div class="title">
+      <h3 class="section-heading"> </h3>
+    </div>
+    <div class="hs-accordion">    
+        
+    <div class="hs-accordion__item" aria-expanded="">     
+        <button>
+            Profil Direktur Utama
+            <span class="hs-accordion__item-icon"></span>
+        </button>
+        <main>
+            <div class="hs-accordion__item-content">
+           <p style="text-align: justify;"><span style="font-size: 12px; color: #000000;">Arthur Adisusanto merupakan Direktur Utama Modalku. Beliau menyelesaikan S1 di University of Michigan pada tahun 2011 dengan jurusan Teknik Industri, dan menyelesaikan pendidikan S2 di Stanford University pada tahun 2013 dengan jurusan Teknik Manajemen. Beliau mengawali karir di Boston Consulting Group sejak tahun 2013 hingga 2019 dengan posisi awal sebagai </span><em><span style="font-size: 12px; color: #000000;">Associate </span></em><span style="font-size: 12px; color: #000000;">hingga </span><em><span style="font-size: 12px; color: #000000;">Project Leader,</span></em><span style="font-size: 12px; color: #000000;"> kemudian sejak tahun 2019 beliau mulai berkarir di PT Mitrausaha Indonesia Grup sebagai </span><em><span style="font-size: 12px; color: #000000;">Head of Growth,</span></em><span style="font-size: 12px; color: #000000;"> dan pada tahun 2023 beliau menjabat sebagai Direktur Utama Modalku. Sebagai Direktur Utama Modalku, beliau telah mendapatkan Sertifikasi Direksi Fintech P2P </span><em><span style="font-size: 12px; color: #000000;">Lending</span></em><span style="font-size: 12px; color: #000000;"> Dasar yang dikeluarkan oleh Asosiasi Fintech Pendanaan Bersama Indonesia.</span></p>
+            </div>
+        </main>
+    </div>
+        
+    <div class="hs-accordion__item" aria-expanded="">     
+        <button>
+            Profil Direktur
+            <span class="hs-accordion__item-icon"></span>
+        </button>
+        <main>
+            <div class="hs-accordion__item-content">
+           <p style="font-size: 12px; text-align: justify;"><span style="color: #000000;">Yuddi Yustian merupakan Direktur Modalku. Beliau menyelesaikan pendidikan di Institut Pertanian Bogor pada tahun 2008 di Jurusan Komunikasi dan Pengembangan Masyarakat. Beliau mengawali karir di PT Bank Negara Indonesia (persero) Tbk sejak tahun 2009 hingga 2014 dari posisi <em>Officer Development Program </em>hingga <em>Senior Relationship Manager,</em> kemudian beliau melanjutkan karir di PT Bank Rakyat Indonesia Syariah Tbk sejak 2014 hingga 2017 pada posisi <em>Financing Reviewer Manager</em>, setelah itu beliau bergabung ke Modalku pada tahun 2017 sebagai <em>Credit Manager</em> hingga menjadi VP <em>Credit </em>&amp;<em> Collection </em>sebelum akhirnya pada Desember 2024 beliau diangkat sebagai Direktur Modalku. Sebagai Direktur Modalku, beliau telah mendapatkan Sertifikasi Direksi Fintech P2P <em>Lending</em> Dasar yang dikeluarkan oleh Asosiasi Fintech Pendanaan Bersama Indonesia.</span></p>
+            </div>
+        </main>
+    </div>
+        
+    <div class="hs-accordion__item" aria-expanded="">     
+        <button>
+            Profil Komisaris
+            <span class="hs-accordion__item-icon"></span>
+        </button>
+        <main>
+            <div class="hs-accordion__item-content">
+           <p style="text-align: justify;"><span style="color: #000000;"><span style="font-size: 12px;">Menyelesaikan Pendidikan S1 di Shanghai Jiao Tong University dengan jurusan </span><em><span style="font-size: 12px;">International Economics and Trade</span></em><span style="font-size: 12px;"> pada tahun 2011. Beliau mengawali karir pada tahun 2011 di PT Bank Sinarmas Tbk sebagai </span><em><span style="font-size: 12px;">Management Development Program</span></em><span style="font-size: 12px;"> dan terus mendapatkan promosi hingga tahun 2017 menjabat sebagai </span><em><span style="font-size: 12px;">Senior Relationship Manager Corporate Banking.</span></em><span style="font-size: 12px;"> Pada tahun 2017 beliau melanjutkan perjalanan karirnya di PT Mitrausaha Indonesia Grup sebagai </span><em><span style="font-size: 12px;">Business Development Manager</span></em><span style="font-size: 12px;"> dan hingga tahun 2022 telah menjabat sebagai SVP, </span><em><span style="font-size: 12px;">Head of Enterprise Business</span></em><span style="font-size: 12px;">. Tidak lama, pada tahun yang sama yaitu 2022, beliau diangkat menjadi Direktur <span>PT Modalku Finansial Indonesia (Modalku Finance)&nbsp;hingga saat ini. </span>Dengan pengalaman yang panjang di bidang Jasa Keuangan, pada tahun 2023 beliau diberikan kepercayaan untuk menjadi Dewan Komisaris PT Mitrausaha Indonesia Grup hingga saat ini. Sebagai Komisaris Utama, beliau telah mendapatkan Sertifikasi Komisaris Fintech P2P </span><em><span style="font-size: 12px;">Lending </span></em><span style="font-size: 12px;">Dasar yang dikeluarkan oleh Asosiasi Fintech Pendanaan Bersama Indonesia.</span></span></p>
+            </div>
+        </main>
+    </div>
+    
+</div>
+  </div>
+</div>
+</div>
+
+<style>
+  .sg_accordian
+  {
+    background-image: linear-gradient(180deg, #f7f6fc 0%, rgba(247, 246, 252, 0) 100%);
+  }
+  
+  .sg_accordian .title
+  {
+    margin: 0 auto;
+    text-align: center;
+    width: 80%;    
+  }
+  .hs-accordion
+  {
+    padding-top: 20px;
+  }
+  
+  .hs-accordion__item button
+  {
+    color: #4f455e;
+    font-family: Lato;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 30px;
+  }
+  
+  .hs-accordion__item-content p
+  {
+    opacity: 0.8;
+    color: #4f455e;
+    font-family: Lato;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 26px;
+  }
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-18 dnd-section dnd_area-row-8-force-full-width-section dnd_area-row-8-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column cell_17326241456862-padding" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-19 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1732683744888" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="finance-card-module-outer widget_1732683744888">
+  <div class="page-center">
+    <div class="finance-card-module-inner">
+      
+      <div class="finance-card-heading" style="">
+        <h2 style="text-align:center;">Pemegang Saham Perusahaan</h2>
+      </div>
+      
+      
+      <div class="finance-card-repeater horizontal">
+        
+        <div class="finance-card-repeater-wrap" style="background-color:#ffffff; text-align:left;">
+          
+          <div class="finance-card-repeater-image">
+            
+            
+            
+            
+            
+            
+            <img src="https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=1200&amp;height=464&amp;name=Untitled-2.png" alt="Untitled-2" loading="lazy" width="1200" height="464" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=600&amp;height=232&amp;name=Untitled-2.png 600w, https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=1200&amp;height=464&amp;name=Untitled-2.png 1200w, https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=1800&amp;height=696&amp;name=Untitled-2.png 1800w, https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=2400&amp;height=928&amp;name=Untitled-2.png 2400w, https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=3000&amp;height=1160&amp;name=Untitled-2.png 3000w, https://modalku.co.id/hs-fs/hubfs/Untitled-2.png?width=3600&amp;height=1392&amp;name=Untitled-2.png 3600w" sizes="(max-width: 1200px) 100vw, 1200px">
+            
+          </div>
+          
+          
+          
+          <div class="finance-card-repeater-content content1">
+            <p></p><div style="text-align: center;"><span>Funding Asia Group, Pte. Ltd diatur berdasarkan hukum Negara Singapura yang bergerak di bidang usaha&nbsp;</span><i>other</i><span>&nbsp;</span><i>holding companies</i><span>. Perusahaan ini fokus pada fungsi&nbsp;</span><i>holding</i><span>, yaitu proses perencanaan, pengukuran, pemantauan, pengendalian, dan optimalisasi anak perusahaan dan/atau afiliasinya.</span></div><p></p>
+          </div>
+          
+          
+          
+          
+        </div>
+        
+        <div class="finance-card-repeater-wrap" style="background-color:#ffffff; text-align:left;">
+          
+          <div class="finance-card-repeater-image">
+            
+            
+            
+            
+            
+            
+            <img src="https://modalku.co.id/hs-fs/hubfs/mim.png?width=1200&amp;height=464&amp;name=mim.png" alt="mim" loading="lazy" width="1200" height="464" style="max-width: 100%; height: auto;" srcset="https://modalku.co.id/hs-fs/hubfs/mim.png?width=600&amp;height=232&amp;name=mim.png 600w, https://modalku.co.id/hs-fs/hubfs/mim.png?width=1200&amp;height=464&amp;name=mim.png 1200w, https://modalku.co.id/hs-fs/hubfs/mim.png?width=1800&amp;height=696&amp;name=mim.png 1800w, https://modalku.co.id/hs-fs/hubfs/mim.png?width=2400&amp;height=928&amp;name=mim.png 2400w, https://modalku.co.id/hs-fs/hubfs/mim.png?width=3000&amp;height=1160&amp;name=mim.png 3000w, https://modalku.co.id/hs-fs/hubfs/mim.png?width=3600&amp;height=1392&amp;name=mim.png 3600w" sizes="(max-width: 1200px) 100vw, 1200px">
+            
+          </div>
+          
+          
+          
+          <div class="finance-card-repeater-content content2">
+            <p></p><div style="text-align: center;"><span>PT Modalku Indonesia Makmur diatur berdasarkan hukum Negara Republik Indonesia dan merupakan perusahaan yang bergerak di bidang usaha jasa dan perdagangan.</span></div><p></p>
+          </div>
+          
+          
+          
+          
+        </div>
+        
+      </div>
+      <div class="finance-card-bottom-line-text">
+        
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<style>
+  #hs_cos_wrapper_widget_1732683744888 .finance-card-module-outer {
+  padding-top:25px;
+  padding-bottom:48px;
+  background-color:#FFF;
+}
+
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h1,
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h2,
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h3,
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h4,
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h5,
+#hs_cos_wrapper_widget_1732683744888 .finance-card-heading h6 {
+  color:#333;
+  font-size:40px;
+}
+ 
+  
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h1,
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h2,
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h3,
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h4,
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h5,
+  .widget_1732683744888 .finance-card-repeater-heading.lop1 h6 {
+    color:	#333333;
+    font-size:	24px;
+    font-weight: 600 !important;
+    margin-bottom:px;
+  }
+  .widget_1732683744888 .finance-card-repeater-content.content1 p {
+    color:#333;
+  }
+  .widget_1732683744888 .finance-card-repeater-link.link1 a {
+    color:#2c50ff;
+  }
+  .widget_1732683744888 .finance-card-repeater-info-text.infoText1 p {
+    color:#757575;
+  }
+  
+  .widget_1732683744888 .finance-card-repeater-wrap {
+    box-shadow: 0 2px 4px rgba(0,0,0,.2);
+  }
+  
+  
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h1,
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h2,
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h3,
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h4,
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h5,
+  .widget_1732683744888 .finance-card-repeater-heading.lop2 h6 {
+    color:	#333333;
+    font-size:	24px;
+    font-weight: 600 !important;
+    margin-bottom:px;
+  }
+  .widget_1732683744888 .finance-card-repeater-content.content2 p {
+    color:#333;
+  }
+  .widget_1732683744888 .finance-card-repeater-link.link2 a {
+    color:#2c50ff;
+  }
+  .widget_1732683744888 .finance-card-repeater-info-text.infoText2 p {
+    color:#757575;
+  }
+  
+  .widget_1732683744888 .finance-card-repeater-wrap {
+    box-shadow: 0 2px 4px rgba(0,0,0,.2);
+  }
+  
+  
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-20 dnd-section dnd_area-row-9-padding dnd_area-row-9-force-full-width-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17326824958452-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-21 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733923341738" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="heading-content-module-outer">
+  <div class="page-center">
+    <div class="heading-content-module-inner">
+      
+      <div class="heading-content-heading center">
+        <h2>Penghargaan</h2>
+      </div>
+      
+
+      <div class="heading-content-content center"><p>
+        
+        </p></div>
+    </div>
+  </div>
+</div>
+
+
+<style>
+  #hs_cos_wrapper_widget_1733923341738 .heading-content-module-outer {
+  padding-top:px;
+  padding-bottom:px;
+}
+
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h1,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h2,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h3,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h4,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h5,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading.center h6 { text-align:center; }
+
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h1,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h2,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h3,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h4,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h5,
+#hs_cos_wrapper_widget_1733923341738 .heading-content-heading h6 {
+  color:#333;
+  font-size:40px;
+}
+
+#hs_cos_wrapper_widget_1733923341738 .heading-content-content { max-width:650px; }
+ 
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-22 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733923159710" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+<div class="hs-logo-grid">
+  
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=107&amp;height=121&amp;name=Fintech%20250.webp" alt="Fintech 250" loading="lazy" width="107" height="121" srcset="https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=54&amp;height=61&amp;name=Fintech%20250.webp 54w, https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=107&amp;height=121&amp;name=Fintech%20250.webp 107w, https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=161&amp;height=182&amp;name=Fintech%20250.webp 161w, https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=214&amp;height=242&amp;name=Fintech%20250.webp 214w, https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=268&amp;height=303&amp;name=Fintech%20250.webp 268w, https://modalku.co.id/hs-fs/hubfs/Fintech%20250.webp?width=321&amp;height=363&amp;name=Fintech%20250.webp 321w" sizes="(max-width: 107px) 100vw, 107px">
+  
+
+    </div>
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=230&amp;height=120&amp;name=Asean%20Startup%20Awards.webp" alt="Asean Startup Awards" loading="lazy" width="230" height="120" srcset="https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=115&amp;height=60&amp;name=Asean%20Startup%20Awards.webp 115w, https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=230&amp;height=120&amp;name=Asean%20Startup%20Awards.webp 230w, https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=345&amp;height=180&amp;name=Asean%20Startup%20Awards.webp 345w, https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=460&amp;height=240&amp;name=Asean%20Startup%20Awards.webp 460w, https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=575&amp;height=300&amp;name=Asean%20Startup%20Awards.webp 575w, https://modalku.co.id/hs-fs/hubfs/Asean%20Startup%20Awards.webp?width=690&amp;height=360&amp;name=Asean%20Startup%20Awards.webp 690w" sizes="(max-width: 230px) 100vw, 230px">
+  
+
+    </div>
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=230&amp;height=121&amp;name=Stevie%20Winner%202020.webp" alt="Stevie Winner 2020" loading="lazy" width="230" height="121" srcset="https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=115&amp;height=61&amp;name=Stevie%20Winner%202020.webp 115w, https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=230&amp;height=121&amp;name=Stevie%20Winner%202020.webp 230w, https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=345&amp;height=182&amp;name=Stevie%20Winner%202020.webp 345w, https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=460&amp;height=242&amp;name=Stevie%20Winner%202020.webp 460w, https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=575&amp;height=303&amp;name=Stevie%20Winner%202020.webp 575w, https://modalku.co.id/hs-fs/hubfs/Stevie%20Winner%202020.webp?width=690&amp;height=363&amp;name=Stevie%20Winner%202020.webp 690w" sizes="(max-width: 230px) 100vw, 230px">
+  
+
+    </div>
+  
+ 
+</div></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-23 dnd-section dnd_area-row-10-padding dnd_area-row-10-force-full-width-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17338935077392-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-24 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1733923224744" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+<div class="hs-logo-grid">
+  
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=121&amp;height=121&amp;name=SME%20Finance%20Forum.webp" alt="SME Finance Forum" loading="lazy" width="121" height="121" srcset="https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=61&amp;height=61&amp;name=SME%20Finance%20Forum.webp 61w, https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=121&amp;height=121&amp;name=SME%20Finance%20Forum.webp 121w, https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=182&amp;height=182&amp;name=SME%20Finance%20Forum.webp 182w, https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=242&amp;height=242&amp;name=SME%20Finance%20Forum.webp 242w, https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=303&amp;height=303&amp;name=SME%20Finance%20Forum.webp 303w, https://modalku.co.id/hs-fs/hubfs/SME%20Finance%20Forum.webp?width=363&amp;height=363&amp;name=SME%20Finance%20Forum.webp 363w" sizes="(max-width: 121px) 100vw, 121px">
+  
+
+    </div>
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=230&amp;height=121&amp;name=KPMG%202018.webp" alt="KPMG 2018" loading="lazy" width="230" height="121" srcset="https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=115&amp;height=61&amp;name=KPMG%202018.webp 115w, https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=230&amp;height=121&amp;name=KPMG%202018.webp 230w, https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=345&amp;height=182&amp;name=KPMG%202018.webp 345w, https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=460&amp;height=242&amp;name=KPMG%202018.webp 460w, https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=575&amp;height=303&amp;name=KPMG%202018.webp 575w, https://modalku.co.id/hs-fs/hubfs/KPMG%202018.webp?width=690&amp;height=363&amp;name=KPMG%202018.webp 690w" sizes="(max-width: 230px) 100vw, 230px">
+  
+
+    </div>
+  
+    <div class="hs-logo-grid__logo-wrapper">
+      
+  
+    
+    
+    <img class="hs-logo-grid__logo" src="https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=230&amp;height=121&amp;name=ITU%20Telecom%20World.webp" alt="ITU Telecom World" loading="lazy" width="230" height="121" srcset="https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=115&amp;height=61&amp;name=ITU%20Telecom%20World.webp 115w, https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=230&amp;height=121&amp;name=ITU%20Telecom%20World.webp 230w, https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=345&amp;height=182&amp;name=ITU%20Telecom%20World.webp 345w, https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=460&amp;height=242&amp;name=ITU%20Telecom%20World.webp 460w, https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=575&amp;height=303&amp;name=ITU%20Telecom%20World.webp 575w, https://modalku.co.id/hs-fs/hubfs/ITU%20Telecom%20World.webp?width=690&amp;height=363&amp;name=ITU%20Telecom%20World.webp 690w" sizes="(max-width: 230px) 100vw, 230px">
+  
+
+    </div>
+  
+ 
+</div></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+<div class="row-fluid-wrapper row-depth-1 row-number-25 dnd-section dnd_area-row-11-force-full-width-section dnd_area-row-11-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell cell_17326848101162-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-26 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1732684809556" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="heading-btn-module-outer">
+  <div class="page-center">
+    <div class="heading-btn-module-inner">
+      
+      <div class="heading-btn-heading">
+        <h2>Tertarik mengajukan pendanaan dengan Modalku?</h2>
+      </div>
+      
+
+      <div class="heading-btn-content">
+        
+        
+        <a href="https://modalku.co.id/modalusaha/institusi?utm_source=tentangkami&amp;utm_medium=web&amp;utm_campaign=tentangkami">
+          Ajukan Sekarang
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<style>
+  #hs_cos_wrapper_widget_1732684809556 .heading-btn-module-outer {
+  padding-top:0px;
+  padding-bottom:50px;
+  background-color:#fff;
+}
+
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h1,
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h2,
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h3,
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h4,
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h5,
+#hs_cos_wrapper_widget_1732684809556 .heading-btn-heading h6 {
+  color:#000000;
+  font-size:24px;
+  font-weight:400 !important;
+}
+ 
+</style></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div>
+</div>
+</div>
+
+
+
+
+
+<div class="container-fluid footerContainer">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 dnd_area_footer-row-0-force-full-width-section dnd-section dnd_area_footer-row-0-padding">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd_area_footer-column-1-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1732685983148" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><div class="funding-footer-outer">
+    <div class="funding-footer-inner">
+      <div class="funding-row1-outer">
+        <div class="page-center">
+          <div class="funding-row1">
+            
+            <div class="address-col">
+              <div class="styled-rich-text  small">
+<p><strong>Indonesia</strong></p>
+<p><strong>Pendana<br></strong><a href="mailto:layanan@modalku.co.id">layanan@modalku.co.id</a></p>
+<p><strong>Peminjam<br></strong><a href="mailto:info@modalku.co.id">info@modalku.co.id</a></p>
+<p><strong>Penagihan<br></strong><a href="mailto:collection-id@modalku.co.id">collection-id@modalku.co.id</a></p>
+<p>Unifam Tower, Jl. Panjang Raya<br>Blok A3 No.1, Kedoya Utara,<br>Kebon Jeruk, Jakarta Barat,<br>DKI Jakarta, 11520, Indonesia</p>
+</div>
+            </div>
+            
+            <div class="address-col">
+              <div class="styled-rich-text  small">
+<p><strong>Singapore</strong></p>
+<p><a href="mailto:info@fundingsocieties.com">info@fundingsocieties.com</a></p>
+<p>108&nbsp;Robinson Road<br>#06-01<br>Singapore 068900</p>
+</div>
+            </div>
+            
+            <div class="address-col">
+              <div class="styled-rich-text  small">
+<p><strong>Malaysia</strong></p>
+<p><a href="mailto:info@fundingsocieties.com.my">info@fundingsocieties.com.my</a></p>
+<p>Unit 15.01 &amp; Unit 15.02,<br>KL Eco City, Jalan Bangsar,<br>59200 Kuala Lumpur</p>
+</div>
+            </div>
+            
+            <div class="address-col">
+              <div class="styled-rich-text  small">
+<p><strong>Thailand</strong></p>
+<p><strong>SME Loan</strong><br><a href="mailto:info@fundingsocieties.co.th">info@fundingsocieties.co.th</a></p>
+<p><strong>Investment</strong><br><a href="mailto:invest@fundingsocieties.co.th">invest@fundingsocieties.co.th</a></p>
+<p>No. 29, Vanissa Building,<br>24th Floor, Room No. 2412 &amp; 2414, Soi Chidlom,<br>Ploenchit Road,<br>Lumpini, Pathumwan,<br>Bangkok, 10330</p>
+</div>
+            </div>
+            
+            <div class="address-col">
+              <div class="styled-rich-text  small">
+<p><strong>Vietnam</strong></p>
+<p><a href="mailto:info@fundingsocieties.vn">info@fundingsocieties.vn</a></p>
+<p>The Sarus Building<br>67 Nguyen Thi Minh Khai<br>Ben Thanh Ward, District 1<br>Ho Chi Minh City, Vietnam</p>
+<p>Dreamplex<br>174 Thai Ha Street,<br>Trung Liet Ward, Dong Da District,<br>Hanoi, Vietnam</p>
+</div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+      <div class="funding-row2-outer">
+        <div class="page-center">
+          <div class="funding-row2">
+            <div class="ftr-logo">
+              <img src="https://45917325.fs1.hubspotusercontent-na1.net/hubfs/45917325/Funding-Societies/Logo/Modalku-Finance-Favicon.svg" alt="Modalku-Finance-Favicon">
+            </div>
+            <div class="menu-col">
+              
+              <div class="menuitems-heading-wrap">
+                <div class="footerMenuHeading">
+                  <h3>Layanan</h3>
+                </div>
+                <div class="menuWrapper">
+                  <span id="hs_cos_wrapper_widget_1732685983148_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1732685983148_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/modalusaha/institusi" role="menuitem" target="_self">Peminjam</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/invest" role="menuitem" target="_self">Pendana</a></li>
+ </ul>
+</div></span>
+                </div>
+              </div>          
+              
+              <div class="menuitems-heading-wrap">
+                <div class="footerMenuHeading">
+                  <h3>Modalku</h3>
+                </div>
+                <div class="menuWrapper">
+                  <span id="hs_cos_wrapper_widget_1732685983148_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1732685983148_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu" class="active-branch">
+  <li class="hs-menu-item hs-menu-depth-1 active active-branch" role="none"><a href="https://modalku.co.id/tentang-kami" role="menuitem" target="_self">Tentang kami</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/sustainability?tab=payable" role="menuitem" target="_self">Sustainability</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/career" role="menuitem" target="_self">Karir</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://intercom.help/modalku-help/id" role="menuitem" target="_self">FAQ</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://drive.google.com/file/d/1dETxjr3PvvsyRdlMQuntlk2UoJR42Rq0/view?usp=drive_link" role="menuitem" target="_self">Laporan Keuangan</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/publikasi-penanganan-pengaduan-konsumen" role="menuitem" target="_self">Publikasi Penanganan</a></li>
+ </ul>
+</div></span>
+                </div>
+              </div>          
+              
+              <div class="menuitems-heading-wrap">
+                <div class="footerMenuHeading">
+                  <h3>Media</h3>
+                </div>
+                <div class="menuWrapper">
+                  <span id="hs_cos_wrapper_widget_1732685983148_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1732685983148_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://blog.modalku.co.id/" role="menuitem" target="_self">Blog</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://blog.modalku.co.id/category/apa-kabar-modalku/" role="menuitem" target="_self">Press</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://blog.modalku.co.id/learning-center/" role="menuitem" target="_self">Learning Center</a></li>
+ </ul>
+</div></span>
+                </div>
+              </div>          
+              
+              <div class="menuitems-heading-wrap">
+                <div class="footerMenuHeading">
+                  <h3>Legal</h3>
+                </div>
+                <div class="menuWrapper">
+                  <span id="hs_cos_wrapper_widget_1732685983148_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1732685983148_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/terms-of-service" role="menuitem" target="_self">Syarat &amp; Ketentuan</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/privacy-notice" role="menuitem" target="_self">Kebijakan Privasi</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/complaint-handling" role="menuitem" target="_self">Ketentuan Layanan Pengaduan Pengguna</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/KetentuanPenggunaanChatbot" role="menuitem" target="_self">Ketentuan Penggunaan Chatbot Berbasis AI</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://modalku.co.id/vdp" role="menuitem" target="_self">Kebijakan Pengungkapan Kerentanan</a></li>
+ </ul>
+</div></span>
+                </div>
+              </div>          
+              
+            </div>
+            <div class="social-share-outer">
+              <div class="social-share">
+                
+                <div class="icons">
+                  
+                  
+                  <a href="https://www.instagram.com/modalkuid/?hl=en">
+                    <!--Logo------------------------->
+                    
+                    
+                    
+                    
+                    
+                    
+                    <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Instagram-Icon.svg" alt="Instagram-Icon" loading="lazy" width="40" height="40" style="max-width: 100%; height: auto;">
+                    
+                    <!---->   
+                  </a>
+                </div>
+                
+                <div class="icons">
+                  
+                  
+                  <a href="https://www.facebook.com/modalkuid/">
+                    <!--Logo------------------------->
+                    
+                    
+                    
+                    
+                    
+                    
+                    <img src="https://45917325.fs1.hubspotusercontent-na1.net/hubfs/45917325/Funding-Societies/Social-Share/Facebook-Icon.svg" alt="Facebook-Icon" loading="lazy" width="38" height="38" style="max-width: 100%; height: auto;">
+                    
+                    <!---->   
+                  </a>
+                </div>
+                
+                <div class="icons">
+                  
+                  
+                  <a href="https://www.youtube.com/channel/UCGVXAIgxMlPi_tl_5t1B9wA">
+                    <!--Logo------------------------->
+                    
+                    
+                    
+                    
+                    
+                    
+                    <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/YouTub.svg" alt="YouTub" loading="lazy" width="40" height="40" style="max-width: 100%; height: auto;">
+                    
+                    <!---->   
+                  </a>
+                </div>
+                
+                <div class="icons">
+                  
+                  
+                  <a href="https://www.linkedin.com/company/modalku">
+                    <!--Logo------------------------->
+                    
+                    
+                    
+                    
+                    
+                    
+                    <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/LinkedIn-Icon.svg" alt="LinkedIn-Icon" loading="lazy" width="38" height="38" style="max-width: 100%; height: auto;">
+                    
+                    <!---->   
+                  </a>
+                </div>
+                
+                <div class="icons">
+                  
+                  
+                  <a href="https://twitter.com/modalkuid">
+                    <!--Logo------------------------->
+                    
+                    
+                    
+                    
+                    
+                    
+                    <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Twitter.svg" alt="Twitter" loading="lazy" width="38" height="38" style="max-width: 100%; height: auto;">
+                    
+                    <!---->   
+                  </a>
+                </div>
+                
+              </div>
+              <div class="globe-and-ssl-outer">
+                
+                <div class="footer-globe">
+                  <div class="globe glb-click">
+                    <div class="globeIcon">
+                      <img src="https://45917325.fs1.hubspotusercontent-na1.net/hubfs/45917325/Funding-Societies/Images/globe.svg" alt="Globe">
+                    </div>
+                    <div class="globeText">
+                      English
+                    </div>
+                  </div>
+                  <div class="globe-language-list">
+                    <ul>
+                      
+                      <li>
+                        <div class="icon-mainLang-wrap">
+                          <div class="langIcon">
+                            <img src="https://45917325.fs1.hubspotusercontent-na1.net/hubfs/45917325/Funding-Societies/Images/Singapore.svg" alt="Singapore">
+                          </div>
+                          <div class="mainLang">
+                            Singapore
+                          </div>
+                        </div>
+                        <div class="subLang-wrap">
+                          <ul>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://fundingsocieties.com/">
+                                English
+                              </a>
+                            </li>
+                            
+                          </ul>
+                        </div>
+                      </li>
+                      
+                      <li>
+                        <div class="icon-mainLang-wrap">
+                          <div class="langIcon">
+                            <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Indonesia_icon.svg" alt="Indonesia_icon">
+                          </div>
+                          <div class="mainLang">
+                            Indonesia
+                          </div>
+                        </div>
+                        <div class="subLang-wrap">
+                          <ul>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://modalku.co.id/">
+                                Bahasa Indonesia 
+                              </a>
+                            </li>
+                            
+                          </ul>
+                        </div>
+                      </li>
+                      
+                      <li>
+                        <div class="icon-mainLang-wrap">
+                          <div class="langIcon">
+                            <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Malaysia_icon.svg" alt="Malaysia_icon">
+                          </div>
+                          <div class="mainLang">
+                            Malaysia
+                          </div>
+                        </div>
+                        <div class="subLang-wrap">
+                          <ul>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://fundingsocieties.com.my/">
+                                English
+                              </a>
+                            </li>
+                            
+                          </ul>
+                        </div>
+                      </li>
+                      
+                      <li>
+                        <div class="icon-mainLang-wrap">
+                          <div class="langIcon">
+                            <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Thailand_icon.svg" alt="Thailand_icon">
+                          </div>
+                          <div class="mainLang">
+                            Thailand
+                          </div>
+                        </div>
+                        <div class="subLang-wrap">
+                          <ul>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://fundingsocieties.co.th/">
+                                Thai ไทย
+                              </a>
+                            </li>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://fundingsocieties.co.th/en-us/">
+                                English
+                              </a>
+                            </li>
+                            
+                          </ul>
+                        </div>
+                      </li>
+                      
+                      <li>
+                        <div class="icon-mainLang-wrap">
+                          <div class="langIcon">
+                            <img src="https://modalku.co.id/hubfs/Funding-Societies-2024/Vietnam_icon.svg" alt="Vietnam_icon">
+                          </div>
+                          <div class="mainLang">
+                            Vietnam
+                          </div>
+                        </div>
+                        <div class="subLang-wrap">
+                          <ul>
+                            
+                            <li>
+                              
+                              
+                              <a href="https://fundingsocieties.vn/">
+                                Tiếng Việt
+                              </a>
+                            </li>
+                            
+                          </ul>
+                        </div>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+                
+                
+                <div class="footer-ssl">
+                  <div class="ssl">
+                    <div class="sslIcon">
+                      <img src="https://45917325.fs1.hubspotusercontent-na1.net/hubfs/45917325/Funding-Societies/Images/lock.svg" alt="Lock">
+                    </div>
+                    <div class="sslText">
+                      SSL Secure Site
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+</div>
+<div class="funding-footer-grybg-outer">
+  <div class="page-center">
+    <div class="funding-footer-grybg-inner">
+      <div class="top">
+        
+        <div class="image">
+
+          
+
+          
+
+        </div>
+      </div>
+      <div class="bottom">
+        <p style="text-align: justify;">PERHATIAN:</p>
+<ol>
+<li>
+<p>LPBBTI adalah penyelenggaraan layanan jasa keuangan untuk mempertemukan Pemberi Dana dengan Penerima Dana dalam melakukan Pendanaan konvensional atau berdasarkan Prinsip Syariah secara langsung melalui Sistem Elektronik dengan menggunakan internet;</p>
+</li>
+<li>
+<p>kegiatan usaha LPBBTI tunduk kepada seluruh ketentuan peraturan perundang-undangan yang terkait dengan LPBBTI;</p>
+</li>
+<li>
+<p>Penyelenggara adalah badan hukum Indonesia yang menyediakan, mengelola, dan mengoperasikan LPBBTI baik secara konvensional atau berdasarkan Prinsip Syariah;</p>
+</li>
+<li>
+<p>Penyelenggara berizin dan diawasi oleh Otoritas Jasa Keuangan;</p>
+</li>
+<li>
+<p>Penyelenggara hanya dapat mengakses, memperoleh, menyimpan, mengelola, memproses, dan/atau menggunakan Data Pribadi Pengguna setelah mendapatkan persetujuan dari Pengguna;</p>
+</li>
+<li>
+<p>Penyelenggara hanya dapat mengakses kamera, lokasi, dan mikrofon pada gawai milik Pengguna;</p>
+</li>
+<li>
+<p>Pengguna harus memahami transaksi dan isi perjanjian LPBBTI, termasuk batas atas fasilitas Pendanaan disesuaikan dengan kemampuan Pengguna dalam melakukan transaksi;</p>
+</li>
+<li>
+<p>seluruh risiko Pendanaan yang timbul dalam transaksi LPBBTI ditanggung sepenuhnya oleh Pemberi Dana. Penyelenggara bertanggung jawab dalam hal terjadi kelalaian atau kesalahan yang disebabkan oleh Penyelenggara dan menimbulkan kerugian bagi Pemberi Dana;</p>
+</li>
+<li>
+<p>Pengguna menjamin keaslian seluruh dokumen yang disampaikan. Atas setiap pemalsuan dokumen atau tindak pidana lain yang dilakukan oleh Pengguna, Penyelenggara dapat melakukan upaya hukum termasuk memproses tindakan yang dimaksud kepada pihak yang berwenang;</p>
+</li>
+<li>
+<p>Penyelenggara tidak mengenakan biaya apa pun kepada Pengguna atas pelayanan pengaduan;</p>
+</li>
+<li>
+<p>Penyelenggara menyampaikan prosedur penyelesaian dan penagihan kepada Pemberi Dana dan Penerima Dana dalam hal terjadi wanprestasi Pendanaan yang dilakukan oleh Penerima Dana; dan</p>
+</li>
+<li>
+<p>hal lain yang perlu diperhatikan terkait karakteristik produk yang dimiliki oleh Penyelenggara.</p>
+</li>
+</ol>
+<p style="text-align: justify;"><br>PT Mitrausaha Indonesia Grup ("Modalku") telah berizin di Otoritas Jasa Keuangan ("OJK") sebagai Perusahaan Penyelenggara Layanan Pendanaan Bersama Berbasis Teknologi Informasi dengan Surat Tanda Berizin KEP-81/D.05/2019 pada tanggal 30 September 2019 sehingga pelaksanaan kegiatan usahanya diawasi secara ketat oleh OJK berdasarkan Peraturan Otoritas Jasa Keuangan 40 Tahun 2024&nbsp;tentang Layanan Pendanaan Bersama Berbasis Teknologi Informasi.</p>
+<p style="text-align: justify;">HATI-HATI, TRANSAKSI INI BERISIKO TINGGI. ANDA DAPAT SAJA MENGALAMI KERUGIAN ATAU KEHILANGAN UANG. JANGAN BERUTANG JIKA TIDAK MEMILIKI KEMAMPUAN MEMBAYAR. PERTIMBANGKAN SECARA BIJAK SEBELUM BERTRANSAKSI.</p>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div><!--end row-->
+</div><!--end row-wrapper -->
+
+</div><!--end widget-span -->
+</div>
+</div>
+</div>
+
+      </main>
+
+      
+
+
+    </div>
+    
+    
+    
+<!-- HubSpot performance collection script -->
+<script defer="" src="/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js"></script>
+<script src="https://modalku.co.id/hubfs/hub_generated/template_assets/1/177918938499/1795576570437/template_main.min.js"></script>
+<script>
+var hsVars = hsVars || {}; hsVars['language'] = 'id';
+</script>
+
+<script src="/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js"></script>
+<script src="https://modalku.co.id/hubfs/hub_generated/module_assets/1/183846346520/1744486718168/module_FS_-_Global_Header_V4-_Indonesia.min.js"></script>
+<script src="/hs/hsstatic/keyboard-accessible-menu-flyouts/static-1.17/bundles/project.js"></script>
+<script src="https://modalku.co.id/hubfs/hub_generated/module_assets/1/177574452347/1744486581579/module_Accordion_Toggle.min.js"></script>
+<script src="https://modalku.co.id/hubfs/hub_generated/module_assets/1/183178744902/1741338204343/module_FS_-_Modalku_referral_-_Footer_-_Indonesia.min.js"></script>
+
+<!-- Start of HubSpot Analytics Code -->
+<script type="text/javascript">
+var _hsq = _hsq || [];
+_hsq.push(["setContentType", "standard-page"]);
+_hsq.push(["setCanonicalUrl", "https:\/\/modalku.co.id\/tentang-kami"]);
+_hsq.push(["setPageId", "183266450452"]);
+_hsq.push(["setContentMetadata", {
+    "contentPageId": 183266450452,
+    "legacyPageId": "183266450452",
+    "contentFolderId": null,
+    "contentGroupId": null,
+    "abTestId": null,
+    "languageVariantId": 183266450452,
+    "languageCode": "id",
+    
+    
+}]);
+</script>
+
+<script type="text/javascript" id="hs-script-loader" async="" defer="" src="/hs/scriptloader/46262753.js"></script>
+<!-- End of HubSpot Analytics Code -->
+
+
+<script type="text/javascript">
+var hsVars = {
+    render_id: "28eb4488-8640-4630-af1d-37ed60126088",
+    ticks: 1797328210785,
+    page_id: 183266450452,
+    
+    content_group_id: 0,
+    portal_id: 46262753,
+    app_hs_base_url: "https://app.hubspot.com",
+    cp_hs_base_url: "https://cp.hubspot.com",
+    language: "id",
+    analytics_page_type: "standard-page",
+    scp_content_type: "",
+    
+    analytics_page_id: "183266450452",
+    category_id: 1,
+    folder_id: 0,
+    is_hubspot_user: false
+}
+</script>
+
+
+<script defer="" src="/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js"></script>
+
+
+
+
+  
+
+<script type="text/javascript" id="" charset="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","559000477604393");fbq("set","agent","tmgoogletagmanager","559000477604393");fbq("track","PageView");fbq("track","Lead");</script>
+
+<script type="text/javascript" id="" charset="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","737451097001626");fbq("set","agent","tmgoogletagmanager","737451097001626");fbq("track","PageView");</script>
+	<script type="text/javascript" id="" charset="">!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d<a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c<a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";
+a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("C6A5QM1O8QD6LKH42UI0");a.page()}(window,document,"ttq");</script>
+	
+	<script type="text/javascript" id="" charset="">!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d<a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c<a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";
+a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("C8GSPE65JLPVEHN4M26G");a.page()}(window,document,"ttq");</script>
+	<script type="text/javascript" id="" charset="">!function(d,g,e){d.TiktokAnalyticsObject=e;var a=d[e]=d[e]||[];a.methods="page track identify instances debug on off once ready alias group enableCookie disableCookie".split(" ");a.setAndDefer=function(b,c){b[c]=function(){b.push([c].concat(Array.prototype.slice.call(arguments,0)))}};for(d=0;d<a.methods.length;d++)a.setAndDefer(a,a.methods[d]);a.instance=function(b){b=a._i[b]||[];for(var c=0;c<a.methods.length;c++)a.setAndDefer(b,a.methods[c]);return b};a.load=function(b,c){var f="https://analytics.tiktok.com/i18n/pixel/events.js";
+a._i=a._i||{};a._i[b]=[];a._i[b]._u=f;a._t=a._t||{};a._t[b]=+new Date;a._o=a._o||{};a._o[b]=c||{};c=document.createElement("script");c.type="text/javascript";c.async=!0;c.src=f+"?sdkid\x3d"+b+"\x26lib\x3d"+e;b=document.getElementsByTagName("script")[0];b.parentNode.insertBefore(c,b)};a.load("C8GSPE65JLPVEHN4M26G");a.page()}(window,document,"ttq");</script>
+<script type="text/javascript" id="" charset="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","493577805504622");fbq("track","PageView");</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=493577805504622&amp;ev=PageView&amp;noscript=1"></noscript>
+
+<script type="text/javascript" id="" charset="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","1192301495021219");fbq("track","PageView");</script>
+<noscript>
+ <img height="1" width="1" src="https://www.facebook.com/tr?id=1192301495021219&amp;ev=PageView
+&amp;noscript=1">
+</noscript>
+
+<script type="text/javascript" id="" charset="">!function(b,e,f,g,a,c,d){b.fbq||(a=b.fbq=function(){a.callMethod?a.callMethod.apply(a,arguments):a.queue.push(arguments)},b._fbq||(b._fbq=a),a.push=a,a.loaded=!0,a.version="2.0",a.queue=[],c=e.createElement(f),c.async=!0,c.src=g,d=e.getElementsByTagName(f)[0],d.parentNode.insertBefore(c,d))}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","574577494131985");fbq("track","PageView");</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=574577494131985&amp;ev=PageView&amp;noscript=1"></noscript>
+<script type="text/javascript" id="" charset="">window._fs_host="fullstory.com";window._fs_script="edge.fullstory.com/s/fs.js";window._fs_org="61M42";window._fs_namespace="FS";
+!function(l,q,t,u,v,m,d,w){function x(h){function g(){f&&(b.forEach(function(a){try{var c=a[f[0]]&&a[f[0]](f[1])}catch(k){return void(a[3]&&a[3](k))}c&&c.then?c.then(a[2],a[3]):a[2]&&a[2](c)}),b.length=0)}function e(a){return function(c){f||(f=[a,c],g())}}var f,b=[];return h(e(0),e(1)),{then:function(a,c){return x(function(k,p){b.push([a,c,k,p]);g()})}}}var n,r,y=!(t in l)||(l.console&&l.console.log&&l.console.log('FullStory namespace conflict. Please set window["_fs_namespace"].'),!1);y&&(d=l[t]=
+function(){function h(e,f,b,a,c,k){return g._api?g._api(e,f,b,a,c,k):(g.q&&g.q.push([e,f,b,a,c,k]),null)}var g=function(e,f,b,a){function c(z,A){h(e,f,b,z,A,a)}a=a||2;var k,p=/Async$/;return p.test(e)?(e=e.replace(p,""),"function"==typeof Promise?new Promise(c):x(c)):h(e,f,b,k,k,a)};return g.q=[],g}(),w=function(h){function g(b){"function"==typeof b[4]&&b[4](Error(h))}var e=d.q;if(e){for(var f=0;f<e.length;f++)g(e[f]);e.length=0;e.push=g}},function(){(m=q.createElement(u)).async=!0;m.crossOrigin=
+"anonymous";m.src="https://"+v;m.onerror=function(){w("Error loading "+v)};var h=q.getElementsByTagName(u)[0];h&&h.parentNode?h.parentNode.insertBefore(m,h):q.head.appendChild(m)}(),function(){function h(){}function g(b,a,c){var k="setProperties";b={type:b,properties:a};d(k,b,c,1)}function e(b,a){g("user",b,a)}function f(b,a,c){e({uid:b},c);a&&e(a,c)}d.identify=f;d.setUserVars=e;d.identifyAccount=h;d.clearUserCookie=h;d.setVars=g;d.event=function(b,a,c){var k="trackEvent";b={name:b,properties:a};
+d(k,b,c,1)};d.anonymize=function(){f(!1)};d.shutdown=function(){d("shutdown",void 0,void 0,1)};d.restart=function(){d("restart",void 0,void 0,1)};d.log=function(b,a){var c="log";b={level:b,msg:a};d(c,b,void 0,1)};d.consent=function(b){var a="setIdentity",c={consent:!arguments.length||b};d(a,c,void 0,1)}}(),n="fetch",r="XMLHttpRequest",d._w={},d._w[r]=l[r],d._w[n]=l[n],l[n]&&(l[n]=function(){return d._w[n].apply(this,arguments)}),d._v="2.0.0")}(window,document,window._fs_namespace,"script",window._fs_script);</script>
+<div class="go2933276541 go2369186930" id="hs-web-interactives-top-anchor"><div id="hs-interactives-modal-overlay" class="go1632949049"></div></div>
+<div class="go2933276541 go1348078617" id="hs-web-interactives-bottom-anchor"></div>
+<div id="hs-web-interactives-floating-container">
+  <div id="hs-web-interactives-floating-top-left-anchor" class="go2417249464 go613305155">
+  </div>
+  <div id="hs-web-interactives-floating-top-right-anchor" class="go2417249464 go471583506">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-left-anchor" class="go2417249464 go3921366393">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-right-anchor" class="go2417249464 go3967842156">
+  </div>
+</div>
+</body></html>
