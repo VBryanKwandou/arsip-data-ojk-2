@@ -1,0 +1,143 @@
+{
+ "batch": "P8_4",
+ "entitas": [
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "akta_pendirian_lengkap": {
+     "isi": "PT Lampung Berkah Finansial Teknologi didirikan dengan akta Notaris No. 01 dibuat oleh Merlia Diaz Endika, S.H., M.Kn.; akta disahkan Menteri Hukum dan HAM dengan surat keputusan AHU-0029601.AH.OI.11 tahun 2018 tanggal 01 Maret 2018 (teks OCR, laporan keuangan audit 2023).",
+     "kutipan": "dengan berdasarkan akta Notaris No. 01 Dibuat Oleh Merlia Diaz Endika, S.H., M.Kn. ... dalam surat keputusan No.AHU-0029601.AH.OI.11. Tahun 2018 Tanggal 01 Maret 2018.",
+     "berkas": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+     "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tahun_berdiri_lengkap": {
+     "isi": "PT Lampung Berkah Finansial Teknologi didirikan pada 17 Februari 2018 (teks OCR, laporan keuangan audit 2023).",
+     "kutipan": "Didirikan Pada tanggal 17 Februari 2018",
+     "berkas": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+     "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Susunan direksi dan komisaris per 31 Desember 2023 menurut Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022: Direktur Tn. Ade Surmayadi, Komisaris Utama Tn. Firmansyah, Komisaris Nn. Wiliana Wijaya. Awal 2024 (Akta No. 16 tanggal 23 Januari 2024): Direktur Utama Tn. Ade Surmayadi, Direktur Tn. Amran, Komisaris Tn. Firmansyah (teks OCR).",
+     "kutipan": "Direktur   Tn. Ade Surmayadi ... Komisaris Utama   Tn. Firmansyah ... Komisaris   Nn. Wiliana Wijaya ... Direktur Utama   Tn. Ade Surmayadi ... Direktur   Tn. Amran",
+     "berkas": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+     "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Susunan pemegang saham menurut Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022 (teks OCR): PT Venteny Fortuna International 5.205 lembar saham (Rp5.205.000.000, dibaca dari 5.205.ooo.ooo); total 10.205 lembar (100%, Rp10.205.000.000). Nama pemegang lain (Firmansyah, Ade Sumaryadi, Dody Setiawan) tidak terbaca persis dari OCR.",
+     "kutipan": "Berdasarkan Akta Notaris Algy Belamy Deseandre, S.H., M.Kn. No. 01 tanggal 02 Desember 2022 ... PT Venteny Fortuna International   5.205   5.205.ooo.ooo ... Jumlah   10.205   100%   10.205.ooo.ooo",
+     "berkas": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+     "url": "https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal saham PT Lampung Berkah Finansial Teknologi per 31 Desember 2024 tercatat Rp10.205.000.000 (teks OCR; kolom 2024 terbaca 10.205.OOO.OOO, kolom 2023 10.205.000.000).",
+     "kutipan": "Modal Saham   12   10.205.OOO.OOO   10.205.000.000   Share Capital",
+     "berkas": "S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+     "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pendapatan": {
+     "isi": "Pendapatan jasa layanan PT Lampung Berkah Finansial Teknologi tahun 2024 Rp220.613.500 dan tahun 2023 Rp1.558.033.500 (teks OCR, laporan keuangan 2024).",
+     "kutipan": "Jasa Layanan   21,13   220.613.500   I .558.033.500   Service Income",
+     "berkas": "S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+     "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan audit PT Lampung Berkah Finansial Teknologi tahun 2024 (tanggal 27 Februari 2025, teks OCR): jumlah ekuitas per 31 Desember 2024 Rp7.014.086.613 (2023 Rp6.125.715.054); laba (rugi) setelah pajak 2024 Rp(3.811.628.440) (2023 Rp(1.857.513.797)); jasa layanan 2024 Rp220.613.500.",
+     "kutipan": "Jumlah Ekuitas   7.014.086.613   6.125.715.054   Total Equity ... LABA (RUGI) SETELAH PAJAK   (3.811.628.440)   (1.857.513.797)   INCOME AFTER TAX EXPENSE ... Jasa Layanan   21,13   220.613.500",
+     "berkas": "S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+     "url": "https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S035__live_01.txt, S035__p2_lk_publikasi_live.txt (tidak ada angka penyaluran; halaman beranda hanya label)",
+     "dataset_90_30/entitas/S035_pt_lampung_berkah_finansial_teknologi.txt (berisi label 'Rp. 0' tanpa baris Sumber, tidak dipakai)"
+    ],
+    "sertifikasi": [
+     "grep sumber_halaman S035__* untuk ISO 27001: tidak ada",
+     "dataset_90_30/entitas/S035_pt_lampung_berkah_finansial_teknologi.txt menyebut ISO 27001:2022, tetapi berkas itu tanpa baris Sumber dan tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep sumber_halaman S035__* untuk AFPI: tidak ada",
+     "dataset_90_30/entitas/S035_pt_lampung_berkah_finansial_teknologi.txt menyebut AFPI, tetapi tidak dikutip (tanpa baris Sumber)"
+    ],
+    "mitra_kerja_sama": [
+     "grep sumber_halaman S035__* untuk mitra kerja sama: hanya 'mitra strategis' umum di blog dan tentang kami, bukan nama mitra; tidak dikutip"
+    ]
+   },
+   "catatan": "Laporan keuangan audit 2023 dan 2024 adalah teks OCR dari PDF pindaian (permintaan manual #32 dan #33). Alamat pada surat pernyataan direksi adalah alamat pribadi penandatangan, bukan alamat kantor, sehingga tidak dipakai. Angka OCR yang kabur ('ooo', 'I .558') dicatat sebagai teks OCR."
+   },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor penuh PT Fintegra Homido Indonesia per 31 Desember 2025 sebesar Rp40.000.000.000 (40.000 saham, nilai nominal Rp100.000 per saham); per 31 Desember 2024 Rp30.000.000.000 (laporan keuangan 2025).",
+     "kutipan": "Modal ditempatkan dan disetor ... penuh sebesar 40.000 saham ... 40.000.000.000 5h 30.000.000.000",
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+     "url": "https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan_Keuangan_%26_Opini_Fintag_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan PT Fintegra Homido Indonesia per 31 Desember 2025 dan 2024: total aset (sama dengan total kewajiban dan ekuitas) Rp15.868.136.655 (2024 Rp8.855.439.731); total ekuitas Rp15.155.179.392 (2024 Rp8.249.662.952).",
+     "kutipan": "TOTAL KEWAJIBAN DAN EKUITAS 15.868.136.655 8.855.439.731 TOTAL LIABILITIES AND EQUITY ... TOTAL EKUITAS 15.155.179.392 8.249.662.952 TOTAL EQUITY",
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+     "url": "https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan_Keuangan_%26_Opini_Fintag_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Dua isian belum ada terisi dari LK 2025 (berkas PDF asli, permintaan manual #40). Angka ekuitas 2024 pada LK 2025 (Rp8.249.662.952) berbeda dari LK 2024 yang tersimpan di S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.txt (Rp8.357.305.182); tidak dipakai, perlu dicatat. Halaman tentang-perusahaan menyebut FINTEGRA berdiri 2016 dengan akta pendirian nomor 01 tahun 2016 dan pemegang saham PT Khatulistiwa Alam Bahari 99,9%; ini sudah ada di isian sendiri dan tidak diubah. Frasa 'Berdiri 02 Juli 2019' di halaman itu menyangkut perusahaan induk, bukan PT ini, sehingga tidak dipakai."
+   },
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan tahunan 2024 PT Solid Fintek Indonesia (posisi keuangan dan laba rugi per 31 Desember 2024, PDF asli): opini audit 2024 'Wajar Dengan Pengecualian'; total aset Rp9.952.432.273; total ekuitas Rp9.940.121.676; jumlah pendapatan Rp6.550.876.361; laba (rugi) tahun berjalan Rp(569.810.372).",
+     "kutipan": "Opini Audit 2024 : Wajar Dengan Pengecualian ... Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361 ... Laba (Rugi) Tahun Berjalan (569.810.372)",
+     "berkas": "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt",
+     "url": "https://drive.usercontent.google.com/download?id=1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby&export=download",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "grep sumber_halaman S042__* untuk 'berdiri', '2019', 'didirikan': tidak ada tahun pendirian (aboutus 2019 hanya menyebut 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia')",
+     "dataset_90_30/entitas/S042_pt_solid_fintek_indonesia.txt memuat 'Berdirinya PT.Solid Fintek Indonesia (AdaModal) Tahun 2019', tetapi berkas itu tanpa baris Sumber dan tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt (hanya posisi keuangan ringkas, tanpa modal saham)",
+     "grep sumber_halaman S042__* untuk 'modal disetor|modal ditempatkan|modal dasar': tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "grep sumber_halaman S042__* untuk 'mitra': hanya mitra pemberi pinjaman umum di kebijakan privasi, tidak ada nama mitra PT ini"
+    ],
+    "akta_pendirian": [
+     "grep sumber_halaman S042__* untuk 'akta|notaris|AHU': tidak ada"
+    ]
+   },
+   "catatan": "Isian laporan keuangan diambil dari laporan tahunan 2024 (PDF asli, permintaan manual #51 dari P4_6). Berkas itu hanya memuat posisi keuangan dan laba rugi ringkas. Halaman S042__p2_p8_laporan_tahunan_2024.txt memuat angka yang sama (laba rugi tahun berjalan (569.810.372)) sebagai salinan HTML, tidak dipakai sebagai kutipan utama."
+   }
+ ]
+}

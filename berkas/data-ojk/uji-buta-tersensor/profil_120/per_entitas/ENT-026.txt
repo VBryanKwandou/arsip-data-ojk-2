@@ -10,11 +10,11 @@ Produk: Kata kunci situs menyebut pinjaman karyawan dan pinjaman invoice.
 
 Layanan: [kalimat tentang status regulator disamarkan]
 
-Saluran: Platform daring (aplikasi dan/atau situs).
+Saluran: Platform digital [platform] yang menjembatani pemberi dan penerima pinjaman. Halaman tidak merinci kanal lain (situs atau aplikasi) secara terpisah.
 
 Wilayah: (tidak ada data publik)
 
-Jenis pendanaan: Konvensional
+Jenis pendanaan: Pinjaman: platform mempertemukan pemberi pinjaman dan penerima pinjaman. Pemberi pinjaman menentukan sendiri kepada penerima pinjaman mana dana disalurkan dan menanggung risiko kredit serta kerugian jika ada.
 
 Sumber pendapatan: Pendapatan neto tahun 2025 sebesar Rp2.784 juta (dalam jutaan rupiah). Sumber pendapatan (bunga, biaya platform) tidak dirinci di situs.
 

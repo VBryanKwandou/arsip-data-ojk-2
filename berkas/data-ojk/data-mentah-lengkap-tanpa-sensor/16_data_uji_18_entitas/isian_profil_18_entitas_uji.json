@@ -495,6 +495,48 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__p2_uji_350a1905.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__p2_uji_350a1905__teks.pdf"
     },
+    "wilayah": {
+     "isi": "Halaman Tentang Kami restock.id (arsip Wayback 16 April 2024) menyatakan ekosistem Restock melibatkan mitra penyedia teknologi dan pusat pergudangan di seluruh Indonesia.",
+     "kutipan": "pusat pergudangan di seluruh Indonesia",
+     "url": "https://web.archive.org/web/20240416011502/https://restock.id/company/about",
+     "berkas": "sumber_halaman/S002__company_about.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S002__company_about.txt",
+     "sha256_txt": "131fd55a999b26eb088971f217d8b6039e8c61c2428226987d511d5c6ddcfb74",
+     "bukti_pdf": "bukti_pdf/S002/S002__company_about.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__company_about.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__company_about__teks.pdf"
+    },
+    "tkb90": {
+     "isi": "Header situs restock.id (arsip Wayback 12 Agustus 2020) menampilkan TKB90 : 100%.",
+     "kutipan": "Tentang Kami TKB90 : 100% MASUK",
+     "url": "https://web.archive.org/web/20200812143814/https://www.restock.id/borrower/product",
+     "berkas": "sumber_halaman/S002__borrower_product.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S002__borrower_product.txt",
+     "sha256_txt": "bfd92634b50fc7831a658599d4edd2060d0b3fac06edb0765933386ccd924630",
+     "bukti_pdf": "bukti_pdf/S002/S002__borrower_product.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__borrower_product.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__borrower_product__teks.pdf"
+    },
+    "biaya": {
+     "isi": "Ringkasan informasi produk RIPLAY borrower (restock.id, diakses 19 Desember 2026): biaya layanan platform 1% s.d. 3%; biaya administrasi 0,1% s.d. 0,2% per bulan; keterangan sesuai ketentuan yang berlaku.",
+     "kutipan": "Biaya Layanan Platform 1 % s.d. 3 %",
+     "url": "https://restock.id/files/public/riplay-restock-id-borrower.pdf",
+     "berkas": "sumber_halaman/S002__live_pdf_01.txt",
+     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S002__live_pdf_01.txt",
+     "sha256_txt": "0acdbaed29d2d85a08d6c2aae4dfeaafa07b4fe9e1cad937a14929496dad8510",
+     "bukti_pdf": "dokumen_resmi/S002/live_01_riplay-restock-id-borrower.pdf",
+     "bukti_pdf_asli": "dokumen_resmi/S002/live_01_riplay-restock-id-borrower.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__live_pdf_01__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Restock (akses langsung, tanpa tanggal data) memuat biografi Muhammad Audi Vialdo (Direktur Utama) dan Rega Prasidhagiwa Sardjono (Direktur).",
      "kutipan": "Muhammad Audi Vialdo, warga negara Indonesia, berdomisili di DKI Jakarta. ... Rega Prasidhagiwa Sardjono, warga negara Indonesia, berdomisili di DKI Jakarta.",
@@ -747,20 +789,6 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__live_01.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__live_01__teks.pdf"
     },
-    "biaya": {
-     "isi": "Ringkasan laporan keuangan 2025: pendapatan Rp 8.279.750.757; beban Rp 864.779.372; beban umum dan administrasi Rp 11.053.685.869; total aset Rp 12.845.712.528; ekuitas Rp 9.536.020.688.",
-     "kutipan": "Beban Umum dan Adminis...Rp 11.053.685.869",
-     "url": "https://restock.id/report/financial",
-     "berkas": "sumber_halaman/S002__live_13.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas; pulihan R4_4 (specs3/s002.py), kutipan dicocokkan ulang ke berkas yang sama",
-     "jenis_sumber": "",
-     "bukti_txt": "sumber_halaman/S002__live_13.txt",
-     "sha256_txt": "494a19dcfa6a05819479d22969bf158f13cf5b58bc5c5ca1ebfa48335b4bd83c",
-     "bukti_pdf": "bukti_pdf/S002/S002__live_13.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__live_13.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__live_13__teks.pdf"
-    },
     "badan_hukum": {
      "isi": "PT Cerita Teknologi Indonesia, izin usaha KEP-52/D.05/2021 tanggal 2021-06-02",
      "kutipan": "PT Cerita Teknologi Indonesia\n  \n  Restock.ID\n  \n  KEP-52/D.05/2021",
@@ -813,67 +841,9 @@
      "asal": "PSE Lingkup Privat Komdigi, diakses 2026-12-19 (tangkapan layar)"
     }
    },
-   "masih_kosong": [
-    "wilayah"
-   ],
-   "penelusuran_isian_kosong": {
-    "wilayah": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 38,
-     "daftar_berkas": [
-      "S002__borrower_product.txt",
-      "S002__company_about.txt",
-      "S002__information_faq.txt",
-      "S002__lender_product.txt",
-      "S002__live_01.txt",
-      "S002__live_02.txt",
-      "S002__live_03.txt",
-      "S002__live_04.txt",
-      "S002__live_05.txt",
-      "S002__live_06.txt",
-      "S002__live_07.txt",
-      "S002__live_08.txt",
-      "S002__live_09.txt",
-      "S002__live_10.txt",
-      "S002__live_11.txt",
-      "S002__live_12.txt",
-      "S002__live_13.txt",
-      "S002__live_14.txt",
-      "S002__live_15.txt",
-      "S002__live_pdf_01.txt",
-      "S002__live_pdf_02.txt",
-      "S002__live_pdf_03.txt",
-      "S002__p2_mintos_a.txt",
-      "S002__p2_mintos_b.txt",
-      "S002__p2_uji_350a1905.txt",
-      "S002__p2_uji_3698caf8.txt",
-      "S002__p2_uji_659ba933.txt",
-      "S002__p2_uji_be2c7445.txt",
-      "S002__p2_wb_20210920_lk_list_2021.txt",
-      "S002__product_borrower.txt",
-      "S002__product_lender.txt",
-      "S002__r3_dok_lk_1.txt",
-      "S002__r3_dok_lk_2.txt",
-      "S002__r3_dok_lk_2_ocr.txt",
-      "S002__r3_dok_lk_3.txt",
-      "S002__r3_dok_riplay_4.txt",
-      "S002__r3_dok_riplay_5.txt",
-      "S002_pt_cerita_teknologi_indonesia.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S002__company_about.txt (hanya 'pusat pergudangan di seluruh Indonesia', bukan wilayah layanan pembiayaan)",
-      "S002__live_01.txt dan S002__lender_product.txt (tidak menyebut wilayah layanan)",
-      "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk wilayah)",
-      "cari: kata kunci wilayah layanan di berkas S002 (tidak ada hasil relevan)",
-      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
-      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
-      "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
-      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-      "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
-     ]
-    }
-   },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_4: Laporan keuangan OCR dan RIPLAY sudah ada di isian lain. Halaman tentang kami tidak memuat akta. Tahun berdiri dan TKB90 belum ditemukan di berkas yang tersimpan. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan). | 3_6: Laporan keuangan utama adalah laporan keuangan audit 2025 yang ditampilkan di halaman resmi restock.id/report/financial (live_13, diakses 2026-12-19). Isian modal_disetor_aktual berasal dari PDF arsip 2020 dan kolom tahunnya belum diverifikasi penuh. Arsip laporan PDF 2024 dan 2023 tersedia di halaman yang sama tetapi belum diunduh. Isian sertifikasi dan tkb90 kosong karena sumber tidak memenuhi aturan. | 1_pulih: R4_4: Ringkasan laporan keuangan 2025 hanya menampilkan ekuitas, bukan modal ditempatkan dan disetor; PDF audit 2019-2025 hanya tautan unduh tanpa isi di berkas, sehingga modal_disetor_aktual kosong. 'TKP Lancar 90.57%' bukan TKB90, tidak dipakai."
+   "masih_kosong": [],
+   "penelusuran_isian_kosong": {},
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_2: Laporan keuangan dan pemegang saham S002 sudah ada di isian lama dan tidak ditimpa. Berkas manual 2023 dan 2024 (judul berkas) berisi ringkasan Laporan Keuangan 2021 di restock.id, tidak dipakai untuk isian laporan_keuangan. Halaman Tentang Kami menyatakan situs dimiliki PT Cerita Teknologi Indonesia (S002__live_01.txt memuat kalimat itu). Teks OCR LK berjudul 2022 sebenarnya laporan 31 Desember 2019 (KAP Teguh Heru & Rekan). Isian wilayah, tkb90, dan biaya bersumber dari situs, jenis_sumber tidak diubah menjadi laporan_keuangan karena bukan laporan keuangan. Bagian pemegang saham di Tentang Kami kosong pada arsip. | 4_4: Laporan keuangan OCR dan RIPLAY sudah ada di isian lain. Halaman tentang kami tidak memuat akta. Tahun berdiri dan TKB90 belum ditemukan di berkas yang tersimpan. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan). | 3_6: Laporan keuangan utama adalah laporan keuangan audit 2025 yang ditampilkan di halaman resmi restock.id/report/financial (live_13, diakses 2026-12-19). Isian modal_disetor_aktual berasal dari PDF arsip 2020 dan kolom tahunnya belum diverifikasi penuh. Arsip laporan PDF 2024 dan 2023 tersedia di halaman yang sama tetapi belum diunduh. Isian sertifikasi dan tkb90 kosong karena sumber tidak memenuhi aturan. | 1_pulih: R4_4: Ringkasan laporan keuangan 2025 hanya menampilkan ekuitas, bukan modal ditempatkan dan disetor; PDF audit 2019-2025 hanya tautan unduh tanpa isi di berkas, sehingga modal_disetor_aktual kosong. 'TKP Lancar 90.57%' bukan TKB90, tidak dipakai."
   },
   {
    "kode": "S003",
@@ -1683,6 +1653,48 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S005/S005__p2_uji_411f04fd.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__p2_uji_411f04fd__teks.pdf"
     },
+    "pemegang_saham": {
+     "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023) dari Fintopia Indonesia (PT Indonesia Fintopia Technology): Mitou Hongkong Limited memiliki 85% saham (212.500 lembar, nilai nominal Rp2.215.000.000) dan Freddy Karyadi memiliki 15% saham (37.500 saham).",
+     "kutipan": "Mitou Hongkong Limited ... Mitou memiliki 85% dari total ... 212.500 lembar saham dengan nilai ... nominal Rp2.215.000.000,- ... Freddy Karyadi merupakan salah satu ... yang memiliki 15% dari total saham ... terdiri dari 37.500 saham dengan nilai",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "berkas": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "sha256_txt": "2a2227f5c175c34e39b7e2c797fec546c75caf3d3315151e6eac6ba4e82141bf",
+     "bukti_pdf": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_asli": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "Halaman Tentang Kami (salinan Wayback 31 Jan 2023) menyebut Fintopia Indonesia (PT Indonesia Fintopia Technology) didirikan pada tahun 2017, dengan nama produk Easycash.",
+     "kutipan": "Fintopia Indonesia (PT Indonesia Fintopia ... Fintopia Indonesia (didirikan pada tahun ... 2017), dengan nama produknya Easycash,",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "berkas": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "sha256_txt": "2a2227f5c175c34e39b7e2c797fec546c75caf3d3315151e6eac6ba4e82141bf",
+     "bukti_pdf": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_asli": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2__teks.pdf"
+    },
+    "segmen": {
+     "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023): Fintopia Indonesia memberikan pinjaman konsumen senilai 15 triliun rupiah untuk sekitar 2 juta orang, seperti pemilik usaha kecil, petani, pelajar, dan pekerja profesional lainnya (data per Juli 2022).",
+     "kutipan": "konsumen senilai 15 Triliun Rupiah untuk 2 ... juta orang seperti pemilik usaha kecil, petani, ... pelajar, dan pekerja profesional lainnya",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "berkas": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "sha256_txt": "2a2227f5c175c34e39b7e2c797fec546c75caf3d3315151e6eac6ba4e82141bf",
+     "bukti_pdf": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_asli": "mentah/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Direktur Utama Easycash Nucky Poedjiardjo, dan Direktur Easycash Harza Sandityo, sebagaimana disebut di halaman penghargaan situs (2025).",
      "kutipan": "Nucky Poedjiardjo, Direktur Utama Easycash, mendapatkan penghargaan ... Harza Sandityo (Direktur Easycash)",
@@ -1942,39 +1954,13 @@
     }
    },
    "masih_kosong": [
-    "segmen",
     "wilayah",
     "pendapatan"
    ],
    "penelusuran_isian_kosong": {
-    "segmen": {
-     "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
-     "daftar_berkas": [
-      "S005__about_faq_borrow.txt",
-      "S005__live_01.txt",
-      "S005__live_02.txt",
-      "S005__live_03.txt",
-      "S005__live_04.txt",
-      "S005__live_05.txt",
-      "S005__live_06.txt",
-      "S005__live_07.txt",
-      "S005__p2_laba_2024_suara.txt",
-      "S005__p2_uji_411f04fd.txt",
-      "S005__p2_uji_b020978e.txt",
-      "S005__p2_wb_20230131_lk_halaman.txt",
-      "S005_pt_indonesia_fintopia_technology.txt"
-     ],
-     "penelusuran_tambahan": [
-      "S005__about_faq_borrow.txt (tidak ada segmen)",
-      "S005__live_01.txt (hanya tagline dan testimoni, tanpa segmen pengguna resmi)",
-      "S005__live_03.txt (halaman borrow): hanya ajakan umum dan syarat KTP, tanpa rincian segmen sasaran",
-      "periksa.py grep S005 'segmen|sasaran|UMKM|mahasiswa|pekerja|produktif|konsumtif' (tidak ada kalimat yang menyebut segmen sasaran)"
-     ]
-    },
     "wilayah": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "S005__about_faq_borrow.txt",
       "S005__live_01.txt",
@@ -1984,6 +1970,8 @@
       "S005__live_05.txt",
       "S005__live_06.txt",
       "S005__live_07.txt",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
       "S005__p2_laba_2024_suara.txt",
       "S005__p2_uji_411f04fd.txt",
       "S005__p2_uji_b020978e.txt",
@@ -1993,12 +1981,13 @@
      "penelusuran_tambahan": [
       "S005__about_faq_borrow.txt (hanya alamat Jakarta Selatan, tidak ada wilayah layanan)",
       "S005__live_05.txt (tidak ada wilayah)",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (tidak menyebut wilayah layanan selain alamat kantor Jakarta Selatan yang sudah ada)",
       "periksa.py grep S005 'wilayah|Wilayah|seluruh Indonesia|provinsi|Provinsi|jangkauan' (hanya alamat kantor 'Provinsi DKI Jakarta' di S005__live_01.txt baris 98, bukan wilayah layanan)"
      ]
     },
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 13,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "S005__about_faq_borrow.txt",
       "S005__live_01.txt",
@@ -2008,6 +1997,8 @@
       "S005__live_05.txt",
       "S005__live_06.txt",
       "S005__live_07.txt",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
       "S005__p2_laba_2024_suara.txt",
       "S005__p2_uji_411f04fd.txt",
       "S005__p2_uji_b020978e.txt",
@@ -2018,12 +2009,13 @@
       "S005__live_01.txt (angka Rp 18,19 Triliun dan Rp 106,18 Triliun adalah penyaluran/dana, bukan pendapatan)",
       "S005__live_01.txt baris 58-59 dan S005__live_03.txt baris 60: 'Bunga rendah' dan 'Bunga pinjaman wajar' (klaim pemasaran, tanpa struktur pendapatan)",
       "S005__live_01.txt sampai live_07.txt (hanya kalimat umum 'bunga dan biaya layanan', tanpa angka atau sumber pendapatan)",
+      "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt (hanya tautan laporan keuangan audit 2020 dan 2021, tanpa angka pendapatan)",
       "grep S005 'Pendapatan|laba|rugi' (tidak ada)",
       "periksa.py grep S005 'pendapatan|Pendapatan|margin|fee platform|biaya layanan' (tidak ada struktur pendapatan perusahaan)"
      ]
     }
    },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_5: Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology. Laporan keuangan 2024 dari media (bukan LK audit publikasi); LK 2020/2021 PDF tidak ditemukan. | 3_7: Easycash (PT Indonesia Fintopia Technology) tidak memiliki laporan keuangan dan RIPLAY yang tersimpan sebagai txt maupun PDF pada entitas ini. Angka TKB90 97,86% diambil dari beranda; halaman lain di sumber juga menampilkan angka yang sama. | 2_7: Kutipan lama dari r3_lk_1 dan r3_hal_4 (RIPLAY 2024, biaya admin 10%) tidak ada di sumber_halaman, jadi tidak dipakai. Biaya Easycash yang tercantum di RIPLAY lama tidak bisa diverifikasi dari berkas tersimpan. | 1_pulih: R4_6: Tidak ada laporan keuangan berisi teks di sumber (r3_lk_1/2 adalah RIPLAY, bukan laporan keuangan; r3_hal_2 hanya daftar tautan). Slogan '9 Tahun Melangkah' bukan tanggal pendirian PT. Nama mitra tidak disebut. | R3_2: Play Store: tidak ada id di arsip homepage. Jenis pendanaan dicatat konsumen dari RIPLAY."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_5: Isian direksi_komisaris, alamat_kantor, laporan_keuangan, dan kontak sudah ada di isian_sudah_ada dan tidak ditulis ulang; salinan Wayback halaman Manajemen memuat Presiden Komisaris Deng Linlin, Komisaris Freddy Karyadi, CEO Dr Jonathan Chang, dan Direktur Victor Laoh, tetapi ini bukan dokumen resmi yang lebih kuat dari isian lama. Kalimat 'Didirikan pada tahun 2015' di halaman yang sama merujuk ke induk Fintopia Inc, bukan PT ini, sehingga tidak dikutip. Halaman Laporan Keuangan Wayback hanya berisi tautan laporan audit tahun 2020 dan 2021 tanpa angka. | 4_5: Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology. Laporan keuangan 2024 dari media (bukan LK audit publikasi); LK 2020/2021 PDF tidak ditemukan. | 3_7: Easycash (PT Indonesia Fintopia Technology) tidak memiliki laporan keuangan dan RIPLAY yang tersimpan sebagai txt maupun PDF pada entitas ini. Angka TKB90 97,86% diambil dari beranda; halaman lain di sumber juga menampilkan angka yang sama. | 2_7: Kutipan lama dari r3_lk_1 dan r3_hal_4 (RIPLAY 2024, biaya admin 10%) tidak ada di sumber_halaman, jadi tidak dipakai. Biaya Easycash yang tercantum di RIPLAY lama tidak bisa diverifikasi dari berkas tersimpan. | 1_pulih: R4_6: Tidak ada laporan keuangan berisi teks di sumber (r3_lk_1/2 adalah RIPLAY, bukan laporan keuangan; r3_hal_2 hanya daftar tautan). Slogan '9 Tahun Melangkah' bukan tanggal pendirian PT. Nama mitra tidak disebut. | R3_2: Play Store: tidak ada id di arsip homepage. Jenis pendanaan dicatat konsumen dari RIPLAY."
   },
   {
    "kode": "S006",
@@ -3410,6 +3402,76 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S009/S009__p2_uji_26a15795.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__p2_uji_26a15795__teks.pdf"
     },
+    "akta_pendirian": {
+     "isi": "PT Mediator Komunitas Indonesia didirikan berdasarkan Akta Notaris No. 19 tanggal 16 September 2015 yang dibuat di hadapan Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan. Akta pendirian disahkan Menteri Hukum dan HAM melalui Surat Keputusan No. AHU-2457403.AH.01.01. Tahun 2015 tanggal 22 September 2015 (sumber: laporan keuangan teraudit tahun buku 2025, catatan 1 Umum).",
+     "kutipan": "didirikan berdasarkan Akta Notaris No. 19 tanggal 16 ... Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "sha256_txt": "5d8de3c242dc7e1cd3295d9c7ad04d45e5ce517fa0134cb002b3be03575935e4",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar 11.000 saham; modal ditempatkan dan disetor penuh 11.000 saham senilai Rp11.000.000.000 (tahun buku 2025, catatan 14 Modal Saham).",
+     "kutipan": "Authorized –11.000 shares ... disetor penuh – 11.000 saham",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "sha256_txt": "5d8de3c242dc7e1cd3295d9c7ad04d45e5ce517fa0134cb002b3be03575935e4",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan teraudit tahun buku 2025 (per 31 Desember 2025, diotorisasi terbit oleh Dewan Direksi 28 April 2026): modal ditempatkan dan disetor penuh Rp11.000.000.000; karyawan tetap 8 orang pada 31 Desember 2025 (tidak diaudit).",
+     "kutipan": "mempunyai karyawan tetap masing-masing sebanyak 8",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "sha256_txt": "5d8de3c242dc7e1cd3295d9c7ad04d45e5ce517fa0134cb002b3be03575935e4",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Susunan komisaris dan direksi per 31 Desember 2025 (akta RUPS luar biasa no. 15 tanggal 13 Agustus 2024): Komisaris Ronald Haeg S Halomoan; Direktur Utama Bonar Gema Soaloon; Direktur Lia Arti Setiawati.",
+     "kutipan": "Ronald Haeg S Halomoan ... Bonar Gema Soaloon ... Lia Arti Setiawati",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "sha256_txt": "5d8de3c242dc7e1cd3295d9c7ad04d45e5ce517fa0134cb002b3be03575935e4",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+    },
+    "pemegang_saham_lengkap": {
+     "isi": "Pemegang saham (catatan 15 Modal Saham, laporan keuangan tahun buku 2025): Crowdo Holdings Pte Ltd 8.500 saham (77%, Rp8.500.000.000); IR. Gottfried Tampubolon 2.500 saham (23%, Rp2.500.000.000).",
+     "kutipan": "Crowdo Holdings Pte Ltd ... IR.Gottfried Tampubolon",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "berkas": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "sha256_txt": "5d8de3c242dc7e1cd3295d9c7ad04d45e5ce517fa0134cb002b3be03575935e4",
+     "bukti_pdf": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_asli": "mentah/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S009/S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3__teks.pdf"
+    },
     "biaya": {
      "isi": "Kebijakan biaya Crowdo (Tabel 1, biaya bagi peminjam): manfaat ekonomi 0,1% per hari dan denda keterlambatan 0,1% per hari untuk invoice financing, PO financing, dan working capital; biaya diambil dari nilai pencairan. Halaman tidak bertanggal.",
      "kutipan": "Bagi peminjam, biaya-biaya diambil dari nilai pencairan saat dilakukan pencairan. ... Manfaat Ekonomi 0,1% per hari ... Denda Keterlambatan 0,1% per hari",
@@ -3664,7 +3726,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_9: Biaya dari tabel riplay Crowdo (live_05, tanpa tanggal). Angka 0,80% per hari di FAQ adalah ketentuan AFPI, bukan biaya Crowdo, sehingga tidak dipakai. Direksi dari FAQ arsip 16 Maret 2023. | 3_9: Situs crowdo.co.id dipakai untuk isian deskripsi dan segmen. Tidak ada angka keuangan terbaca. | 1_pulih: R4_1: Halaman Laporan Keuangan 2020-2025 hanya berisi tautan 'Lihat dokumen' (PDF tidak ada di berkas), maka modal disetor tidak dapat diambil. Beranda live menampilkan TKB 0.00% (placeholder), sedangkan halaman lain 96.03%."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_2: Tiga isian belum ada terisi dari laporan keuangan teraudit 2025 (berkas _3). Dua isian sudah ada (direksi_komisaris, pemegang_saham) ditambah versi _lengkap dari laporan tahun buku 2025. Teks OCR, angka kolom 2025 dibaca dari urutan kolom laporan. Laporan 2022/2021 (berkas _46) menyebut pemegang saham 85% dan 15% pada tahun 2022 dan 2021, tidak dipakai karena sudah tergantikan. | 4_9: Biaya dari tabel riplay Crowdo (live_05, tanpa tanggal). Angka 0,80% per hari di FAQ adalah ketentuan AFPI, bukan biaya Crowdo, sehingga tidak dipakai. Direksi dari FAQ arsip 16 Maret 2023. | 3_9: Situs crowdo.co.id dipakai untuk isian deskripsi dan segmen. Tidak ada angka keuangan terbaca. | 1_pulih: R4_1: Halaman Laporan Keuangan 2020-2025 hanya berisi tautan 'Lihat dokumen' (PDF tidak ada di berkas), maka modal disetor tidak dapat diambil. Beranda live menampilkan TKB 0.00% (placeholder), sedangkan halaman lain 96.03%."
   },
   {
    "kode": "S010",
@@ -3812,6 +3874,76 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__p2_uji_5df97de1.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__p2_uji_5df97de1__teks.pdf"
+    },
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan PT Pasar Dana Pinjaman (Danamas) untuk tahun buku 2025 (per 31 Desember 2025, dengan pembanding 2024): jumlah aset Rp669.315.870.400 (2024: Rp667.525.886.699); jumlah liabilitas Rp19.997.426.278 (2024: Rp21.098.775.129); jumlah ekuitas Rp649.318.444.122 (2024: Rp646.427.111.570). Pendapatan jasa layanan pinjam meminjam uang dan jasa lainnya tahun 2025 Rp17.074.433.795 (2024: Rp5.272.019.456). Rugi usaha 2025 Rp(16.265.954.515). Laba tahun berjalan 2025 Rp2.893.350.466 (2024: Rp73.343.688.720). Nama KAP dan opini auditor tidak terbaca di teks berkas ini.",
+     "kutipan": "JUMLAH ASET 669.315.870.400 ... Jumlah Liabilitas 19.997.426.278 ... Jumlah Ekuitas 649.318.444.122 ... LABA TAHUN BERJALAN 2.893.350.466",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "sha256_txt": "7920ec0c95b145089a2e1786a9b0130a5cd115a932e21c161fb9a3eb6890d106",
+     "bukti_pdf": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_asli": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2__teks.pdf"
+    },
+    "akta_pendirian_lengkap": {
+     "isi": "PT Pasar Dana Pinjaman didirikan dengan nama PT Komunindo Arga Digital berdasarkan Akta No. 12 tanggal 17 Maret 2000 dibuat di hadapan Imam Santoso, S.H., notaris di Jakarta, disahkan Menteri Kehakiman dengan Surat Keputusan No. C-14.889 HT.01.01.TH.2000 tanggal 24 Juli 2000. Perubahan nama menjadi PT Pasar Dana Pinjaman berdasarkan Akta No. 18 tanggal 29 Februari 2016 (notaris Syofilawati, S.H., Bekasi), disetujui dengan SK AHU-AH.01.03-0031905 tanggal 16 Maret 2016. Anggaran dasar terakhir ditegaskan dengan Akta Notaris No. 416 tanggal 8 November 2021 dari Syofilawati, S.H.",
+     "kutipan": "didirikan dengan nama PT Komunindo Arga ... Akta No. 12 tanggal 17 Maret 2000 ... Santoso, S.H., notaris di Jakarta ... AHU-AH.01.03-0031905",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "sha256_txt": "7920ec0c95b145089a2e1786a9b0130a5cd115a932e21c161fb9a3eb6890d106",
+     "bukti_pdf": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_asli": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2__teks.pdf"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Susunan Komisaris dan Direksi berdasarkan akta Pernyataan Keputusan Sirkuler Para Pemegang Saham pengganti Rapat Umum Pemegang Saham Luar Biasa No. 701 tanggal 10 September 2025, per 31 Desember 2025 dan 2024 (teks tidak memisahkan kolom tahun). Komisaris: Loa Johnny Mailoa; Dani Lihardja. Direktur: Jackson; Budiyanto Suteno (pemisahan nama tidak jelas di teks); Hugo Solly G. Masie.",
+     "kutipan": "Komisaris : Loa Johnny Mailoa Dani Lihardja ... Direktur : Jackson ... Hugo Solly G. Masie",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "sha256_txt": "7920ec0c95b145089a2e1786a9b0130a5cd115a932e21c161fb9a3eb6890d106",
+     "bukti_pdf": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_asli": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2__teks.pdf"
+    },
+    "pemegang_saham_lengkap": {
+     "isi": "Pemegang saham per laporan keuangan 2025: PT Sinar Mas Multiartha Tbk sebanyak 7.500 saham (99,99%), senilai Rp7.500.000.000; PT Digital Solusindo Nusantara sebanyak 1 saham (0,01%), senilai Rp1.000.000.",
+     "kutipan": "7.500.000.000  PT Sinar Mas Multiartha Tbk ... PT Digital Solusindo Nusantara",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "sha256_txt": "7920ec0c95b145089a2e1786a9b0130a5cd115a932e21c161fb9a3eb6890d106",
+     "bukti_pdf": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_asli": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2__teks.pdf"
+    },
+    "modal_disetor_aktual_lengkap": {
+     "isi": "Modal dasar 10.000 saham (Rp1.000.000 per saham). Modal ditempatkan dan disetor penuh 7.501 saham, senilai Rp7.501.000.000 (per 31 Desember 2025). Tambahan modal disetor Rp702.749.000.000.",
+     "kutipan": "Modal dasar - 10.000 saham ... penuh - 7.501 saham ... Tambahan modal disetor",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "berkas": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "sha256_txt": "7920ec0c95b145089a2e1786a9b0130a5cd115a932e21c161fb9a3eb6890d106",
+     "bukti_pdf": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_asli": "mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2__teks.pdf"
     },
     "wilayah": {
      "isi": "Halaman Perusahaan Danamas (diakses 19 Desember 2026) menyatakan jangkauan layanan diperluas bagi pelaku usaha di seluruh Indonesia.",
@@ -4109,7 +4241,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_10: Entitas Danamas = PT Pasar Dana Pinjaman. Komisaris Utama menurut situs resmi: Loa Johnny Mailoa (persetujuan OJK 19 Agustus 2025), belum dimasukkan karena isian direksi_komisaris hanya boleh satu berkas. Laporan keuangan 2025 tercantum sebagai isian; angka pokok neraca tidak dikutip karena tata letak pdf terpecah. Bukan entitas PT Pasar Dana Teknologi (X031). | 3_1: Pernyataan Keuangan 2025 (danamas.co.id, S010__live_pdf_01.txt) memuat tahun buku 31 Desember 2025 dan 2024. Namun kolom total aset (669.315.870.400 dan 667.525.886.699) tidak jelas urutannya dari teks, jadi tidak dikutip. Laporan tahunan 2020 (S010__r3_dok_tahunan_2.txt) belum diperiksa angkanya. | 2_4: Fakta lama (per 6 Desember 2026: TKB90 96,80%, penyaluran Rp11.913.476.073.040) tidak cocok dengan halaman yang diunduh; isi diperbarui dari beranda per 18 Desember 2026. Laporan keuangan belum diisi karena belum ditelusuri sampai angka pokok. | 1_pulih: R4_1: Sumber live danamas.co.id (7 Des 2026) dan laporan keuangan 2025. Direktur tidak disebut nama di halaman perusahaan (hanya judul)."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_12: Tiga berkas Danamas: _22 = pernyataan keuangan 2024 (URL pernyataan-keuangan-2024.pdf), _22_2 = 2025 (dipakai sebagai ringkasan terbaru), _22_3 = 2023. Berkas 2025 tidak memuat laporan auditor independen (hanya daftar isi); nama KAP dan opini tidak ditemukan di berkas 2025. | 4_10: Entitas Danamas = PT Pasar Dana Pinjaman. Komisaris Utama menurut situs resmi: Loa Johnny Mailoa (persetujuan OJK 19 Agustus 2025), belum dimasukkan karena isian direksi_komisaris hanya boleh satu berkas. Laporan keuangan 2025 tercantum sebagai isian; angka pokok neraca tidak dikutip karena tata letak pdf terpecah. Bukan entitas PT Pasar Dana Teknologi (X031). | 3_1: Pernyataan Keuangan 2025 (danamas.co.id, S010__live_pdf_01.txt) memuat tahun buku 31 Desember 2025 dan 2024. Namun kolom total aset (669.315.870.400 dan 667.525.886.699) tidak jelas urutannya dari teks, jadi tidak dikutip. Laporan tahunan 2020 (S010__r3_dok_tahunan_2.txt) belum diperiksa angkanya. | 2_4: Fakta lama (per 6 Desember 2026: TKB90 96,80%, penyaluran Rp11.913.476.073.040) tidak cocok dengan halaman yang diunduh; isi diperbarui dari beranda per 18 Desember 2026. Laporan keuangan belum diisi karena belum ditelusuri sampai angka pokok. | 1_pulih: R4_1: Sumber live danamas.co.id (7 Des 2026) dan laporan keuangan 2025. Direktur tidak disebut nama di halaman perusahaan (hanya judul)."
   },
   {
    "kode": "G001",
@@ -4258,6 +4390,62 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
     },
+    "putusan_pengadilan": {
+     "isi": "PT Digital Alpha Indonesia sebagai Termohon PKPU dalam Putusan PN Jakarta Pusat Nomor 9/Pdt.Sus-PKPU/2025/PN Niaga Jkt.Pst (14 April 2025 menurut halaman MA; teks PDF menyebut musyawarah dan pengucapan 24 Maret 2025), Pemohon PT Wahana Integrasi Jaya. Amar: menolak permohonan PKPU untuk seluruhnya dan membebankan biaya perkara kepada Pemohon PKPU.",
+     "kutipan": "PT. Digital Alpha Indonesia, suatu Perseroan Terbatas yang didirikan berdasarkan hukum Negara Republik Indonesia, yang berkedudukan di Jakarta dan beralamat Kantor di Gedung Office Tower A Lt. 3 Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan, untuk selanjutnya disebut Termohon ... Menolak permohonan Pemohon PKPU untuk seluruhnya ... Menghukum Pemohon PKPU untuk membayar biaya perkara",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/2a1872cbd8940e8fc1dcbb57b4fb48ce/pdf/zaf0199e12f751328ad3303930353136",
+     "berkas": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "sha256_txt": "942bad18b91200c1de1dc7befd4ee7de280402d9984f829295ef2b61c12f9e82",
+     "bukti_pdf": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.pdf",
+     "bukti_pdf_asli": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2__teks.pdf"
+    },
+    "putusan_pengadilan_2": {
+     "isi": "PT Digital Alpha Indonesia sebagai Termohon dalam permohonan pernyataan pailit Nomor 30/Pdt.Sus-Pailit/2025/PN Niaga Jkt.Pst, PN Jakarta Pusat, dibacakan 25 Juli 2025, Pemohon PT Wahana Integrasi Jaya. Amar: menolak permohonan pernyataan pailit untuk seluruhnya dan membebankan biaya perkara kepada Pemohon (teks halaman putusan).",
+     "kutipan": "Termohon: PT Digital Alpha Indonesia ... Menolak permohonan pernyataan pailit dari Pemohon untuk seluruhnya ... Membebankan biaya perkara kepada Pemohon",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaf06da8e48f400c95f5303735343230.html",
+     "berkas": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+     "sha256_txt": "c1152d435e78e2ef54ee1b20de0f63d2026d102f351a60b745e841f3623d7c3e",
+     "bukti_pdf": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.pdf",
+     "bukti_pdf_asli": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3__teks.pdf"
+    },
+    "putusan_pengadilan_3": {
+     "isi": "PT Digital Alpha Indonesia sebagai Penggugat melawan Tergugat Dewan Komisioner Otoritas Jasa Keuangan dalam perkara perizinan Nomor 125/G/2022/PTUN.JKT, PTUN Jakarta, dibacakan 24 November 2022. Amar: eksepsi Tergugat tidak diterima; gugatan Penggugat ditolak untuk seluruhnya; biaya perkara Rp299.000.",
+     "kutipan": "Penggugat: PT DIGITAL ALPHA INDONESIA ... Menolak Gugatan Penggugat untuk seluruhnya",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed6c5e76c58e08b2c4303831343039.html",
+     "berkas": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+     "sha256_txt": "0f5a24a35afe4e29b816714143d4ede5b57df7be5d2a59a23c0210bbfced3261",
+     "bukti_pdf": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.pdf",
+     "bukti_pdf_asli": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6__teks.pdf"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor PT Digital Alpha Indonesia menurut putusan PKPU Nomor 9/Pdt.Sus-PKPU/2025/PN Niaga Jkt.Pst: Gedung Office Tower A Lt. 3, Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan (data per 2025).",
+     "kutipan": "yang berkedudukan di Jakarta dan beralamat Kantor di Gedung Office Tower A Lt. 3 Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/2a1872cbd8940e8fc1dcbb57b4fb48ce/pdf/zaf0199e12f751328ad3303930353136",
+     "berkas": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "sha256_txt": "942bad18b91200c1de1dc7befd4ee7de280402d9984f829295ef2b61c12f9e82",
+     "bukti_pdf": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.pdf",
+     "bukti_pdf_asli": "mentah/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Susunan direksi menurut halaman Profil arsip 22 Juli 2019: Muhammad Aidil bin Zulkifli (Presiden Direktur) dan Jefrey Joey (Direktur), berdasarkan Akta No.06/2018; Denis Ergana Gaos dan Steve Ting Tuang Toon menjabat komisaris sejak RUPS 19 Oktober 2016.",
      "kutipan": "Berdasarkan Akta No.06/2018, susunan anggota Direksi UangTeman adalah sebagaimana berikut ... Muhammad Aidil bin Zulkifli - Presiden Direktur",
@@ -4355,20 +4543,6 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G001/G001__p2_media_cnn.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__p2_media_cnn__teks.pdf"
-    },
-    "alamat_kantor": {
-     "isi": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan 12870.",
-     "kutipan": "EightyEight Kasablanka Tower 3rd Floor, Jl Raya Casablanca Kav 88, Menteng Dalam, Tebet, Jakarta Selatan, DKI Jakarta 12870",
-     "url": "https://uangteman.com/kontak/",
-     "berkas": "sumber_halaman/G001__live_04.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas; pulihan R4_7 (w/e11.py), kutipan dicocokkan ulang ke berkas yang sama",
-     "jenis_sumber": "",
-     "bukti_txt": "sumber_halaman/G001__live_04.txt",
-     "sha256_txt": "1f07d552f32051739efdfe3a9854de645d470b4cc0d956f076fd752508d55f78",
-     "bukti_pdf": "bukti_pdf/G001/G001__live_04.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/G001/G001__live_04.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__live_04__teks.pdf"
     },
     "kontak_pengaduan": {
      "isi": "Telepon +622180623000; email cs@uangteman.com.",
@@ -4568,7 +4742,7 @@
    "penelusuran_isian_kosong": {
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 18,
+     "berkas_arsip_diperiksa": 25,
      "daftar_berkas": [
       "G001__faq_apa_itu_biaya_layanan.txt",
       "G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.txt",
@@ -4580,6 +4754,13 @@
       "G001__live_02.txt",
       "G001__live_03.txt",
       "G001__live_04.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_4.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_5.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+      "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_7.txt",
       "G001__p2_hukumonline_gugatan.txt",
       "G001__p2_media_cnn.txt",
       "G001__p2_media_detik.txt",
@@ -4596,7 +4777,7 @@
      ]
     }
    },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_5: Pencabutan izin: Keputusan DK OJK KEP-14/D.05/2022 tanggal 2 Maret 2022 (dikutip media CNN dan detik). Gugatan ke PTUN Jakarta nomor 125/G/2022/PTUN.JKT (detik, 17 Mei 2022) tercatat sebagai perkara, tetapi amar putusan tidak ditemukan, sehingga putusan_pengadilan kosong. Halaman tim 2026 (uangteman.com/tim, 19 Desember 2026) mencantumkan Chandra Tjan sebagai Presiden Komisaris; tidak dipakai karena tidak dalam kutipan yang sama dengan Akta 2018. | 3_9: Akun situs uangteman.com kini tidak memberi info profil (live_01..04 berisi halaman umum). Sumber 2019 dari arsip Wayback. Pencabutan izin dikonfirmasi berita (CNN, Detik) yang mengutip OJK, bukan halaman OJK langsung. | 1_pulih: R4_7: PERINGATAN: situs live uangteman.com (7 Des 2026) memuat footer \"Exclusive Partner: HAPPY SURF BALI - Exotic Ink Tattoo Studio - Nusantara Fabrics\" dan menyebut \"Former parent company\", sehingga kemungkinan sudah dikelola pihak lain; fakta dari halaman ini perlu diverifikasi sebelum dipakai. Biaya layanan di FAQ arsip adalah biaya peminjam, bukan beban perusahaan. | R4_9: PERINGATAN KEANDALAN: izin usaha dicabut OJK (data Direktori); situs uangteman.com saat dibuka 7 Des 2026 adalah situs generik dengan label 'Exclusive Partner: HAPPY SURF BALI - Exotic Ink Tattoo Studio - Nusantara Fabrics' yang tidak terkait, kemungkinan situs dialihkan/dipakai ulang, dan teksnya (tanpa tahun, tanpa produk, nama jabatan bahasa Inggris) tampak bukan situs resmi operasional. Isian di atas bersumber dari situs itu dan perlu diperlakukan hati-hati. Entitas sesuai nama PT dan alamat."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_9: Perkara lain yang hanya menyebut PT Digital Alpha sebagai pihak penerima dana atau rekening, bukan pihak perkara, tidak dicatat sebagai fakta: PN Jakarta Selatan 613/Pid.B/2024/PN JKT.SEL (Terdakwa Muhammad Aidil Bin Zulkifli; berkas __8_4). Tanggal putusan PKPU berbeda antara halaman MA (14 April 2025) dan teks PDF (24 Maret 2025). | 4_5: Pencabutan izin: Keputusan DK OJK KEP-14/D.05/2022 tanggal 2 Maret 2022 (dikutip media CNN dan detik). Gugatan ke PTUN Jakarta nomor 125/G/2022/PTUN.JKT (detik, 17 Mei 2022) tercatat sebagai perkara, tetapi amar putusan tidak ditemukan, sehingga putusan_pengadilan kosong. Halaman tim 2026 (uangteman.com/tim, 19 Desember 2026) mencantumkan Chandra Tjan sebagai Presiden Komisaris; tidak dipakai karena tidak dalam kutipan yang sama dengan Akta 2018. | 3_9: Akun situs uangteman.com kini tidak memberi info profil (live_01..04 berisi halaman umum). Sumber 2019 dari arsip Wayback. Pencabutan izin dikonfirmasi berita (CNN, Detik) yang mengutip OJK, bukan halaman OJK langsung. | 1_pulih: R4_7: PERINGATAN: situs live uangteman.com (7 Des 2026) memuat footer \"Exclusive Partner: HAPPY SURF BALI - Exotic Ink Tattoo Studio - Nusantara Fabrics\" dan menyebut \"Former parent company\", sehingga kemungkinan sudah dikelola pihak lain; fakta dari halaman ini perlu diverifikasi sebelum dipakai. Biaya layanan di FAQ arsip adalah biaya peminjam, bukan beban perusahaan. | R4_9: PERINGATAN KEANDALAN: izin usaha dicabut OJK (data Direktori); situs uangteman.com saat dibuka 7 Des 2026 adalah situs generik dengan label 'Exclusive Partner: HAPPY SURF BALI - Exotic Ink Tattoo Studio - Nusantara Fabrics' yang tidak terkait, kemungkinan situs dialihkan/dipakai ulang, dan teksnya (tanpa tahun, tanpa produk, nama jabatan bahasa Inggris) tampak bukan situs resmi operasional. Isian di atas bersumber dari situs itu dan perlu diperlakukan hati-hati. Entitas sesuai nama PT dan alamat."
   },
   {
    "kode": "G002",
@@ -4717,6 +4898,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G002/G002__p2_uji_2554533b.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G002/G002__p2_uji_2554533b__teks.pdf"
     },
+    "putusan_pengadilan": {
+     "isi": "PT Danafix Online Indonesia sebagai Tergugat dalam perkara perselisihan PHK sepihak Nomor 437/Pdt.Sus-PHI/2022/PN Jkt.Pst, Penggugat Hilter Gultom, PN Jakarta Pusat, dibacakan 12 Juni 2023. Amar: gugatan dikabulkan sebagian; hubungan kerja putus sejak 31 Oktober 2021; Tergugat dihukum membayar pesangon dan penghargaan masa kerja sejumlah Rp19.872.000,00.",
+     "kutipan": "Tergugat: PT. DANAFIX ONLINE INDONESIA ... Menyatakan putus hubungan kerja antara Penggugat dengan Tergugat terhitung sejak tanggal 31 Oktober 2021 ... Menghukum Tergugat untuk membayar kepada Penggugat berupa uang pesangon dan uang penghargaan masa kerja seluruhnya sejumlah Rp19.872.000,00",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaee68c5e7b5594aa2c4313330393330.html",
+     "berkas": "sumber_halaman/G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt",
+     "sha256_txt": "4384822ab8af9a8b565a751bb42726bcb4fc6f1688911ad4ed22dde7e5dc8e6f",
+     "bukti_pdf": "mentah/G002/G002__manual_putusan_pt_danafix_online_indonesia_seng_12.pdf",
+     "bukti_pdf_asli": "mentah/G002/G002__manual_putusan_pt_danafix_online_indonesia_seng_12.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G002/G002__manual_putusan_pt_danafix_online_indonesia_seng_12__teks.pdf"
+    },
     "riwayat_perusahaan": {
      "isi": "Pengumuman OJK nomor PENG-19/PL.02/2023: sejak 29 Agustus 2023 OJK mencabut izin usaha PT Danafix Online Indonesia sebagai penyelenggara fintech lending; keputusan KEP-6/D.06/2023 tanggal 29 Agustus 2023.",
      "kutipan": "as of 29th August 2023 Indonesia Financial Services Authority (OJK) has revoked the business license of PT Danafix Online Indonesia",
@@ -4744,20 +4939,6 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G002/G002__p2_uji_711b427d.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G002/G002__p2_uji_711b427d__teks.pdf"
-    },
-    "putusan_pengadilan": {
-     "isi": "Pengadilan Pajak, nomor PUT-001380.16.2025.PP.M.XVA Tahun 2025, sengketa PPN Masa Pajak Juni 2020 antara PT Danafix Online Indonesia dan Direktorat Jenderal Pajak; diucapkan 31 Oktober 2025; amar: banding dikabulkan seluruhnya, PPN ditetapkan nihil.",
-     "kutipan": "PUT-001380.16.2025.PP.M.XVA Tahun 2025 ... Tanggal diucapkan 31 Oktober 2025 ... Mengabulkan seluruhnya Banding Pemohon Banding dan menetapkan",
-     "url": "https://rrtc.id/putusan/put-001380162025ppmxva-2025",
-     "berkas": "sumber_halaman/G002__p2_putusan_pajak_1380.txt",
-     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
-     "jenis_sumber": "putusan_pengadilan",
-     "bukti_txt": "sumber_halaman/G002__p2_putusan_pajak_1380.txt",
-     "sha256_txt": "49f57676917e92d8f187395316d771875d805e180a52a9ce40a9273e79039e79",
-     "bukti_pdf": "bukti_pdf/G002/G002__p2_putusan_pajak_1380.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/G002/G002__p2_putusan_pajak_1380.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/G002/G002__p2_putusan_pajak_1380__teks.pdf"
     },
     "layanan": {
      "isi": "Produk utama pada informasi laporan tahunan 2020 situs DanaFix adalah pinjaman dana tunai.",
@@ -4921,7 +5102,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_7: Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong. Diminta unduh manual #12 (Direktori Putusan MA, PT Danafix Online Indonesia, diblokir captcha) dan #13 (indeks putusan setpp, butuh JavaScript). | 3_8: Izin dicabut OJK 2023 (status_ojk). Arsip situs yang tersimpan sampai 2023-05. Halaman annualreport2020 berisi informasi produk, bukan laporan keuangan. Email pengaduan pada arsip tersamarkan sehingga tidak dikutip."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_5: Putusan_pengadilan sudah ada di isian_sudah_ada, tidak ditulis ulang. Berkas manual G002 hanya indeks daftar putusan Pengadilan Pajak dari setpp.kemenkeu.go.id dan tidak memuat teks PUT-001380.16.2025 atas nama PT Danafix Online Indonesia, sehingga tidak ada isian baru dari berkas ini. Ringkasan putusan di G002__p2_putusan_pajak_1380.txt berasal dari rrtc.id (pihak ketiga, di luar masukan putaran ini, tidak dikutip). | 8_9: Putusan 437/Pdt.Sus-PHI/2022 dibacakan 12 Juni 2023 dengan pihak Penggugat perorangan; hanya PT sebagai Tergugat. | 4_7: Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong. Diminta unduh manual #12 (Direktori Putusan MA, PT Danafix Online Indonesia, diblokir captcha) dan #13 (indeks putusan setpp, butuh JavaScript). | 3_8: Izin dicabut OJK 2023 (status_ojk). Arsip situs yang tersimpan sampai 2023-05. Halaman annualreport2020 berisi informasi produk, bukan laporan keuangan. Email pengaduan pada arsip tersamarkan sehingga tidak dikutip."
   },
   {
    "kode": "G003",
@@ -5298,7 +5479,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_14: Arsip about-us TaniFund 2020 (sebelum disusupi) dipakai; halaman Wayback ini adalah situs perusahaan. Direktori Putusan MA diblokir pemeriksaan bukan robot dan tidak dilewati. | 3_4: Entitas gagal: izin dicabut OJK (KEP-19/D.06/2024 sudah tercatat di isian riwayat). G003__live_01.txt berasal dari domain zendejasbarandgrill.com (halaman menu restoran), jadi tidak dipakai. Halaman Scribd (G003__p2_uji_273fcca2.txt) dan judul kasus 'Rekayasa Laporan Keuangan' adalah dokumen pihak ketiga, dipakai hanya sebagai penelusuran. Laporan keuangan resmi tidak ditemukan di sumber yang tersimpan. Angka Rp 86,8 miliar dan 1.500 petani berasal dari Kontan dan belum dicek ke laporan resmi. | 2_4: Entitas gagal dengan izin dicabut OJK (sanksi, 2024). Isian inti sudah lengkap sebelumnya. TKB90 dari arsip 2022 dipakai dengan catatan tanggal arsip. Kutipan TKB90 diperbaiki karena kutipan lama terlalu pendek (14 karakter) untuk audit. | 1_pulih: R4_10: G003__live_01.txt berasal dari tillystearoom.com (situs judi slot MEME4D), bukan milik TaniFund; diabaikan. Dataset menyebut izin dicabut OJK karena tidak memenuhi ekuitas minimum (KEP-19/D.06/2024), tanpa angka modal."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_9: Tidak ada isian putusan untuk G003 karena hasil pencarian MA tidak menempatkan PT ini sebagai pihak. | 4_14: Arsip about-us TaniFund 2020 (sebelum disusupi) dipakai; halaman Wayback ini adalah situs perusahaan. Direktori Putusan MA diblokir pemeriksaan bukan robot dan tidak dilewati. | 3_4: Entitas gagal: izin dicabut OJK (KEP-19/D.06/2024 sudah tercatat di isian riwayat). G003__live_01.txt berasal dari domain zendejasbarandgrill.com (halaman menu restoran), jadi tidak dipakai. Halaman Scribd (G003__p2_uji_273fcca2.txt) dan judul kasus 'Rekayasa Laporan Keuangan' adalah dokumen pihak ketiga, dipakai hanya sebagai penelusuran. Laporan keuangan resmi tidak ditemukan di sumber yang tersimpan. Angka Rp 86,8 miliar dan 1.500 petani berasal dari Kontan dan belum dicek ke laporan resmi. | 2_4: Entitas gagal dengan izin dicabut OJK (sanksi, 2024). Isian inti sudah lengkap sebelumnya. TKB90 dari arsip 2022 dipakai dengan catatan tanggal arsip. Kutipan TKB90 diperbaiki karena kutipan lama terlalu pendek (14 karakter) untuk audit. | 1_pulih: R4_10: G003__live_01.txt berasal dari tillystearoom.com (situs judi slot MEME4D), bukan milik TaniFund; diabaikan. Dataset menyebut izin dicabut OJK karena tidak memenuhi ekuitas minimum (KEP-19/D.06/2024), tanpa angka modal."
   },
   {
    "kode": "G004",
@@ -5447,6 +5628,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G004/G004__p2_uji_78616c70.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_uji_78616c70__teks.pdf"
     },
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan audit 2022 PT Akur Dana Abadi: modal ditempatkan dan disetor penuh Rp10.000.000.000 (10.000 lembar saham, nilai nominal Rp1.000.000 per lembar) berdasarkan akta No. 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief; pada 2020 modal disetor Rp5.000.000.000.",
+     "kutipan": "Berdasarkan akta Perusahaan, nomor 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief ... saham, dimana modal ditempatkan dan disetor penuh sebesar Rp10.000.000.000 atau",
+     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
+     "berkas": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "laporan_keuangan",
+     "bukti_txt": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
+     "sha256_txt": "c14a7571b4fa46686694031f8e99124854793cec14a80a04e1400b3e811e1d92",
+     "bukti_pdf": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
+     "bukti_pdf_asli": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_wb_20230610_lk_2022__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami (arsip 10 Juni 2023) milik PT Akur Dana Abadi: Komisaris Utama Solijanti Tedja, Komisaris Yulvina Napitupulu, Direktur Utama Robert Rompas.",
      "kutipan": "Jembatan Emas merupakan platform peer to peer lending online milik PT Akur Dana Abadi ... Solijanti Tedja Komisaris Utama Yulvina Napitupulu Komisaris Robert Rompas Direktur Utama",
@@ -5586,20 +5781,6 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G004/G004__tentang_kami_2.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__tentang_kami_2__teks.pdf"
-    },
-    "modal_disetor_aktual": {
-     "isi": "Laporan keuangan audit 2022 PT Akur Dana Abadi: modal ditempatkan dan disetor penuh Rp10.000.000.000 (10.000 lembar saham, nilai nominal Rp1.000.000 per lembar) berdasarkan akta No. 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief; pada 2020 modal disetor Rp5.000.000.000.",
-     "kutipan": "Berdasarkan akta Perusahaan, nomor 12 tanggal 23 Juli 2021 dari Notaris Herlina Latief ... saham, dimana modal ditempatkan dan disetor penuh sebesar Rp10.000.000.000 atau",
-     "url": "https://web.archive.org/web/20230610143828/https://www.jembatanemas.id/wp-content/uploads/2023/05/PT-ADA_2022_FINAL_.pdf",
-     "berkas": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
-     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
-     "jenis_sumber": "laporan_keuangan",
-     "bukti_txt": "sumber_halaman/G004__p2_wb_20230610_lk_2022.txt",
-     "sha256_txt": "c14a7571b4fa46686694031f8e99124854793cec14a80a04e1400b3e811e1d92",
-     "bukti_pdf": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
-     "bukti_pdf_asli": "mentah/G004/G004__p2_wb_20230610_lk_2022.pdf",
-     "bukti_pdf_cetak_halaman": "",
-     "bukti_pdf_cetak_teks": "bukti_pdf/G004/G004__p2_wb_20230610_lk_2022__teks.pdf"
     },
     "badan_hukum": {
      "isi": "PT Akur Dana Abadi, izin usaha KEP-87/D.05/2021 tanggal 2021-08-31",
@@ -5907,6 +6088,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G005/G005__p2_uji_7ced21d0.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G005/G005__p2_uji_7ced21d0__teks.pdf"
     },
+    "putusan_pengadilan": {
+     "isi": "PT Investree Radhika Jaya sebagai Penggugat dalam perkara wanprestasi Nomor 54/Pdt.G/2019/PN Jkt.Brt, PN Jakarta Barat, dibacakan 6 Agustus 2019, melawan Tergugat Tenu Djaja Tendianto dan Turut Tergugat PT. Arsidi Bumi Pondasi. Amar: eksepsi kompetensi absolut Turut Tergugat dikabulkan; pengadilan negeri menyatakan tidak berwenang memeriksa dan mengadili perkara ini.",
+     "kutipan": "Penggugat: PT Investree Radhika Jaya ... Menyatakan Pengadilan Negeri tidak berwenang untuk memeriksa dan mengadili perkara ini",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/2363824de2eaae0c4da51cc453eb5af1.html",
+     "berkas": "sumber_halaman/G005__p2_putusan_ma_2363824d.txt",
+     "asal": "halaman diakses langsung (2026-12-23 (html (tab Chrome agen K7_MA)) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G005__p2_putusan_ma_2363824d.txt",
+     "sha256_txt": "ddb1a8d100fe114c5f3988967d2a8306b01c695385213184eda218b2ab53778c",
+     "bukti_pdf": "bukti_pdf/G005/G005__p2_putusan_ma_2363824d.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G005/G005__p2_putusan_ma_2363824d.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G005/G005__p2_putusan_ma_2363824d__teks.pdf"
+    },
     "alamat_kantor": {
      "isi": "Alamat kantor PT Investree Radhika Jaya pada arsip situs investree.id Juli 2024: AIA Central Lantai 21, Jalan Jend. Sudirman Kav. 48A, Jakarta Selatan.",
      "kutipan": "AIA Central Lantai 21, Jalan Jend. Sudirman Kav. 48A, RT05/RW04, Karet Semanggi, Jakarta Selatan, Indonesia 12930",
@@ -6092,14 +6287,17 @@
    "penelusuran_isian_kosong": {
     "pendapatan": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 17,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "G005__consumer_loan_pinjaman_personal_faq.txt",
       "G005__en_business_loan_pinjaman_bisnis_faq.txt",
       "G005__id_how_it_works_working_capital_term_loan_faq.txt",
       "G005__live_01.txt",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt",
       "G005__p2_berita_bisnis_bubar_2025.txt",
       "G005__p2_berita_cnn_bubar_2025.txt",
+      "G005__p2_putusan_ma_2363824d.txt",
       "G005__p2_uji_2eedfaa3.txt",
       "G005__p2_uji_3a2e8486.txt",
       "G005__p2_uji_7ced21d0.txt",
@@ -6115,20 +6313,24 @@
      "penelusuran_tambahan": [
       "G005 seluruh berkas (tidak ada data pendapatan)",
       "G005__live_01.txt (pengumuman likuidasi, tidak ada rincian pendapatan)",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)",
       "G005__p2_uji_2eedfaa3.txt (hanya angka total pendapatan 2021 dari media, tidak menjelaskan sumber pendapatan)",
       "G005_pt_investree_radhika_jaya.txt (halaman depan: biaya pinjaman 'mulai dari 0,9% per bulan' hanya biaya bagi peminjam, tanpa rincian pendapatan perusahaan)"
      ]
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 17,
+     "berkas_arsip_diperiksa": 20,
      "daftar_berkas": [
       "G005__consumer_loan_pinjaman_personal_faq.txt",
       "G005__en_business_loan_pinjaman_bisnis_faq.txt",
       "G005__id_how_it_works_working_capital_term_loan_faq.txt",
       "G005__live_01.txt",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt",
       "G005__p2_berita_bisnis_bubar_2025.txt",
       "G005__p2_berita_cnn_bubar_2025.txt",
+      "G005__p2_putusan_ma_2363824d.txt",
       "G005__p2_uji_2eedfaa3.txt",
       "G005__p2_uji_3a2e8486.txt",
       "G005__p2_uji_7ced21d0.txt",
@@ -6144,12 +6346,13 @@
      "penelusuran_tambahan": [
       "G005 seluruh berkas (tidak ada informasi rencana SDM)",
       "G005__live_01.txt (pengumuman tim likuidasi, tanpa info direksi atau karyawan)",
+      "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)",
       "G005__p2_uji_8df57acd.txt (halaman about-us arsip 2019, cek kata direksi/karyawan/komisaris: hanya kalimat disclaimer tentang Karyawan, bukan rencana SDM)",
       "cari: kata kunci direksi/karyawan Investree di berkas G005 (tidak ada hasil relevan)"
      ]
     }
    },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_2: Entitas gagal (izin dicabut KEP-53/D.06/2024). Sumber: arsip investree.id 2024, pengumuman likuidasi di investree.id (2025, dicatat di G005__live_01.txt, bukan isian ini), dan arsip 2019. Isian tkb90 dan direksi berasal dari tahun 2018-2019, bukan data terbaru. Dasar pembubaran (RUPS) tidak tercatat di berkas tersimpan, sehingga tidak dikutip. Penyidikan pidana (OJK menyerahkan dua tersangka) tidak dicatat sebagai putusan pengadilan karena belum ada putusan di sumber. | 3_6: Status likuidasi: G005__live_01.txt (investree.id, diakses Chrome 2026-12-19) memuat 'Dalam rangka pelaksanaan proses likuidasi PT Investree Radhika Jaya (Dalam Likuidasi)' dan 'Tim Likuidasi telah membuka Periode Pengajuan Tagihan selama 60 (enam puluh) hari kalender, terhitung sejak tanggal 9 April 2025 sampai dengan 8 Juni 2025'. Kutipan ini tidak dipasang karena riwayat_perusahaan memakai satu berkas; isi likuidasi tercantum di catatan. Bukti PDF pencabutan OJK (SP-OJK CABUT IZIN USAHA) hanya tercatat di berkas dataset, tidak tersimpan di sumber_halaman. Angka TKB TOTAL dan pemegang saham tidak ada di sumber resmi yang tersimpan. | 1_pulih: R4_2: Entitas gagal: izin dicabut 2024; situs hanya menampilkan pengumuman likuidasi (Pasal 99 POJK 40/2024), judul menu juga memuat Pengumuman Perubahan Alamat Kantor tanpa isi alamat di berkas."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_1: Dua berkas manual G005 di sumber_halaman hanya berisi header penyimpanan (URL putusan b6e09187eb4e9fb44a1edaf8f2d18445 dan 2363824de2eaae0c4da51cc453eb5af1, dibuka 23-12-2026 13:54 WITA). Tidak ada teks putusan, sehingga tidak ada fakta yang bisa dikutip dan tidak ada sebutan PT Investree Radhika Jaya yang bisa diverifikasi. Berkas PDF di mentah/G005 belum dijadikan txt; perlu dibuat ulang txt dari PDF oleh pemilik folder sebelum G005 bisa diisi. | 8_9: Halaman putusan memuat 'Putusan Terkait: Kasasi 1274 K/Pdt/2021' (tidak dibuka, tidak dikutip). Amar memakai ketikan 'Pengggat' dan tidak mencantumkan biaya perkara yang dibebankan kepada Penggugat dalam kutipan ini. | 4_2: Entitas gagal (izin dicabut KEP-53/D.06/2024). Sumber: arsip investree.id 2024, pengumuman likuidasi di investree.id (2025, dicatat di G005__live_01.txt, bukan isian ini), dan arsip 2019. Isian tkb90 dan direksi berasal dari tahun 2018-2019, bukan data terbaru. Dasar pembubaran (RUPS) tidak tercatat di berkas tersimpan, sehingga tidak dikutip. Penyidikan pidana (OJK menyerahkan dua tersangka) tidak dicatat sebagai putusan pengadilan karena belum ada putusan di sumber. | 3_6: Status likuidasi: G005__live_01.txt (investree.id, diakses Chrome 2026-12-19) memuat 'Dalam rangka pelaksanaan proses likuidasi PT Investree Radhika Jaya (Dalam Likuidasi)' dan 'Tim Likuidasi telah membuka Periode Pengajuan Tagihan selama 60 (enam puluh) hari kalender, terhitung sejak tanggal 9 April 2025 sampai dengan 8 Juni 2025'. Kutipan ini tidak dipasang karena riwayat_perusahaan memakai satu berkas; isi likuidasi tercantum di catatan. Bukti PDF pencabutan OJK (SP-OJK CABUT IZIN USAHA) hanya tercatat di berkas dataset, tidak tersimpan di sumber_halaman. Angka TKB TOTAL dan pemegang saham tidak ada di sumber resmi yang tersimpan. | 1_pulih: R4_2: Entitas gagal: izin dicabut 2024; situs hanya menampilkan pengumuman likuidasi (Pasal 99 POJK 40/2024), judul menu juga memuat Pengumuman Perubahan Alamat Kantor tanpa isi alamat di berkas."
   },
   {
    "kode": "G006",
@@ -7084,6 +7287,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G008/G008__p2_uji_e9e87faa.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G008/G008__p2_uji_e9e87faa__teks.pdf"
     },
+    "putusan_pengadilan": {
+     "isi": "PT Astra Welab Digital Artha (MauCash) bukan pihak dalam putusan banding Pengadilan Tinggi DKI Jakarta Nomor 177/PID/2023/PT DKI (terdakwa Michael WW Cheung; tingkat pertama Pengadilan Negeri Jakarta Selatan Nomor 177/Pid.B/2023/PN Jkt.Sel tanggal 22 Juni 2023). PT disebut sebagai salah satu dari enam customer (bersama Adakami, Danai, Danakini, Tunai Kita, dan Cashwagon) yang fee reseller-nya dicairkan dari PT Asli Rancangan Indonesia kepada terdakwa, dengan data customer atau reseller yang diganti atau direkayasa; nilai untuk keenam customer Rp 749.525.000,00. Perbuatan yang diadili adalah perbuatan terdakwa, bukan perbuatan PT Astra Welab. Amar tidak dikutip karena PT bukan pihak perkara.",
+     "kutipan": "5) Astra Welab Digital Artha (Maucash). ... telah dicairkan fee resellernya dari PT. ASLI RANCANGAN INDONESIA kepada terdakwa",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/459c0e34374b103a6a7c6cb05d11a781/pdf/zaee3db609406f7cb9d8313735373334",
+     "berkas": "sumber_halaman/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt",
+     "asal": "arsip situs / berkas entitas - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "putusan_pengadilan",
+     "bukti_txt": "sumber_halaman/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt",
+     "sha256_txt": "95224285a63d2208790dd42a5285a4201751229cfb919bd73909e18f24f327db",
+     "bukti_pdf": "mentah/G008/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.pdf",
+     "bukti_pdf_asli": "mentah/G008/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.pdf",
+     "bukti_pdf_cetak_halaman": "",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G008/G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3__teks.pdf"
+    },
     "tahun_berdiri": {
      "isi": "PT Astra Welab Digital Arta (AWDA) didirikan pada April 2018 (halaman Tentang Kami, arsip 5 November 2019).",
      "kutipan": "PT. Astra Welab Digital Arta (AWDA), didirikan pada April 2018",
@@ -7260,7 +7477,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_5: Pencabutan izin: OJK KEP-11/D.06/2026 tanggal 2 April 2026 (pengumuman OJK, G008__p2_ojk_peng6.txt). Pengumuman likuidasi di maucash.id (G008__live_01.txt) menyebut Perseroan (Dalam Likuidasi). Unduhan baru: arsip Tentang Kami 2019 dan 2020, putusan MA (diblokir), halaman live tentang-kami dan keterbukaan-informasi (kosong), pencarian web gagal. | 3_6: Status likuidasi: G008__live_01.txt (maucash.id, diakses Chrome 2026-12-19) memuat pengumuman likuidasi PT Astra Welab Digital Arta (Dalam Likuidasi) tanggal 15 Mei 2026 dan proses audit neraca penutupan yang ditargetkan selesai November 2026. Isian riwayat_perusahaan memakai pengumuman OJK. Daftar 'dikembalikan sukarela' dari dataset tidak tampak di pengumuman OJK yang tersimpan. Sumber kinerja_penyaluran berupa media Katadata dan tidak diverifikasi langsung ke laman resmi."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 8_1: Di berkas manual, PT Astra Welab Digital Artha hanya muncul sebagai nama customer dalam skema rekayasa fee reseller (perkara terdakwa Fredy Widjaja 176/PID/2023/PT DKI, Michael WW Cheung 177/PID/2023/PT DKI, dan Tedjo Suprajogi Liman 178/PID/2023/PT DKI). Fakta di atas memakai salinan 177/PID/2023/PT DKI karena kalimat daftar customer-nya paling jelas. Berkas _2, _4, _6, _7, dan _9 hanya berisi header penyimpanan tanpa isi putusan, sehingga tidak dipakai sebagai kutipan. Nama PT pada putusan ini tertulis 'Astra Welab Digital Artha (Maucash)'; nama di daftar isian 'Arta' adalah varian ejaan. | 4_5: Pencabutan izin: OJK KEP-11/D.06/2026 tanggal 2 April 2026 (pengumuman OJK, G008__p2_ojk_peng6.txt). Pengumuman likuidasi di maucash.id (G008__live_01.txt) menyebut Perseroan (Dalam Likuidasi). Unduhan baru: arsip Tentang Kami 2019 dan 2020, putusan MA (diblokir), halaman live tentang-kami dan keterbukaan-informasi (kosong), pencarian web gagal. | 3_6: Status likuidasi: G008__live_01.txt (maucash.id, diakses Chrome 2026-12-19) memuat pengumuman likuidasi PT Astra Welab Digital Arta (Dalam Likuidasi) tanggal 15 Mei 2026 dan proses audit neraca penutupan yang ditargetkan selesai November 2026. Isian riwayat_perusahaan memakai pengumuman OJK. Daftar 'dikembalikan sukarela' dari dataset tidak tampak di pengumuman OJK yang tersimpan. Sumber kinerja_penyaluran berupa media Katadata dan tidak diverifikasi langsung ke laman resmi."
   }
  ]
 }

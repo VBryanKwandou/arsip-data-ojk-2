@@ -1,0 +1,166 @@
+{
+ "putaran": "P8_2",
+ "entitas": [
+  {
+   "kode": "S009",
+   "nama_pt": "PT Mediator Komunitas Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46.txt",
+     "karakter": 162206,
+     "baris_sumber": "Sumber: https://crowdo.co.id/financial-report/2023/Financial-Report-01.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA; ditautkan dari https://crowdo.co.id/information/financial_report (permintaan #46 dari P4_9): 2026-12-23 (pdf); bahan mentah: mentah/S009/S009__manual_la"
+    },
+    {
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_2.txt",
+     "karakter": 24072,
+     "baris_sumber": "Sumber: https://crowdo.co.id/financial-report/2024/Report-Audit-PT-Mediator-Komunitas-Indonesia-2024-1-11-1-10.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:47 WITA; ditautkan dari https://crowdo.co.id/information/financial_report (permintaan #46 dari P4_9): 2026-12-23 (pdf); bahan mentah: mentah/S009/S009__manual_la"
+    },
+    {
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "karakter": 152737,
+     "baris_sumber": "Sumber: https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:47 WITA; ditautkan dari https://crowdo.co.id/information/financial_report (permintaan #46 dari P4_9): 2026-12-23 (pdf); bahan mentah: mentah/S009/S009__manual_la"
+    },
+    {
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_4.txt",
+     "karakter": 16119,
+     "baris_sumber": "Sumber: https://crowdo.co.id/information/financial_report",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #46 dari P4_9): 2026-12-23 (pdf); bahan mentah: mentah/S009/S009__manual_laporan_keuangan_teraudit"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "produk_lengkap",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#46 selesai: laporan keuangan teraudit 2020, 2021, 2022, 2023, 2024, 2025 PT Mediator Komunitas Indonesia"
+   ]
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.txt",
+     "karakter": 6105,
+     "baris_sumber": "Sumber: https://restock.id/report/financial",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:32 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #6 dari P4_4): 2026-12-23 (pdf); bahan mentah: mentah/S002/S002__manual_laporan_keuangan_2023_dan_"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya_lengkap",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "ekuitas_2025",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "wilayah",
+    "biaya",
+    "tahun_berdiri",
+    "tkb90",
+    "sertifikasi",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#6 selesai: laporan keuangan 2023 dan 2024 PT Cerita Teknologi Indonesia"
+   ]
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt",
+     "karakter": 786,
+     "baris_sumber": "Sumber: https://ethis.co.id/laporan-keuangan",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:32 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #23 dari P4_15): 2026-12-23 (pdf); bahan mentah: mentah/S027/S027__manual_laporan_audit_keuangan_2"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "pendapatan",
+    "biaya",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#23 selesai: Laporan Audit Keuangan 2023 PT Ethis Fintek Indonesia (PDF)"
+   ]
+  }
+ ]
+}

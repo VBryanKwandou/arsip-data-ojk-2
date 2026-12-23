@@ -1,0 +1,111 @@
+{
+ "putaran": "P8_12",
+ "entitas": [
+  {
+   "kode": "S010",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22.txt",
+     "karakter": 172890,
+     "baris_sumber": "Sumber: https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2024.pdf",
+     "cara": "unduh langsung dari situs resmi Danamas (tautan di halaman https://danamas.co.id/laporan-keuangan, 23-12-2026) (permintaan #22 dari P4_10): 2026-12-23 (pdf); bahan mentah: mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22.pdf sha256 db9805d2"
+    },
+    {
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "karakter": 171495,
+     "baris_sumber": "Sumber: https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "cara": "unduh langsung dari situs resmi Danamas (tautan di halaman https://danamas.co.id/laporan-keuangan, 23-12-2026) (permintaan #22 dari P4_10): 2026-12-23 (pdf); bahan mentah: mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.pdf sha256 bb8d5b"
+    },
+    {
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_3.txt",
+     "karakter": 196393,
+     "baris_sumber": "Sumber: https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2023.pdf",
+     "cara": "unduh langsung dari situs resmi Danamas (tautan di halaman https://danamas.co.id/laporan-keuangan, 23-12-2026) (permintaan #22 dari P4_10): 2026-12-23 (pdf); bahan mentah: mentah/S010/S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_3.pdf sha256 579c2a"
+    }
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "biaya_lengkap",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [],
+   "permintaan_manual": [
+    "#22 selesai: laporan keuangan 2023 PT Pasar Dana Pinjaman (pernyataan keuangan 2023, teks berlapis)"
+   ]
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt",
+     "karakter": 8363,
+     "baris_sumber": "Sumber: https://www.klikumkm.co.id/ (tombol Unduh 'Laporan Keuangan Tahunan 2025 Audited', berkas id 8, POST https://www.klikumkm.co.id/api/indo/file/download)",
+     "cara": "tombol unduhan publik di beranda situs resmi klikUMKM, tanpa login, 23-12-2026 (permintaan #31 dari P4_8): 2026-12-23 (pdf); bahan mentah: mentah/S028/S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.pdf sha256 57b2d6a110c21852f655b325b5bac079482b59045"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "riplay_laporan",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#31 selesai: laporan keuangan tahunan 2025 audited PT Pinjaman Kemakmuran Rakyat (akta, pemegang saham, modal disetor)"
+   ]
+  }
+ ]
+}

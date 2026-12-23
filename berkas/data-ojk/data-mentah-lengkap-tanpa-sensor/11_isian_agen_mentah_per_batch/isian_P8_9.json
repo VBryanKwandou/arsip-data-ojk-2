@@ -1,0 +1,177 @@
+{
+ "batch": "P8_9",
+ "entitas": [
+  {
+   "kode": "G001",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "putusan_pengadilan": {
+     "isi": "PT Digital Alpha Indonesia sebagai Termohon PKPU dalam Putusan PN Jakarta Pusat Nomor 9/Pdt.Sus-PKPU/2025/PN Niaga Jkt.Pst (14 April 2025 menurut halaman MA; teks PDF menyebut musyawarah dan pengucapan 24 Maret 2025), Pemohon PT Wahana Integrasi Jaya. Amar: menolak permohonan PKPU untuk seluruhnya dan membebankan biaya perkara kepada Pemohon PKPU.",
+     "kutipan": "PT. Digital Alpha Indonesia, suatu Perseroan Terbatas yang didirikan berdasarkan hukum Negara Republik Indonesia, yang berkedudukan di Jakarta dan beralamat Kantor di Gedung Office Tower A Lt. 3 Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan, untuk selanjutnya disebut Termohon ... Menolak permohonan Pemohon PKPU untuk seluruhnya ... Menghukum Pemohon PKPU untuk membayar biaya perkara",
+     "berkas": "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/2a1872cbd8940e8fc1dcbb57b4fb48ce/pdf/zaf0199e12f751328ad3303930353136",
+     "jenis_sumber": "putusan_pengadilan"
+    },
+    "putusan_pengadilan_2": {
+     "isi": "PT Digital Alpha Indonesia sebagai Termohon dalam permohonan pernyataan pailit Nomor 30/Pdt.Sus-Pailit/2025/PN Niaga Jkt.Pst, PN Jakarta Pusat, dibacakan 25 Juli 2025, Pemohon PT Wahana Integrasi Jaya. Amar: menolak permohonan pernyataan pailit untuk seluruhnya dan membebankan biaya perkara kepada Pemohon (teks halaman putusan).",
+     "kutipan": "Termohon: PT Digital Alpha Indonesia ... Menolak permohonan pernyataan pailit dari Pemohon untuk seluruhnya ... Membebankan biaya perkara kepada Pemohon",
+     "berkas": "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_3.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaf06da8e48f400c95f5303735343230.html",
+     "jenis_sumber": "putusan_pengadilan"
+    },
+    "putusan_pengadilan_3": {
+     "isi": "PT Digital Alpha Indonesia sebagai Penggugat melawan Tergugat Dewan Komisioner Otoritas Jasa Keuangan dalam perkara perizinan Nomor 125/G/2022/PTUN.JKT, PTUN Jakarta, dibacakan 24 November 2022. Amar: eksepsi Tergugat tidak diterima; gugatan Penggugat ditolak untuk seluruhnya; biaya perkara Rp299.000.",
+     "kutipan": "Penggugat: PT DIGITAL ALPHA INDONESIA ... Menolak Gugatan Penggugat untuk seluruhnya",
+     "berkas": "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed6c5e76c58e08b2c4303831343039.html",
+     "jenis_sumber": "putusan_pengadilan"
+    },
+    "alamat_kantor": {
+     "isi": "Alamat kantor PT Digital Alpha Indonesia menurut putusan PKPU Nomor 9/Pdt.Sus-PKPU/2025/PN Niaga Jkt.Pst: Gedung Office Tower A Lt. 3, Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan (data per 2025).",
+     "kutipan": "yang berkedudukan di Jakarta dan beralamat Kantor di Gedung Office Tower A Lt. 3 Jalan Casablanca Kav. 88, Tebet, Kelurahan Menteng Dalam, Kecamatan Tebet, Kota Administrasi Jakarta Selatan",
+     "berkas": "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/2a1872cbd8940e8fc1dcbb57b4fb48ce/pdf/zaf0199e12f751328ad3303930353136",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_4.txt (hasil pencarian MA, 5 data: PKPU 9/2025, pailit 30/2025, PTUN 125/G/2022, PTTUN 68/B/2023, dan PN Jakarta Selatan 613/Pid.B/2024)",
+     "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_7.txt (PTTUN 68/B/2023: PT Digital Alpha sebagai Pembanding/Penggugat, Terbanding OJK, dibacakan 9 Mei 2023, menguatkan PTUN 125/G/2022; tidak dikutip karena kutipan dipakai dari berkas lain)",
+     "https://putusan3.mahkamahagung.go.id/search.html?q=%22Digital+Alpha+Indonesia%22 (sumber __8_4)"
+    ],
+    "direksi_komisaris": [
+     "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt (hanya nama kuasa hukum dan pengurus PKPU; tidak ada susunan direksi PT Digital Alpha)"
+    ],
+    "riwayat_perusahaan": [
+     "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_6.txt dan __8_7.txt (perkara perizinan dengan OJK; isi keputusan pencabutan izin tidak tertulis di halaman putusan)"
+    ]
+   },
+   "catatan": "Perkara lain yang hanya menyebut PT Digital Alpha sebagai pihak penerima dana atau rekening, bukan pihak perkara, tidak dicatat sebagai fakta: PN Jakarta Selatan 613/Pid.B/2024/PN JKT.SEL (Terdakwa Muhammad Aidil Bin Zulkifli; berkas __8_4). Tanggal putusan PKPU berbeda antara halaman MA (14 April 2025) dan teks PDF (24 Maret 2025)."
+  },
+  {
+   "kode": "G002",
+   "nama_pt": "PT Danafix Online Indonesia",
+   "fakta": {
+    "putusan_pengadilan": {
+     "isi": "PT Danafix Online Indonesia sebagai Tergugat dalam perkara perselisihan PHK sepihak Nomor 437/Pdt.Sus-PHI/2022/PN Jkt.Pst, Penggugat Hilter Gultom, PN Jakarta Pusat, dibacakan 12 Juni 2023. Amar: gugatan dikabulkan sebagian; hubungan kerja putus sejak 31 Oktober 2021; Tergugat dihukum membayar pesangon dan penghargaan masa kerja sejumlah Rp19.872.000,00.",
+     "kutipan": "Tergugat: PT. DANAFIX ONLINE INDONESIA ... Menyatakan putus hubungan kerja antara Penggugat dengan Tergugat terhitung sejak tanggal 31 Oktober 2021 ... Menghukum Tergugat untuk membayar kepada Penggugat berupa uang pesangon dan uang penghargaan masa kerja seluruhnya sejumlah Rp19.872.000,00",
+     "berkas": "G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaee68c5e7b5594aa2c4313330393330.html",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "alamat_kantor",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "G002__manual_putusan_pt_danafix_online_indonesia_seng_12_2.txt (hasil pencarian MA, 1 data: perkara 437/Pdt.Sus-PHI/2022 yang sama)",
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (daftar putusan Pengadilan Pajak tanpa nama PT Danafix; tidak dipakai)"
+    ],
+    "alamat_kantor": [
+     "G002__manual_putusan_pt_danafix_online_indonesia_seng_12.txt (putusan PHK tidak memuat alamat PT)"
+    ]
+   },
+   "catatan": "Putusan 437/Pdt.Sus-PHI/2022 dibacakan 12 Juni 2023 dengan pihak Penggugat perorangan; hanya PT sebagai Tergugat."
+  },
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "putusan_pengadilan",
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "alamat_kantor",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "G003__manual_pt_tani_fund_madani_indonesia_putusan_pa_15.txt (hasil pencarian MA, 1 data: Putusan PT Jakarta Nomor 47/PID.SUS-TPK/2026/PT DKI, 27 Agustus 2026, Terdakwa Ivan Arie Sustiawan). Nama 'Tani Fund Madani Indonesia' hanya disebut sebagai pemilik rekening Bank BCA dalam uraian perkara; PT ini bukan pihak perkara. Halaman putusan tidak dibuka dan tidak dikutip. Sumber: https://putusan3.mahkamahagung.go.id/search.html?q=%22Tani+Fund+Madani+Indonesia%22"
+    ]
+   },
+   "catatan": "Tidak ada isian putusan untuk G003 karena hasil pencarian MA tidak menempatkan PT ini sebagai pihak."
+  },
+  {
+   "kode": "G005",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "fakta": {
+    "putusan_pengadilan": {
+     "isi": "PT Investree Radhika Jaya sebagai Penggugat dalam perkara wanprestasi Nomor 54/Pdt.G/2019/PN Jkt.Brt, PN Jakarta Barat, dibacakan 6 Agustus 2019, melawan Tergugat Tenu Djaja Tendianto dan Turut Tergugat PT. Arsidi Bumi Pondasi. Amar: eksepsi kompetensi absolut Turut Tergugat dikabulkan; pengadilan negeri menyatakan tidak berwenang memeriksa dan mengadili perkara ini.",
+     "kutipan": "Penggugat: PT Investree Radhika Jaya ... Menyatakan Pengadilan Negeri tidak berwenang untuk memeriksa dan mengadili perkara ini",
+     "berkas": "G005__p2_putusan_ma_2363824d.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/2363824de2eaae0c4da51cc453eb5af1.html",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "alamat_kantor",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (hanya kepala halaman sebelumnya, diganti oleh G005__p2_putusan_ma_2363824d.txt)",
+     "https://putusan3.mahkamahagung.go.id/direktori/putusan/2363824de2eaae0c4da51cc453eb5af1.html (dibuka, dikutip)"
+    ],
+    "alamat_kantor": [
+     "G005__p2_putusan_ma_2363824d.txt (putusan tidak memuat alamat PT Investree Radhika Jaya)"
+    ]
+   },
+   "catatan": "Halaman putusan memuat 'Putusan Terkait: Kasasi 1274 K/Pdt/2021' (tidak dibuka, tidak dikutip). Amar memakai ketikan 'Pengggat' dan tidak mencantumkan biaya perkara yang dibebankan kepada Penggugat dalam kutipan ini."
+  },
+  {
+   "kode": "X001",
+   "nama_pt": "PT Alfa Fintech Indonesia",
+   "fakta": {
+    "putusan_pengadilan_2": {
+     "isi": "PT Alfa Fintech Indonesia sebagai Penggugat melawan Tergugat PT Qomunitas Petani Satu dalam perkara wanprestasi Nomor 263/Pdt.G/2021/PN Jkt.Sel, PN Jakarta Selatan, dibacakan 26 Oktober 2021. Amar: gugatan dikabulkan sebagian dengan verstek; Tergugat dinyatakan telah melakukan wanprestasi; Tergugat dihukum melunasi pinjaman yang jatuh tempo beserta penalti.",
+     "kutipan": "Penggugat: PT Alfa Fintech Indonesia ... Mengabulkan gugatan Penggugat sebagian dengan verstek ... Menyatakan bahwa Tergugat telah melakukan tindakan cidera janji (wanprestasi) terhadap Penggugat",
+     "berkas": "X001__p2_putusan_ma_zaed397d.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed397df09296cc9959313432303538.html",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "riwayat_perusahaan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan_2": [
+     "https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed397df09296cc9959313432303538.html (dibuka, dikutip dari X001__p2_putusan_ma_zaed397d.txt)"
+    ],
+    "alamat_kantor": [
+     "X001__p2_putusan_ma_zaed397d.txt (putusan tidak memuat alamat PT Alfa Fintech Indonesia)"
+    ]
+   },
+   "catatan": "Penetapan dan putusan kepailitan X001 (X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36*) tidak dikerjakan di batch ini karena sudah menjadi isian putusan_pengadilan dari batch lain."
+  }
+ ]
+}

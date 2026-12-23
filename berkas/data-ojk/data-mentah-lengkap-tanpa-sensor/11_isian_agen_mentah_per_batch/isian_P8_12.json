@@ -1,0 +1,84 @@
+{
+ "batch": "P8_12",
+ "entitas": [
+  {
+   "kode": "S010",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "fakta": {
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan PT Pasar Dana Pinjaman (Danamas) untuk tahun buku 2025 (per 31 Desember 2025, dengan pembanding 2024): jumlah aset Rp669.315.870.400 (2024: Rp667.525.886.699); jumlah liabilitas Rp19.997.426.278 (2024: Rp21.098.775.129); jumlah ekuitas Rp649.318.444.122 (2024: Rp646.427.111.570). Pendapatan jasa layanan pinjam meminjam uang dan jasa lainnya tahun 2025 Rp17.074.433.795 (2024: Rp5.272.019.456). Rugi usaha 2025 Rp(16.265.954.515). Laba tahun berjalan 2025 Rp2.893.350.466 (2024: Rp73.343.688.720). Nama KAP dan opini auditor tidak terbaca di teks berkas ini.",
+     "kutipan": "JUMLAH ASET 669.315.870.400 ... Jumlah Liabilitas 19.997.426.278 ... Jumlah Ekuitas 649.318.444.122 ... LABA TAHUN BERJALAN 2.893.350.466",
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "akta_pendirian_lengkap": {
+     "isi": "PT Pasar Dana Pinjaman didirikan dengan nama PT Komunindo Arga Digital berdasarkan Akta No. 12 tanggal 17 Maret 2000 dibuat di hadapan Imam Santoso, S.H., notaris di Jakarta, disahkan Menteri Kehakiman dengan Surat Keputusan No. C-14.889 HT.01.01.TH.2000 tanggal 24 Juli 2000. Perubahan nama menjadi PT Pasar Dana Pinjaman berdasarkan Akta No. 18 tanggal 29 Februari 2016 (notaris Syofilawati, S.H., Bekasi), disetujui dengan SK AHU-AH.01.03-0031905 tanggal 16 Maret 2016. Anggaran dasar terakhir ditegaskan dengan Akta Notaris No. 416 tanggal 8 November 2021 dari Syofilawati, S.H.",
+     "kutipan": "didirikan dengan nama PT Komunindo Arga ... Akta No. 12 tanggal 17 Maret 2000 ... Santoso, S.H., notaris di Jakarta ... AHU-AH.01.03-0031905",
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Susunan Komisaris dan Direksi berdasarkan akta Pernyataan Keputusan Sirkuler Para Pemegang Saham pengganti Rapat Umum Pemegang Saham Luar Biasa No. 701 tanggal 10 September 2025, per 31 Desember 2025 dan 2024 (teks tidak memisahkan kolom tahun). Komisaris: Loa Johnny Mailoa; Dani Lihardja. Direktur: Jackson; Budiyanto Suteno (pemisahan nama tidak jelas di teks); Hugo Solly G. Masie.",
+     "kutipan": "Komisaris : Loa Johnny Mailoa Dani Lihardja ... Direktur : Jackson ... Hugo Solly G. Masie",
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham_lengkap": {
+     "isi": "Pemegang saham per laporan keuangan 2025: PT Sinar Mas Multiartha Tbk sebanyak 7.500 saham (99,99%), senilai Rp7.500.000.000; PT Digital Solusindo Nusantara sebanyak 1 saham (0,01%), senilai Rp1.000.000.",
+     "kutipan": "7.500.000.000  PT Sinar Mas Multiartha Tbk ... PT Digital Solusindo Nusantara",
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual_lengkap": {
+     "isi": "Modal dasar 10.000 saham (Rp1.000.000 per saham). Modal ditempatkan dan disetor penuh 7.501 saham, senilai Rp7.501.000.000 (per 31 Desember 2025). Tambahan modal disetor Rp702.749.000.000.",
+     "kutipan": "Modal dasar - 10.000 saham ... penuh - 7.501 saham ... Tambahan modal disetor",
+     "berkas": "S010__manual_laporan_keuangan_2023_pt_pasar_dana_pinj_22_2.txt",
+     "url": "https://danamas.co.id/documents/keuangan/pernyataan-keuangan-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Tiga berkas Danamas: _22 = pernyataan keuangan 2024 (URL pernyataan-keuangan-2024.pdf), _22_2 = 2025 (dipakai sebagai ringkasan terbaru), _22_3 = 2023. Berkas 2025 tidak memuat laporan auditor independen (hanya daftar isi); nama KAP dan opini tidak ditemukan di berkas 2025."
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "(teks OCR) Laporan keuangan tahunan 2025 audited PT Pinjaman Kemakmuran Rakyat (per 31 Desember 2025, pembanding 2024): jumlah aset Rp133.430.855.094 (2024: Rp10.997.224.224); jumlah liabilitas Rp3.393.358.168 (2024: Rp134.086.140); jumlah ekuitas Rp130.037.496.926 (2024: Rp10.863.138.084). Pendapatan 2025 Rp5.496.501.180 (2024: Rp193.422.645). Rugi bersih tahun berjalan 2025 Rp(12.992.641.158) (2024: Rp(2.390.024.535)). Nama KAP dan opini auditor tidak terbaca di berkas ini.",
+     "kutipan": "JUMLAH ASET 133.430.855.094 ... JUMLAH LIABILITAS ... 3.393.358.168 ... RUGI BERSIH ... (12.992.641.158)",
+     "berkas": "S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt",
+     "url": "https://www.klikumkm.co.id/ (tombol Unduh 'Laporan Keuangan Tahunan 2025 Audited', berkas id 8, POST https://www.klikumkm.co.id/api/indo/file/download)",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "(teks OCR) Modal dasar 25.000 saham (Rp1.000.000 per saham). Modal ditempatkan dan disetor penuh 19.995 saham senilai Rp19.995.000.000 (per 31 Desember 2025). Uang muka setoran modal Rp132.167.000.000 (2025).",
+     "kutipan": "19.995 saham 19.995.000.000 ... Uang muka setoran modal 132.167.000.000",
+     "berkas": "S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt",
+     "url": "https://www.klikumkm.co.id/ (tombol Unduh 'Laporan Keuangan Tahunan 2025 Audited', berkas id 8, POST https://www.klikumkm.co.id/api/indo/file/download)",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt (tidak ada tahun pendirian; berkas hanya memuat laporan posisi keuangan dan laba rugi, tidak ada catatan umum)"],
+    "pemegang_saham": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt (tidak ada daftar pemegang saham)"],
+    "akta_pendirian": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt (tidak ada nomor akta, notaris, atau pengesahan)"],
+    "tkb90": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt (bukan isi laporan keuangan; tidak ada data)"],
+    "keanggotaan_asosiasi": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31.txt (tidak ada informasi asosiasi)"]
+   },
+   "catatan": "Berkas S028 hanya berisi laporan posisi keuangan dan laba rugi 2025 (teks OCR, 8.363 karakter); catatan atas laporan keuangan tidak termuat."
+  }
+ ]
+}

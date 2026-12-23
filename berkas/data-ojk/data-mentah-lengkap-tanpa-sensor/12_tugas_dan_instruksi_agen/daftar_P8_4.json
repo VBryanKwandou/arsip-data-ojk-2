@@ -1,0 +1,179 @@
+{
+ "putaran": "P8_4",
+ "entitas": [
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S035__manual_laporan_keuangan_audit_2023_pt_lampung_b_32.txt",
+     "karakter": 51307,
+     "baris_sumber": "Sumber: https://lahansikam.co.id/assets/documents/report/2023_AUDITED.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:33 WITA; teks di bawah hasil OCR Windows (luring) dari PDF hasil pindai (permintaan #32 dari P4_3): 2026-12-23 (pdf, OCR); bahan mentah: mentah/S035/S035__manual"
+    },
+    {
+     "berkas": "S035__manual_laporan_keuangan_audit_2024_pt_lampung_b_33.txt",
+     "karakter": 23046,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20250621231330/https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2025-06-21 23:13 UTC dari https://lahansikam.co.id/assets/documents/report/2024_AUDITED.pdf); PDF diunduh utuh dari arsip (3887 KB); teks di b"
+    }
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah",
+    "wilayah_lengkap"
+   ],
+   "isian_belum_ada": [
+    "pendapatan",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "permintaan_manual": [
+    "#32 selesai: laporan keuangan audit 2023 PT Lampung Berkah Finansial Teknologi",
+    "#33 selesai: laporan keuangan audit 2024 PT Lampung Berkah Finansial Teknologi"
+   ]
+  },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40.txt",
+     "karakter": 6934,
+     "baris_sumber": "Sumber: https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan_Keuangan_%26_Opini_Fintag_2025.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA; ditautkan dari https://fintag.id/laporan-tahunan (permintaan #40 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S054/S054__manual_laporan_keuangan_"
+    },
+    {
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_2.txt",
+     "karakter": 2820,
+     "baris_sumber": "Sumber: https://fintag.id/laporan-tahunan",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #40 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S054/S054__manual_laporan_keuangan_2022_20"
+    },
+    {
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_3.txt",
+     "karakter": 21455,
+     "baris_sumber": "Sumber: https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/LK24%20Audited.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA; ditautkan dari https://fintag.id/laporan-tahunan (permintaan #40 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S054/S054__manual_laporan_keuangan_"
+    },
+    {
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_4.txt",
+     "karakter": 19628,
+     "baris_sumber": "Sumber: https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/Laporan%20Keuangan%202023_audit_02.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA; ditautkan dari https://fintag.id/laporan-tahunan (permintaan #40 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S054/S054__manual_laporan_keuangan_"
+    },
+    {
+     "berkas": "S054__manual_laporan_keuangan_2022_2023_2024_2025_pdf_40_5.txt",
+     "karakter": 20193,
+     "baris_sumber": "Sumber: https://fintag-production.oss-ap-southeast-5.aliyuncs.com/laporan_keuangan/laporan_keuangan_2021_%262022.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:46 WITA; ditautkan dari https://fintag.id/laporan-tahunan (permintaan #40 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S054/S054__manual_laporan_keuangan_"
+    }
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "permintaan_manual": [
+    "#40 selesai: laporan keuangan 2022, 2023, 2024, 2025 (PDF publik di halaman laporan tahunan)"
+   ]
+  },
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt",
+     "karakter": 1681,
+     "baris_sumber": "Sumber: https://drive.usercontent.google.com/download?id=1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby&export=download",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:47 WITA (permintaan #51 dari P4_6): 2026-12-23 (pdf); bahan mentah: mentah/S042/S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.pdf sha256 ac07b37fcdaf4"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "direksi_komisaris_2",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pemegang_saham",
+    "pemegang_saham_2",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#51 selesai: Laporan Keuangan/Laporan Tahunan 2024 PT Solid Fintek Indonesia (catatan akta, modal saham)"
+   ]
+  }
+ ]
+}

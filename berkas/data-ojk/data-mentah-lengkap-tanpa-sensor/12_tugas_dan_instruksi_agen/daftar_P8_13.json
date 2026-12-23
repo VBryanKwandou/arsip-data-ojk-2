@@ -1,0 +1,103 @@
+{
+ "putaran": "P8_13",
+ "entitas": [
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+     "karakter": 4513,
+     "baris_sumber": "Sumber: https://klika2c.co.id/tentang-kami",
+     "cara": "Diakses langsung: 2026-12-23 (html (tab Chrome agen KOORD_A2C)); bahan mentah: mentah/S043/S043__p2_tentang_kami_laporan_keuangan_2024.html sha256 23257bc39763689d8e14f634b30b3aafa39fa4d26d1ea533b10efa505e2ecebb; cetak halaman: mentah/S043/S043__p2_tentang_kam"
+    },
+    {
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "karakter": 4521,
+     "baris_sumber": "Sumber: https://klika2c.co.id/tentang-kami",
+     "cara": "Diakses langsung: 2026-12-23 (html (tab Chrome agen KOORD_A2C)); bahan mentah: mentah/S043/S043__p2_tentang_kami_laporan_keuangan_2025.html sha256 1e3bbf6cbee0030452d3882f75d6fbcdd2e723630a3ceea3655a93cbb87b01d9; cetak halaman: mentah/S043/S043__p2_tentang_kam"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#14 selesai: laporan keuangan publikasi 2024 dan 2025"
+   ]
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S066__p2_about_pemegang_saham_tim_eksekutif.txt",
+     "karakter": 6369,
+     "baris_sumber": "Sumber: https://www.bantufazz.id/about",
+     "cara": "Diakses langsung: 2026-12-23 (html (tab Chrome agen KOORD_FAZZ)); bahan mentah: mentah/S066/S066__p2_about_pemegang_saham_tim_eksekutif.html sha256 617a175e236267e835cb1e55e0eafd5dbfd4ff34aa542c2a4f7103b97406f9b5; cetak halaman: mentah/S066/S066__p2_about_peme"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "deskripsi_singkat",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "isian_belum_ada": [
+    "calon_pelanggan_awal",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#49 selesai: akta pendirian, direksi dan komisaris, laporan keuangan publikasi"
+   ]
+  }
+ ]
+}

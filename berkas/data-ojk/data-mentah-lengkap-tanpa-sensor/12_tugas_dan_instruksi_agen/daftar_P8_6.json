@@ -1,0 +1,363 @@
+{
+ "putaran": "P8_6",
+ "entitas": [
+  {
+   "kode": "S056",
+   "nama_pt": "PT Tri Digi Fin",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt",
+     "karakter": 9173,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20230528054027/https://kreditpro.id/en/company-profile",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2023-05-28 05:40 UTC dari https://kreditpro.id/en/company-profile); halaman Company Profile; cetakan halaman arsip dari tab Chrome agen (HTML "
+    },
+    {
+     "berkas": "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt",
+     "karakter": 9372,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2023-05-28 05:32 UTC dari https://kreditpro.id/profil-perusahaan); halaman Profil Perusahaan; cetakan halaman arsip dari tab Chrome agen (HTML"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "izin_usaha",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#42 selesai: profil perusahaan, akta pendirian, susunan pengurus, sertifikasi"
+   ]
+  },
+  {
+   "kode": "S061",
+   "nama_pt": "PT Progo Puncak Group",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt",
+     "karakter": 6535,
+     "baris_sumber": "Sumber: https://pinjamin.com/tentang-kami",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:31 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #7 dari P4_4): 2026-12-23 (pdf); bahan mentah: mentah/S061/S061__manual_laporan_keuangan_yang_tela"
+    }
+   ],
+   "isian_sudah_ada": [
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#7 selesai: laporan keuangan yang telah diaudit PT Progo Puncak Group 2023 dan 2024"
+   ]
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt",
+     "karakter": 1169,
+     "baris_sumber": "Sumber: https://static.adakami.id/gfe/www/content/financial-report-2023.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:35 WITA; ditautkan dari https://www.adakami.id/about/ (permintaan #44 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S064/S064__manual_laporan_posisi_keuang"
+    },
+    {
+     "berkas": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt",
+     "karakter": 17264,
+     "baris_sumber": "Sumber: https://www.adakami.id/about/",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:35 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #44 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S064/S064__manual_laporan_posisi_keuangan_"
+    },
+    {
+     "berkas": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.txt",
+     "karakter": 1198,
+     "baris_sumber": "Sumber: https://static.adakami.id/gfe/www/content/financial-report-2024.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:35 WITA; ditautkan dari https://www.adakami.id/about/ (permintaan #44 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S064/S064__manual_laporan_posisi_keuang"
+    },
+    {
+     "berkas": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt",
+     "karakter": 1187,
+     "baris_sumber": "Sumber: https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:35 WITA; ditautkan dari https://www.adakami.id/about/ (permintaan #44 dari P4_13): 2026-12-23 (pdf); bahan mentah: mentah/S064/S064__manual_laporan_posisi_keuang"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "laporan_keuangan_lengkap",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#44 selesai: Laporan Posisi Keuangan 2023, 2024, 2025 (static.adakami.id)"
+   ]
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt",
+     "karakter": 611,
+     "baris_sumber": "Sumber: https://www.bantufazz.id/tentang-kami",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:47 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #49 dari P4_12): 2026-12-23 (pdf); bahan mentah: mentah/S066/S066__manual_akta_pendirian_direksi_d"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "deskripsi_singkat",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "isian_belum_ada": [
+    "calon_pelanggan_awal",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#49 selesai: akta pendirian, direksi dan komisaris, laporan keuangan publikasi"
+   ]
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt",
+     "karakter": 3720,
+     "baris_sumber": "Sumber: https://dompetkilat.co.id/laporan-keuangan",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:32 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #25 dari P4_6): 2026-12-23 (pdf); bahan mentah: mentah/S078/S078__manual_laporan_keuangan_publikas"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#25 selesai: laporan keuangan publikasi PT Indo Fin Tek"
+   ]
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt",
+     "karakter": 3305,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20210620092043/https://kawancicil.co.id/laporan-keuangan/",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2021-06-20 09:20 UTC dari https://kawancicil.co.id/laporan-keuangan/); halaman Laporan Keuangan; cetakan halaman arsip dari tab Chrome agen (H"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#48 selesai: laporan keuangan audit, akta pendirian, direksi dan komisaris"
+   ]
+  },
+  {
+   "kode": "X021",
+   "nama_pt": "PT Glotech Prima Vista",
+   "berkas_manual_baru": [
+    {
+     "berkas": "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt",
+     "karakter": 1731,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20180727133553/http://www.do-it.id:80/aboutUs.html",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2018-07-27 13:35 UTC dari http://www.do-it.id:80/aboutUs.html); halaman About Us; cetakan halaman arsip dari tab Chrome agen (HTML hasil rende"
+    },
+    {
+     "berkas": "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt",
+     "karakter": 13593,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20191206131401/https://www.do-it.id/about.html",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2019-12-06 13:14 UTC dari https://www.do-it.id/about.html); halaman About; cetakan halaman arsip dari tab Chrome agen (HTML hasil render: ment"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "permintaan_manual": [
+    "#27 selesai: akta pendirian, direksi dan komisaris, laporan keuangan publikasi"
+   ]
+  }
+ ]
+}

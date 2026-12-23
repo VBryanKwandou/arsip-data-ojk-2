@@ -2,7 +2,7 @@ Ringkasan ide usaha ENT-101
 
 Deskripsi singkat: [kalimat tentang status regulator disamarkan]
 
-Segmen pelanggan: (tidak ada data publik)
+Segmen pelanggan: [nama] (salinan Wayback 31 Jan 2023): Fintopia Indonesia memberikan pinjaman konsumen senilai 15 triliun rupiah untuk sekitar 2 juta orang, seperti pemilik usaha kecil, petani, pelajar, dan pekerja profesional lainnya (data per Juli 2022).
 
 Calon pelanggan awal: Persyaratan dasar pengajuan [platform] mencakup dokumen identitas yang sah (KTP), foto diri untuk verifikasi wajah, dan rekening bank atas nama peminjam sendiri (halaman blog resmi [platform], 2026).
 

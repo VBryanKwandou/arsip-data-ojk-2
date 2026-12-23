@@ -1,0 +1,350 @@
+{
+ "batch": "P8_6",
+ "entitas": [
+  {
+   "kode": "S056",
+   "nama_pt": "PT Tri Digi Fin",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Salinan Wayback profil KreditPro (tangkapan 28 Mei 2023) mencantumkan laporan laba rugi akumulasi tahun yang berakhir 31 Desember 2022 untuk PT Tri Digi Fin: pendapatan Rp14.974.240.000 dan beban operasional Rp2.276.092. Halaman menulis satuan 'dalam jutaan Rupiah', sedangkan angkanya tidak konsisten dengan satuan itu, sehingga angka dicatat apa adanya.",
+     "kutipan": "Pendapatan Rp14.974.240.000 Beban Operasional Rp2.276.092",
+     "berkas": "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt",
+     "url": "https://web.archive.org/web/20230528053210/https://kreditpro.id/profil-perusahaan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (hanya tertulis izin KEP-130/D.05/2019 tanggal 13 Desember 2019 dan hak cipta 2022; tidak ada tahun pendirian)",
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (sama, tidak ada tahun pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (hanya rasio 'Own Capital/Paid-up Capital 112%', bukan nominal modal)",
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (hanya rasio 'Modal Sendiri/Modal Disetor 112%')"
+    ],
+    "kinerja_penyaluran": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (tidak ada volume penyaluran pinjaman; hanya rasio NPL 0.80% dan ROE/ROA per Juni 2022)"
+    ],
+    "sertifikasi": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (tidak ada sertifikasi)",
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (tidak ada sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (tidak ada keanggotaan asosiasi)",
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (tidak ada keanggotaan asosiasi)"
+    ],
+    "akta_pendirian": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42.txt (tidak ada nomor atau tanggal akta; halaman hanya menyebut 'PT Tri Digi Fin' dan 'PT Digiasia Bios' sebagai induk)",
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (tidak ada akta pendirian)"
+    ]
+   },
+   "catatan": "Dua salinan Wayback KreditPro (en/company-profile 2023-05-28 05:40 UTC dan profil-perusahaan 2023-05-28 05:32 UTC) menyebut PT Tri Digi Fin sebagai pengelola KreditPro dan memuat susunan Board of Commisioner dan Board of Director, tetapi isian direksi_komisaris sudah ada dan tidak ditulis ulang. Angka laba rugi dengan satuan jutaan Rupiah tidak konsisten (teks salinan); gunakan dengan hati-hati. Salinan Wayback ini ditulis sebagai arsip_wayback, bukan situs resmi hidup."
+  },
+  {
+   "kode": "S061",
+   "nama_pt": "PT Progo Puncak Group",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Alamat kantor PT Progo Puncak Group (operator Pinjamin, LPBBTI berizin OJK) tercantum di halaman Tentang Pinjamin: Menara Caraka, Jakarta Selatan, DKI Jakarta 12950.",
+     "kutipan": "Menara Caraka, 1 Jl. Mega Kuningan Barat Blok E.4.7, Kota Administrasi Jakarta Selatan, DKI Jakarta 12950",
+     "berkas": "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt",
+     "url": "https://pinjamin.com/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "akta_pendirian",
+    "laporan_keuangan"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (tidak ada tahun pendirian; hanya 'Hak Cipta © 2025 PT Progo Puncak Group')"
+    ],
+    "pemegang_saham": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (judul bagian 'Shareholders' ada tetapi tidak ada nama atau persentase pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (tidak ada angka modal)"
+    ],
+    "tkb90": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (tidak ada angka TKB90)"
+    ],
+    "akta_pendirian": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (tidak ada nomor atau tanggal akta)"
+    ],
+    "laporan_keuangan": [
+     "S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt (halaman 'Laporan Keuangan yang telah diaudit PT. Progo Puncak Group' hanya berupa judul tautan; tidak ada angka aset, laba, atau tahun buku pada berkas ini)"
+    ]
+   },
+   "catatan": "Berkas bernama laporan keuangan audit ternyata halaman Tentang Pinjamin (pinjamin.com/tentang-kami, dicetak 23-12-2026 13:31 WITA); isinya tidak memuat angka laporan keuangan. Halaman menyebut Radityo Utomo Suhud sebagai Komisaris PT Progo Puncak Group; direksi_komisaris sudah ada dan tidak ditulis ulang. Nama dan persentase pemegang saham tidak tercantum."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan posisi keuangan PT Pembiayaan Digital Indonesia (aplikasi AdaKami) per 31 Desember 2025, dalam jutaan Rupiah: jumlah aset 1.243.651, jumlah liabilitas 780.273, jumlah ekuitas 463.378; laba bersih tahun berjalan 2025 sebesar 112.007 dan pendapatan 2.058.494 (dokumen PDF financial-report-2025 yang diunduh dari tautan di halaman About AdaKami).",
+     "kutipan": "Jumlah Ekuitas 463.378 Jumlah Liabilitas dan Ekuitas 1.243.651 ... Laba Bersih Tahun Berjalan 112.007",
+     "berkas": "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_4.txt",
+     "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "tahun_berdiri": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About hanya menyebut 'pioneer member AdaKami sejak 2019' untuk salah satu pengurus, bukan tahun pendirian PT)",
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt, _3, _4 (laporan keuangan, tidak ada tahun pendirian)"
+    ],
+    "pemegang_saham": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About memuat tim eksekutif dan komisaris, tidak ada daftar pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt, _3, _4 (laporan posisi keuangan tanpa rincian modal disetor)"
+    ],
+    "tkb90": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About memuat 'Kualitas Dana: Lancar 81.29%, Dalam Perhatian Khusus 6.76%, Kurang Lancar 5.62%, Diragukan 6.34%, Macet 0%' tanpa angka TKB90)"
+    ],
+    "mitra_kerja_sama": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (hanya penghargaan BNIdirect dan sertifikasi ISO 27001:2022, bukan kemitraan kerja sama)"
+    ],
+    "akta_pendirian": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (tidak ada nomor atau tanggal akta)",
+     "kata kunci 'Akta', 'Notaris', 'AHU-' pada keempat berkas manual S064 tidak cocok"
+    ]
+   },
+   "catatan": "Berkas 2023 (_1) dan 2024 (_3) memuat angka laporan posisi keuangan dan laba rugi dalam jutaan Rupiah; kutipan dibatasi satu berkas, jadi hanya tahun 2025 (_4) yang dipakai untuk isian laporan_keuangan. Tahun 2024 tercatat rugi bersih (13.132) dan tahun 2023 laba bersih 268.550 (dalam berkas masing-masing). Halaman About menyebut Bernardino M. Vega sebagai Direktur Utama; direksi_komisaris sudah ada dan tidak ditulis ulang. Halaman About menyebut kantor di Cyber 2 Tower, Jl. H.R. Rasuna Sahid Blok X-5 No. 13, Jakarta Selatan (alamat_kantor sudah ada)."
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "calon_pelanggan_awal",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "calon_pelanggan_awal": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "saluran": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "wilayah": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "jenis_pendanaan": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "pendapatan": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "biaya": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "rencana_sdm": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "tahun_berdiri": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "pemegang_saham": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "modal_disetor_aktual": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "tkb90": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "sertifikasi": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "mitra_kerja_sama": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "laporan_keuangan": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "direksi_komisaris": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ],
+    "akta_pendirian": [
+     "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.txt (halaman bantufazz.id/tentang-kami hanya berisi teks 'Memuat...' tanpa data; tidak ada nama PT Dana Kini Indonesia)"
+    ]
+   },
+   "catatan": "Berkas S066 (bantufazz.id/tentang-kami, dicetak 23-12-2026 13:47 WITA) hanya memuat teks 'Memuat...' dan URL; halaman tidak menyebut PT Dana Kini Indonesia, sehingga tidak ada keterkaitan yang bisa dikutip. Semua isian belum_ada tetap kosong."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {},
+   "masih_kosong": [
+    "saluran",
+    "pendapatan",
+    "biaya",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "pendapatan": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "biaya": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "pemegang_saham": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "modal_disetor_aktual": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "tkb90": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "laporan_keuangan": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ],
+    "akta_pendirian": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman dompetkilat.co.id/laporan-keuangan berstatus 'Page Not Found' tanpa angka laporan keuangan)"
+    ]
+   },
+   "catatan": "Halaman laporan keuangan dompetkilat.co.id mengembalikan 'Page Not Found' ('The page you are looking for might have been removed'). Footer menyebut 'Copyright © PT Indo Fin Tek 2016 - 2026' dan 'Lancar = 31.60%' (kualitas dana, bukan TKB90). Tidak ada angka, akta, atau nama pengurus pada berkas ini."
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {},
+   "masih_kosong": [
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "tahun_berdiri",
+    "modal_disetor_aktual",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "wilayah": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "jenis_pendanaan": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "pendapatan": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "tahun_berdiri": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "modal_disetor_aktual": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "tkb90": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "mitra_kerja_sama": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "laporan_keuangan": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ],
+    "akta_pendirian": [
+     "S084__manual_laporan_keuangan_audit_akta_pendirian_di_48.txt (salinan Wayback halaman Laporan Keuangan 2021-06-20 hanya memuat tautan 'Laporan Keuangan 2020.pdf' tanpa isi angka)"
+    ]
+   },
+   "catatan": "Salinan Wayback (kawancicil.co.id/laporan-keuangan, tangkapan 2021-06-20 09:20 UTC) menyebut izin OJK STB S-387/NB.213/2018 tanggal 8 Juni 2018 dan alamat Gedung Jaya, Jl. M. H. Thamrin no. 12, tetapi tidak memuat angka laporan keuangan, akta, atau tahun berdiri. Tautan PDF 2020 tidak tersimpan sebagai berkas, sehingga tidak dikutip."
+  },
+  {
+   "kode": "X021",
+   "nama_pt": "PT Glotech Prima Vista",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "pendapatan": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)"
+    ],
+    "modal_disetor_aktual": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)"
+    ],
+    "laporan_keuangan": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)"
+    ],
+    "akta_pendirian": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)"
+    ],
+    "putusan_pengadilan": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt dan _27_2.txt (halaman About Us 2018 dan About 2019 (do-it.id) tidak memuat pendapatan, modal, laporan keuangan, akta, atau putusan pengadilan; 'Rp 700+ M' hanya dana tersalurkan; kata kunci putusan, pengadilan, pailit, PKPU tidak cocok)"
+    ]
+   },
+   "catatan": "Salinan Wayback About (2019-12-06) memuat susunan Jajaran Direksi dan Komisaris (Winston Lays Direktur Utama, Kadi Kusuma Direktur dan pemegang saham, Budianto Ali pemegang saham, Yenny Lukito Komisaris), tetapi direksi_komisaris dan pemegang_saham sudah ada dan tidak ditulis ulang. Halaman menyebut 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta. Isian sudah ada yang tidak ditulis ulang: alamat_kantor, tahun_berdiri, dan lainnya."
+  }
+ ]
+}

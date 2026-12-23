@@ -1,0 +1,396 @@
+{
+ "batch": "P8_5",
+ "entitas": [
+  {
+   "kode": "X001",
+   "nama_pt": "PT Alfa Fintech Indonesia",
+   "fakta": {
+    "putusan_pengadilan": {
+     "isi": "Penetapan Pengadilan Negeri Jakarta Selatan Nomor 401/Pdt.G/2021/PN.JKT.SEL tanggal 2 Juni 2021 (perkara perdata): PT Alfa Fintech Indonesia sebagai Penggugat melawan Dessy Christin Sitorus sebagai Tergugat. Permohonan pencabutan gugatan dari Penggugat dikabulkan, perkara dinyatakan dicabut, dan Penggugat dihukum membayar biaya perkara Rp340.000,00.",
+     "kutipan": "PT ALFA FINTECH INDONESIA, berkedudukan di Menara Dea Tower ... Dessy Christin Sitorus, Perempuan, Warga Negara Indonesia ... menyatakan mencabut gugatannya dengan surat permohonannya ... Pengadilan Negeri Jakarta Selatan pada hari Rabu, tanggal 2 Juni 2021, oleh ... Menghukum Penggugat ... sebesar Rp340.000,00",
+     "berkas": "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/78d6a4a9107befb7ad487be9827724c1/pdf/zaebf924ec5fe14491b7323231373334",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "saluran",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat segmen usaha)"
+    ],
+    "saluran": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat saluran)"
+    ],
+    "tahun_berdiri": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat modal)"
+    ],
+    "laporan_keuangan": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat direksi/komisaris; pihak kuasa hukum saja)"
+    ],
+    "akta_pendirian": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (tidak memuat akta pendirian)"
+    ],
+    "calon_pelanggan_awal": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat calon pelanggan awal)"
+    ],
+    "jenis_pendanaan": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat jenis pendanaan)"
+    ],
+    "pendapatan": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat pendapatan)"
+    ],
+    "biaya": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat tenor dan plafon)"
+    ],
+    "rencana_gagal_bayar": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana gagal bayar)"
+    ],
+    "rencana_data": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana data)"
+    ],
+    "rencana_sdm": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat rencana sdm)"
+    ],
+    "kinerja_penyaluran": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat kinerja penyaluran)"
+    ],
+    "tkb90": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat tkb90)"
+    ],
+    "sertifikasi": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt (penetapan pencabutan gugatan, tidak memuat mitra kerja sama)"
+    ]
+   },
+   "catatan": "Penetapan (bukan putusan pokok): perkara dicabut sebelum jawab-menjawab. Berkas X001__manual_..._2.txt dan _3.txt hanya berisi kepala tautan dan catatan pengunduhan tanpa teks putusan, sehingga tidak dikutip. Kuasa hukum PT dalam penetapan adalah Kantor Hukum Hutauruk Mirdiyan Roem & Partners, bukan pihak perkara."
+  },
+  {
+   "kode": "G002",
+   "nama_pt": "PT Danafix Online Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "saluran",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat saluran)"
+    ],
+    "tahun_berdiri": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat modal disetor aktual)"
+    ],
+    "kinerja_penyaluran": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat kinerja penyaluran)"
+    ],
+    "tkb90": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat tkb90)"
+    ],
+    "sertifikasi": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat sertifikasi)"
+    ],
+    "mitra_kerja_sama": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat mitra kerja sama)"
+    ],
+    "laporan_keuangan": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat direksi komisaris)"
+    ],
+    "akta_pendirian": [
+     "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt (indeks daftar putusan Pengadilan Pajak, tidak memuat akta pendirian)"
+    ]
+   },
+   "catatan": "Putusan_pengadilan sudah ada di isian_sudah_ada, tidak ditulis ulang. Berkas manual G002 hanya indeks daftar putusan Pengadilan Pajak dari setpp.kemenkeu.go.id dan tidak memuat teks PUT-001380.16.2025 atas nama PT Danafix Online Indonesia, sehingga tidak ada isian baru dari berkas ini. Ringkasan putusan di G002__p2_putusan_pajak_1380.txt berasal dari rrtc.id (pihak ketiga, di luar masukan putaran ini, tidak dikutip)."
+  },
+  {
+   "kode": "S005",
+   "nama_pt": "PT Indonesia Fintopia Technology",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023) dari Fintopia Indonesia (PT Indonesia Fintopia Technology): Mitou Hongkong Limited memiliki 85% saham (212.500 lembar, nilai nominal Rp2.215.000.000) dan Freddy Karyadi memiliki 15% saham (37.500 saham).",
+     "kutipan": "Mitou Hongkong Limited ... Mitou memiliki 85% dari total ... 212.500 lembar saham dengan nilai ... nominal Rp2.215.000.000,- ... Freddy Karyadi merupakan salah satu ... yang memiliki 15% dari total saham ... terdiri dari 37.500 saham dengan nilai",
+     "berkas": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "Halaman Tentang Kami (salinan Wayback 31 Jan 2023) menyebut Fintopia Indonesia (PT Indonesia Fintopia Technology) didirikan pada tahun 2017, dengan nama produk Easycash.",
+     "kutipan": "Fintopia Indonesia (PT Indonesia Fintopia ... Fintopia Indonesia (didirikan pada tahun ... 2017), dengan nama produknya Easycash,",
+     "berkas": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "segmen": {
+     "isi": "Halaman Manajemen (salinan Wayback 31 Jan 2023): Fintopia Indonesia memberikan pinjaman konsumen senilai 15 triliun rupiah untuk sekitar 2 juta orang, seperti pemilik usaha kecil, petani, pelajar, dan pekerja profesional lainnya (data per Juli 2022).",
+     "kutipan": "konsumen senilai 15 Triliun Rupiah untuk 2 ... juta orang seperti pemilik usaha kecil, petani, ... pelajar, dan pekerja profesional lainnya",
+     "berkas": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "url": "https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "modal_disetor_aktual",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "saluran": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (halaman Manajemen dan Laporan Keuangan Wayback: tidak memuat saluran distribusi)",
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt (halaman Laporan Keuangan Wayback: hanya tautan laporan 2020 dan 2021 tanpa angka; tidak memuat saluran)"
+    ],
+    "wilayah": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (tidak menyebut wilayah layanan selain alamat kantor Jakarta Selatan yang sudah ada)"
+    ],
+    "jenis_pendanaan": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (tidak memuat jenis pendanaan)"
+    ],
+    "pendapatan": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt (hanya tautan laporan keuangan audit 2020 dan 2021, tanpa angka pendapatan)"
+    ],
+    "modal_disetor_aktual": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (hanya nilai nominal saham pemegang saham; modal disetor tidak tercantum)"
+    ],
+    "akta_pendirian": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (hanya menyebut RUPS Nomor 18 tanggal 16 Januari 2018 dengan Notaris Emmyra Fauzia Kariana; bukan akta pendirian, tidak dikutip)"
+    ]
+   },
+   "catatan": "Isian direksi_komisaris, alamat_kantor, laporan_keuangan, dan kontak sudah ada di isian_sudah_ada dan tidak ditulis ulang; salinan Wayback halaman Manajemen memuat Presiden Komisaris Deng Linlin, Komisaris Freddy Karyadi, CEO Dr Jonathan Chang, dan Direktur Victor Laoh, tetapi ini bukan dokumen resmi yang lebih kuat dari isian lama. Kalimat 'Didirikan pada tahun 2015' di halaman yang sama merujuk ke induk Fintopia Inc, bukan PT ini, sehingga tidak dikutip. Halaman Laporan Keuangan Wayback hanya berisi tautan laporan audit tahun 2020 dan 2021 tanpa angka."
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {},
+   "masih_kosong": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "wilayah": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat wilayah)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat wilayah)"
+    ],
+    "pendapatan": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat pendapatan)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat pendapatan)"
+    ],
+    "tahun_berdiri": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat tahun berdiri)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat tahun berdiri)"
+    ],
+    "pemegang_saham": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat pemegang saham)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat modal disetor aktual)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat modal disetor aktual)"
+    ],
+    "sertifikasi": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat sertifikasi)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat keanggotaan asosiasi)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat mitra kerja sama)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat mitra kerja sama)"
+    ],
+    "laporan_keuangan": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat laporan keuangan)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat laporan keuangan)"
+    ],
+    "akta_pendirian": [
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt (halaman Laporan Wayback 2021: hanya alamat kantor dan menu, tidak memuat akta pendirian)",
+     "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt (halaman Tentang Kami Wayback 2019: hanya alamat kantor dan menu, tidak memuat akta pendirian)"
+    ]
+   },
+   "catatan": "Kedua berkas manual hanya memuat alamat kantor (sudah ada di isian_sudah_ada) dan menu situs; tidak ada nama direksi atau komisaris, dan halaman laporan hanya berisi tautan menu tanpa laporan keuangan. Tidak ada isian baru dari berkas ini."
+  },
+  {
+   "kode": "X010",
+   "nama_pt": "PT Danakita Data Prima",
+   "fakta": {},
+   "masih_kosong": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "segmen": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat segmen)"
+    ],
+    "calon_pelanggan_awal": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat calon pelanggan awal)"
+    ],
+    "produk": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat produk)"
+    ],
+    "layanan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat layanan)"
+    ],
+    "saluran": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat saluran)"
+    ],
+    "wilayah": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat wilayah)"
+    ],
+    "jenis_pendanaan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat jenis pendanaan)"
+    ],
+    "pendapatan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat pendapatan)"
+    ],
+    "biaya": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat biaya)"
+    ],
+    "tenor_dan_plafon": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat tenor dan plafon)"
+    ],
+    "rencana_gagal_bayar": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana gagal bayar)"
+    ],
+    "rencana_data": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana data)"
+    ],
+    "rencana_sdm": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat rencana sdm)"
+    ],
+    "tahun_berdiri": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat tahun berdiri)"
+    ],
+    "alamat_kantor": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat alamat kantor)"
+    ],
+    "pemegang_saham": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat modal disetor aktual)"
+    ],
+    "kinerja_penyaluran": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat kinerja penyaluran)"
+    ],
+    "tkb90": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat tkb90)"
+    ],
+    "sertifikasi": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat sertifikasi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat keanggotaan asosiasi)"
+    ],
+    "mitra_kerja_sama": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat mitra kerja sama)"
+    ],
+    "kontak_pengaduan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat kontak pengaduan)"
+    ],
+    "laporan_keuangan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat direksi komisaris)"
+    ],
+    "akta_pendirian": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat akta pendirian)"
+    ],
+    "putusan_pengadilan": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt (hasil pencarian Direktori Putusan MA dengan kata kunci \"PT Danakita Data Prima\": tidak ditemukan pada semua dokumen, per 23-12-2026; tidak memuat putusan pengadilan)"
+    ]
+   },
+   "catatan": "Berkas manual X010 hanya hasil pencarian Direktori Putusan MA yang kosong; hasil nihil ini dicatat di penelusuran, bukan sebagai fakta. Berkas X010__p2_live_beranda.txt berasal dari halaman domain parkir yang dijual dan tidak dipakai. Berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt berada di luar masukan putaran ini dan tidak dikutip."
+  }
+ ]
+}

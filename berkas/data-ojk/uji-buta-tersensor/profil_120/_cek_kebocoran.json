@@ -171,6 +171,16 @@
    "jumlah_entitas": 3
   },
   {
+   "kata": "April",
+   "jumlah": 3,
+   "entitas": [
+    "ENT-044",
+    "ENT-082",
+    "ENT-107"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
    "kata": "Payflex",
    "jumlah": 3,
    "entitas": [
@@ -949,15 +959,6 @@
    "entitas": [
     "ENT-077",
     "ENT-091"
-   ],
-   "jumlah_entitas": 2
-  },
-  {
-   "kata": "April",
-   "jumlah": 2,
-   "entitas": [
-    "ENT-082",
-    "ENT-107"
    ],
    "jumlah_entitas": 2
   },
@@ -2905,6 +2906,14 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Berkas",
+   "jumlah": 1,
+   "entitas": [
+    "ENT-075"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Penyelesaian",
    "jumlah": 1,
    "entitas": [
@@ -3306,14 +3315,6 @@
   },
   {
    "kata": "Marketplace",
-   "jumlah": 1,
-   "entitas": [
-    "ENT-099"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Esta",
    "jumlah": 1,
    "entitas": [
     "ENT-099"

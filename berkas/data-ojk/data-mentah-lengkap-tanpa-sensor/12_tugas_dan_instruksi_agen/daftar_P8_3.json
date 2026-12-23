@@ -1,0 +1,151 @@
+{
+ "putaran": "P8_3",
+ "entitas": [
+  {
+   "kode": "S053",
+   "nama_pt": "PT Inclusive Finance Group",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S053__manual_laporan_keuangan_publikasi_pt_inclusive__45.txt",
+     "karakter": 1712,
+     "baris_sumber": "Sumber: https://danacita.co.id/laporan-keuangan/",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:38 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #45 dari P4_3): 2026-12-23 (pdf); bahan mentah: mentah/S053/S053__manual_laporan_keuangan_publikas"
+    },
+    {
+     "berkas": "S053__manual_laporan_keuangan_publikasi_pt_inclusive__45_2.txt",
+     "karakter": 206181,
+     "baris_sumber": "Sumber: https://drive.google.com/file/d/1mqScyzd0Zo00qumeMUPHYB2E0SNaOSmY/view?usp=sharing",
+     "cara": "Dokumen PDF asli diunduh di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:38 WITA; ditautkan dari https://danacita.co.id/laporan-keuangan/ (permintaan #45 dari P4_3): 2026-12-23 (pdf); bahan mentah: mentah/S053/S053__manual_laporan_keu"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "modal_disetor_aktual",
+    "tkb90",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#45 selesai: laporan keuangan publikasi PT Inclusive Finance Group"
+   ]
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S029__manual_laporan_keuangan_2020_akta_direksi_pemeg_43.txt",
+     "karakter": 108489,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20240616182504/https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2024-06-16 18:25 UTC dari https://samir.co.id/assets/surat/Laporan_Audit_Samir_2020_lengkap.pdf); PDF diunduh utuh dari arsip (1507 KB) (permi"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "biaya_lengkap_2024",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "laporan_keuangan_lengkap",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "sertifikasi",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#43 selesai: laporan keuangan 2020 (akta, direksi, pemegang saham)"
+   ]
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt",
+     "karakter": 7449,
+     "baris_sumber": "Sumber: https://www.akseleran.co.id/tentang-kami",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:32 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #24 dari P4_7): 2026-12-23 (pdf); bahan mentah: mentah/S030/S030__manual_laporan_keuangan_audit_20"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#24 selesai: laporan keuangan audit 2024 dan 2025, nama direksi dan komisaris, akta pendirian"
+   ]
+  }
+ ]
+}

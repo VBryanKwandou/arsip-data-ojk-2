@@ -1,0 +1,261 @@
+{
+ "putaran": "P8_5",
+ "entitas": [
+  {
+   "kode": "X001",
+   "nama_pt": "PT Alfa Fintech Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36.txt",
+     "karakter": 9967,
+     "baris_sumber": "Sumber: https://putusan3.mahkamahagung.go.id/direktori/download_file/78d6a4a9107befb7ad487be9827724c1/pdf/zaebf924ec5fe14491b7323231373334",
+     "cara": "Dokumen PDF putusan diunduh dari halaman putusan https://putusan3.mahkamahagung.go.id/direktori/putusan/zaebf924ec5fe14491b7323231373334.html (Direktori Putusan MA) pada 23-12-2026 13:56 WITA (permintaan #36 dari P4_11): 2026-12-23 (pdf); bahan mentah: mentah/"
+    },
+    {
+     "berkas": "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_2.txt",
+     "karakter": 1191,
+     "baris_sumber": "Sumber: https://putusan3.mahkamahagung.go.id/direktori/putusan/zaed397df09296cc9959313432303538.html",
+     "cara": "Halaman putusan dibuka langsung di Direktori Putusan MA (browser fisik, profil tanpa login) pada 23-12-2026 13:56 WITA; tautan ditemukan lewat mesin pencari dan halaman daftar https://putusan3.mahkamahagung.go.id/direktori/index/pengadilan/pn-jakarta-selatan/k"
+    },
+    {
+     "berkas": "X001__manual_putusan_pt_alfa_fintech_indonesia_kepail_36_3.txt",
+     "karakter": 1191,
+     "baris_sumber": "Sumber: https://putusan3.mahkamahagung.go.id/direktori/putusan/zaebf924ec5fe14491b7323231373334.html",
+     "cara": "Halaman putusan dibuka langsung di Direktori Putusan MA (browser fisik, profil tanpa login) pada 23-12-2026 13:56 WITA; tautan ditemukan lewat mesin pencari dan halaman daftar https://putusan3.mahkamahagung.go.id/direktori/index/pengadilan/pn-jakarta-selatan/k"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "deskripsi_singkat",
+    "kontak_pengaduan",
+    "layanan",
+    "produk",
+    "riwayat_perusahaan",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "saluran",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "permintaan_manual": [
+    "#36 selesai: putusan PT Alfa Fintech Indonesia (kepailitan, PKPU, perdata)"
+   ]
+  },
+  {
+   "kode": "G002",
+   "nama_pt": "PT Danafix Online Indonesia",
+   "berkas_manual_baru": [
+    {
+     "berkas": "G002__manual_salinan_resmi_put_001380_16_2025_danafix_13.txt",
+     "karakter": 2699,
+     "baris_sumber": "Sumber: https://setpp.kemenkeu.go.id/risalah/IndexPutusan",
+     "cara": "Halaman dibuka di browser fisik (Chrome terlihat, profil tanpa login) pada 23-12-2026 13:32 WITA, lalu dicetak ke PDF oleh alat_agen/bantu_captcha.py (permintaan #13 dari P4_7): 2026-12-23 (pdf); bahan mentah: mentah/G002/G002__manual_salinan_resmi_put_001380_"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "putusan_pengadilan",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "riwayat_perusahaan",
+    "segmen",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "isian_belum_ada": [
+    "saluran",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#12 menunggu: putusan PT Danafix Online Indonesia, sengketa PPN Juni 2020 nomor PUT-001380.16.2025 (Pengadilan Pajak)",
+    "#13 selesai: salinan resmi PUT-001380.16.2025 (Danafix, PPN Juni 2020)"
+   ]
+  },
+  {
+   "kode": "S005",
+   "nama_pt": "PT Indonesia Fintopia Technology",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11.txt",
+     "karakter": 5007,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20230131062620/https://easycash.id/about/us/financial-report",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2023-01-31 06:26 UTC dari https://easycash.id/about/us/financial-report); halaman Laporan Keuangan; cetakan halaman arsip dari tab Chrome agen"
+    },
+    {
+     "berkas": "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt",
+     "karakter": 15031,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20230131062635/https://easycash.id/about/us/management",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2023-01-31 06:26 UTC dari https://easycash.id/about/us/management); halaman Manajemen (direksi dan komisaris); cetakan halaman arsip dari tab "
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "izin_usaha",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "isian_belum_ada": [
+    "segmen",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#11 selesai: susunan direksi dan komisaris PT Indonesia Fintopia Technology"
+   ]
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "berkas_manual_baru": [
+    {
+     "berkas": "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47.txt",
+     "karakter": 1054,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20210919224233/https://avantee.co.id/laporan",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2021-09-19 22:42 UTC dari https://avantee.co.id/laporan); halaman Laporan; cetakan halaman arsip dari tab Chrome agen (HTML hasil render: ment"
+    },
+    {
+     "berkas": "S039__manual_halaman_tentang_kami_direksi_komisaris_l_47_2.txt",
+     "karakter": 1209,
+     "baris_sumber": "Sumber: https://web.archive.org/web/20190817205353/https://avantee.co.id/tentang-kami",
+     "cara": "Situs asli tidak lagi menyediakan dokumen ini; diambil dari salinan arsip Internet Archive Wayback Machine (tangkapan 2019-08-17 20:53 UTC dari https://avantee.co.id/tentang-kami); halaman Tentang Kami; cetakan halaman arsip dari tab Chrome agen (HTML hasil re"
+    }
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_lengkap",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "isian_belum_ada": [
+    "wilayah",
+    "pendapatan",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "permintaan_manual": [
+    "#47 selesai: halaman tentang kami, direksi/komisaris, laporan keuangan publikasi, TKB90"
+   ]
+  },
+  {
+   "kode": "X010",
+   "nama_pt": "PT Danakita Data Prima",
+   "berkas_manual_baru": [],
+   "isian_sudah_ada": [
+    "deskripsi_singkat",
+    "riwayat_perusahaan"
+   ],
+   "isian_belum_ada": [
+    "segmen",
+    "calon_pelanggan_awal",
+    "produk",
+    "layanan",
+    "saluran",
+    "wilayah",
+    "jenis_pendanaan",
+    "pendapatan",
+    "biaya",
+    "tenor_dan_plafon",
+    "rencana_gagal_bayar",
+    "rencana_data",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "tkb90",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "permintaan_manual": [
+    "#1 menunggu: putusan pailit/PKPU/pidana PT Danakita Data Prima"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "batch": "P8_13",
+ "entitas": [
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "fakta": {
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan posisi keuangan dan laba rugi PT Aman Cermat Cepat (KlikA2C) per 31 Desember 2025, dalam jutaan rupiah: total aset 19.402; ekuitas 16.366; total liabilitas 3.036; pendapatan neto 2.784; rugi tahun berjalan (11.835). Opini audit 2025 pada halaman: laporan keuangan menyajikan secara wajar sesuai Standar Akuntansi Keuangan di Indonesia.",
+     "kutipan": "Total aset 19.402 ... Ekuitas 16.366 Liabilitas jangka pendek 772 ... Total liabilitas 3.036 ... Pendapatan neto 2.784 ... Rugi tahun berjalan (11.835) ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar",
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan_2024_lengkap": {
+     "isi": "Laporan posisi keuangan dan laba rugi PT Aman Cermat Cepat (KlikA2C) per 31 Desember 2024, dalam jutaan rupiah: total aset 22.328; ekuitas 10.826; total liabilitas 11.502; pendapatan neto 2.976; rugi tahun berjalan (4.367). Opini audit 2024 pada halaman: laporan keuangan menyajikan secara wajar sesuai Standar Akuntansi Keuangan di Indonesia.",
+     "kutipan": "Total aset 22.328 ... Ekuitas 10.826 Liabilitas jangka pendek 9.411 ... Total liabilitas 11.502 ... Pendapatan neto 2.976 ... Rugi tahun berjalan (4.367) ... Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar",
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2024.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "kinerja_penyaluran_lengkap": {
+     "isi": "Statistik KlikA2C di halaman, data per 22 Desember 2026: total pinjaman tersalurkan Rp 47.727.220.000; jumlah pinjaman tersalurkan 55; jumlah pendana 9; jumlah peminjam 20; total outstanding pinjaman Rp 52.316.319.585,03. Halaman tidak menulis periode tiap angka secara jelas (tab Per Akhir Bulan Lalu, Tahun Berjalan, Sejak Didirikan).",
+     "kutipan": "Data per 22 Desember 2026. ... Rp 47.727.220.000 ... Jumlah Pinjaman Tersalurkan 55 ... Jumlah Pendana 9 ... Jumlah Peminjam 20 ... Rp 52.316.319.585,03",
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pinjaman: platform mempertemukan pemberi pinjaman dan penerima pinjaman. Pemberi pinjaman menentukan sendiri kepada penerima pinjaman mana dana disalurkan dan menanggung risiko kredit serta kerugian jika ada.",
+     "kutipan": "KlikA2C adalah platform digital yang menjembatani pemberi dan penerima pinjaman ... Menanggung resiko kredit dan kerugian jika ada",
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    },
+    "saluran": {
+     "isi": "Platform digital KlikA2C yang menjembatani pemberi dan penerima pinjaman. Halaman tidak merinci kanal lain (situs atau aplikasi) secara terpisah.",
+     "kutipan": "KlikA2C adalah platform digital yang menjembatani pemberi dan penerima pinjaman",
+     "berkas": "S043__p2_tentang_kami_laporan_keuangan_2025.txt",
+     "url": "https://klika2c.co.id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": ["wilayah", "tahun_berdiri", "modal_disetor_aktual", "tkb90", "sertifikasi", "keanggotaan_asosiasi", "mitra_kerja_sama", "akta_pendirian"],
+   "penelusuran": {
+    "wilayah": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt dan ..._2024.txt (tidak ada wilayah layanan; hanya alamat kantor Jakarta)", "periksa.py grep S043 \"wilayah|provinsi|kota\" (tidak ada di berkas tentang kami)"],
+    "tahun_berdiri": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt dan ..._2024.txt (label 'Sejak Didirikan' dan 'Latar Belakang Berdirinya KlikA2C' tanpa tahun)", "periksa.py grep S043 \"didirikan|berdiri\" (tidak ada tahun pendirian)"],
+    "modal_disetor_aktual": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt dan ..._2024.txt (tidak ada nilai modal)", "periksa.py grep S043 \"modal|disetor\" (hanya 'modal kerja' pada S043__live_01.txt dan riplay, bukan modal disetor)"],
+    "tkb90": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt dan ..._2024.txt (tidak ada TKB90; blok 'Lancar 89,44%' adalah komposisi kolektibilitas pinjaman, bukan TKB90)", "periksa.py grep S043 \"TKB|tkb\" (tidak ada)"],
+    "sertifikasi": ["periksa.py grep S043 \"sertifikasi|AFPI\" (tidak ada di berkas tentang kami)"],
+    "keanggotaan_asosiasi": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt baris 21 dan ..._2024.txt baris 21 ('Anggota:' tanpa nama asosiasi)"],
+    "mitra_kerja_sama": ["S043__p2_tentang_kami_laporan_keuangan_2025.txt (kategori 'Mitra' tanpa nama mitra)"],
+    "akta_pendirian": ["periksa.py grep S043 \"akta|notaris|AHU\" (tidak ada nomor akta di berkas tentang kami; S043__p2_riplay.txt baris 118 hanya daftar dokumen syarat, bukan akta)"]
+   },
+   "catatan": "Halaman https://klika2c.co.id/tentang-kami (diakses 2026-12-23) dipakai untuk dua berkas tahun 2025 dan 2024; keduanya berasal dari halaman yang sama dengan tab tahun berbeda. Tanggal data statistik di halaman adalah 22 Desember 2026, sedangkan isian kinerja_penyaluran sebelumnya menulis 19 Desember 2026; yang benar mengikuti halaman. Isi pemegang_saham, direksi_komisaris, alamat_kantor, dan kontak_pengaduan sudah ada dan setara dengan halaman ini, sehingga tidak ditulis ulang. Kontak di halaman hanya email support@klika2c.com tanpa label pengaduan khusus."
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Pemegang saham menurut halaman About situs bantufazz.id (perusahaan disebut PT. KAMI INOVASI FINTEK, nama yang tertulis di situs): Wetech Digital Technologeis. PTE LTD (Singapura) 28.050 lembar saham, 85% kepemilikan yang telah ditempatkan dan disetor penuh; PT Tekno Bagi Bangsa 4.950 lembar saham, 15%. Nomor izin KEP-46/D.05/2020 yang tertulis di situs sama dengan yang tercatat di Direktori OJK untuk PT Dana Kini Indonesia.",
+     "kutipan": "Wetech sebagai pemegang saham memiliki 28.050 lembar saham ... 85% total kepemilikan saham yang telah ditempatkan dan disetor penuh ... TBB sebagai pemegang saham memiliki 4.950 lembar saham ... 15% total kepemilikan saham yang telah ditempatkan dan disetor penuh",
+     "berkas": "S066__p2_about_pemegang_saham_tim_eksekutif.txt",
+     "url": "https://www.bantufazz.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Komisaris: Luhur Budiyarso. Direktur Utama: Xu Yongcai. Direktur Legal dan Compliance: Aditya Edo Primantoro. Halaman tidak mencantumkan tanggal pembaruan; tanggal data mengikuti tanggal akses berkas, 2026-12-23.",
+     "kutipan": "Diakses langsung: 2026-12-23 ... Bapak Luhur adalah Komisaris dari PT Kami Inovasi Fintek ... Xu Yongcai adalah Direktur Utama ... Aditya Edo Primantoro adalah Direktur Legal dan Compliance",
+     "berkas": "S066__p2_about_pemegang_saham_tim_eksekutif.txt",
+     "url": "https://www.bantufazz.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "saluran": {
+     "isi": "Layanan dijalankan melalui sistem elektronik berbasis internet, pada platform bernama BantuFazz. Berkas tidak merinci kanal situs atau aplikasi secara terpisah.",
+     "kutipan": "melalui Sistem Elektronik dengan menggunakan internet ... dengan nama platform yaitu",
+     "berkas": "S066__p2_about_pemegang_saham_tim_eksekutif.txt",
+     "url": "https://www.bantufazz.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "jenis_pendanaan": {
+     "isi": "Pendanaan konvensional secara langsung (layanan LPBBTI) yang mempertemukan Pemberi Dana dengan Penerima Dana melalui sistem elektronik.",
+     "kutipan": "untuk mempertemukan Pemberi Dana dengan Penerima Dana dalam melakukan Pendanaan konvensional secara langsung",
+     "berkas": "S066__p2_about_pemegang_saham_tim_eksekutif.txt",
+     "url": "https://www.bantufazz.id/about",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": ["calon_pelanggan_awal", "wilayah", "pendapatan", "biaya", "rencana_sdm", "tahun_berdiri", "modal_disetor_aktual", "tkb90", "sertifikasi", "keanggotaan_asosiasi", "mitra_kerja_sama", "laporan_keuangan", "akta_pendirian"],
+   "penelusuran": {
+    "calon_pelanggan_awal": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt (tidak ada uraian calon pelanggan)"],
+    "wilayah": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt (tidak ada wilayah layanan; hanya alamat Jakarta)"],
+    "pendapatan": ["periksa.py grep S066 \"pendapatan\" (tidak ada angka pendapatan di berkas about)"],
+    "biaya": ["periksa.py grep S066 \"biaya\" (hanya 'tidak mengenakan biaya apa pun' pada ketentuan pengaduan; tidak ada angka biaya)"],
+    "rencana_sdm": ["periksa.py grep S066 \"karyawan|pegawai\" (tidak ada jumlah karyawan)"],
+    "tahun_berdiri": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt (tidak ada tahun pendirian; visi dan misi tanpa tahun)"],
+    "modal_disetor_aktual": ["periksa.py grep S066 \"modal|disetor\" (hanya 'disetor penuh' pada persentase saham, tanpa nilai modal dalam rupiah)"],
+    "tkb90": ["periksa.py grep S066 \"TKB|tkb\" (tidak ada)"],
+    "sertifikasi": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt baris 40: sertifikasi hanya milik direktur Aditya Edo Primantoro (AFPI dan LSP PDP), bukan sertifikasi perusahaan; tidak diisikan"],
+    "keanggotaan_asosiasi": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt (AFPI disebut hanya sebagai pemberi sertifikasi personal, baris 40; tidak ada daftar keanggotaan perusahaan)"],
+    "mitra_kerja_sama": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt (tidak ada daftar mitra)"],
+    "laporan_keuangan": ["S066__p2_about_pemegang_saham_tim_eksekutif.txt baris 11 hanya menu navigasi 'Laporan Keuangan' tanpa angka", "periksa.py grep S066 \"Laporan Keuangan\" (tidak ada angka)"],
+    "akta_pendirian": ["periksa.py grep S066 \"akta|notaris|AHU|didirikan\" (tidak ada di berkas about)"]
+   },
+   "catatan": "Halaman https://www.bantufazz.id/about (diakses 2026-12-23) menyebut perusahaannya PT. KAMI INOVASI FINTEK dengan nomor izin KEP-46/D.05/2020; Direktori OJK mencatat S066 sebagai PT Dana Kini Indonesia dengan izin usaha yang sama KEP-46/D.05/2020 (dataset_90_30/entitas/S066_pt_dana_kini_indonesia.txt). Isi di atas memakai nama yang tertulis di situs. Ejaan 'Technologeis' dan 'Wetech' mengikuti situs. Sertifikasi Manajemen Risiko Level 1 dan 2 pada halaman milik komisaris (Luhur Budiyarso) dan sertifikasi AFPI milik direktur, bukan sertifikasi perusahaan. Isian laporan_keuangan, kinerja_penyaluran, alamat_kantor, dan kontak_pengaduan dari berkas ini tidak ada yang lebih kuat dari isian yang sudah ada, sehingga tidak ditulis."
+  }
+ ]
+}

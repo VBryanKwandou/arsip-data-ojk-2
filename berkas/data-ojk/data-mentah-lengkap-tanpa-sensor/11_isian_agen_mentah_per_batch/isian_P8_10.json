@@ -1,0 +1,193 @@
+{
+ "batch": "P8_10",
+ "keterangan": "Jejak pencarian Direktori Putusan MA (hasil kosong), disusun koordinator dari halaman hasil yang tersimpan.",
+ "entitas": [
+  {
+   "kode": "X010",
+   "nama_pt": "pt_danakita_data_prima",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"PT Danakita Data Prima\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G009",
+   "nama_pt": "pt_berkah_finteck_syariah",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Berkah Finteck Syariah\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G009__manual_putusan_pengadilan_pt_berkah_finteck_sya_3.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G011",
+   "nama_pt": "pt_bbx_digital_teknologi",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"BBX Digital Teknologi\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G011__manual_putusan_pengadilan_pt_bbx_digital_teknol_4.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X004",
+   "nama_pt": "pt_arthatech_internasional_manajemen",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Arthatech Internasional Manajemen\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X004__manual_putusan_pengadilan_pt_arthatech_internas_5.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X044",
+   "nama_pt": "pt_teknologi_indonesia_sentosa",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Teknologi Indonesia Sentosa\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X044__manual_putusan_pengadilan_pt_teknologi_indonesi_9.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G017",
+   "nama_pt": "pt_gerakan_digital_akselerasi_indonesia",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Gerakan Digital Akselerasi Indonesia\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G017__manual_pt_gerakan_digital_akselerasi_indonesia__16.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G022",
+   "nama_pt": "pt_finlink_technology_indonesia",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Finlink Technology Indonesia\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G022__manual_pt_finlink_technology_indonesia_putusan__17.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G030",
+   "nama_pt": "pt_pendanaan_gotong_royong",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Pendanaan Gotong Royong\" pada 23-12-2026: 18 hasil, semuanya perkara lain yang memuat frasa \"dana gotong royong\" (dana desa, korupsi, perdata), tidak satu pun menyebut PT Pendanaan Gotong Royong. Bukti: sumber_halaman/G030__manual_pt_pendanaan_gotong_royong_putusan_paili_18.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X020",
+   "nama_pt": "pt_global_kapital_tech",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Global Kapital Tech\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X019",
+   "nama_pt": "pt_evian_teknologi_indonesia",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Evian Teknologi Indonesia\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X019__manual_putusan_pailit_pkpu_perdata_dengan_nama__20.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X024",
+   "nama_pt": "pt_kas_wagon_indonesia",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Kas Wagon Indonesia\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X024__manual_putusan_pailit_pkpu_perdata_dengan_nama__21.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X039",
+   "nama_pt": "pt_sinergi_mitra_finansial",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Sinergi Mitra Finansial\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X039__manual_putusan_pengadilan_pt_sinergi_mitra_fina_34.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X032",
+   "nama_pt": "pt_pinjam_meminjam_global",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Pinjam Meminjam Global\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X032__manual_putusan_pt_pinjam_meminjam_global_kepail_35.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X034",
+   "nama_pt": "pt_pundiku_mitra_sejahtera",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Pundiku Mitra Sejahtera\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X034__manual_putusan_pt_pundiku_mitra_sejahtera_kepai_37.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G014",
+   "nama_pt": "pt_satrio_jaya_persada",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Satrio Jaya Persada\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "X006",
+   "nama_pt": "pt_assetku_mitra_bangsa",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Assetku Mitra Bangsa\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/X006__manual_putusan_pt_assetku_mitra_bangsa_kepailit_39.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  },
+  {
+   "kode": "G013",
+   "nama_pt": "pt_perlu_fintech_indonesia",
+   "fakta": {},
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "Direktori Putusan Mahkamah Agung, pencarian kata kunci \"Perlu Fintech Indonesia\" pada 23-12-2026 (kotak \"Saya bukan robot\" dicentang pengguna di browser fisik): \"Kata kunci yang anda cari tidak ditemukan pada semua dokumen.\" Tidak ada putusan atas nama ini. Bukti: sumber_halaman/G013__manual_putusan_pt_perlu_fintech_indonesia_kepai_41.txt"
+    ]
+   },
+   "catatan": "Pencarian Direktori Putusan MA 23-12-2026: tidak ada putusan atas nama perusahaan ini."
+  }
+ ]
+}

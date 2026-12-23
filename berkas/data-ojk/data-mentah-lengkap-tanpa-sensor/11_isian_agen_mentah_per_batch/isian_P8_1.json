@@ -1,0 +1,106 @@
+{
+ "batch": "P8_1",
+ "entitas": [
+  {
+   "kode": "G008",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "putusan_pengadilan": {
+     "isi": "PT Astra Welab Digital Artha (MauCash) bukan pihak dalam putusan banding Pengadilan Tinggi DKI Jakarta Nomor 177/PID/2023/PT DKI (terdakwa Michael WW Cheung; tingkat pertama Pengadilan Negeri Jakarta Selatan Nomor 177/Pid.B/2023/PN Jkt.Sel tanggal 22 Juni 2023). PT disebut sebagai salah satu dari enam customer (bersama Adakami, Danai, Danakini, Tunai Kita, dan Cashwagon) yang fee reseller-nya dicairkan dari PT Asli Rancangan Indonesia kepada terdakwa, dengan data customer atau reseller yang diganti atau direkayasa; nilai untuk keenam customer Rp 749.525.000,00. Perbuatan yang diadili adalah perbuatan terdakwa, bukan perbuatan PT Astra Welab. Amar tidak dikutip karena PT bukan pihak perkara.",
+     "kutipan": "5) Astra Welab Digital Artha (Maucash). ... telah dicairkan fee resellernya dari PT. ASLI RANCANGAN INDONESIA kepada terdakwa",
+     "berkas": "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt",
+     "url": "https://putusan3.mahkamahagung.go.id/direktori/download_file/459c0e34374b103a6a7c6cb05d11a781/pdf/zaee3db609406f7cb9d8313735373334",
+     "jenis_sumber": "putusan_pengadilan"
+    }
+   },
+   "masih_kosong": [
+    "jenis_pendanaan",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "direksi_komisaris",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "jenis_pendanaan": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt (grep: tidak ada jenis pendanaan PT Astra Welab)",
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt, _5.txt, _8.txt (grep: tidak ada)",
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_2.txt, _4.txt, _6.txt, _7.txt, _9.txt (hanya header halaman, tanpa isi putusan)"
+    ],
+    "modal_disetor_aktual": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _3.txt, _5.txt, _8.txt (grep 'modal' dan 'disetor': tidak ada modal disetor PT Astra Welab; kata 'modal' hanya merujuk PT Asli Rancangan Indonesia)"
+    ],
+    "sertifikasi": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _3.txt, _5.txt, _8.txt (grep 'sertifikasi': tidak ada)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _3.txt, _5.txt, _8.txt (grep 'asosiasi' dan 'AFPI': tidak ada)"
+    ],
+    "mitra_kerja_sama": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _5.txt, _8.txt (grep 'mitra': hanya konteks lain, bukan kerja sama PT Astra Welab)",
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10_3.txt (grep 'mitra': tidak ada)"
+    ],
+    "direksi_komisaris": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _3.txt, _5.txt, _8.txt (grep 'Direktur' dan 'Komisaris': yang disebut adalah direktur utama PT Asli Rancangan Indonesia, bukan PT Astra Welab)"
+    ],
+    "akta_pendirian": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10.txt, _3.txt, _5.txt, _8.txt (grep 'Akta': akta pendirian yang disebut milik PT Asli Rancangan Indonesia, tidak ada untuk PT Astra Welab)"
+    ]
+   },
+   "catatan": "Di berkas manual, PT Astra Welab Digital Artha hanya muncul sebagai nama customer dalam skema rekayasa fee reseller (perkara terdakwa Fredy Widjaja 176/PID/2023/PT DKI, Michael WW Cheung 177/PID/2023/PT DKI, dan Tedjo Suprajogi Liman 178/PID/2023/PT DKI). Fakta di atas memakai salinan 177/PID/2023/PT DKI karena kalimat daftar customer-nya paling jelas. Berkas _2, _4, _6, _7, dan _9 hanya berisi header penyimpanan tanpa isi putusan, sehingga tidak dipakai sebagai kutipan. Nama PT pada putusan ini tertulis 'Astra Welab Digital Artha (Maucash)'; nama di daftar isian 'Arta' adalah varian ejaan."
+  },
+  {
+   "kode": "G005",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "fakta": {},
+   "masih_kosong": [
+    "pendapatan",
+    "rencana_sdm",
+    "tahun_berdiri",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "sertifikasi",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "akta_pendirian",
+    "putusan_pengadilan"
+   ],
+   "penelusuran": {
+    "putusan_pengadilan": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt (hanya 11 baris header penyimpanan; nama PT dan isi putusan tidak ada di txt)",
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt (hanya 11 baris header penyimpanan; nama PT dan isi putusan tidak ada di txt)",
+     "mentah/G005/G005__manual_putusan_pengadilan_pt_investree_radhika__2.pdf dan __2_2.pdf ada, tetapi tidak dibaca sebagai sumber karena aturan hanya mengutip dari berkas txt di sumber_halaman"
+    ],
+    "pendapatan": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "rencana_sdm": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "tahun_berdiri": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "pemegang_saham": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "modal_disetor_aktual": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "sertifikasi": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "mitra_kerja_sama": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ],
+    "akta_pendirian": [
+     "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt dan __2_2.txt (tidak ada isi yang bisa diperiksa)"
+    ]
+   },
+   "catatan": "Dua berkas manual G005 di sumber_halaman hanya berisi header penyimpanan (URL putusan b6e09187eb4e9fb44a1edaf8f2d18445 dan 2363824de2eaae0c4da51cc453eb5af1, dibuka 23-12-2026 13:54 WITA). Tidak ada teks putusan, sehingga tidak ada fakta yang bisa dikutip dan tidak ada sebutan PT Investree Radhika Jaya yang bisa diverifikasi. Berkas PDF di mentah/G005 belum dijadikan txt; perlu dibuat ulang txt dari PDF oleh pemilik folder sebelum G005 bisa diisi."
+  }
+ ]
+}

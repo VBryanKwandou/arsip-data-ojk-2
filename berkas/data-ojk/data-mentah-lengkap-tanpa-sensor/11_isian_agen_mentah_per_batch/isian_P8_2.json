@@ -1,0 +1,109 @@
+{
+ "batch": "P8_2",
+ "entitas": [
+  {
+   "kode": "S009",
+   "nama_pt": "PT Mediator Komunitas Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "PT Mediator Komunitas Indonesia didirikan berdasarkan Akta Notaris No. 19 tanggal 16 September 2015 yang dibuat di hadapan Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan. Akta pendirian disahkan Menteri Hukum dan HAM melalui Surat Keputusan No. AHU-2457403.AH.01.01. Tahun 2015 tanggal 22 September 2015 (sumber: laporan keuangan teraudit tahun buku 2025, catatan 1 Umum).",
+     "kutipan": "didirikan berdasarkan Akta Notaris No. 19 tanggal 16 ... Ashoya Ratam, S.H., M.Kn., Notaris di Jakarta Selatan",
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar 11.000 saham; modal ditempatkan dan disetor penuh 11.000 saham senilai Rp11.000.000.000 (tahun buku 2025, catatan 14 Modal Saham).",
+     "kutipan": "Authorized –11.000 shares ... disetor penuh – 11.000 saham",
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan teraudit tahun buku 2025 (per 31 Desember 2025, diotorisasi terbit oleh Dewan Direksi 28 April 2026): modal ditempatkan dan disetor penuh Rp11.000.000.000; karyawan tetap 8 orang pada 31 Desember 2025 (tidak diaudit).",
+     "kutipan": "mempunyai karyawan tetap masing-masing sebanyak 8",
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris_lengkap": {
+     "isi": "Susunan komisaris dan direksi per 31 Desember 2025 (akta RUPS luar biasa no. 15 tanggal 13 Agustus 2024): Komisaris Ronald Haeg S Halomoan; Direktur Utama Bonar Gema Soaloon; Direktur Lia Arti Setiawati.",
+     "kutipan": "Ronald Haeg S Halomoan ... Bonar Gema Soaloon ... Lia Arti Setiawati",
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham_lengkap": {
+     "isi": "Pemegang saham (catatan 15 Modal Saham, laporan keuangan tahun buku 2025): Crowdo Holdings Pte Ltd 8.500 saham (77%, Rp8.500.000.000); IR. Gottfried Tampubolon 2.500 saham (23%, Rp2.500.000.000).",
+     "kutipan": "Crowdo Holdings Pte Ltd ... IR.Gottfried Tampubolon",
+     "berkas": "S009__manual_laporan_keuangan_teraudit_2020_2021_2022_46_3.txt",
+     "url": "https://crowdo.co.id/financial-report/2025/Report-Jasa-Audit-PT-Mediator-Komunitas-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [],
+   "penelusuran": {},
+   "catatan": "Tiga isian belum ada terisi dari laporan keuangan teraudit 2025 (berkas _3). Dua isian sudah ada (direksi_komisaris, pemegang_saham) ditambah versi _lengkap dari laporan tahun buku 2025. Teks OCR, angka kolom 2025 dibaca dari urutan kolom laporan. Laporan 2022/2021 (berkas _46) menyebut pemegang saham 85% dan 15% pada tahun 2022 dan 2021, tidak dipakai karena sudah tergantikan."
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {
+    "wilayah": {
+     "isi": "Halaman Tentang Kami restock.id (arsip Wayback 16 April 2024) menyatakan ekosistem Restock melibatkan mitra penyedia teknologi dan pusat pergudangan di seluruh Indonesia.",
+     "kutipan": "pusat pergudangan di seluruh Indonesia",
+     "berkas": "S002__company_about.txt",
+     "url": "https://web.archive.org/web/20240416011502/https://restock.id/company/about",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "Header situs restock.id (arsip Wayback 12 Agustus 2020) menampilkan TKB90 : 100%.",
+     "kutipan": "Tentang Kami TKB90 : 100% MASUK",
+     "berkas": "S002__borrower_product.txt",
+     "url": "https://web.archive.org/web/20200812143814/https://www.restock.id/borrower/product",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "biaya": {
+     "isi": "Ringkasan informasi produk RIPLAY borrower (restock.id, diakses 19 Desember 2026): biaya layanan platform 1% s.d. 3%; biaya administrasi 0,1% s.d. 0,2% per bulan; keterangan sesuai ketentuan yang berlaku.",
+     "kutipan": "Biaya Layanan Platform 1 % s.d. 3 %",
+     "berkas": "S002__live_pdf_01.txt",
+     "url": "https://restock.id/files/public/riplay-restock-id-borrower.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": ["akta_pendirian", "tahun_berdiri", "saluran", "sertifikasi"],
+   "penelusuran": {
+    "akta_pendirian": ["grep S002 \"Akta|Notaris|AHU-\": tidak ada akta di berkas S002__manual_laporan_keuangan_2023_dan_2024_pt_cerita_6.txt, S002__company_about.txt, S002__r3_dok_lk_2_ocr.txt (OCR hanya halaman sampul dan opini auditor)"],
+    "tahun_berdiri": ["grep S002 \"berdiri|didirikan\": tidak ada tahun berdiri PT di berkas S002 (company_about, information_faq, LK OCR)"],
+    "saluran": ["grep S002 \"aplikasi|website|situs\": hanya S002__live_12.txt menyebut aplikasi Restock untuk pengaduan, bukan saluran pemasaran atau penjualan"],
+    "sertifikasi": ["grep S002 \"ISO|sertifikasi\": hanya sertifikasi pribadi pengurus (S002__p2_uji_659ba933.txt), bukan sertifikasi perusahaan"]
+   },
+   "catatan": "Laporan keuangan dan pemegang saham S002 sudah ada di isian lama dan tidak ditimpa. Berkas manual 2023 dan 2024 (judul berkas) berisi ringkasan Laporan Keuangan 2021 di restock.id, tidak dipakai untuk isian laporan_keuangan. Halaman Tentang Kami menyatakan situs dimiliki PT Cerita Teknologi Indonesia (S002__live_01.txt memuat kalimat itu). Teks OCR LK berjudul 2022 sebenarnya laporan 31 Desember 2019 (KAP Teguh Heru & Rekan). Isian wilayah, tkb90, dan biaya bersumber dari situs, jenis_sumber tidak diubah menjadi laporan_keuangan karena bukan laporan keuangan. Bagian pemegang saham di Tentang Kami kosong pada arsip."
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Halaman Laporan Keuangan ethis.co.id (diunduh manual, 23 Desember 2026) mencantumkan tautan Laporan Audit Keuangan PT. ETHIS Fintek Indonesia untuk tahun 2019 sampai 2025. Isi angka laporan tidak tersimpan di berkas ini; hanya daftar tautan.",
+     "kutipan": "Laporan Audit Keuangan 2025 ... Laporan Audit Keuangan 2019",
+     "berkas": "S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt",
+     "url": "https://ethis.co.id/laporan-keuangan",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": ["pendapatan", "biaya", "tahun_berdiri", "modal_disetor_aktual", "sertifikasi", "keanggotaan_asosiasi", "mitra_kerja_sama", "akta_pendirian"],
+   "penelusuran": {
+    "pendapatan": ["grep S027 \"pendapatan|laba|rugi\": tidak ada angka pendapatan di S027__live_06.txt, S027__p2_lk_2023.txt, S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt (hanya tautan laporan)"],
+    "biaya": ["grep S027 \"biaya|ujroh|margin\": hanya kalimat umum tentang bagi hasil, margin, ujroh, dan biaya lain (S027__live_05.txt, S027__live_06.txt), tanpa angka biaya ETHIS"],
+    "tahun_berdiri": ["S027__live_01.txt dan S027__live_04.txt memuat stat 'Sejak Berdiri' tanpa tahun, tidak ada tahun berdiri"],
+    "modal_disetor_aktual": ["grep S027 \"modal disetor|disetor penuh|Akta|Notaris\": tidak ada, berkas laporan keuangan hanya daftar tautan"],
+    "sertifikasi": ["S027__live_01.txt dan S027__p2_lk_2023.txt memuat label 'Tersertifikasi:' tanpa teks nama sertifikasi (logo)"],
+    "keanggotaan_asosiasi": ["grep S027 \"AFPI|AFSI|Asosiasi\": tidak ada di berkas S027"],
+    "mitra_kerja_sama": ["S027__live_01.txt memuat label 'Bagian Dari:' tanpa teks nama mitra (logo)"],
+    "akta_pendirian": ["grep S027 \"Akta|Notaris|AHU|didirikan\": tidak ada di berkas S027"]
+   },
+   "catatan": "Isian direksi_komisaris dan pemegang_saham PT Ethis Fintek Indonesia sudah ada dan tidak ditimpa. Halaman profil S027__live_04.txt (diakses 19 Desember 2026) memuat pemegang saham Ronald Yusuf Wijaya dan PT BAIO International, tetapi itu informasi situs, bukan LK, sehingga tidak dipakai sebagai isian baru. Berkas manual hanya cetakan daftar tautan laporan audit (tanpa isi laporan); angka modal dan pendapatan perlu unduhan PDF laporan audit."
+  }
+ ]
+}

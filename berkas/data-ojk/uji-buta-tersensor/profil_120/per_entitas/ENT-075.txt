@@ -10,11 +10,11 @@ Produk: Pinjaman digital melalui aplikasi dengan limit tertinggi 80.000.000 Rupi
 
 Layanan: Pengajuan dan persetujuan secara digital; setelah persetujuan dana langsung ditransfer ke akun peminjam (halaman diakses 19 Des 2026).
 
-Saluran: Platform daring (aplikasi dan/atau situs).
+Saluran: Layanan dijalankan melalui sistem elektronik berbasis internet, pada platform bernama [platform]. Berkas tidak merinci kanal situs atau aplikasi secara terpisah.
 
 Wilayah: (tidak ada data publik)
 
-Jenis pendanaan: Konvensional
+Jenis pendanaan: [platform] konvensional secara langsung (layanan LPBBTI) yang mempertemukan [nama] dengan [nama] melalui sistem elektronik.
 
 Sumber pendapatan: (tidak ada data publik)
 

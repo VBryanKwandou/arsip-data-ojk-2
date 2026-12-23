@@ -1,0 +1,35 @@
+{
+ "batch": "P8_11",
+ "keterangan": "Koordinator 23 Des 2026: fakta dari salinan Wayback beranda pendanaan.com (tangkapan 19-06-2021) hasil agen browser P8_8.",
+ "entitas": [
+  {
+   "kode": "A002",
+   "nama_pt": "PT Pendanaan Teknologi Nusa",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan manajemen menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021): Dino Rari Purantara Aldaka sebagai Direktur Utama, Jasmine sebagai Direktur, dan Luhur Budiyarso sebagai Komisaris Independen.",
+     "kutipan": "Manajemen Dino Rari Purantara Aldaka Direktur Utama ... Jasmine Direktur Jasmine, lulus dari Universitas Fudan ... Luhur Budiyarso Komisaris Independen",
+     "berkas": "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tkb90": {
+     "isi": "TKB90 sebesar 94% menurut beranda pendanaan.com (arsip Wayback 19 Juni 2021).",
+     "kutipan": "TKB90=94% TENTANG KAMI KEUNTUNGAN",
+     "berkas": "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "Laporan Tahunan 2020 pendanaan.com hanya ada di Wayback sebagai tangkapan terpotong 1 MB (rusak, tidak bisa dibaca); beranda arsip 2021 tidak memuat akta."
+    ],
+    "modal_disetor_aktual": [
+     "Laporan Tahunan 2020 (satu-satunya sumber yang diminta) terpotong di Wayback; tidak ada angka modal disetor di beranda arsip 2021."
+    ]
+   },
+   "catatan": "Kalimat \"Kami memulai platform ... sejak Desember 2016, di bawah kendali perusahaan induk Hadoop Fintech (Hong Kong) Limited\" ada di berkas yang sama; isian pemegang_saham sudah ada dari P3_12."
+  }
+ ]
+}

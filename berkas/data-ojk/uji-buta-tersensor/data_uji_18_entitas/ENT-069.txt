@@ -28,5 +28,5 @@ Perlindungan data: Pemanfaatan data memerlukan persetujuan pengguna; detail kebi
 
 SDM: Perwakilan pemegang saham [platform] Holdings PTE. LTD.: [nama] (CEO); [nama] tercantum sebagai Direktur
 
-Modal disetor (laporan keuangan): (tidak ada data publik)
+Modal disetor (laporan keuangan): Modal dasar 11.000 saham; modal ditempatkan dan disetor penuh 11.000 saham senilai Rp11.000.000.000 (tahun buku 2025, catatan 14 [nama]).
 
