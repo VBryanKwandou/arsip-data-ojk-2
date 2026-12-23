@@ -897,37 +897,43 @@
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ],
     "alamat_kantor": [
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk alamat_kantor)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ],
     "pemegang_saham": [
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk pemegang_saham)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk modal_disetor_aktual)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ],
     "tkb90": [
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S061__live_01.txt, S061__live_02.txt, S061__live_03.txt, S061__live_04.txt, S061__live_05.txt, S061__live_06.txt, S061__live_07.txt, S061__live_08.txt, S061__live_09.txt, S061__live_10.txt, S061__live_11.txt, S061__p2_lk_2024.txt, S061__r3_dok_lk_1.txt, S061__r3_dok_lk_2.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: periksa.py grep S061__p2_lk_2024.txt: halaman auditor dan neraca, angka aset tidak terbaca dengan jelas; belum dikutip",
-     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)"
+     "putaran 3: cari.py \"PT Progo Puncak Group\" laporan keuangan (tanpa hasil)",
+     "putaran 6: diminta unduh manual #7 (pinjamin.com/tentang-kami: laporan keuangan diaudit 2023 dan 2024 belum terbaca)"
     ]
    },
    "catatan": "Laporan keuangan 2024 (S061__p2_lk_2024.txt) belum dikutip karena pencarian kata akta/direksi tidak menemukan baris yang cocok pada pemeriksaan ini. Pemegang saham dan alamat hanya ada di berkas entitas tanpa baris Sumber, sehingga tidak dipakai. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)."
@@ -957,35 +963,40 @@
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
+     "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
     ],
     "tahun_berdiri": [
      "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk tahun_berdiri)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
+     "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
     ],
     "tkb90": [
      "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk tkb90)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
+     "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
     ],
     "sertifikasi": [
      "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk sertifikasi)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
+     "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S002__borrower_product.txt, S002__company_about.txt, S002__information_faq.txt, S002__lender_product.txt, S002__live_01.txt, S002__live_02.txt, S002__live_03.txt, S002__live_04.txt, S002__live_05.txt, S002__live_06.txt, S002__live_07.txt, S002__live_08.txt, S002__live_09.txt, S002__live_10.txt, S002__live_11.txt, S002__live_12.txt, S002__live_13.txt, S002__live_14.txt, S002__live_15.txt, S002__live_pdf_01.txt, S002__live_pdf_02.txt, S002__live_pdf_03.txt, S002__p2_uji_350a1905.txt, S002__p2_uji_3698caf8.txt, S002__p2_uji_659ba933.txt, S002__p2_uji_be2c7445.txt, S002__product_borrower.txt, S002__product_lender.txt, S002__r3_dok_lk_1.txt, S002__r3_dok_lk_2.txt, S002__r3_dok_lk_2_ocr.txt, S002__r3_dok_lk_3.txt, S002__r3_dok_riplay_4.txt, S002__r3_dok_riplay_5.txt (tidak ada kutipan yang memenuhi untuk akta_pendirian)",
      "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
      "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
-     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)"
+     "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
+     "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
     ]
    },
    "catatan": "Laporan keuangan OCR dan RIPLAY sudah ada di isian lain. Halaman tentang kami tidak memuat akta. Tahun berdiri dan TKB90 belum ditemukan di berkas yang tersimpan. Putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)."

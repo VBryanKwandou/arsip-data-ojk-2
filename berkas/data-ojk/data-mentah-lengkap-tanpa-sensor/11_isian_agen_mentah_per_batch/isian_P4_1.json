@@ -124,6 +124,7 @@
      "X019_pt_evian_teknologi_indonesia.txt (tidak ada)"
     ],
     "putusan_pengadilan": [
+     "diminta unduh manual #20 (Direktori Putusan MA, PT Evian Teknologi Indonesia; captcha)",
      "cari: \"PT Evian Teknologi Indonesia\" putusan pailit (hasil: hanya berita pembubaran dan likuidasi 2022 dari theeconopost.com, yang bukan putusan pengadilan)"
     ],
     "_umum": [
@@ -200,6 +201,7 @@
      "X024_pt_kas_wagon_indonesia.txt (tidak ada rencana SDM)"
     ],
     "putusan_pengadilan": [
+     "diminta unduh manual #21 (Direktori Putusan MA, PT Kas Wagon Indonesia; captcha)",
      "cari: \"PT Kas Wagon Indonesia\" putusan pengadilan (hasil: OJK pengumuman terdaftar, EMIS, Finaton, CB Insights; tidak ada putusan)",
      "cari: \"PT Kas Wagon Indonesia\" putusan pailit (tidak diunduh; hasil pencarian umum tidak memuat putusan)"
     ],
@@ -239,6 +241,12 @@
     ],
     "_umum": [
      "S050__live_01.txt dan S050__tambahan_1.txt tidak memuat direksi, akta, laporan keuangan, sertifikasi, asosiasi, mitra, modal disetor, atau tahun berdiri"
+    ],
+    "_umum_r6": [
+     "tab.py buka https://www.kreditplusteknologi.id/#/index lalu simpan S050 tab_beranda: beranda SPA tanpa tautan tentang/direksi; statistik pinjaman dan alamat kantor (sudah ada)"
+    ],
+    "direksi_komisaris": [
+     "S050__p2_tab_beranda.txt (tidak ada nama direksi)"
     ]
    },
    "catatan": "Berkas S050 hanya beranda situs (S050__live_01.txt) dan arsip beranda 2018 (S050__tambahan_1.txt). Daftar kota pada beranda hanya jadwal seminar dan sosialisasi (Bandung, Jakarta, Surabaya, 2018), bukan wilayah operasi, sehingga tidak dikutip untuk wilayah."
@@ -275,6 +283,16 @@
     ],
     "_umum": [
      "S062__live_01.txt, S062__live_02.txt, S062__live_03.txt, S062__p2_tentang.txt tidak memuat direksi, akta, laporan keuangan, sertifikasi, asosiasi, mitra, atau modal disetor"
+    ],
+    "_umum_r5": [
+     "arsip.py/tab.py: https://igrow.asia/tentang (404); S062__p2_direktori_lpbbti_ags2026.txt (direktori OJK, hanya nama dan tanda, tanpa direksi)"
+    ],
+    "tahun_berdiri": [
+     "S062__p2_direktori_lpbbti_ags2026.txt (hanya nama dan tanda, tanpa tahun berdiri)",
+     "https://igrow.asia/tentang (404 saat dibuka lewat tab.py)"
+    ],
+    "_umum_r6": [
+     "tab.py buka https://igrow.asia/ (0 tautan tentang/direksi yang terbaca)"
     ]
    },
    "catatan": "Berkas S062 (beranda, pendanaan, register borrower, tentang) hanya memuat alamat Jakarta Selatan dan ketentuan pinjaman; tidak ada wilayah operasi, tenor, atau data SDM/direksi yang dapat dikutip."
@@ -343,7 +361,15 @@
   {
    "kode": "S016",
    "nama_pt": "PT Finansia Aira Teknologi",
-   "fakta": {},
+   "fakta": {
+    "tahun_berdiri_lengkap": {
+     "isi": "PT Finansia Aira Teknologi resmi berdiri pada tanggal 29 Januari 2019 (halaman Tentang Perusahaan situs IVOJI, diakses 2026-12-22).",
+     "kutipan": "PT Finansia Aira Teknologi resmi berdiri pada tanggal 29 Januari 2019",
+     "berkas": "S016__p2_tab_perusahaan.txt",
+     "url": "https://www.ivoji.id/perusahaan",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
    "masih_kosong": [
     "rencana_sdm",
     "modal_disetor_aktual",
@@ -363,8 +389,8 @@
      "S016__live_01.txt sampai S016__live_07.txt (tidak ada angka penyaluran)"
     ],
     "direksi_komisaris": [
-     "S016__live_02.txt (judul 'Direksi' dan 'Dewan Komisaris' tanpa nama di teks)",
-     "S016__kontak.txt (tidak ada nama)"
+     "S016__p2_tab_perusahaan.txt (judul Direksi, Dewan Komisaris, Pemegang Saham tanpa nama di teks)",
+     "S016__live_02.txt (sama)"
     ],
     "pemegang_saham": [
      "S016__live_02.txt (judul 'Pemegang Saham' tanpa nama di teks)"
@@ -374,9 +400,12 @@
     ],
     "_umum": [
      "sertifikasi, keanggotaan_asosiasi, mitra_kerja_sama, akta_pendirian: tidak ditemukan di berkas S016"
+    ],
+    "_umum_r5": [
+     "tab.py buka https://www.ivoji.id/perusahaan lalu simpan S016 tab_perusahaan (berisi tahun berdiri; daftar direksi berupa judul tanpa nama)"
     ]
    },
-   "catatan": "Berkas S016 memuat PDF laporan keuangan 2020-2025 dalam bentuk teks pendek yang tidak memuat modal disetor atau akta. Nama direksi dan komisaris pada halaman perusahaan hanya judul bagian tanpa daftar nama (isi berupa gambar). Alamat Jakarta Selatan dan TKB90 98,05% sudah ada di isian lama."
+   "catatan": "Berkas S016 memuat PDF laporan keuangan 2020-2025 dalam bentuk teks pendek yang tidak memuat modal disetor atau akta. Nama direksi dan komisaris pada halaman perusahaan hanya judul bagian tanpa daftar nama (isi berupa gambar). Alamat Jakarta Selatan dan TKB90 98,05% sudah ada di isian lama. Putaran 5: tahun berdiri 2019 diperkuat dari halaman Tentang Perusahaan (tahun_berdiri_lengkap)."
   },
   {
    "kode": "S083",

@@ -258,11 +258,11 @@
      "grep X044 'Akta|Notaris|AHU' (tidak ada)"
     ],
     "putusan_pengadilan": [
-     "cari: \"PT Teknologi Indonesia Sentosa\" putusan (hasil: hanya kumparan)",
-     "cari: One Hope OJK ilegal pinjol Polda Jabar (hasil: detik, tribun, portal OJK tentang Satgas PASTI, tidak ada putusan One Hope; tidak diunduh)"
+     "WebSearch 'PT Teknologi Indonesia Sentosa One Hope OJK izin pinjol' (tidak ada putusan)",
+     "ambil.py X044 cnn_onehope (diunduh: CNN Indonesia 18 Oktober 2021, menyebut 'One Hope dari PT. Teknologi Indonesia Sentosa'; tidak ada putusan)"
     ]
    },
-   "catatan": "Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap."
+   "catatan": "Nama di S&K dan halaman pinjaman (PT Teknologi Indonesia Sejahtera) berbeda dari nama entitas (PT Teknologi Indonesia Sentosa), sehingga bagian itu tidak dipakai. Kumparan (18 Oktober 2021): One Hope mengembalikan tanda daftar per Agustus 2021 dan OJK mengarahkan hanya penagihan. LK 2020 tertulis Unaudited. Kontak dan alamat dari arsip wayback 2020. Isian biaya, tenor_dan_plafon, dan laporan_keuangan sudah ada di data sebelumnya, sehingga hanya LK 2020 yang ditulis sebagai laporan_keuangan_lengkap. CNN Indonesia (18 Oktober 2021, arsip X044__p2_cnn_onehope.txt) menyebut 'One Hope dari PT. Teknologi Indonesia Sentosa', sehingga nama entitas terkonfirmasi media."
   },
   {
    "kode": "X029",
@@ -462,6 +462,13 @@
      "berkas": "S005__live_03.txt",
      "url": "https://www.easycash.id/borrow",
      "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun 2024 yang dipaparkan pada RUPST: laba bersih Rp13,97 miliar, naik 22 persen dari Rp11,39 miliar (media Suara, 17 Juni 2025).",
+     "kutipan": "Dalam laporan keuangan yang dipaparkan pada RUPST, Easycash membukukan laba bersih sebesar Rp 13,97 miliar, naik 22 persen dari laba tahun sebelumnya yang tercatat Rp11,39 miliar",
+     "berkas": "S005__p2_laba_2024_suara.txt",
+     "url": "https://www.suara.com/bisnis/2025/06/17/182308/pindar-easycash-raih-laba-bersih-rp-1392-miliar-pada-2024",
+     "jenis_sumber": "media"
     }
    },
    "masih_kosong": [
@@ -471,7 +478,6 @@
     "tahun_berdiri",
     "pemegang_saham",
     "modal_disetor_aktual",
-    "laporan_keuangan",
     "akta_pendirian"
    ],
    "penelusuran": {
@@ -497,15 +503,15 @@
     "modal_disetor_aktual": [
      "grep S005 'modal|saham' (tidak ada angka modal)"
     ],
-    "laporan_keuangan": [
-     "S005__p2_wb_20230131_lk_halaman.txt (halaman LK hanya menyebut file PDF Audited Annual Financial Report 2020 dan 2021, PDF tidak tersedia)",
-     "cari: \"PT Indonesia Fintopia Technology\" laporan keuangan audited (tidak ada hasil)"
-    ],
     "akta_pendirian": [
      "grep S005 'Akta|Notaris|AHU' (tidak ada)"
+    ],
+    "laporan_keuangan_tambahan": [
+     "cari WebSearch 'laporan keuangan tahunan audited 2021 easycash' (tidak ditemukan LK 2021; hasil lain milik PT Layanan Keuangan Berbagi)",
+     "ambil.py S005 suara.com (diunduh, dipakai)"
     ]
    },
-   "catatan": "Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology."
+   "catatan": "Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology. Laporan keuangan 2024 dari media (bukan LK audit publikasi); LK 2020/2021 PDF tidak ditemukan."
   },
   {
    "kode": "G001",
@@ -563,9 +569,9 @@
      "grep G001 'Akta|Notaris|AHU' (hanya itu)"
     ],
     "putusan_pengadilan": [
-     "G001__p2_media_detik.txt (gugatan PTUN Jakarta terdaftar nomor 125/G/2022/PTUN.JKT, 13 Mei 2022; amar belum ditemukan)",
-     "cari: \"125/G/2022/PTUN.JKT Digital Alpha Indonesia putusan\" (TIDAK ADA HASIL)",
-     "cari: putusan PTUN Jakarta Digital Alpha Indonesia OJK KEP-14/D.05/2022 (TIDAK ADA HASIL)"
+     "WebSearch '\"125/G/2022/PTUN.JKT\" Digital Alpha Indonesia putusan' (menemukan artikel Hukumonline)",
+     "ambil.py G001 hukumonline_gugatan (diunduh: berisi nomor perkara dan petitum, tanpa amar putusan)",
+     "G001__p2_media_detik.txt (gugatan terdaftar 125/G/2022/PTUN.JKT, amar belum ada)"
     ]
    },
    "catatan": "Pencabutan izin: Keputusan DK OJK KEP-14/D.05/2022 tanggal 2 Maret 2022 (dikutip media CNN dan detik). Gugatan ke PTUN Jakarta nomor 125/G/2022/PTUN.JKT (detik, 17 Mei 2022) tercatat sebagai perkara, tetapi amar putusan tidak ditemukan, sehingga putusan_pengadilan kosong. Halaman tim 2026 (uangteman.com/tim, 19 Desember 2026) mencantumkan Chandra Tjan sebagai Presiden Komisaris; tidak dipakai karena tidak dalam kutipan yang sama dengan Akta 2018."

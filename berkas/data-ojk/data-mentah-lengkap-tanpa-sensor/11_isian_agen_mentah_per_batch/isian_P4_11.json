@@ -4,13 +4,20 @@
   {
    "kode": "X032",
    "nama_pt": "PT Pinjam Meminjam Global",
-   "fakta": {},
+   "fakta": {
+    "layanan": {
+     "isi": "Pengumuman OJK 19 Februari 2020: PT Pinjam Meminjam Global menyelenggarakan platform Pinjam (layanan pinjam meminjam uang berbasis teknologi informasi); tanda terdaftarnya dibatalkan OJK.",
+     "kutipan": "PT Pinjam Meminjam Global, dengan platform Pinjam",
+     "berkas": "X032__p2_ojk_pembatalan_lpmubti.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/-Pembatalan-Tanda-Terdaftar-Penyelenggara-LPMUBTI-.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
    "masih_kosong": [
     "deskripsi_singkat",
     "segmen",
     "calon_pelanggan_awal",
     "produk",
-    "layanan",
     "wilayah",
     "pendapatan",
     "biaya",
@@ -36,131 +43,151 @@
     "deskripsi_singkat": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "segmen": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "calon_pelanggan_awal": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "produk": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
-    ],
-    "layanan": [
-     "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
-     "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "wilayah": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "pendapatan": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "biaya": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "tenor_dan_plafon": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "rencana_gagal_bayar": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "rencana_data": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "rencana_sdm": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "tahun_berdiri": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "pemegang_saham": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "kinerja_penyaluran": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "tkb90": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "sertifikasi": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "mitra_kerja_sama": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "kontak_pengaduan": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "laporan_keuangan": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "direksi_komisaris": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)"
     ],
     "putusan_pengadilan": [
      "berkas diperiksa: X032_pt_pinjam_meminjam_global.txt; X032__p2_companyhouse.txt; X032__p2_ojk_19feb2020.txt; X032__p2_wb_20241114_wb_beranda.txt (URL https://web.archive.org/web/20241114103611/https://smartcapital.id/)",
      "pola/grep: grep 'Pinjam Meminjam|Smart ?Capital|Pinjam ' di semua berkas X032: hanya entri Direktori, companyhouse, dan konten judi pada beranda arsip; tidak ada fakta operasional",
      "cari.py putusan pailit (5 hasil): tidak ada putusan atas nama PT ini (query 'PT Pinjam Meminjam Global putusan pailit')",
-     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)"
+     "putaran 2: arsip.py daftar www.smartcapital.id (31 tangkapan, 2023 ke atas); arsip.py ambil tentang/kontak/aplikasi 2023 (kosong); cari.py laporan keuangan (hasil bing umum, tanpa PT)",
+     "putaran 4: WebSearch 'PT Pinjam Meminjam Global putusan pengadilan OR OJK pencabutan' (tidak ada putusan); ambil.py ojk_pembatalan_lpmubti (pengumuman 2020, tidak memuat isian ini)",
+     "diminta unduh manual #35 (Direktori Putusan MA, nama PT Pinjam Meminjam Global persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
-   "catatan": "Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end."
+   "catatan": "Arsip Wayback smartcapital.id 2024-11-14 berisi konten judi slot (DOKU188), domain itu disusupi, jadi tidak dipakai. companyhouse.id adalah direktori pihak ketiga yang hanya memuat nomor usaha dan alamat (alamat sudah ada di isian). Halaman OJK 19 Feb 2020 tidak memuat PT Pinjam Meminjam Global. Tidak ada laporan keuangan, akta, atau susunan pengurus yang bisa dikutip. Putaran 2: Wayback smartcapital.id: daftar 31 tangkapan, semua 2023 ke atas (CDX tidak memuat tangkapan sebelum 2023). Tangkapan tentang, kontak, dan aplikasi 2023 kosong (75 karakter). Tidak ada tangkapan sebelum domain disusupi. Tiga unduhan gagal, nol berkas baru. Dead end. Putaran 4: pengumuman OJK 19 Feb 2020 (ojk.go.id) memuat PT Pinjam Meminjam Global dan platform Pinjam; dipakai untuk layanan. Pencarian putusan lewat WebSearch tidak menemukan putusan pengadilan atas PT ini."
   },
   {
    "kode": "X001",
@@ -319,7 +346,8 @@
      "berkas diperiksa: X001_pt_alfa_fintech_indonesia.txt; enam arsip artikel kreditcepat.co.id (edukasi investasi, tidak memuat profil); X001__p2_tempo_hapus.txt (berita pembatalan OJK 17 Okt 2021)",
      "pola/grep: grep 'segmen|pinjaman|wilayah|biaya|tenor|plafon|pendapatan|karyawan|direktur|akta|pemegang' di semua berkas X001: hanya artikel edukasi dan berita Tempo; tidak ada data segmen, biaya, tenor, pendapatan, atau pengurus",
      "cari.py 'PT Alfa Fintech Indonesia putusan pailit' (5 hasil): tidak ada putusan pailit atas PT ini; satu dokumen Scribd berisi penetapan pencabutan gugatan perdata PT Alfa Fintech melawan pihak lain, bukan kepailitan, tidak diunduh dan tidak dikutip",
-     "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)"
+     "putaran 2: arsip.py ambil kebijakan_privasi 2025 dan pinjaman_pribadi 2025 (artikel edukasi, tanpa layanan/wilayah/alamat PT)",
+     "diminta unduh manual #36 (Direktori Putusan MA, nama PT Alfa Fintech Indonesia persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
    "catatan": "Penjelasan OJK (Tempo, 17 Okt 2021) soal pembatalan tanda terdaftar sudah ada di isian alasan_keluar_resmi_ojk dan tidak diubah. finaton.com adalah situs perbandingan dengan kepentingan komisi, jadi jenis sumbernya dicatat sebagai direktori_pihak_ketiga. Halaman kreditcepat.co.id tidak tersedia sebagai profil, hanya artikel edukasi arsip 2025. Putaran 2: arsip kreditcepat.co.id 2025 (kebijakan privasi, pinjaman pribadi) hanya artikel edukasi tanpa profil PT, sehingga isian finaton.com dipertahankan dengan catatan sumber pembanding. Daftar Wayback: 95 tangkapan, tidak ada tentang kami."
@@ -422,7 +450,8 @@
     "putusan_pengadilan": [
      "berkas diperiksa: X034_pt_pundiku_mitra_sejahtera.txt; X034__faq.txt; X034__p2_cnbc_cabut_2021.txt (media); X034__p2_wb_20200322_kontak_2020.txt; X034__p2_wb_20210918_keuangan_2021.txt; X034__pr_025025_tabel_pinjaman_akulaku.txt; X034__register_pendana.txt",
      "pola/grep: grep 'rencana|sdm|karyawan|rekrut|tim|data|akta|direktur|komisaris|pemegang' di semua berkas X034: hanya klausul data pribadi standar dan tabel pinjaman; tidak ada rencana SDM, pemegang saham, atau pengurus",
-     "cari.py 'PT Pundiku Mitra Sejahtera putusan pailit' (5 hasil): tidak ada putusan atas PT ini; hasil berupa putusan perkara lain dan newall.network (daftar OJK, bukan putusan)"
+     "cari.py 'PT Pundiku Mitra Sejahtera putusan pailit' (5 hasil): tidak ada putusan atas PT ini; hasil berupa putusan perkara lain dan newall.network (daftar OJK, bukan putusan)",
+     "diminta unduh manual #37 (Direktori Putusan MA, nama PT Pundiku Mitra Sejahtera persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
    "catatan": "FAQ arsip 2020-03-22 menyebut 'PT. KAS Utama Digital (Pundiku)' sebagai penyelenggara, nama PT yang berbeda dari PT Pundiku Mitra Sejahtera. Kutipan produk dan wilayah diambil dari FAQ situs Pundiku (pundiku.net) yang kalimatnya tidak menyebut nama PT tersebut; dicatat di sini supaya penguji bisa menilai. Tidak ada angka pinjaman yang dikutip. Pencabutan izin oleh OJK sudah tercatat di alasan_keluar_resmi_ojk. Putaran 2: about 2020 dan syarat PDF 2020 Pundiku dua unduhan baru: hanya memuat kantor pusat di Bali dan klausul UMKM, tidak ada pengurus, akta, atau laporan keuangan."
@@ -524,7 +553,8 @@
      "berkas diperiksa: G014_pt_satrio_jaya_persada.txt; G014__about_us.txt; G014__contact.txt; G014__contact_html.txt; G014__live_01.txt; G014__p2_newall.txt; G014__p2_ojk_pdf_22des2020.txt; G014__p2_wb_20190902_faq_2019.txt; G014__p2_wb_20190902_index_2019.txt; G014__privacy_policy.txt",
      "pola/grep: grep 'tenor|plafon|jangka waktu|pendapatan|Rp|karyawan|rekrut|akta|direktur|komisaris|pemegang' di semua berkas G014: hanya denda keterlambatan 0.1%/hari (bukan tenor atau plafon) dan klausul standar",
      "cari.py 'PT Satrio Jaya Persada putusan pailit' (5 hasil): hanya putusan perkara PT lain (Graha Cipta Sukestama, Niman Internusa)",
-     "putaran 2: arsip.py daftar treeplus.id (4 tangkapan, sudah tersimpan); cari.py laporan keuangan (tidak relevan)"
+     "putaran 2: arsip.py daftar treeplus.id (4 tangkapan, sudah tersimpan); cari.py laporan keuangan (tidak relevan)",
+     "diminta unduh manual #38 (Direktori Putusan MA, nama PT Satrio Jaya Persada persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
    "catatan": "Isian inti G014 (pendapatan, tenor_dan_plafon, rencana_sdm) tidak ditemukan di berkas sumber. Tidak ada laporan keuangan yang tersimpan. Tanggal berdiri situs tidak dipakai sebagai tahun berdiri perusahaan. Putaran 2: daftar Wayback treeplus.id hanya 4 tangkapan yang sudah tersimpan; tidak ada unduhan baru. cari.py laporan keuangan tidak menemukan PDF. Dead end."
@@ -577,7 +607,8 @@
     ],
     "alamat_kantor": [
      "berkas diperiksa: S067_pt_iki_karunia_indonesia.txt (berkas dataset tanpa baris Sumber, tidak dikutip); S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt; S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt; S067__r3_dok_lk_1_ocr.txt",
-     "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip"
+     "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip",
+     "putaran 6: tab.py buka https://www.pijar.com/ menampilkan halaman lander tanpa tautan (tidak ada data tambahan)"
     ],
     "pemegang_saham": [
      "berkas diperiksa: S067_pt_iki_karunia_indonesia.txt (berkas dataset tanpa baris Sumber, tidak dikutip); S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt; S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt; S067__r3_dok_lk_1_ocr.txt",
@@ -601,7 +632,8 @@
     ],
     "kontak_pengaduan": [
      "berkas diperiksa: S067_pt_iki_karunia_indonesia.txt (berkas dataset tanpa baris Sumber, tidak dikutip); S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt; S067__blog_kenali_produk_pinjaman_sebelum_mengajukan.txt; S067__r3_dok_lk_1_ocr.txt",
-     "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip"
+     "pola/grep: grep 'calon|pelanggan|biaya|bunga|Fatmawati|alamat|pemegang|sertifikat|ISO|AFPI|asosiasi|kontak|pengaduan' di berkas bersumber: bunga dan alamat Fatmawati hanya di berkas dataset tanpa baris Sumber, jadi tidak dikutip",
+     "putaran 6: tab.py buka https://www.pijar.com/ menampilkan halaman lander tanpa tautan (tidak ada data tambahan)"
     ]
    },
    "catatan": "Angka bunga efektif mulai 8% per tahun dan alamat Jl. RS Fatmawati Raya No. 16 hanya ada di berkas dataset yang tidak memuat baris 'Sumber:', jadi tidak bisa dikutip dengan url. Laporan keuangan 2024 memuat akta pendirian dan susunan pengurus; daftar pemegang saham tidak dikutip. Tercatat 16 karyawan tetap per 31 Des 2024 (tidak dipakai, isian rencana_sdm sudah ada). Putaran 2: laporan keuangan 2024 dibandingkan dengan isian laporan_keuangan; ditambah modal disetor penuh sebagai laporan_keuangan_lengkap. Tidak ada unduhan baru."
@@ -670,7 +702,8 @@
     "putusan_pengadilan": [
      "berkas diperiksa: X006__about_us.txt; X006__how_it_works.txt; X006__p2_newall_ojk.txt; X006_pt_assetku_mitra_bangsa.txt (dataset, tanpa baris Sumber)",
      "pola/grep: grep 'pemegang|modal|sertifikat|ISO|AFPI|asosiasi|akta|notaris|laporan keuangan' di berkas bersumber: tidak ada hasil relevan",
-     "cari.py putusan pailit (5 hasil): tidak ada putusan atas nama PT ini (query 'PT Assetku Mitra Bangsa putusan pailit')"
+     "cari.py putusan pailit (5 hasil): tidak ada putusan atas nama PT ini (query 'PT Assetku Mitra Bangsa putusan pailit')",
+     "diminta unduh manual #39 (Direktori Putusan MA, nama PT Assetku Mitra Bangsa persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
    "catatan": "Arsip about_us tahun 2019 dipakai untuk susunan pengurus, tanggal arsip 2019-10-17. Kartu jabatan dan bio tidak konsisten (bio Andre menyebut Komisaris dan juga Direktur Utama di perusahaan lain), jadi hanya kalimat bio yang dikutip. Putaran 2: daftar Wayback assetkita.com hanya 1 tangkapan yang sudah tersimpan; tidak ada unduhan baru. Dead end."
@@ -705,28 +738,34 @@
    "penelusuran": {
     "rencana_sdm": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT"
+     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
+     "putaran 6: tab.py buka https://www.samir.co.id/tentang-kami dan tautan laporan (Tentang Kami tersimpan, tanpa tahun berdiri, sertifikasi, atau rencana SDM)"
     ],
     "tahun_berdiri": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
      "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
-     "grep 'didirikan|berdiri' tidak menghasilkan tahun berdiri PT Sahabat Mikro Fintek"
+     "grep 'didirikan|berdiri' tidak menghasilkan tahun berdiri PT Sahabat Mikro Fintek",
+     "putaran 6: tab.py buka https://www.samir.co.id/tentang-kami dan tautan laporan (Tentang Kami tersimpan, tanpa tahun berdiri, sertifikasi, atau rencana SDM)"
     ],
     "pemegang_saham": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT"
+     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
+     "diminta unduh manual #43 (PDF laporan audit 2020 di arsip Wayback gagal diunduh)"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT"
+     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
+     "diminta unduh manual #43 (PDF laporan audit 2020 di arsip Wayback gagal diunduh)"
     ],
     "sertifikasi": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT"
+     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
+     "putaran 6: tab.py buka https://www.samir.co.id/tentang-kami dan tautan laporan (Tentang Kami tersimpan, tanpa tahun berdiri, sertifikasi, atau rencana SDM)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S029__awal_syaratketentuan.txt; S029__kebijakanprivasi.txt; S029__live_01.txt sampai live_09.txt; S029__live_pdf_01.txt, live_pdf_02.txt, live_pdf_03_ocr.txt; S029__tambahan_1.txt sampai tambahan_3.txt; S029__login_borrower_reset_password.txt",
-     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT"
+     "pola/grep: grep 'SDM|karyawan|rekrut|karir|lowongan|pegawai' (halaman karir hanya kalimat umum tentang karyawan, tanpa rencana rekrutmen); grep 'Akta|Notaris|didirikan|berdiri|pemegang saham|modal' tidak menghasilkan data PT",
+     "diminta unduh manual #43 (PDF laporan audit 2020 di arsip Wayback gagal diunduh)"
     ]
    },
    "catatan": "Syarat dan ketentuan (S029__awal_syaratketentuan.txt) memakai nama 'PT Sejahtera Sama Kita' yang dikenal dengan merek 'Samir'. Itu nama PT lain (menurut daftar Tempo, PT Sejahtera Sama Kita adalah SamaKita), sehingga kalimat itu tidak dikutip. Laporan audit 2025 memakai nama PT Sahabat Mikro Fintek dan dipakai untuk direksi. Putaran 2: unduhan lk_2020 gagal (kosong); lk_2022 dan lk_2023 hanya sampul dan daftar isi, tanpa angka atau pengurus. Tentang Kami 2020 dipakai untuk tkb90."
@@ -791,7 +830,8 @@
      "berkas diperiksa: G013_pt_perlu_fintech_indonesia.txt; G013__about_us.txt; G013__contact_us.txt; G013__faq.txt; G013__p2_newall.txt; G013__page_kebijakan_privacy.txt; G013__page_syarat_ketentuan.txt; G013__pembiayaan.txt",
      "pola/grep: grep 'AFPI|Asosiasi|ISO|sertifikat|direktur|komisaris|pemegang|akta|notaris' di semua berkas: hanya 'Sertifikat Keahlian Beternak' untuk peternak (bukan sertifikasi perusahaan); tidak ada pengurus atau akta",
      "cari.py putusan pailit (5 hasil): tidak ada putusan atas nama PT ini (query 'PT Perlu Fintech Indonesia putusan pailit'): TIDAK ADA HASIL",
-     "putaran 2: arsip.py ambil pembiayaan penawaran berjalan dan masa beternak 2021 (produk, tanpa pengurus atau akta)"
+     "putaran 2: arsip.py ambil pembiayaan penawaran berjalan dan masa beternak 2021 (produk, tanpa pengurus atau akta)",
+     "diminta unduh manual #41 (Direktori Putusan MA, nama PT Perlu Fintech Indonesia persis; pencarian MA memerlukan captcha, tidak diakses agen)"
     ]
    },
    "catatan": "Tahun berdiri 2017 (G013__about_us.txt) sudah ada di isian, tidak diubah. Tidak ada laporan keuangan atau akta yang tersimpan. Sertifikat Keahlian Beternak adalah syarat peternak, tidak dipakai sebagai sertifikasi perusahaan. Putaran 2: unduhan penawaran berjalan dan masa beternak 2021 (dua berkas baru): hanya daftar produk dan alamat yang sudah ada, tidak ada pengurus, akta, atau laporan keuangan. Dead end untuk isian tambahan."
@@ -818,7 +858,8 @@
    "penelusuran": {
     "modal_disetor_aktual": [
      "berkas diperiksa: S056__en_registration_type_borrower*.txt; S056__kebijakan_privasi.txt; S056__p2_dbs.txt; S056__p2_wb_20230528_biaya.txt; S056__p2_wb_20230528_profil.txt; S056__pinjaman_working_capital_loan.txt; S056__risiko_pendanaan.txt",
-     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi"
+     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi",
+     "diminta unduh manual #42 (kreditpro.id terblokir Error 522 saat dibuka tab.py; profil perusahaan, akta, pengurus)"
     ],
     "kinerja_penyaluran": [
      "berkas diperiksa: S056__en_registration_type_borrower*.txt; S056__kebijakan_privasi.txt; S056__p2_dbs.txt; S056__p2_wb_20230528_biaya.txt; S056__p2_wb_20230528_profil.txt; S056__pinjaman_working_capital_loan.txt; S056__risiko_pendanaan.txt",
@@ -826,7 +867,8 @@
     ],
     "sertifikasi": [
      "berkas diperiksa: S056__en_registration_type_borrower*.txt; S056__kebijakan_privasi.txt; S056__p2_dbs.txt; S056__p2_wb_20230528_biaya.txt; S056__p2_wb_20230528_profil.txt; S056__pinjaman_working_capital_loan.txt; S056__risiko_pendanaan.txt",
-     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi"
+     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi",
+     "diminta unduh manual #42 (kreditpro.id terblokir Error 522 saat dibuka tab.py; profil perusahaan, akta, pengurus)"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S056__en_registration_type_borrower*.txt; S056__kebijakan_privasi.txt; S056__p2_dbs.txt; S056__p2_wb_20230528_biaya.txt; S056__p2_wb_20230528_profil.txt; S056__pinjaman_working_capital_loan.txt; S056__risiko_pendanaan.txt",
@@ -834,7 +876,8 @@
     ],
     "akta_pendirian": [
      "berkas diperiksa: S056__en_registration_type_borrower*.txt; S056__kebijakan_privasi.txt; S056__p2_dbs.txt; S056__p2_wb_20230528_biaya.txt; S056__p2_wb_20230528_profil.txt; S056__pinjaman_working_capital_loan.txt; S056__risiko_pendanaan.txt",
-     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi"
+     "pola/grep: grep 'Komisaris|Direktur|Notaris|Akta|didirikan|berdiri|ISO|AFPI|sertifikasi|Tahun 20' di berkas bersumber: profil perusahaan arsip 2023-05-28 tidak memuat pengurus, akta, atau sertifikasi",
+     "diminta unduh manual #42 (kreditpro.id terblokir Error 522 saat dibuka tab.py; profil perusahaan, akta, pengurus)"
     ]
    },
    "catatan": "Kalimat 'Berdiri sejak 2017' di siaran pers DBS merujuk ke DigiAsia Bios, perusahaan lain, sehingga ditolak dan tidak dipakai untuk tahun_berdiri. Dokumen KEP-130/D.05/2019 tercantum di kebijakan privasi, tetapi tanggal dan nomor sudah ada di isian izin_usaha. Putaran 2: arsip about 2018 menyebut 'PT Tri Digital Finance Indonesia', ejaan berbeda dari PT Tri Digi Fin; tidak dikutip. Tidak ada akta atau sertifikasi di arsip."
@@ -870,15 +913,18 @@
     ],
     "sertifikasi": [
      "berkas diperiksa: S006__p2_about.txt; S006__p2_afpi_beranda.txt; S006__p2_beranda.txt; S006__p2_prosedur_pengaduan.txt; S006__p2_syarat_pdf.txt; S006__p2_uji_f99b1378.txt; S006__p2_uji_fa5b2d89.txt",
-     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini"
+     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini",
+     "putaran 6: tab.py buka https://www.ovofinansial.com/about (tautan Tentang Kami dan Kontak saja; tanpa akta, sertifikasi, atau keanggotaan)"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S006__p2_about.txt; S006__p2_afpi_beranda.txt; S006__p2_beranda.txt; S006__p2_prosedur_pengaduan.txt; S006__p2_syarat_pdf.txt; S006__p2_uji_f99b1378.txt; S006__p2_uji_fa5b2d89.txt",
-     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini"
+     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini",
+     "putaran 6: tab.py buka https://www.ovofinansial.com/about (tautan Tentang Kami dan Kontak saja; tanpa akta, sertifikasi, atau keanggotaan)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S006__p2_about.txt; S006__p2_afpi_beranda.txt; S006__p2_beranda.txt; S006__p2_prosedur_pengaduan.txt; S006__p2_syarat_pdf.txt; S006__p2_uji_f99b1378.txt; S006__p2_uji_fa5b2d89.txt",
-     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini"
+     "pola/grep: grep 'ISO|sertifikasi|AFPI|didirikan|berdiri|Tahun 20|modal|akta|notaris' di berkas bersumber: 'Sejak Berdiri' di beranda merujuk ke total pinjaman, bukan tahun berdiri; halaman AFPI menampilkan informasi pemeliharaan situs, bukan keanggotaan PT ini",
+     "putaran 6: tab.py buka https://www.ovofinansial.com/about (tautan Tentang Kami dan Kontak saja; tanpa akta, sertifikasi, atau keanggotaan)"
     ]
    },
    "catatan": "Nama badan hukum di halaman about adalah PT Indonusa Bara Sejahtera ('IBS') dengan izin KEP-19/D.05/2020 (sudah ada di isian). Halaman AFPI yang tersimpan sedang dalam pemeliharaan, tidak dipakai untuk keanggotaan. Pemegang saham sudah ada di isian, tidak diubah. Putaran 2: FAQ pdf OVO 2024 menyebut 'Taralite' sebagai perusahaan pembiayaan, nama berbeda dari PT Indonusa Bara Sejahtera; tidak dikutip."
@@ -903,13 +949,15 @@
     "wilayah": [
      "berkas diperiksa: S034_pt_trust_teknologi_finansial.txt (dataset, tanpa baris Sumber); S034__live_01.txt sampai live_09.txt; S034__live_pdf_*.txt (laporan keuangan 2025); S034__tambahan_1.txt; S034__tambahan_2.txt (arsip 2016)",
      "pola/grep: grep 'seluruh Indonesia|se-Indonesia|wilayah|provinsi|kota' di berkas Danaku: satu-satunya hasil 'berbagai wilayah di Indonesia' menyangkut jaringan BPR milik PT Artha Nusa Sembada (pemegang saham), bukan jangkauan layanan Danaku; tidak dikutip",
-     "putaran 2: arsip.py ambil riplay_pdf 2025 (contoh tenor dan syarat WNI, tanpa wilayah)"
+     "putaran 2: arsip.py ambil riplay_pdf 2025 (contoh tenor dan syarat WNI, tanpa wilayah)",
+     "putaran 6: tab.py buka https://danaku.id/tentang, tautan Tim Pengurus, Pemegang Saham, Izin & Regulasi (tersimpan; tanpa wilayah layanan atau akta pendirian)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S034_pt_trust_teknologi_finansial.txt (dataset, tanpa baris Sumber); S034__live_01.txt sampai live_09.txt; S034__live_pdf_*.txt (laporan keuangan 2025); S034__tambahan_1.txt; S034__tambahan_2.txt (arsip 2016)",
      "pola/grep: grep 'seluruh Indonesia|se-Indonesia|wilayah|provinsi|kota' di berkas Danaku: satu-satunya hasil 'berbagai wilayah di Indonesia' menyangkut jaringan BPR milik PT Artha Nusa Sembada (pemegang saham), bukan jangkauan layanan Danaku; tidak dikutip",
      "grep 'Akta|Notaris|didirikan' pada berkas Danaku tidak menghasilkan akta pendirian PT Trust Teknologi Finansial; laporan keuangan 2025 tidak dicari lebih jauh",
-     "putaran 2: arsip.py ambil riplay_pdf 2025 (contoh tenor dan syarat WNI, tanpa wilayah)"
+     "putaran 2: arsip.py ambil riplay_pdf 2025 (contoh tenor dan syarat WNI, tanpa wilayah)",
+     "putaran 6: tab.py buka https://danaku.id/tentang, tautan Tim Pengurus, Pemegang Saham, Izin & Regulasi (tersimpan; tanpa wilayah layanan atau akta pendirian)"
     ]
    },
    "catatan": "Halaman tentang menampilkan pengurus sebagai nama depan saja, jadi kutipan direksi hanya memuat nama depan. Pemegang saham (PT Arthatama Nusa Sejahtera 99,3%) sudah ada di isian. Kalimat jangkauan BPR bukan milik Danaku. Putaran 2: RIPLAY Danaku 2025 hanya memuat contoh tenor 100 hari dan syarat WNI, tanpa wilayah layanan; wilayah tetap kosong."
@@ -926,15 +974,19 @@
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S073__live_01.txt sampai live_07.txt; S073__live_pdf_01_ocr.txt sampai live_pdf_06_ocr.txt (laporan keuangan 2020-2025); S073__tambahan_1.txt sampai tambahan_3.txt",
      "pola/grep: 'asosiasi|AFPI|ISO|sertifikat' hanya menghasilkan 'Bersertifikat ISO' (sudah ada di isian sertifikasi)",
-     "putaran 2: arsip.py daftar pinjamango.co.id (0 tangkapan); ambil.py syarat-ketentuan dan faq (halaman error, tidak dipakai); cari.py akta (hasil bing umum)"
+     "putaran 2: arsip.py daftar pinjamango.co.id (0 tangkapan); ambil.py syarat-ketentuan dan faq (halaman error, tidak dipakai); cari.py akta (hasil bing umum)",
+     "putaran 4: WebSearch 'PinjamanGo PT Dana Pinjaman Inklusif akta pendirian laporan keuangan' (tidak ada akta); direktori OJK Agustus 2026 diunduh (tidak memuat akta atau keanggotaan)",
+     "putaran 6: tab.py buka https://www.pinjamango.co.id/about/ dan tautan laporan keuangan 2020-2025 (Tentang Kami tersimpan; tanpa akta atau keanggotaan asosiasi)"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S073__live_05.txt (halaman about), S073__live_pdf_01_ocr.txt sampai live_pdf_06_ocr.txt, S073__tambahan_1.txt",
      "pola/grep: 'Akta|Notaris|didirikan|berdiri' tidak menghasilkan akta pendirian PT Dana Pinjaman Inklusif",
-     "putaran 2: arsip.py daftar pinjamango.co.id (0 tangkapan); ambil.py syarat-ketentuan dan faq (halaman error, tidak dipakai); cari.py akta (hasil bing umum)"
+     "putaran 2: arsip.py daftar pinjamango.co.id (0 tangkapan); ambil.py syarat-ketentuan dan faq (halaman error, tidak dipakai); cari.py akta (hasil bing umum)",
+     "putaran 4: WebSearch 'PinjamanGo PT Dana Pinjaman Inklusif akta pendirian laporan keuangan' (tidak ada akta); direktori OJK Agustus 2026 diunduh (tidak memuat akta atau keanggotaan)",
+     "putaran 6: tab.py buka https://www.pinjamango.co.id/about/ dan tautan laporan keuangan 2020-2025 (Tentang Kami tersimpan; tanpa akta atau keanggotaan asosiasi)"
     ]
    },
-   "catatan": "Direksi dan pemegang saham PinjamanGo sudah ada di isian (direksi_komisaris, pemegang_saham), tidak diubah. Halaman about memuat catatan '(dalam proses perubahan pengurus di OJK)' pada Direktur Utama; catatan itu tidak diubah. Putaran 2: daftar Wayback pinjamango.co.id: 0 tangkapan. Unduhan syarat-ketentuan dan faq menghasilkan halaman error XML (S073__p2_syarat_ketentuan.txt, S073__p2_faq.txt), tidak dikutip. Dead end."
+   "catatan": "Direksi dan pemegang saham PinjamanGo sudah ada di isian (direksi_komisaris, pemegang_saham), tidak diubah. Halaman about memuat catatan '(dalam proses perubahan pengurus di OJK)' pada Direktur Utama; catatan itu tidak diubah. Putaran 2: daftar Wayback pinjamango.co.id: 0 tangkapan. Unduhan syarat-ketentuan dan faq menghasilkan halaman error XML (S073__p2_syarat_ketentuan.txt, S073__p2_faq.txt), tidak dikutip. Dead end. Putaran 4: Direktori LPBBTI Agustus 2026 (ojk.go.id, S073__p2_direktori_lpbbti_agustus_2026.txt) memuat PT Dana Pinjaman Inklusif PinjamanGo, tetapi hanya memuat data izin; tidak mengisi akta atau keanggotaan."
   }
  ]
 }

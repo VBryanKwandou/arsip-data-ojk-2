@@ -38,175 +38,175 @@
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "segmen": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "calon_pelanggan_awal": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "produk": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "layanan": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "wilayah": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "pendapatan": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "biaya": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "tenor_dan_plafon": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "rencana_gagal_bayar": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "rencana_data": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "rencana_sdm": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "tahun_berdiri": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "pemegang_saham": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "kinerja_penyaluran": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "tkb90": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "sertifikasi": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "mitra_kerja_sama": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "kontak_pengaduan": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "laporan_keuangan": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "direksi_komisaris": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "akta_pendirian": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ],
     "putusan_pengadilan": [
      "berkas diperiksa: X042__p2_companyhouse.txt, X042__p2_ojk_15des2020.txt, X042__p2_wb_20200729_wb_beranda.txt",
      "https://web.archive.org/web/20200729191839/http://telefin.co.id:80/ (redirect ke login, tidak ada isi)",
      "periksa.py grep X042 'telefin|PT |Akta|Notaris|AHU|Direktur|Komisaris|pemegang|modal|karyawan|Jakarta|alamat|layanan|produk|pinjam|tenor|bunga|biaya|denda' (tidak ada profil bisnis)",
      "cari: \"PT Solusi Finansial Inklusif Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://telefin.co.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #28"
     ]
    },
    "catatan": "Sumber terbatas: companyhouse (pihak ketiga, hanya alamat dan status), direktori OJK 15 Des 2020 tanpa profil, arsip Wayback 2020 hanya halaman login. Tidak ada isi yang bisa dikutip."
@@ -247,168 +247,168 @@
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "calon_pelanggan_awal": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "produk": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "layanan": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "wilayah": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "pendapatan": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "biaya": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "tenor_dan_plafon": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "rencana_gagal_bayar": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "rencana_data": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "rencana_sdm": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "tahun_berdiri": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "pemegang_saham": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "kinerja_penyaluran": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "tkb90": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "sertifikasi": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "mitra_kerja_sama": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "kontak_pengaduan": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "laporan_keuangan": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "direksi_komisaris": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "akta_pendirian": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ],
     "putusan_pengadilan": [
      "berkas diperiksa: X041__p2_ch_profil.txt, X041__p2_jobstreet_profil.txt, X041__p2_newall_ojk.txt",
      "periksa.py grep X041 'Direktur|Komisaris|Akta|Jakarta|pinjam|produk|layanan|biaya|wilayah' (tidak ada profil bisnis)",
      "https://web.archive.org/web/20210921114010/https://www.sakuceria.id/ (daftar arsip, tidak tersimpan sebagai berkas)",
      "cari: \"PT Solusi Bijak Indonesia\" putusan pailit (TIDAK ADA HASIL)",
-     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED)"
+     "putaran 2: ambil https://sakuceria.id/ gagal (ERR_NAME_NOT_RESOLVED); diminta unduh manual #29"
     ]
    },
    "catatan": "Sumber terbatas: companyhouse, jobstreet (profil pencari kerja), newall (direktori pihak ketiga). Tidak ada profil bisnis, direksi, atau wilayah yang bisa dikutip."
@@ -865,7 +865,15 @@
   {
    "kode": "G007",
    "nama_pt": "PT Ringan Teknologi Indonesia",
-   "fakta": {},
+   "fakta": {
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Pengumuman OJK (halaman resmi ojk.go.id, diunduh 22 Des 2026) menyatakan izin usaha PT Ringan Teknologi Indonesia dicabut melalui KEP-17/D.06/2025 tanggal 24 April 2025, dan perusahaan dilarang melakukan kegiatan usaha LPBBTI.",
+     "kutipan": "Otoritas Jasa Keuangan melalui Keputusan Anggota Dewan Komisioner Otoritas Jasa Keuangan nomor KEP-17/D.06/2025 tanggal 24 April 2025 telah mencabut izin usaha",
+     "berkas": "G007__p2_r3_ojk_pages.txt",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Ringan-Teknologi-Indonesia.aspx",
+     "jenis_sumber": "dokumen_resmi_ojk"
+    }
+   },
    "masih_kosong": [
     "modal_disetor_aktual",
     "kinerja_penyaluran",
@@ -964,22 +972,22 @@
     "modal_disetor_aktual": [
      "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
      "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
-     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal"
     ],
     "kinerja_penyaluran": [
      "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
      "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
-     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
      "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
-     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
      "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
-     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal"
+     "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal"
     ]
    },
    "catatan": "Isian inti pendapatan diambil dari halaman Tentang Kami resmi (laba rugi 2025). Direksi tercantum di halaman yang sama. Akta pendirian tidak ditemukan di berkas."
@@ -1001,37 +1009,37 @@
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "laporan_keuangan": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "direksi_komisaris": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "akta_pendirian": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ],
     "putusan_pengadilan": [
      "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
      "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
      "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
-     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT)"
+     "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27"
     ]
    },
    "catatan": "Sumber arsip about, career, FAQ, kebijakan privasi, pinjaman, syarat, dan companyhouse. Pencarian putusan pailit mengembalikan halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan yang tersimpan sebagai berkas."
@@ -1057,17 +1065,17 @@
     "modal_disetor_aktual": [
      "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
      "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
-     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi; LK audit lengkap diminta unduh manual #30"
     ],
     "sertifikasi": [
      "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
      "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
-     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi; LK audit lengkap diminta unduh manual #30"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S044__live_01.txt sampai S044__live_09.txt, S044__pendanaan.txt, S044__privacy_policy.txt",
      "periksa.py grep S044 'ISO|sertifikasi|Akta|Notaris|Direktur|Komisaris' (sertifikasi tidak ditemukan)",
-     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi"
+     "putaran 2: pohondana.id/laporan-keuangan (4062 karakter) dan /faq (4693 karakter) tersimpan, tidak memuat akta, modal, atau sertifikasi; LK audit lengkap diminta unduh manual #30"
     ]
    },
    "catatan": "Isian inti sudah lengkap. Nama direksi diambil dari halaman About resmi pohondana.id."

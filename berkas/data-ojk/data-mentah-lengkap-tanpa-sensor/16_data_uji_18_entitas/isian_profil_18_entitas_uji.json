@@ -1,5 +1,5 @@
 {
- "disusun": "2026-12-22",
+ "disusun": "2026-12-23",
  "keterangan": "18 entitas uji (S001-S010 sukses, G001-G008 gagal), diambil dari isian_profil_120.json",
  "entitas": [
   {
@@ -120,6 +120,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman Profil Direksi dan Komisaris situs resmi cashcepat.id/director (tanpa tanggal data): INDRA JOSEPHA dengan keterangan 'KOMISARIS DAN PEMEGANG SAHAM', ARIBOWO 'DIREKSI', MAOLANA HAKIM 'DIREKSI', LILI DARMAWAN 'PEMEGANG SAHAM'.",
+     "kutipan": "INDRA JOSEPHA KOMISARIS DAN PEMEGANG SAHAM ... ARIBOWO DIREKSI ... MAOLANA HAKIM DIREKSI",
+     "url": "https://cashcepat.id/director",
+     "berkas": "sumber_halaman/S001__p2_direksi_komisaris_tab.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html (tab Chrome agen P4_9))) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S001__p2_direksi_komisaris_tab.txt",
+     "sha256_txt": "0e3d60ae585b01d9e736dc80b1445e62dadf5a0efa532895dc22d54a3226d6c1",
+     "bukti_pdf": "bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S001/S001__p2_direksi_komisaris_tab.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S001/S001__p2_direksi_komisaris_tab__teks.pdf"
     },
     "deskripsi_singkat": {
      "isi": "PT Artha Permata Makmur (CASHCEPAT) adalah badan hukum yang didirikan berdasarkan hukum Republik Indonesia dan diawasi OJK.",
@@ -375,9 +389,13 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 14,
      "daftar_berkas": [
       "S001__live_01.txt",
+      "S001__p2_direksi_komisaris_tab.txt",
+      "S001__p2_faq_tab.txt",
+      "S001__p2_hubungi_kami_tab.txt",
+      "S001__p2_produk_tab2.txt",
       "S001__p2_uji_03d1c4e8.txt",
       "S001__p2_uji_127c3e72.txt",
       "S001__p2_uji_906d2f8c.txt",
@@ -392,13 +410,13 @@
       "S001__live_01.txt (beranda, direksi dan komisaris): nama direksi tidak tampil sebagai teks pada berkas",
       "S001__p2_uji_127c3e72.txt (Jobstreet): tidak memuat angka karyawan",
       "S001__privacypolicy.txt, S001__page_privacypolicy_html.txt (kebijakan privasi): tidak memuat data kepemilikan atau tahun berdiri",
-      "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+      "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
       "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
       "periksa.py grep S001 'karyawan|direksi|komisaris|direktur' pada 10 berkas sumber entitas: tidak ada baris yang memuat rencana_sdm"
      ]
     }
    },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_9: Tidak ada LK, akta, atau daftar direksi di berkas sumber. Halaman Jobstreet dan Play Store adalah pihak ketiga, dan halaman Direksi dan Komisaris di situs (live_01) tidak memuat nama. Tidak ada isian yang dikutip. | 3_8: Halaman aplikasi Play Store dan App Store dipakai sebagai toko_aplikasi. Tidak ada laporan keuangan tersimpan untuk entitas ini. Rencana SDM tidak tercantum sebagai teks. | 1_pulih: R4_7: Tidak ada laporan keuangan di berkas. | R4_9: Situs live memuat tautan 'Direksi dan Komisaris', 'RIPLAY', 'Prosedur Pengembalian Dana Lebih (Refund)' tetapi teksnya tidak ada di berkas. Daftar Pemberi Dana/Penerima Dana dan penagihan dari bagian pengungkapan situs."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_9: Direksi dari halaman director situs resmi (tab Chrome, tanpa tanggal; labelnya tampil di bawah nama, dikutip apa adanya). Halaman Jobstreet dan Play Store adalah pihak ketiga dan tidak dipakai. Akta dan LK tidak ditemukan; halaman tentang kami situs (about) mengembalikan nginx 404. | 3_8: Halaman aplikasi Play Store dan App Store dipakai sebagai toko_aplikasi. Tidak ada laporan keuangan tersimpan untuk entitas ini. Rencana SDM tidak tercantum sebagai teks. | 1_pulih: R4_7: Tidak ada laporan keuangan di berkas. | R4_9: Situs live memuat tautan 'Direksi dan Komisaris', 'RIPLAY', 'Prosedur Pengembalian Dana Lebih (Refund)' tetapi teksnya tidak ada di berkas. Daftar Pemberi Dana/Penerima Dana dan penagihan dari bagian pengungkapan situs."
   },
   {
    "kode": "S002",
@@ -850,7 +868,8 @@
       "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
       "putaran 3: arsip.py ambil S002 LK 2023 (gagal: berkas kosong)",
       "putaran 3: arsip.py ambil S002 financial-report 2021 (halaman daftar, tanpa angka)",
-      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)"
+      "putaran 3: arsip.py daftar restock.id (18 tangkapan; LK 2022 dan 2023 sudah diperiksa)",
+      "putaran 6: diminta unduh manual #6 (restock.id/report/financial: unduhan PDF laporan keuangan 2023 gagal)"
      ]
     }
    },
@@ -1261,6 +1280,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S004/S004__margin_biaya.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S004/S004__margin_biaya__teks.pdf"
+    },
+    "alamat_kantor": {
+     "isi": "Halaman Kontak Kami Duha Syariah (arsip Wayback 22 Des 2018) mencantumkan alamat di SCBD, Jl. Jend. Sudirman Kav. 52-53, Jakarta.",
+     "kutipan": "Office 8 Lt.31 SCBD Lot 28 Jl. Jend.Sudirman Kav.52-53",
+     "url": "https://web.archive.org/web/20181222151542/http://www.duhasyariah.com:80/kontak-kami",
+     "berkas": "sumber_halaman/S004__p2_wb_20181222_kontak_2018.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "situs_resmi",
+     "bukti_txt": "sumber_halaman/S004__p2_wb_20181222_kontak_2018.txt",
+     "sha256_txt": "c134569fe5cf6bf353672bdf6ff9959c186bfbe3e2dcdeea0dfcd7217a1397dc",
+     "bukti_pdf": "bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S004/S004__p2_wb_20181222_kontak_2018__teks.pdf"
     },
     "produk": {
      "isi": "Berita Republika: Duha Syariah tidak memberikan pinjaman tunai. Jenis pembiayaan yang ditawarkan adalah pembiayaan multiguna untuk pembelian barang atau jasa, pembiayaan perjalanan umroh-wisata halal, dan pembiayaan produktif.",
@@ -1678,6 +1711,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S005/S005__live_03.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__live_03__teks.pdf"
     },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun 2024 yang dipaparkan pada RUPST: laba bersih Rp13,97 miliar, naik 22 persen dari Rp11,39 miliar (media Suara, 17 Juni 2025).",
+     "kutipan": "Dalam laporan keuangan yang dipaparkan pada RUPST, Easycash membukukan laba bersih sebesar Rp 13,97 miliar, naik 22 persen dari laba tahun sebelumnya yang tercatat Rp11,39 miliar",
+     "url": "https://www.suara.com/bisnis/2025/06/17/182308/pindar-easycash-raih-laba-bersih-rp-1392-miliar-pada-2024",
+     "berkas": "sumber_halaman/S005__p2_laba_2024_suara.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "media",
+     "bukti_txt": "sumber_halaman/S005__p2_laba_2024_suara.txt",
+     "sha256_txt": "b5e30dcdd625635f492412c655f42be04f547c45fca426faa6cc9c5ef0ac4b6b",
+     "bukti_pdf": "bukti_pdf/S005/S005__p2_laba_2024_suara.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S005/S005__p2_laba_2024_suara.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S005/S005__p2_laba_2024_suara__teks.pdf"
+    },
     "produk": {
      "isi": "Halaman borrow Easycash menawarkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta; simulator menampilkan lama pinjaman 3 bulan (di atas 90 hari) sampai 12 bulan.",
      "kutipan": "Dapatkan pinjaman tanpa agunan dengan limit fleksibel hingga Rp100 juta. ... Lama Pinjaman 3 Bulan 3 Bulan (> 90 hari) 12 Bulan",
@@ -1976,7 +2023,7 @@
      ]
     }
    },
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_5: Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology. | 3_7: Easycash (PT Indonesia Fintopia Technology) tidak memiliki laporan keuangan dan RIPLAY yang tersimpan sebagai txt maupun PDF pada entitas ini. Angka TKB90 97,86% diambil dari beranda; halaman lain di sumber juga menampilkan angka yang sama. | 2_7: Kutipan lama dari r3_lk_1 dan r3_hal_4 (RIPLAY 2024, biaya admin 10%) tidak ada di sumber_halaman, jadi tidak dipakai. Biaya Easycash yang tercantum di RIPLAY lama tidak bisa diverifikasi dari berkas tersimpan. | 1_pulih: R4_6: Tidak ada laporan keuangan berisi teks di sumber (r3_lk_1/2 adalah RIPLAY, bukan laporan keuangan; r3_hal_2 hanya daftar tautan). Slogan '9 Tahun Melangkah' bukan tanggal pendirian PT. Nama mitra tidak disebut. | R3_2: Play Store: tidak ada id di arsip homepage. Jenis pendanaan dicatat konsumen dari RIPLAY."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_5: Entitas sukses dengan dokumen 2025 dari situs resmi (halaman penghargaan). Halaman financial-report arsip 2023 menyebut LK audit 2020 dan 2021 dalam bentuk PDF, tetapi PDF-nya tidak tersimpan dan tidak ditemukan lewat pencarian. Nama PT di semua berkas sama: PT Indonesia Fintopia Technology. Laporan keuangan 2024 dari media (bukan LK audit publikasi); LK 2020/2021 PDF tidak ditemukan. | 3_7: Easycash (PT Indonesia Fintopia Technology) tidak memiliki laporan keuangan dan RIPLAY yang tersimpan sebagai txt maupun PDF pada entitas ini. Angka TKB90 97,86% diambil dari beranda; halaman lain di sumber juga menampilkan angka yang sama. | 2_7: Kutipan lama dari r3_lk_1 dan r3_hal_4 (RIPLAY 2024, biaya admin 10%) tidak ada di sumber_halaman, jadi tidak dipakai. Biaya Easycash yang tercantum di RIPLAY lama tidak bisa diverifikasi dari berkas tersimpan. | 1_pulih: R4_6: Tidak ada laporan keuangan berisi teks di sumber (r3_lk_1/2 adalah RIPLAY, bukan laporan keuangan; r3_hal_2 hanya daftar tautan). Slogan '9 Tahun Melangkah' bukan tanggal pendirian PT. Nama mitra tidak disebut. | R3_2: Play Store: tidak ada id di arsip homepage. Jenis pendanaan dicatat konsumen dari RIPLAY."
   },
   {
    "kode": "S006",
@@ -4087,7 +4134,8 @@
       "berkas diperiksa: S010__live_01.txt sampai live_14.txt (halaman situs), S010__live_pdf_01.txt (LK 2025, OCR dan non-OCR), S010__live_pdf_02.txt (LK 2024), S010__r3_dok_tahunan_1.txt, S010__r3_dok_tahunan_2.txt",
       "grep 'Pendapatan' di live_01..14 dan LK: tidak ada ringkasan pendapatan perusahaan (model pendapatan) yang dapat dikutip",
       "grep 'pendapatan (dari|layanan|platform)|jumlah pendapatan|total pendapatan|biaya layanan': hanya 'Pendapatan dari investasi' dan 'Pendapatan bunga' pada LK tanpa rincian kolom yang jelas (tata letak pdf terpecah), tidak dipakai",
-      "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas"
+      "pendapatan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+      "putaran 6: ambil.py danamas.co.id/assets1/pdf/Pernyataan%20Keuangan%202023.pdf gagal (tidak ada berkas tersimpan); diminta unduh manual #22"
      ]
     }
    },
@@ -4903,7 +4951,7 @@
    },
    "masih_kosong": [],
    "penelusuran_isian_kosong": {},
-   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_7: Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong. | 3_8: Izin dicabut OJK 2023 (status_ojk). Arsip situs yang tersimpan sampai 2023-05. Halaman annualreport2020 berisi informasi produk, bukan laporan keuangan. Email pengaduan pada arsip tersamarkan sehingga tidak dikutip."
+   "catatan": "1_uji: fakta riset entitas uji 1-5 Des 2026; sumber diunduh ulang 2026-12-19 | 4_7: Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong. Diminta unduh manual #12 (Direktori Putusan MA, PT Danafix Online Indonesia, diblokir captcha) dan #13 (indeks putusan setpp, butuh JavaScript). | 3_8: Izin dicabut OJK 2023 (status_ojk). Arsip situs yang tersimpan sampai 2023-05. Halaman annualreport2020 berisi informasi produk, bukan laporan keuangan. Email pengaduan pada arsip tersamarkan sehingga tidak dikutip."
   },
   {
    "kode": "G003",
@@ -6576,6 +6624,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G007/G007__p2_uji_be0f38a0.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G007/G007__p2_uji_be0f38a0__teks.pdf"
+    },
+    "riwayat_perusahaan_lengkap": {
+     "isi": "Pengumuman OJK (halaman resmi ojk.go.id, diunduh 22 Des 2026) menyatakan izin usaha PT Ringan Teknologi Indonesia dicabut melalui KEP-17/D.06/2025 tanggal 24 April 2025, dan perusahaan dilarang melakukan kegiatan usaha LPBBTI.",
+     "kutipan": "Otoritas Jasa Keuangan melalui Keputusan Anggota Dewan Komisioner Otoritas Jasa Keuangan nomor KEP-17/D.06/2025 tanggal 24 April 2025 telah mencabut izin usaha",
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/pengumuman/Pages/OJK-Cabut-Izin-Usaha-Penyelenggara-LPBBTI-PT-Ringan-Teknologi-Indonesia.aspx",
+     "berkas": "sumber_halaman/G007__p2_r3_ojk_pages.txt",
+     "asal": "halaman diakses langsung (2026-12-22 (html); bahan mentah: mentah/) - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "dokumen_resmi_ojk",
+     "bukti_txt": "sumber_halaman/G007__p2_r3_ojk_pages.txt",
+     "sha256_txt": "9a18dfeef0322bbe4f1a2061d7ac8492005924377202ec9b2b4c1a9c55662437",
+     "bukti_pdf": "bukti_pdf/G007/G007__p2_r3_ojk_pages.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G007/G007__p2_r3_ojk_pages.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G007/G007__p2_r3_ojk_pages__teks.pdf"
     },
     "segmen": {
      "isi": "Segmen konsumtif (pinjaman tunai tanpa agunan) sebagai lini utama; sempat berniat merambah segmen produktif UMKM lewat RinganKTA (diumumkan September 2021, menurut media).",

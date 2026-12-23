@@ -86,3 +86,25 @@ Layar laptop sedang dipakai presentasi di depan penguji. Aturan berikut wajib:
 1. Brave Search membatasi permintaan (HTTP 429) karena banyak agen mencari bersamaan. `cari.py` sekarang hanya memakai Brave lewat curl, dengan antrean bersama (jarak 3 detik) dan istirahat bersama 5 menit setelah 429. Bing dan DuckDuckGo tidak dipakai karena hasil Bing acak.
 2. Untuk MENEMUKAN URL, pakai alat WebSearch bawaan agen (mode standard). Hasil WebSearch bukan sumber. Setiap fakta tetap harus dikutip dari berkas yang diunduh dengan `ambil.py`, `tab.py`, atau `arsip.py`, supaya ada txt dan PDF offline.
 3. Laptop sedang dipakai presentasi. Semua proses agen berjalan dengan prioritas di bawah normal. Batasnya: paling banyak 2 Chrome `ambil.py` bersamaan dan paling banyak 2 Chrome `tab.py` hidup bersamaan. Tab yang menganggur lebih dari 5 menit ditutup otomatis. Tutup tab-mu bila sudah selesai.
+
+## Pembaruan 22 Desember 2026, 22.30: tab mandiri per agen di satu Chrome bersama (desktop 2)
+
+1. `tab.py` sekarang memakai SATU Chrome bersama di desktop tersembunyi `AgenDesktop2`. Setiap `AGEN_ID` mendapat konteks browser sendiri (cookie, cache, dan riwayat terpisah) berisi satu tab miliknya. `tab.py` hanya mengendalikan tab milik `AGEN_ID` pemanggil, jadi tab-mu tidak bisa dibuka, diketik, atau ditimpa agen lain, dan kamu juga tidak menyentuh tab agen lain. Jangan memakai `AGEN_ID` agen lain.
+2. Diuji 22.23: dua agen paralel, tiap agen di tabnya sendiri; 0 jendela baru di layar pengguna dan 0 perpindahan fokus. Cetakan PDF halaman (`simpan`) berisi lapisan teks.
+3. Perintah: `buka`, `teks`, `tautan`, `klik`, `ketik`, `kembali`, `gulir`, `simpan`, `status`, `tutup`. Bila klik membuka tab baru, tab baru itu menggantikan tab lamamu (tetap satu tab).
+4. Paling banyak 3 tab agen hidup bersamaan (sisa RAM laptop sekitar 1 GB). Tab yang menganggur lebih dari 5 menit dilepas otomatis; perintah berikutnya membuka tab baru milikmu di URL terakhirmu. Bila semua tab sedang bekerja, perintahmu menunggu giliran (tercetak "[menunggu giliran tab ...]").
+5. `ambil.py` (curl dulu, Chrome hanya bila perlu) sekarang paling banyak 1 Chrome sekaligus.
+6. Selesai bekerja: jalankan `AGEN_ID=P4_<n> python -I alat_agen/tab.py tutup`.
+
+## Pembaruan 22 Desember 2026, 22.45: minta bantuan unduh manual (browser fisik pengguna)
+
+Halaman yang tidak bisa diambil `ambil.py`, `tab.py`, atau `arsip.py` (captcha atau "Saya bukan robot", "Akses Ditolak", pemeriksaan keamanan, butuh JavaScript berat, unduhan PDF gagal) JANGAN ditinggalkan. Catat permintaan unduh manual:
+
+    AGEN_ID=P4_<n> python -I alat_agen/minta_manual.py tambah <KODE> <URL> "<alasan>" "<yang dicari>"
+
+Contoh: `AGEN_ID=P4_14 python -I alat_agen/minta_manual.py tambah S043 https://klika2c.co.id/laporan-keuangan "diblokir pemeriksaan keamanan" "laporan keuangan publikasi 2024 dan 2025"`.
+
+1. URL harus halaman yang paling dekat dengan dokumennya (halaman laporan keuangan, halaman manajemen, halaman pencarian putusan dengan nama PT), bukan beranda umum. Untuk Direktori Putusan MA, pakai URL pencarian dengan nama PT persis, dan tulis nama PT serta jenis perkara di "yang dicari".
+2. Paling banyak 6 permintaan menunggu per entitas. Permintaan ganda (KODE + URL sama) ditolak otomatis.
+3. Pengguna membuka `unduhan_manual/DAFTAR_PERMINTAAN.html`, mengunduh dengan browser fisik (manusia boleh mencentang "Saya bukan robot"), lalu `serap_manual.py` menyerapnya menjadi `sumber_halaman/<KODE>__manual_<label>_<no>.txt` + berkas asli di `mentah/<KODE>/`. PDF bukti dibuat pipeline. Hasilnya juga terbit di github.io (tab "Permintaan unduh manual").
+4. Cek status permintaanmu: `AGEN_ID=P4_<n> python -I alat_agen/minta_manual.py daftar`. Kutip fakta HANYA dari berkas `__manual_` yang sudah ada di `sumber_halaman` (status "selesai"), dengan aturan kutipan yang sama. Sebelum itu, isian tetap kosong dan permintaan dicatat di `penelusuran` ("diminta unduh manual #<no>").

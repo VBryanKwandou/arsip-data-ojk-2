@@ -72,16 +72,6 @@
    "jumlah_entitas": 3
   },
   {
-   "kata": "September",
-   "jumlah": 3,
-   "entitas": [
-    "ENT-015",
-    "ENT-049",
-    "ENT-114"
-   ],
-   "jumlah_entitas": 3
-  },
-  {
    "kata": "Perlindungan",
    "jumlah": 3,
    "entitas": [
@@ -518,6 +508,15 @@
    "entitas": [
     "ENT-026",
     "ENT-033"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
+   "kata": "Umum",
+   "jumlah": 2,
+   "entitas": [
+    "ENT-026",
+    "ENT-066"
    ],
    "jumlah_entitas": 2
   },
@@ -1865,6 +1864,14 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Showroom",
+   "jumlah": 1,
+   "entitas": [
+    "ENT-026"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Permenkominfo",
    "jumlah": 1,
    "entitas": [
@@ -2674,14 +2681,6 @@
   },
   {
    "kata": "Personal",
-   "jumlah": 1,
-   "entitas": [
-    "ENT-066"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Umum",
    "jumlah": 1,
    "entitas": [
     "ENT-066"

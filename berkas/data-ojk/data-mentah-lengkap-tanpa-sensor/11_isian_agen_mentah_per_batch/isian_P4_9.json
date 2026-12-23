@@ -186,83 +186,83 @@
    ],
    "penelusuran": {
     "segmen": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'segmen|pengguna|pelanggan|UMKM|karyawan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "calon_pelanggan_awal": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'calon|sasaran|target' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "produk": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'produk|pinjaman|pembiayaan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "layanan": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'layanan|fitur' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "wilayah": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "pendapatan": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'pendapatan|revenue' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tenor_dan_plafon": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'tenor|plafon|limit' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "rencana_gagal_bayar": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'gagal bayar|wanprestasi|denda' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "rencana_data": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'data|ISO|keamanan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "rencana_sdm": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tahun_berdiri": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'berdiri|didirikan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "pemegang_saham": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'pemegang saham' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "modal_disetor_aktual": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "sertifikasi": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'ISO|sertifikasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "keanggotaan_asosiasi": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'AFPI|AFSI|asosiasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "direksi_komisaris": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'direktur|komisaris' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "akta_pendirian": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "putusan_pengadilan": [
-     "berkas diperiksa (5): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
+     "berkas diperiksa (6): X046__p2_ch_profil.txt, X046__p2_newall_ojk.txt, X046__p2_newall_ojk_2.txt, X046__p2_wb_20190717_wb_beranda_2019.txt, X046__p2_wb_20191114_wb_home.txt, X046_pt_unikas_indonesia_pasifik.txt",
      "grep kata kunci 'putusan|pailit|PKPU' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
      "cari: \"PT Unikas Indonesia Pasifik\" putusan pailit (hasil: pengumuman OJK pembatalan tanda terdaftar LPMUBTI, bukan putusan pengadilan)"
     ]
@@ -367,6 +367,13 @@
    "kode": "S071",
    "nama_pt": "PT Oriente Mas Sejahtera",
    "fakta": {
+    "kontak_pengaduan": {
+     "isi": "Arsip halaman Hubungi Kami finmas.co.id 25 Mei 2019: telepon 021 - 278 996 66 dan email cs@finmas.co.id, kantor di Jakarta Pusat.",
+     "kutipan": "021 - 278 996 66 ... cs@finmas.co.id",
+     "berkas": "S071__p2_wb_20190525_wb_hubungi_kami.txt",
+     "url": "https://web.archive.org/web/20190525042102/https://www.finmas.co.id/hubungi-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
     "akta_pendirian": {
      "isi": "Didirikan berdasarkan Akta Notaris No. 25 tanggal 21 Agustus 2017 oleh notaris Lanawaty Darmadi di Jakarta; disetujui Menteri Hukum dan HAM dengan SK AHU-0036209.AH.01.01. Tahun 2017 tanggal 22 Agustus 2017 (sumber: catatan atas laporan keuangan per 31 Desember 2020).",
      "kutipan": "didirikan berdasarkan Akta Notaris No. 25 tanggal 21 Agustus 2017 oleh Lanawaty Darmadi ... AHU-0036209.AH.01.01.",
@@ -391,57 +398,59 @@
     "tkb90",
     "sertifikasi",
     "keanggotaan_asosiasi",
-    "mitra_kerja_sama",
-    "kontak_pengaduan"
+    "mitra_kerja_sama"
    ],
    "penelusuran": {
     "segmen": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'segmen|pengguna|pelanggan|UMKM|karyawan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "calon_pelanggan_awal": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'calon|sasaran|target' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "wilayah": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "rencana_gagal_bayar": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'gagal bayar|wanprestasi|denda' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "rencana_data": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'data|ISO|keamanan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tkb90": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'TKB90' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "sertifikasi": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'ISO|sertifikasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "keanggotaan_asosiasi": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'AFPI|AFSI|asosiasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
+     "berkas diperiksa (11): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__p2_tentang_kami_tab.txt, S071__p2_wb_20190525_wb_hubungi_kami.txt dan 5 lainnya",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
-    "kontak_pengaduan": [
-     "berkas diperiksa (9): S071__kata_kata_tentang_kerjasama_tim_teamwork.txt, S071__live_01.txt, S071__live_02.txt, S071__live_03.txt, S071__page_blog_3_cara_menghindari_risiko_gagal_bayar_pi.txt, S071__page_blog_cara_mengelola_pinjaman_pribadi_sehingga.txt dan 3 lainnya",
-     "grep kata kunci 'telepon|email|call center|pengaduan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
-   "catatan": "Situs finmas.co.id (live_01 sampai live_03) hanya memuat placeholder support@example.com dan tidak dipakai. Akta, direksi, dan komisaris diambil dari catatan atas laporan keuangan 31 Desember 2020 (r3_dok_lk_1). Pemegang saham sudah ada di profil, jadi tidak dikerjakan ulang. Tidak ditemukan kontak pengaduan resmi."
+   "catatan": "Situs finmas.co.id (live_01 sampai live_03) hanya memuat placeholder support@example.com dan tidak dipakai. Akta, direksi, dan komisaris diambil dari catatan atas laporan keuangan 31 Desember 2020 (r3_dok_lk_1). Pemegang saham sudah ada di profil, jadi tidak dikerjakan ulang. Situs finmas.co.id sekarang (tab Chrome) memuat teks template (lorem ipsum) dan tidak dipakai. Kontak diambil dari arsip Wayback halaman Hubungi Kami (25 Mei 2019)."
   },
   {
    "kode": "G019",
    "nama_pt": "PT Maslahat Indonesia Mandiri",
    "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami arsip situs bsalam.id 12 November 2019: Muhamad Idrus (Komisaris); Tri Israharjo Santoso (Direktur Utama); Sofyan Islamie (Direktur Bisnis); Budi Prasetyo (Direktur Operasional dan Keuangan).",
+     "kutipan": "Muhamad Idrus Komisaris ... Tri Israharjo Santoso Direktur Utama ... Sofyan Islamie Direktur Bisnis ... Budi Prasetyo Direktur Operasional dan Keuangan",
+     "berkas": "G019__p2_wb_20191112_wb_about_us.txt",
+     "url": "https://web.archive.org/web/20191112070005/https://www.bsalam.id/about-us",
+     "jenis_sumber": "arsip_wayback"
+    },
     "biaya": {
      "isi": "FAQ arsip 12 November 2019: biaya layanan 2,5% dari limit pembiayaan untuk penerima pembiayaan; tidak ada biaya untuk pemberi pembiayaan.",
      "kutipan": "Bsalam mengenakan biaya layanan kepada Penerima Pembiayaan sebesar 2,5% dari limit pembiayaan yang diterimanya. ... Bsalam saat ini tidak megenakan biaya apapun kepada Pemberi Pembiayaan.",
@@ -459,53 +468,48 @@
     "keanggotaan_asosiasi",
     "mitra_kerja_sama",
     "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian",
     "putusan_pengadilan"
    ],
    "penelusuran": {
     "wilayah": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "pemegang_saham": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'pemegang saham' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "modal_disetor_aktual": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "kinerja_penyaluran": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'penyaluran|akumulasi|total pinjaman' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "sertifikasi": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'ISO|sertifikasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "keanggotaan_asosiasi": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'AFPI|AFSI|asosiasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
-    "direksi_komisaris": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
-     "grep kata kunci 'direktur|komisaris' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
     "akta_pendirian": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "putusan_pengadilan": [
-     "berkas diperiksa (6): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__privacy_policy.txt, G019__terms.txt, G019_pt_maslahat_indonesia_mandiri.txt",
+     "berkas diperiksa (7): G019__contact_us.txt, G019__faq.txt, G019__how_it_works.txt, G019__p2_wb_20191112_wb_about_us.txt, G019__privacy_policy.txt, G019__terms.txt dan 1 lainnya",
      "grep kata kunci 'putusan|pailit|PKPU' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
      "cari: \"PT Maslahat Indonesia Mandiri\" putusan (hasil: berita Republika tentang pembatalan OJK, bukan putusan)"
     ]
@@ -515,7 +519,29 @@
   {
    "kode": "S011",
    "nama_pt": "PT Gradana Teknoruci Indonesia",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Manajemen dan Komisaris situs resmi gradana.co.id (board-of-management, tanpa tanggal data): William Susilo (Direktur), Freenyan Liwang (Komisaris).",
+     "kutipan": "WILLIAM SUSILO Direktur ... FREENYAN LIWANG Komisaris",
+     "berkas": "S011__p2_board_of_management.txt",
+     "url": "https://www.gradana.co.id/board-of-management",
+     "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan publikasi tahun buku 2025 (angka disarikan dari laporan audit, opini wajar tanpa pengecualian): jumlah aset Rp14.491.091.176, pendapatan Rp2.660.428.329, rugi komprehensif tahun berjalan Rp(1.447.974.761).",
+     "kutipan": "Angka disarikan dari laporan keuangan yang telah diaudit untuk tahun yang berakhir 31 Desember 2025 ... Jumlah aset 14.491.091.176 ... Pendapatan 2.660.428.329 ... Rugi komprehensif tahun berjalan (1.447.974.761)",
+     "berkas": "S011__p2_lk_publikasi_2025.txt",
+     "url": "https://gradana-prod.oss-ap-southeast-5.aliyuncs.com/prod/lapkeu/Laporan%20Keuangan%20Publikasi%20PT%20Gradana%202025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan_2024": {
+     "isi": "Laporan keuangan publikasi tahun buku 2024 (angka disarikan dari laporan audit, opini wajar tanpa pengecualian): jumlah aset Rp10.469.221.446, pendapatan Rp4.579.402.488, rugi komprehensif tahun berjalan Rp(255.231.517).",
+     "kutipan": "Angka disarikan dari laporan keuangan yang telah diaudit untuk tahun yang berakhir 31 Desember 2024 ... Jumlah aset 10.469.221.446 ... Pendapatan 4.579.402.488 ... Rugi komprehensif tahun berjalan (255.231.517)",
+     "berkas": "S011__p2_lk_publikasi_2024.txt",
+     "url": "https://gradana-prod.oss-ap-southeast-5.aliyuncs.com/prod/lapkeu/Laporan%20Keuangan%20Publikasi%20PT%20Gradana%202024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "rencana_sdm",
     "tahun_berdiri",
@@ -524,58 +550,56 @@
     "kinerja_penyaluran",
     "sertifikasi",
     "mitra_kerja_sama",
-    "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "rencana_sdm": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tahun_berdiri": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'berdiri|didirikan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "pemegang_saham": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'pemegang saham' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "modal_disetor_aktual": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "kinerja_penyaluran": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'penyaluran|akumulasi|total pinjaman' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "sertifikasi": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'ISO|sertifikasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
-    "laporan_keuangan": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
-     "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
-    "direksi_komisaris": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
-     "grep kata kunci 'direktur|komisaris' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
     "akta_pendirian": [
-     "berkas diperiksa (5): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011_pt_gradana_teknoruci_indonesia.txt",
+     "berkas diperiksa (9): S011__live_01.txt, S011__live_02.txt, S011__live_03.txt, S011__live_04.txt, S011__p2_board_of_management.txt, S011__p2_lk_publikasi_2024.txt dan 3 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
-   "catatan": "Tidak ada isian yang didukung sumber dalam batch ini. Tidak ditemukan LK, akta, atau daftar direksi. Keterangan 'Hak Cipta 2017-2026' di situs tidak dipakai sebagai tahun berdiri karena bukan pernyataan tahun berdiri."
+   "catatan": "Direksi dari halaman Manajemen situs resmi (tab Chrome, tanpa tanggal). LK publikasi 2024 dan 2025 diunduh (ambil.py); LK 2025 dipakai, LK 2024 belum dikutip. Akta pendirian, pemegang saham, dan modal disetor tidak ditemukan di sumber yang tersimpan. Berkas file gradana 'faq' dan 'syarat' (round 2) berisi halaman Beranda karena situs mengalihkan permintaan."
   },
   {
    "kode": "S001",
    "nama_pt": "PT Artha Permata Makmur",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Profil Direksi dan Komisaris situs resmi cashcepat.id/director (tanpa tanggal data): INDRA JOSEPHA dengan keterangan 'KOMISARIS DAN PEMEGANG SAHAM', ARIBOWO 'DIREKSI', MAOLANA HAKIM 'DIREKSI', LILI DARMAWAN 'PEMEGANG SAHAM'.",
+     "kutipan": "INDRA JOSEPHA KOMISARIS DAN PEMEGANG SAHAM ... ARIBOWO DIREKSI ... MAOLANA HAKIM DIREKSI",
+     "berkas": "S001__p2_direksi_komisaris_tab.txt",
+     "url": "https://cashcepat.id/director",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
    "masih_kosong": [
     "rencana_sdm",
     "tahun_berdiri",
@@ -583,49 +607,51 @@
     "modal_disetor_aktual",
     "kinerja_penyaluran",
     "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "rencana_sdm": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'karyawan|karir|SDM|recruit' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tahun_berdiri": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'berdiri|didirikan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "pemegang_saham": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'pemegang saham' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "modal_disetor_aktual": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "kinerja_penyaluran": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'penyaluran|akumulasi|total pinjaman' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
-    "direksi_komisaris": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
-     "grep kata kunci 'direktur|komisaris' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
-    ],
     "akta_pendirian": [
-     "berkas diperiksa (10): S001__live_01.txt, S001__p2_uji_03d1c4e8.txt, S001__p2_uji_127c3e72.txt, S001__p2_uji_906d2f8c.txt, S001__p2_uji_9ab2a88d.txt, S001__p2_uji_b710ca9c.txt dan 4 lainnya",
+     "berkas diperiksa (14): S001__live_01.txt, S001__p2_direksi_komisaris_tab.txt, S001__p2_faq_tab.txt, S001__p2_hubungi_kami_tab.txt, S001__p2_produk_tab2.txt, S001__p2_uji_03d1c4e8.txt dan 8 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
-   "catatan": "Tidak ada LK, akta, atau daftar direksi di berkas sumber. Halaman Jobstreet dan Play Store adalah pihak ketiga, dan halaman Direksi dan Komisaris di situs (live_01) tidak memuat nama. Tidak ada isian yang dikutip."
+   "catatan": "Direksi dari halaman director situs resmi (tab Chrome, tanpa tanggal; labelnya tampil di bawah nama, dikutip apa adanya). Halaman Jobstreet dan Play Store adalah pihak ketiga dan tidak dipakai. Akta dan LK tidak ditemukan; halaman tentang kami situs (about) mengembalikan nginx 404."
   },
   {
    "kode": "S021",
    "nama_pt": "PT Esta Kapital Fintek",
    "fakta": {
+    "direksi_komisaris_2019": {
+     "isi": "Halaman Tentang Kami arsip situs estakapital.co.id 16 Desember 2019: Lukman Nelam (Komisaris Utama), Rony Harianto (Komisaris), Yefta Surya Gunawan (Direktur Utama).",
+     "kutipan": "LUKMAN NELAM Komisaris Utama ... RONY HARIANTO Komisaris ... YEFTA SURYA GUNAWAN Direktur Utama",
+     "berkas": "S021__p2_wb_20191216_wb_tentang_kami.txt",
+     "url": "https://web.archive.org/web/20191216075332/https://estakapital.co.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
     "direksi_komisaris": {
      "isi": "Halaman tentang kami situs resmi (tanpa tanggal data): Rony Harianto (Dewan Komisaris), Yefta Surya Gunawan (Direktur Utama), TH Lucky Anggun (Direktur Operasional).",
      "kutipan": "Yefta Surya Gunawan Direktur Utama ... TH Lucky Anggun Direktur Operasional ... Rony Harianto Dewan Komisaris",
@@ -645,31 +671,31 @@
    ],
    "penelusuran": {
     "modal_disetor_aktual": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tkb90": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'TKB90' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "sertifikasi": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'ISO|sertifikasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "keanggotaan_asosiasi": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'AFPI|AFSI|asosiasi' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "akta_pendirian": [
-     "berkas diperiksa (11): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 5 lainnya",
+     "berkas diperiksa (15): S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt, S021__kebijakan_privasi.txt, S021__live_01.txt, S021__live_02.txt dan 9 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
@@ -702,19 +728,19 @@
    ],
    "penelusuran": {
     "wilayah": [
-     "berkas diperiksa (11): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 5 lainnya",
+     "berkas diperiksa (13): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 7 lainnya",
      "grep kata kunci 'wilayah|seluruh Indonesia|Jabodetabek|kota' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "tkb90": [
-     "berkas diperiksa (11): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 5 lainnya",
+     "berkas diperiksa (13): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 7 lainnya",
      "grep kata kunci 'TKB90' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "mitra_kerja_sama": [
-     "berkas diperiksa (11): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 5 lainnya",
+     "berkas diperiksa (13): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 7 lainnya",
      "grep kata kunci 'mitra|bekerja ?sama' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "akta_pendirian": [
-     "berkas diperiksa (11): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 5 lainnya",
+     "berkas diperiksa (13): S038__gateway_idn_app_server_agreement_privacy_ios.txt, S038__live_01.txt, S038__live_02.txt, S038__live_03.txt, S038__live_04.txt, S038__live_05.txt dan 7 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },
@@ -746,15 +772,16 @@
    ],
    "penelusuran": {
     "modal_disetor_aktual": [
-     "berkas diperiksa (14): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 8 lainnya",
+     "berkas diperiksa (15): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 9 lainnya",
      "grep kata kunci 'modal disetor|disetor' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ],
     "laporan_keuangan": [
-     "berkas diperiksa (14): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 8 lainnya",
-     "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
+     "berkas diperiksa (15): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 9 lainnya",
+     "grep kata kunci 'laporan keuangan' di berkas entitas: tidak ada kutipan yang mendukung isian ini",
+     "diminta unduh manual #46 (PDF laporan keuangan teraudit 2020-2025 tersembunyi di accordion, tab.py tidak bisa membuka tautannya)"
     ],
     "akta_pendirian": [
-     "berkas diperiksa (14): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 8 lainnya",
+     "berkas diperiksa (15): S009__information_faq.txt, S009__legal_combined_borrower_loan_application.txt, S009__legal_combined_borrower_registration.txt, S009__legal_en_lender_registration_and_bidding_guide.txt, S009__legal_en_privacy_policy.txt, S009__legal_en_terms_of_use.txt dan 9 lainnya",
      "grep kata kunci 'akta|notaris|AHU' di berkas entitas: tidak ada kutipan yang mendukung isian ini"
     ]
    },

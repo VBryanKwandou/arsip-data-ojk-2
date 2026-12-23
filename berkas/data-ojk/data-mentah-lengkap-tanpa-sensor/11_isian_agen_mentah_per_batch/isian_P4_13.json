@@ -575,6 +575,13 @@
      "berkas": "S064__live_03.txt",
      "url": "https://www.adakami.id/about/",
      "jenis_sumber": "situs_resmi"
+    },
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan posisi keuangan AdaKami per 31 Desember 2025 (dalam jutaan rupiah) dari PDF publikasi situs static.adakami.id: Jumlah Aset 1.243.651; Jumlah Liabilitas 780.273; Jumlah Ekuitas 463.378; Pendapatan 2.058.494. Angka pada berkas tersusun per baris.",
+     "kutipan": "Laporan Posisi Keuangan ... 31 Desember 2025 (Dalam Jutaan)",
+     "berkas": "S064__p2_lk_2025.txt",
+     "url": "https://static.adakami.id/gfe/www/content/financial-report-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
     }
    },
    "masih_kosong": [
@@ -651,21 +658,24 @@
      "berkas": "S054__live_04.txt",
      "url": "https://fintag.id/tentang-perusahaan",
      "jenis_sumber": "situs_resmi"
+    },
+    "akta_pendirian": {
+     "isi": "Halaman Tentang Kami PT. Fintegra Homido Indonesia menyatakan perusahaan terbentuk sejak November 2016 berdasarkan akta pendirian nomor 01 tahun 2016 (tanpa nomor notaris atau pengesahan AHU pada halaman).",
+     "kutipan": "FINTEGRA resmi terbentuk sejak November 2016 berdasarkan akta pendirian nomor 01 tahun 2016.",
+     "berkas": "S054__p2_tentang_tab.txt",
+     "url": "https://fintag.id/tentang-perusahaan",
+     "jenis_sumber": "situs_resmi"
     }
    },
    "masih_kosong": [
     "modal_disetor_aktual",
-    "laporan_keuangan",
-    "akta_pendirian"
+    "laporan_keuangan"
    ],
    "penelusuran": {
     "modal_disetor_aktual": [
      "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ],
     "laporan_keuangan": [
-     "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
-    ],
-    "akta_pendirian": [
      "periksa.py grep S054 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini"
     ]
    },

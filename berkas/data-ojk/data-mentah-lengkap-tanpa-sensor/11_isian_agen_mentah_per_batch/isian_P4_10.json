@@ -912,7 +912,8 @@
      "berkas diperiksa: S010__live_01.txt sampai live_14.txt (halaman situs), S010__live_pdf_01.txt (LK 2025, OCR dan non-OCR), S010__live_pdf_02.txt (LK 2024), S010__r3_dok_tahunan_1.txt, S010__r3_dok_tahunan_2.txt",
      "grep 'pendapatan (dari|layanan|platform)|jumlah pendapatan|total pendapatan|biaya layanan': hanya 'Pendapatan dari investasi' dan 'Pendapatan bunga' pada LK tanpa rincian kolom yang jelas (tata letak pdf terpecah), tidak dipakai",
      "grep 'Pendapatan' di live_01..14 dan LK: tidak ada ringkasan pendapatan perusahaan (model pendapatan) yang dapat dikutip",
-     "arsip.py daftar danamas.co.id: dijalankan, hasil tidak dicatat pada log, tidak dipakai"
+     "arsip.py daftar danamas.co.id: dijalankan, hasil tidak dicatat pada log, tidak dipakai",
+     "putaran 6: ambil.py danamas.co.id/assets1/pdf/Pernyataan%20Keuangan%202023.pdf gagal (tidak ada berkas tersimpan); diminta unduh manual #22"
     ]
    },
    "catatan": "Entitas Danamas = PT Pasar Dana Pinjaman. Komisaris Utama menurut situs resmi: Loa Johnny Mailoa (persetujuan OJK 19 Agustus 2025), belum dimasukkan karena isian direksi_komisaris hanya boleh satu berkas. Laporan keuangan 2025 tercantum sebagai isian; angka pokok neraca tidak dikutip karena tata letak pdf terpecah. Bukan entitas PT Pasar Dana Teknologi (X031)."
@@ -939,70 +940,80 @@
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "biaya": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "rencana_sdm": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "pemegang_saham": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "modal_disetor_aktual": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "sertifikasi": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "keanggotaan_asosiasi": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "laporan_keuangan": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "direksi_komisaris": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ],
     "akta_pendirian": [
      "berkas diperiksa: S047__live_01.txt, S047__live_pdf_01.txt (RIPLAY Tokomodal), S047__cms_aboutusaction_sitemap_action.txt, S047__cms_contactusaction_add_action.txt, S047__cms_lenderregistrationaction_add_action.txt",
      "grep (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/biaya/provisi/sertifikasi): tidak ada isian; 'Laporan Keuangan' hanya label menu, tanpa angka",
      "pdf RIPLAY hanya memuat kisaran pinjaman Rp300.000 s.d. Rp10.000.000 (bukan biaya perusahaan)",
      "arsip.py daftar tokomodal.co.id: 0 tangkapan",
-     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)"
+     "cari.py \"PT Toko Modal Mitra Usaha Tokomodal direksi\": mesin pencari tidak terjangkau (timeout)",
+     "putaran 4: WebSearch 'PT Toko Modal Mitra Usaha Tokomodal direksi komisaris' (tidak ada nama direksi di hasil), unduhan S047__p2_izin_2019.txt (Bisnis.com, 19 Sep 2019) dan S047__p2_direktori_lpbbti_jun2026.txt (OJK Direktori LPBBTI Juni 2026): tidak memuat pendapatan, biaya, atau rencana SDM"
     ]
    },
    "catatan": "Tidak ada isian yang dapat dikutip dari berkas yang tersedia. Kantor pusat dan tahun berdiri sudah ada di isian_sudah_ada."

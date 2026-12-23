@@ -429,37 +429,37 @@
    ],
    "penelusuran": {
     "tahun_berdiri": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat tahun_berdiri"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat tahun_berdiri"
     ],
     "pemegang_saham": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat pemegang_saham"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat pemegang_saham"
     ],
     "modal_disetor_aktual": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
     ],
     "kinerja_penyaluran": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
     ],
     "tkb90": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat tkb90"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat tkb90"
     ],
     "sertifikasi": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat sertifikasi"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat sertifikasi"
     ],
     "mitra_kerja_sama": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat mitra_kerja_sama"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat mitra_kerja_sama"
     ],
     "laporan_keuangan": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
     ],
     "direksi_komisaris": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
     ],
     "akta_pendirian": [
-     "periksa.py grep G002 atas 17 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep G002 atas 18 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
-   "catatan": "Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong."
+   "catatan": "Putusan: salinan di rrtc.id (penyalin pihak ketiga, bukan salinan resmi). Pencarian salinan resmi PUT-001380.16.2025.PP.M.XVA: mesin pencari tidak terjangkau (timeout berulang); situs Sekretariat Pengadilan Pajak (setpp.kemenkeu.go.id) hanya beranda tanpa tautan putusan (G002__p2_setpp_beranda_2.txt); Direktori Putusan MA (putusan3.mahkamahagung.go.id) menolak akses (G002__p2_putusan_ma.txt, halaman 'Akses Ditolak', tidak dikutip). Pengumuman OJK PENG-19/PL.02/2023 sudah diunduh dan dikutip untuk riwayat_perusahaan. Putusan kedua rrtc.id (PPh Pasal 26) belum diunduh. Arsip beranda danafix.id 2023 kosong. Diminta unduh manual #12 (Direktori Putusan MA, PT Danafix Online Indonesia, diblokir captcha) dan #13 (indeks putusan setpp, butuh JavaScript)."
   },
   {
    "kode": "S068",
@@ -509,7 +509,7 @@
      "periksa.py grep S068 atas 8 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
-   "catatan": "Berkas sumber dibaca (kebijakan privasi, syarat dan ketentuan, artikel). Tidak ada keterangan biaya atau pendapatan. Angka penyaluran dan TKB90 di beranda hanya ada di berkas dataset_90_30 tanpa baris Sumber."
+   "catatan": "Tab ke minjem.com gagal (chrome-error), tautan laporan tidak terbaca. Berkas sumber dibaca (kebijakan privasi, syarat dan ketentuan, artikel). Tidak ada keterangan biaya atau pendapatan. Angka penyaluran dan TKB90 di beranda hanya ada di berkas dataset_90_30 tanpa baris Sumber."
   },
   {
    "kode": "A002",
@@ -528,34 +528,34 @@
    ],
    "penelusuran": {
     "rencana_sdm": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat rencana_sdm"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat rencana_sdm"
     ],
     "modal_disetor_aktual": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
     ],
     "kinerja_penyaluran": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
     ],
     "tkb90": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat tkb90"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat tkb90"
     ],
     "sertifikasi": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat sertifikasi"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat sertifikasi"
     ],
     "keanggotaan_asosiasi": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
     ],
     "laporan_keuangan": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
     ],
     "direksi_komisaris": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
     ],
     "akta_pendirian": [
-     "periksa.py grep A002 atas 4 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
-   "catatan": "Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip."
+   "catatan": "Halaman tentang-kami dan RIPLAY 2026 dibaca lewat tab dan ambil.py: judul 'Jajaran Direksi dan Komisaris' tampil tanpa nama; RIPLAY memuat biaya dan tenor tetapi tidak direksi atau angka penyaluran. Berkas sumber dibaca. Tidak ada nama direksi atau komisaris (judul 'Jajaran Direksi dan Komisaris' tanpa nama), tidak ada angka TKB90 atau penyaluran. Kalimat AFPI pada kebijakan privasi hanya menyebut pengelola data, bukan bukti keanggotaan, sehingga tidak dikutip."
   },
   {
    "kode": "S030",
@@ -573,31 +573,31 @@
    ],
    "penelusuran": {
     "tahun_berdiri": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat tahun_berdiri"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat tahun_berdiri"
     ],
     "pemegang_saham": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat pemegang_saham"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat pemegang_saham"
     ],
     "modal_disetor_aktual": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual"
     ],
     "sertifikasi": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat sertifikasi"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat sertifikasi"
     ],
     "keanggotaan_asosiasi": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi"
     ],
     "laporan_keuangan": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat laporan_keuangan"
     ],
     "direksi_komisaris": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
     ],
     "akta_pendirian": [
-     "periksa.py grep S030 atas 20 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep S030 atas 21 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
-   "catatan": "Berkas sumber dibaca. 'Anggota Terdaftar dari' hanya tampil sebagai logo tanpa teks nama asosiasi. 'ISO 27001' pada kebijakan privasi merujuk standar enkripsi, bukan sertifikasi, sehingga tidak dikutip. Tidak ada nama direksi atau komisaris pada teks."
+   "catatan": "Diminta unduh manual #14 (laporan keuangan audit dan direksi/komisaris di tentang-kami, dimuat JavaScript). Berkas sumber dibaca. 'Anggota Terdaftar dari' hanya tampil sebagai logo tanpa teks nama asosiasi. 'ISO 27001' pada kebijakan privasi merujuk standar enkripsi, bukan sertifikasi, sehingga tidak dikutip. Tidak ada nama direksi atau komisaris pada teks."
   },
   {
    "kode": "S033",
@@ -646,22 +646,22 @@
    ],
    "penelusuran": {
     "wilayah": [
-     "periksa.py grep S022 atas 28 berkas sumber: tidak ada baris yang memuat wilayah"
+     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat wilayah"
     ],
     "kinerja_penyaluran": [
-     "periksa.py grep S022 atas 28 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
+     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran"
     ],
     "tkb90": [
-     "periksa.py grep S022 atas 28 berkas sumber: tidak ada baris yang memuat tkb90"
+     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat tkb90"
     ],
     "direksi_komisaris": [
-     "periksa.py grep S022 atas 28 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
+     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat direksi_komisaris"
     ],
     "akta_pendirian": [
-     "periksa.py grep S022 atas 28 berkas sumber: tidak ada baris yang memuat akta_pendirian"
+     "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat akta_pendirian"
     ]
    },
-   "catatan": "Berkas sumber dibaca. Alamat kantor Jakarta tercantum (isian sudah ada). Tidak ada keterangan wilayah layanan, direksi, akta, atau TKB90 pada berkas."
+   "catatan": "Laporan Keuangan Tahunan 2025 (S022__p2_lk_2025.txt, PDF) diunduh; grep akta|notaris|AHU|direktur|komisaris|pemegang saham tidak menemukan baris yang memuat nama atau nomor akta (PDF hanya terbaca sebagian, sekitar 6 ribu karakter). Berkas sumber dibaca. Alamat kantor Jakarta tercantum (isian sudah ada). Tidak ada keterangan wilayah layanan, direksi, akta, atau TKB90 pada berkas."
   },
   {
    "kode": "S086",

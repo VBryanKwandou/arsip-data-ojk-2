@@ -204,7 +204,8 @@
      "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)"
     ],
     "tahun_berdiri": [
-     "X011__p2_ch_profil.txt (direktori pihak ketiga companyhouse.id, hanya status Active tanpa tanggal)"
+     "X011__p2_ch_profil.txt (direktori pihak ketiga companyhouse.id, hanya status Active tanpa tanggal)",
+     "arsip Wayback danakoo.id/about/ 2023-01-27 (X011__p2_wb_20230127_about.txt): 'Danakoo.id merupakan salah satu situs referensi teknologi finansial', bukan profil perusahaan; ditolak"
     ],
     "pemegang_saham": [
      "X011__p2_ch_profil.txt (tidak ada pemegang saham)"
@@ -357,7 +358,9 @@
      "periksa grep G017 neraca|laba rugi (0 hasil)"
     ],
     "direksi_komisaris": [
-     "periksa grep G017 direktur|komisaris (0 hasil)"
+     "periksa grep G017 direktur|komisaris (0 hasil)",
+     "arsip Wayback pinjamkan.co.id/team.html 2019-12-08 (G017__p2_wb_20191208_team.txt): hanya alamat kantor PT Gerakan Digital Akselerasi Indonesia, tanpa nama direksi/komisaris",
+     "arsip Wayback pinjamkan.co.id/tentang-kami 2020-08-14 (G017__p2_wb_20200814_tentang_kami.txt): tanpa nama direksi"
     ],
     "akta_pendirian": [
      "periksa grep G017 akta|notaris (0 hasil)"
@@ -373,60 +376,31 @@
    "nama_pt": "PT Aman Cermat Cepat",
    "fakta": {
     "direksi_komisaris": {
-     "isi": "Dewan Komisaris dan Direksi menurut halaman Tentang Kami KlikA2C (diakses 2026-12-19): R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), Angela Oetama (Operational Director).",
+     "isi": "Halaman Tentang Kami KlikA2C (diakses 2026-12-19) menyebut R. Ananda Hamid (Commisioner), Yogi Romadhan (Business Director), dan Angela Oetama (Operational Director).",
      "kutipan": "Dewan Komisaris & Direksi R. Ananda Hamid Commisioner Yogi Romadhan Business Director Angela Oetama Operational Director",
      "berkas": "S043__p2_tentang_kami.txt",
      "url": "https://klika2c.co.id/tentang-kami",
      "jenis_sumber": "situs_resmi"
+    },
+    "tenor_dan_plafon": {
+     "isi": "RIPLAY Umum KlikA2C (diakses 2026-12-22) mencantumkan limit pinjaman Rp 50.000.000 sampai Rp 2.000.000.000 dengan tenor 60 hari sampai 90 hari untuk Invoice Financing, dan tenor 30 hari sampai 90 hari untuk Showroom Financing.",
+     "kutipan": "Limit Pinjaman Rp 50.000.000 – Rp 2.000.000.000 Tenor 60 hari – 90 hari ... Limit Pinjaman Rp 50.000.000 – Rp 2.000.000.000 Tenor 30 hari – 90 hari",
+     "berkas": "S043__p2_riplay.txt",
+     "url": "https://klika2c.co.id/landing-assets/documents/RIPLAY.pdf",
+     "jenis_sumber": "situs_resmi"
     }
    },
    "masih_kosong": [
-    "wilayah",
-    "tenor_dan_plafon",
-    "tahun_berdiri",
-    "modal_disetor_aktual",
-    "tkb90",
-    "sertifikasi",
-    "keanggotaan_asosiasi",
-    "mitra_kerja_sama",
-    "akta_pendirian"
+    "wilayah"
    ],
    "penelusuran": {
     "wilayah": [
-     "S043__p2_tentang_kami.txt (tidak ada wilayah layanan; hanya alamat kantor Jakarta)",
-     "S043__p2_privasi.txt (tidak ada wilayah layanan)",
-     "S043__live_01.txt, S043__live_02.txt, S043__live_03.txt (tidak ada info; live_02/03 terkunci Cloudflare)",
-     "periksa grep S043 wilayah|provinsi|jangkauan (0 hasil)"
-    ],
-    "tenor_dan_plafon": [
-     "S043__p2_tentang_kami.txt (hanya 'Nilai Pengembalian mulai dari 12,17% flat per tahun'; tenor dan plafon tidak ada)",
-     "periksa grep S043 tenor|plafon|bulan (0 hasil relevan)"
-    ],
-    "tahun_berdiri": [
-     "S043__p2_tentang_kami.txt ('Sejak Didirikan' tanpa tahun)",
-     "S043__tambahan_1.txt (arsip 2021, tanpa tahun pendirian)"
-    ],
-    "modal_disetor_aktual": [
-     "S043__p2_tentang_kami.txt (tidak ada angka modal disetor; LK ringkas hanya total ekuitas)",
-     "periksa grep S043 modal (0 hasil)"
-    ],
-    "tkb90": [
-     "S043__p2_tentang_kami.txt (angka 89,44% 'Lancar' tanpa label TKB90; tidak dipakai)"
-    ],
-    "sertifikasi": [
-     "periksa grep S043 ISO|sertifikasi (0 hasil)"
-    ],
-    "keanggotaan_asosiasi": [
-     "S043__p2_tentang_kami.txt (label 'Anggota:' tanpa nama asosiasi dalam teks)"
-    ],
-    "mitra_kerja_sama": [
-     "S043__p2_tentang_kami.txt (bagian 'Mitra' berisi peran mitra umum, tanpa nama mitra)"
-    ],
-    "akta_pendirian": [
-     "periksa grep S043 akta|notaris|AHU (0 hasil)"
+     "S043__p2_riplay.txt (hanya alamat kantor Jakarta Pusat; tidak ada wilayah layanan)",
+     "S043__p2_tentang_kami.txt dan S043__p2_privasi.txt (tidak ada wilayah layanan)",
+     "tab.py (halaman tentang-kami dibuka di tab P4_14, tautan 'tentang|laporan|pdf' hanya menampilkan RIPLAY)"
     ]
    },
-   "catatan": "Tanggal data halaman Tentang Kami tercantum 'Data per 19 Desember 2026' dan diakses 2026-12-19. Angka keuangan 2025 dari halaman tidak dicantumkan sebagai isian baru karena sudah ada di isian sudah_ada. Isian pemegang_saham sudah ada, tidak ditulis ulang."
+   "catatan": "Halaman KlikA2C dibuka lewat tab.py P4_14 (Chrome bersama desktop 2), tanpa captcha. Halaman laporan-keuangan masih terblokir pemeriksaan keamanan pada percobaan ambil.py; belum ada LK publikasi yang bisa diunduh."
   },
   {
    "kode": "S051",
@@ -465,23 +439,29 @@
    "penelusuran": {
     "rencana_sdm": [
      "S051__p2_tentang_kami.txt (berisi tim manajemen, tanpa rencana SDM)",
-     "periksa grep S051 karyawan|rekrut|lowongan (0 hasil relevan)"
+     "periksa grep S051 karyawan|rekrut|lowongan (0 hasil relevan)",
+     "tab.py invoila.co.id: tidak ada halaman karir atau SDM"
     ],
     "modal_disetor_aktual": [
-     "S051__r3_dok_lk_1.txt (ringkasan audit 2025, tanpa modal disetor terverifikasi)"
+     "S051__r3_dok_lk_1.txt (ringkasan audit 2025, tanpa modal disetor terverifikasi)",
+     "ambil.py LK 2025 PDF Invoila (S051__p2_lk_2025_pdf.txt, 238 karakter, OCR hanya angka): tidak ada modal disetor yang terbaca"
     ],
     "kinerja_penyaluran": [
      "S051__p2_tentang_kami.txt (menyebut TKP 97.87% di judul halaman tanpa angka penyaluran; tidak dipakai)",
-     "S051__faq.txt (hanya plafon, bukan total penyaluran)"
+     "S051__faq.txt (hanya plafon, bukan total penyaluran)",
+     "tab.py invoila.co.id: hanya penanda TKP 97.87% tanpa total penyaluran"
     ],
     "sertifikasi": [
-     "periksa grep S051 ISO|sertifikasi (0 hasil)"
+     "periksa grep S051 ISO|sertifikasi (0 hasil)",
+     "tab.py invoila.co.id: tidak ada tautan sertifikasi"
     ],
     "keanggotaan_asosiasi": [
-     "periksa grep S051 AFPI|AFSI (0 hasil)"
+     "periksa grep S051 AFPI|AFSI (0 hasil)",
+     "tab.py invoila.co.id: tidak ada tautan AFPI atau asosiasi"
     ],
     "akta_pendirian": [
-     "periksa grep S051 akta|notaris (0 hasil)"
+     "periksa grep S051 akta|notaris (0 hasil)",
+     "tab.py invoila.co.id (beranda dan tentang kami): tidak ada akta atau notaris"
     ]
    },
    "catatan": "Halaman About Invoila diunduh ulang 2026-12-22 (ambil.py, berhasil setelah Chrome berjendela). Tidak ada akta atau modal disetor di sumber yang tersimpan."
@@ -543,38 +523,50 @@
   {
    "kode": "S069",
    "nama_pt": "PT Mekar InvestamaTeknologi",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tim Kami mekar.id/microlending/about (arsip diunduh 2026-12-22) mencantumkan Ahmad Fuad sebagai Komisaris, Pandu Aditya K. sebagai CEO, dan Mahwi Winarto sebagai COO.",
+     "kutipan": "Ahmad Fuad Komisaris Pandu Aditya K. CEO Mahwi Winarto COO",
+     "berkas": "S069__p2_tentang_tab.txt",
+     "url": "https://mekar.id/microlending/about/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan audit PT Mekar Investama Teknologi per 31 Desember 2025 mencantumkan nilai nominal Rp 2.500.000 per saham dan modal disetor penuh 36.339 saham.",
+     "kutipan": "Rp 2.500.000 per saham ... dan disetor penuh - 36.339 saham",
+     "berkas": "S069__p2_lk_2025.txt",
+     "url": "https://mekar.id/financial-statements/2025/download/",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit PT Mekar Investama Teknologi tahun buku 2025 mencantumkan pendapatan Rp 31.972.809.052 (2025) dan Rp 10.379.127.839 (2024).",
+     "kutipan": "PENDAPATAN 31.972.809.052 3,16 10.379.127.839",
+     "berkas": "S069__p2_lk_2025.txt",
+     "url": "https://mekar.id/financial-statements/2025/download/",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
    "masih_kosong": [
     "biaya",
-    "modal_disetor_aktual",
     "keanggotaan_asosiasi",
-    "laporan_keuangan",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "biaya": [
-     "S069__live_03.txt ('Suku bunga mulai dari 1,5% flat per bulan' adalah bunga pinjaman, bukan biaya; tidak dipakai)",
-     "dataset entitas S069 memuat 'Biaya Layanan 0.44% - 6.84% flat monthly' tanpa URL sumber di sumber_halaman; tidak bisa dikutip (ditolak)",
-     "periksa grep S069 biaya|admin|provisi di sumber_halaman (tidak ada)"
-    ],
-    "modal_disetor_aktual": [
-     "periksa grep S069 modal|disetor (0 hasil relevan)"
+     "S069__live_03.txt ('Suku bunga mulai dari 1,5% flat per bulan' adalah bunga, bukan biaya; tidak dipakai)",
+     "tab.py mekar.id/microlending/about dan tautan 'biaya|fee' (tidak ada halaman biaya terpisah)",
+     "S069__p2_lk_2025.txt (tidak memuat biaya layanan)"
     ],
     "keanggotaan_asosiasi": [
-     "periksa grep S069 AFPI|AFSI|asosiasi (0 hasil)"
-    ],
-    "laporan_keuangan": [
-     "periksa grep S069 neraca|Total Aset|laporan keuangan (0 hasil)"
-    ],
-    "direksi_komisaris": [
-     "periksa grep S069 direktur|komisaris|direksi (0 hasil)"
+     "tab.py tautan 'afpi|asosiasi' (0 hasil)",
+     "periksa grep S069 AFPI|AFSI (0 hasil)"
     ],
     "akta_pendirian": [
-     "periksa grep S069 akta|notaris|AHU (0 hasil)"
+     "S069__p2_lk_2025.txt (tidak ada akta atau notaris pada bagian yang terbaca)",
+     "periksa grep S069 akta|notaris (0 hasil)"
     ]
    },
-   "catatan": "Halaman mekar.id yang tersimpan tidak memuat tata kelola. Dataset entitas berisi angka biaya layanan tetapi tidak punya sumber URL di sumber_halaman."
+   "catatan": "Laporan keuangan audit 2025 dan 2024 diunduh dari tautan mekar.id/financial-statements. Angka pendapatan diambil dari baris berlabel PENDAPATAN pada tahun 2025 dan 2024. Kolom laba dan total aset pada hasil OCR tidak dipastikan urutan tahunnya, sehingga tidak dikutip."
   },
   {
    "kode": "S085",
@@ -586,26 +578,32 @@
      "berkas": "S085__p2_wb_20251214_lk_2024.txt",
      "url": "https://web.archive.org/web/20251214050054/https://danamerdeka.co.id/downloads/LAPORAN_KEUANGAN_DANAMERDEKA_2024.pdf",
      "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami Danamerdeka (danamerdeka.co.id/about, diunduh 2026-12-22) mencantumkan Djoni Gunawan sebagai Komisaris Utama dan Prionald Kornelius Effendi sebagai Direktur Utama.",
+     "kutipan": "KOMISARIS UTAMA Djoni Gunawan ... DIREKTUR UTAMA Prionald Kornelius Effendi",
+     "berkas": "S085__p2_about_tab.txt",
+     "url": "https://danamerdeka.co.id/about",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Halaman Tentang Kami Danamerdeka (danamerdeka.co.id/about, diunduh 2026-12-22) mencantumkan pemegang saham PT. Matra Jaya Mas dan PT. Matra Sumber Harapan.",
+     "kutipan": "PT. Matra Jaya Mas ... PT. Matra Sumber Harapan",
+     "berkas": "S085__p2_about_tab.txt",
+     "url": "https://danamerdeka.co.id/about",
+     "jenis_sumber": "situs_resmi"
     }
    },
    "masih_kosong": [
-    "tkb90",
-    "direksi_komisaris",
-    "pemegang_saham"
+    "tkb90"
    ],
    "penelusuran": {
     "tkb90": [
+     "tab.py danamerdeka.co.id/about (tidak ada angka TKB90 bertanda 'TKB90' pada halaman tentang kami)",
      "periksa grep S085 TKB (hanya label tanpa angka di sumber_halaman)"
-    ],
-    "direksi_komisaris": [
-     "S085__p2_wb_20251214_lk_2024.txt (bagian 'Komisaris, Direksi dan Karyawan' tanpa nama pada hasil ekstraksi)",
-     "S085__r3_dok_lk_1_ocr.txt (judul saja)"
-    ],
-    "pemegang_saham": [
-     "S085__p2_wb_20251214_lk_2024.txt (hanya kata 'pemegang saham' pada utang pemegang saham, tanpa daftar)"
     ]
    },
-   "catatan": "Diperoleh dari LK 2024 arsip Wayback (ambil.py/arsip.py, 2026-12-22). Akta dan pengesahan Menteri ditulis sesuai catatan LK; nomor AHU perubahan 2024 tercatat di sumber yang sama dan tidak dipakai karena bukan akta pendirian."
+   "catatan": "Diperoleh dari LK 2024 arsip Wayback (ambil.py/arsip.py, 2026-12-22). Akta dan pengesahan Menteri ditulis sesuai catatan LK; nomor AHU perubahan 2024 tercatat di sumber yang sama dan tidak dipakai karena bukan akta pendirian. Halaman Tentang Kami Danamerdeka dibuka lewat tab.py P4_14; halaman ini juga memuat tautan laporan keuangan audit 2020 sampai 2022 yang belum diunduh karena LK 2023 dan 2024 sudah ada di sumber."
   },
   {
    "kode": "S063",
@@ -639,32 +637,41 @@
     "akta_pendirian": [
      "periksa grep S063 akta|notaris|AHU (0 hasil pada sumber PT Pindar)",
      "S063__p2_wb_20260812_lkb_2024.txt (LK 2024 PT Layanan Keuangan Berbagi, nama PT berbeda, tidak terbukti sebagai nama lama; ditolak)",
-     "cari: \"PT Layanan Keuangan Berbagi\" \"PT Pindar Berbagi Bersama\" (hasil tidak relevan)"
+     "cari: \"PT Layanan Keuangan Berbagi\" \"PT Pindar Berbagi Bersama\" (hasil tidak relevan)",
+     "ambil.py S063 Direktori LPBBTI April 2026 (S063__p2_direktori_ojk_apr2026.txt): nomor 26 'PT Layanan Keuangan Berbagi', DanaRupiah, KEP-18/D.05/2020, 19 Mei 2020",
+     "ambil.py S063 Direktori LPBBTI Agustus 2026 (S063__p2_direktori_ojk_agu2026.txt): nomor 26 'PT Pindar Berbagi Bersama', DanaKredi, KEP-18/D.05/2020; kedua daftar memuat nomor izin yang sama, tetapi tidak ada dokumen yang menyatakan perubahan nama; tidak dipakai sebagai isian"
     ]
    },
-   "catatan": "Unduhan ulang LKB 2024 (Wayback 2026-08-12) memakai nama PT LAYANAN KEUANGAN BERBAGI dan tidak memuat nama PT Pindar Berbagi Bersama atau dasar perubahan nama, sehingga tetap ditolak sesuai aturan."
+   "catatan": "Unduhan ulang LKB 2024 (Wayback 2026-08-12) memakai nama PT LAYANAN KEUANGAN BERBAGI dan tidak memuat nama PT Pindar Berbagi Bersama atau dasar perubahan nama, sehingga tetap ditolak sesuai aturan. Direktori OJK memuat dua nama untuk nomor izin KEP-18/D.05/2020 (April dan Agustus 2026). Tidak ada dokumen yang menyatakan perubahan nama, sehingga LKB 2024 tidak dipakai."
   },
   {
    "kode": "S020",
    "nama_pt": "PT Info Tekno Siaga",
-   "fakta": {},
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Adapundi (adapundi.com/about, diunduh 2026-12-22) mencantumkan Achmad Indrawan sebagai Direktur Utama, Minerva Agustiani sebagai Direktur Operasional, dan Nova Novianti sebagai Komisaris PT Info Tekno Siaga.",
+     "kutipan": "Achmad Indrawan Direktur Utama PT Info Tekno Siaga ... Minerva Agustiani Direktur Operasional PT Info Tekno Siaga ... Nova Novianti Komisaris PT Info Tekno Siaga",
+     "berkas": "S020__p2_about_tab.txt",
+     "url": "https://www.adapundi.com/about/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
    "masih_kosong": [
     "tkb90",
-    "direksi_komisaris",
     "akta_pendirian"
    ],
    "penelusuran": {
     "tkb90": [
+     "tab.py adapundi.com/about (tidak ada angka TKB90 pada halaman informasi perusahaan)",
      "periksa grep S020 TKB|tingkat keberhasilan (0 hasil)"
     ],
-    "direksi_komisaris": [
-     "periksa grep S020 Direktur|Komisaris|Presiden Direktur (0 hasil relevan di sumber_halaman)"
-    ],
     "akta_pendirian": [
-     "periksa grep S020 Akta|Notaris|AHU (0 hasil)"
+     "tab.py adapundi.com/about (tidak ada akta atau notaris pada halaman)",
+     "periksa grep S020 Akta|Notaris|AHU (0 hasil)",
+     "diminta unduh manual: belum ada permintaan (tidak ada halaman akta resmi yang tercantum; AHU online tidak diakses)"
     ]
    },
-   "catatan": "Sertifikasi ISO/IEC 27001:2022 dan keanggotaan AFPI sudah ada di isian sudah_ada, tidak ditulis ulang. Berkas S020__blog_cara_hitung_biaya_listrik.txt adalah artikel blog, tidak dipakai sebagai fakta perusahaan."
+   "catatan": "Halaman about dibuka lewat tab.py P4_14 (tab milik agen sendiri). Tautan 'Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' menunjuk afpi.or.id/profilemember/Adapundi, belum diunduh karena situs AFPI sedang dalam pemeliharaan."
   }
  ]
 }
