@@ -1,0 +1,583 @@
+{
+ "putaran": "P10_2",
+ "entitas": [
+  {
+   "kode": "S065",
+   "label": "sukses",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "aplikasi": "Modal Nasional",
+   "situs": "www.modalnasional.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi_izin",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt"
+    ],
+    "modal_disetor_aktual": [
+     "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt"
+    ],
+    "laporan_keuangan": [
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4_ocr.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3_ocr.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+     "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt"
+    ],
+    "tahun_berdiri": [
+     "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt"
+    ],
+    "rencana_sdm": [
+     "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+     "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_3_ocr.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_4_ocr.txt",
+    "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt",
+    "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S065__live_01.txt",
+    "S065__live_02.txt",
+    "S065__live_03.txt",
+    "S065__live_04.txt",
+    "S065__live_05.txt",
+    "S065__live_06.txt (hanya lowongan Spesialis Operasional Produk, tanpa struktur tim)",
+    "S065__r3_play_1.txt",
+    "S065__riplay.txt",
+    "S065__live_01.txt",
+    "S065__live_02.txt",
+    "S065__live_03.txt",
+    "S065__live_04.txt",
+    "S065__live_05.txt",
+    "S065__live_06.txt (hanya lowongan Spesialis Operasional Produk, tanpa struktur tim)",
+    "S065__r3_play_1.txt",
+    "S065__riplay.txt",
+    "S065__live_01.txt",
+    "S065__live_02.txt",
+    "S065__live_03.txt",
+    "S065__live_04.txt",
+    "S065__live_05.txt",
+    "S065__live_06.txt (hanya lowongan Spesialis Operasional Produk, tanpa struktur tim)",
+    "S065__r3_play_1.txt",
+    "S065__riplay.txt",
+    "S065__live_01.txt"
+   ]
+  },
+  {
+   "kode": "S030",
+   "label": "sukses",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "aplikasi": "Akseleran",
+   "situs": "https://www.akseleran.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt",
+     "S030__p2_tentang_kami_r3.txt",
+     "S030__live_04.txt"
+    ],
+    "keanggotaan_asosiasi": [
+     "S030__live_10.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S030__lk2_01.txt",
+    "S030__lk2_01.txt",
+    "S030__lk2_01.txt",
+    "S030__lk2_01.txt",
+    "S030__live_04.txt (judul Direksi, Dewan Komisaris, Pemegang Saham tanpa nama)",
+    "S030 seluruh berkas (tidak ditemukan kata AFPI)",
+    "S030__live_01.txt sampai live_05.txt (label TKB 90 tanpa angka tetap; widget menampilkan 0%)",
+    "S030__live_04.txt (tidak ada tahun berdiri)",
+    "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+    "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+    "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+    "tahun_berdiri: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+    "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+    "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+    "pemegang_saham: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+    "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+    "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+    "modal_disetor_aktual: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)",
+    "cari 'didirikan|berdiri' -> hanya FDC didirikan AFPI (S030__live_13.txt), bukan Akseleran, tidak dikutip",
+    "cari 'AFPI|ISO 27001|sertifikasi' -> tidak ada hasil untuk keanggotaan atau sertifikasi PT ini",
+    "sertifikasi: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas S030 (20): cari 'TKB ?90' -> beranda menampilkan 'TKB 90 0%' (sudah dikutip)"
+   ]
+  },
+  {
+   "kode": "S022",
+   "label": "sukses",
+   "nama_pt": "PT Lentera Dana Nusantara",
+   "aplikasi": "Lentera Dana Nusantara",
+   "situs": "www.lenteradana.co.id/lender/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tkb90",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S022__live_04.txt"
+    ],
+    "kinerja_penyaluran": [
+     "S022__p2_lk_2025_ocr.txt",
+     "S022__r3_dok_lk_1_ocr.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S022__p2_lk_2025.txt",
+    "S022__p2_lk_2025_ocr.txt",
+    "S022__r3_dok_lk_1_ocr.txt",
+    "S022__r3_dok_lk_2.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S022__live_01.txt",
+    "S022__live_02.txt",
+    "S022__live_04.txt",
+    "S022__live_08.txt",
+    "S022__live_15.txt",
+    "S022__live_05.txt",
+    "S022__live_01.txt",
+    "S022__live_05.txt",
+    "S022__live_pdf_01.txt",
+    "S022__live_15.txt",
+    "S022__live_01.txt (alamat kantor di Jakarta Selatan, Jakarta Pusat, dan Sleman; tidak ada wilayah layanan)",
+    "S022 seluruh berkas live (tidak ada angka penyaluran)",
+    "S022 seluruh berkas (kata TKB tidak ditemukan)",
+    "grep S022 (wilayah|provinsi|seluruh Indonesia|jangkauan): nihil; hanya alamat kantor",
+    "grep S022 (penyaluran|total pinjaman|outstanding): nihil di berkas entitas (live_01..05, products_spinjam, LK)",
+    "grep S022 (TKB ?90|TKB90): nihil di berkas entitas",
+    "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat wilayah",
+    "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran",
+    "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat tkb90",
+    "periksa.py grep S022 atas 29 berkas sumber: tidak ada baris yang memuat akta_pendirian",
+    "https://www.lenteradana.co.id/about-us (tersimpan S022__p2_about_p9.txt): 'Didirikan pada tahun 2018' tanpa nomor akta, tanggal, atau notaris",
+    "S022__p2_lk_2025.txt dan S022__r3_dok_lk_2.txt (LK 2024 arsip): tidak ada catatan Umum atau akta (grep 'Akta|Notaris|AHU|pendirian' kosong)",
+    "beranda https://www.lenteradana.co.id/, halaman lender, dan about-us: tidak ada TKB90 tertulis (grep 'TKB|tingkat keberhasilan')",
+    "S022__p2_lk_2025.txt: tidak memuat TKB90",
+    "S022__p2_lk_2025.txt dan S022__r3_dok_lk_2.txt: hanya pendapatan komisi dan laba tahun berjalan, tanpa angka penyaluran pinjaman per tahun"
+   ]
+  },
+  {
+   "kode": "G027",
+   "label": "gagal",
+   "nama_pt": "PT Amanah Karyananta Nusantara",
+   "aplikasi": "Mopinjam",
+   "situs": "Mopinjam.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "deskripsi_singkat",
+    "riwayat_perusahaan"
+   ],
+   "berkas_calon_per_isian": {
+    "alamat_kantor": [
+     "G027__p2_infobelpro.txt"
+    ],
+    "sertifikasi": [
+     "G027__p2_cbqa_iso.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "G027__live_01.txt (halaman sekarang parkir domain Hostinger, dipakai tidak; tidak ada info layanan)",
+    "G027__tambahan_1.txt, G027__tambahan_2.txt (arsip Wayback 2021 kosong saat diunduh alat)",
+    "G027__tambahan_1.txt, G027__tambahan_2.txt (kosong); G027__live_01.txt (parkir domain)",
+    "G027__tambahan_1.txt, G027__tambahan_2.txt (kosong)",
+    "G027__live_01.txt (tidak ada TKB90)",
+    "G027__live_01.txt (situs parkir domain Hostinger, bukan situs Mopinjam; tidak ada info segmen)",
+    "G027__tambahan_1.txt (arsip Wayback tentangkami, hanya teks 'mopinjam')",
+    "G027__tambahan_2.txt (arsip Wayback faq, hanya teks 'mopinjam')",
+    "G027__p2_newall_riwayat.txt (direktori pihak ketiga, tidak memuat segmen)",
+    "cari: \"PT Amanah Karyananta Nusantara Mopinjam\" (hanya profil LinkedIn dan direktori bisnis, tidak relevan)",
+    "G027__live_01.txt (domain parkir, tidak ada)",
+    "G027__tambahan_2.txt (faq Wayback, hanya teks 'mopinjam')",
+    "G027__p2_newall_riwayat.txt (tidak ada syarat peminjam)",
+    "G027__p2_ojk_daftar_2020.txt (hanya baris pendaftaran)",
+    "G027__live_01.txt (domain parkir)",
+    "G027__tambahan_1.txt (Wayback, kosong)",
+    "G027__p2_newall_riwayat.txt (tidak menyebut produk)",
+    "G027__p2_ojk_daftar_2020.txt (hanya kolom Jenis Usaha Konvensional dan Sistem Operasi Android)",
+    "G027__live_01.txt (domain parkir)",
+    "G027__tambahan_2.txt (Wayback faq, kosong)",
+    "G027__p2_newall_riwayat.txt (tidak ada uraian layanan)",
+    "G027__live_01.txt (domain parkir, tidak ada)",
+    "G027__p2_newall_riwayat.txt (tidak ada wilayah layanan)",
+    "cari: \"PT Amanah Karyananta Nusantara\" wilayah layanan (hanya profil bisnis, tidak dipakai)",
+    "G027__p2_newall_riwayat.txt (tidak ada info pendapatan)"
+   ]
+  },
+  {
+   "kode": "S079",
+   "label": "sukses",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "aplikasi": "PinjamModal",
+   "situs": "https://pinjammodal.id/",
+   "isian_belum_ada": [
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "berkas_calon_per_isian": {
+    "keanggotaan_asosiasi": [
+     "S079__p2_lk.txt",
+     "S079__p2_struktur.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S079__p2_lk2025_pdf_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S079__lk2_01.txt",
+    "S079__lk2_01.txt",
+    "S079__lk2_01.txt",
+    "S079__lk2_09.txt",
+    "S079__p2_beranda.txt",
+    "S079__p2_biaya.txt",
+    "S079__p2_cara_pinjam.txt",
+    "S079__p2_lk.txt",
+    "S079__p2_lk2025_pdf.txt",
+    "S079__p2_struktur.txt",
+    "S079__syarat_ketentuan.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S079__p2_beranda.txt",
+    "S079__p2_biaya.txt",
+    "S079__p2_cara_pinjam.txt",
+    "S079__p2_lk.txt",
+    "S079__p2_lk2025_pdf.txt",
+    "S079__p2_struktur.txt",
+    "S079__syarat_ketentuan.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S079__p2_beranda.txt",
+    "S079__p2_biaya.txt",
+    "S079__p2_cara_pinjam.txt",
+    "S079__p2_lk.txt",
+    "S079__p2_lk2025_pdf.txt"
+   ]
+  },
+  {
+   "kode": "G024",
+   "label": "gagal",
+   "nama_pt": "PT Teknologi Finansial Asia",
+   "aplikasi": "PiNBee",
+   "situs": "http://tfa.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "riwayat_perusahaan"
+   ],
+   "berkas_calon_per_isian": {
+    "tahun_berdiri": [
+     "G024__about_us_html.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "deskripsi_singkat: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "segmen: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "calon_pelanggan_awal: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "produk: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "layanan: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak",
+    "periksa.py grep G024 'pinjam|dana|pendiri|didirikan|laporan|modal|alamat|tahun': tidak ada baris cocok",
+    "G024__p2_direktori_newall.txt dibaca: hanya nama, nomor tanda terdaftar, dan jenis bisnis",
+    "wilayah: tidak ditemukan kutipan yang memadai pada berkas yang diperiksa di atas",
+    "berkas G024 (3): G024__about_us_html.txt dibaca, berisi profil PT Teleforindo Asia (VSAT), bukan PiNBee, ditolak"
+   ]
+  },
+  {
+   "kode": "S060",
+   "label": "sukses",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "aplikasi": "Danai",
+   "situs": "Danai.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S060__live_pdf_01.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "S060__live_05.txt (pinjaman individu) dan S060__live_pdf_01.txt (RIPLAY pendanaan): 'Bunga Pendanaan' menjelaskan bunga untuk pemberi dana, bukan pendapatan platform",
+    "S060__live_02.txt: total pendapatan 2025 tercatat, tetapi tanpa rincian sumber (bunga, biaya platform), sehingga tidak diisikan ke pendapatan",
+    "grep 'biaya platform|komisi|fee|sumber pendapatan' pada seluruh berkas S060 (tidak ada hasil)",
+    "grep 'modal disetor|modal dasar' pada seluruh berkas S060 (tidak ada hasil)",
+    "S060__live_02.txt (laporan posisi keuangan 2025 tanpa rincian modal disetor)",
+    "S060__live_01.txt (blok 'Nilai Pendanaan Tersalurkan' tampil 'Rp -' dan '-', tanpa angka)",
+    "S060__live_02.txt sampai S060__live_11.txt (blok Informasi Statistik kosong atau sama, tidak ada angka)",
+    "S060__live_01.txt baris 353: 'Anggota dari:' diikuti logo tanpa nama asosiasi dalam teks tersimpan",
+    "grep 'AFPI|AFTECH|asosiasi' pada seluruh berkas S060 (tidak ada nama asosiasi)",
+    "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+    "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+    "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal",
+    "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+    "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+    "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal",
+    "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+    "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+    "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal",
+    "berkas diperiksa: S060__live_01.txt sampai S060__live_11.txt, S060__tambahan_1.txt, S060__tambahan_3.txt",
+    "periksa.py grep S060 'Akta|Notaris|AHU|pemegang|penyaluran|AFPI|keanggotaan' (tidak ada akta atau keanggotaan AFPI)",
+    "putaran 2: danai.id/laporan-keuangan tersimpan, hanya tabel kualitas pendanaan tanpa akta, direksi, atau modal; putaran 6: danai.id/tentang-kami disimpan ulang (S060__p2_r6_tentang.txt), tanpa akta atau modal",
+    "S060__live_pdf_01.txt: PDF produk RIPLAY (baris 182 'Badan hukum: Akta Pendirian dan perubahan' hanya syarat dokumen, bukan akta perusahaan)",
+    "S060__tambahan_3.txt baris 65: 'telah terdaftar secara resmi di OJK dengan nomor registrasi S-960/NB.213/2018' (bukan akta)",
+    "https://www.danai.id/tentang-kami (dibuka tab P9_6): tidak memuat akta",
+    "grep 'disetor|ditempatkan' S060: tidak ada hasil"
+   ]
+  },
+  {
+   "kode": "X016",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Digital Synergy Technology",
+   "aplikasi": "",
+   "situs": "",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "deskripsi_singkat",
+    "riwayat_perusahaan",
+    "tahun_berdiri"
+   ],
+   "berkas_calon_per_isian": {
+    "alamat_kantor": [
+     "X016__p2_infobelpro.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "X016 tidak memiliki situs dan arsip (arsip_situs kosong dari pemberi tugas); arsip.py tidak dijalankan",
+    "X016__p2_newall_ojk.txt (hanya status OJK)",
+    "X016__p2_newall_ojk.txt (tidak ada syarat peminjam)",
+    "X016__p2_ch_profil.txt (companieshouse dibalas halaman verifikasi Cloudflare, tanpa isi)",
+    "X016__p2_newall_ojk.txt (hanya nama pinjol Rupiah Plus tanpa produk)",
+    "cari: \"PT Digital Synergy Technology\" OJK (hanya companieshouse dan daftar IKD OJK, tidak memuat produk)",
+    "X016__p2_newall_ojk.txt (tidak ada layanan yang dijelaskan)",
+    "X016 tidak memiliki situs (kolom situs kosong pada data pemberi tugas)",
+    "cari: \"PT Digital Synergy Technology\" OJK (companieshouse hanya memuat alamat, belum terbaca karena verifikasi Cloudflare)",
+    "X016__p2_newall_ojk.txt (tidak ada informasi skema)",
+    "tidak ada sumber tersimpan yang menyebut pendapatan",
+    "tidak ada sumber tersimpan yang menyebut biaya",
+    "tidak ada sumber tersimpan yang menyebut tenor atau plafon",
+    "tidak ada sumber tersimpan yang memuat rencana gagal bayar",
+    "tidak ada kebijakan privasi tersimpan untuk X016",
+    "tidak ada sumber tersimpan yang memuat direksi atau karyawan (companieshouse tidak terbaca)",
+    "X016__p2_ch_profil.txt (halaman verifikasi Cloudflare, tanpa tanggal pendirian)",
+    "cari: \"PT Digital Synergy Technology\" OJK (snippet companieshouse menyebut alamat di Sudirman, tidak dikutip karena halaman tidak terbaca)",
+    "X016__p2_ch_profil.txt (Cloudflare)",
+    "tidak ada sumber tersimpan yang memuat pemegang saham",
+    "tidak ada akta atau laporan keuangan tersimpan untuk X016",
+    "tidak ada sumber tersimpan yang memuat angka penyaluran",
+    "tidak ada sumber tersimpan yang memuat TKB90",
+    "tidak ada sumber tersimpan yang memuat sertifikasi",
+    "tidak ada sumber tersimpan yang memuat keanggotaan asosiasi"
+   ]
+  }
+ ]
+}

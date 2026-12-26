@@ -1,0 +1,465 @@
+{
+ "putaran": "P9_4",
+ "entitas": [
+  {
+   "kode": "S041",
+   "nama_pt": "PT Uangme Fintek Indonesia",
+   "aplikasi": "Uangme",
+   "situs": "https://www.uangme.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "rencana_sdm"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "tkb90": [
+     "S041__live_01.txt",
+     "S041__p2_wb_20200814_about.txt"
+    ],
+    "kinerja_penyaluran": [
+     "S041__live_01.txt",
+     "S041__live_02.txt"
+    ],
+    "keanggotaan_asosiasi": [
+     "S041__live_01.txt"
+    ],
+    "pemegang_saham": [
+     "S041__p2_wb_20260113_exec.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 11
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "aplikasi": "KawanCicil",
+   "situs": "kawancicil.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "petunjuk_di_disk": {
+    "keanggotaan_asosiasi": [
+     "S084__syarat_dan_ketentuan_pengguna.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 12
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "aplikasi": "Dompet Kilat",
+   "situs": "https://dompetkilat.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S078__live_01.txt",
+     "S078__p2_beranda.txt"
+    ],
+    "tkb90": [
+     "S078__tambahan_1.txt"
+    ]
+   },
+   "jejak_url_lama": [
+    "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, tersimpan S078__p2_laporan_keuangan.txt); arsip.py daftar dompetkilat.co.id \"laporan|keuangan|financ"
+   ],
+   "jumlah_berkas_sumber": 13
+  },
+  {
+   "kode": "S077",
+   "nama_pt": "PT Idana Solusi Sejahtera",
+   "aplikasi": "Cairin",
+   "situs": "www.cairin.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "modal_disetor_aktual",
+    "tkb90",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "laporan_keuangan_2024",
+    "layanan",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S077__live_08.txt",
+     "S077__tambahan_1.txt",
+     "S077__tambahan_2.txt",
+     "S077__tambahan_3.txt"
+    ],
+    "direksi_komisaris": [
+     "S077__tambahan_1.txt",
+     "S077__tambahan_2.txt",
+     "S077__tambahan_3.txt"
+    ],
+    "tkb90": [
+     "S077__tambahan_1.txt",
+     "S077__tambahan_2.txt",
+     "S077__tambahan_3.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 14
+  },
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "aplikasi": "Amartha",
+   "situs": "https://amartha.com/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "direksi_komisaris": [
+     "S037__live_04.txt"
+    ],
+    "pemegang_saham": [
+     "S037__live_06.txt",
+     "S037__r3_dok_tahunan_1.txt",
+     "S037__r3_dok_tahunan_1_ocr.txt"
+    ],
+    "akta_pendirian": [
+     "S037__p2_syarat_dan_ketentuan.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 20
+  },
+  {
+   "kode": "S019",
+   "nama_pt": "PT Indosaku Digital Teknologi",
+   "aplikasi": "Indosaku",
+   "situs": "indosaku.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "biaya_2",
+    "biaya_3",
+    "biaya_rincian_2023",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tahun_berdiri_akta",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "pemegang_saham": [
+     "S019__ind_view_center_privacy_html.txt",
+     "S019__live_03.txt",
+     "S019__live_pdf_01_ocr.txt",
+     "S019__live_pdf_02_ocr.txt",
+     "S019__protokol_kebijakanprivasi_html.txt",
+     "S019__r3_dok_lk_1_ocr.txt"
+    ],
+    "keanggotaan_asosiasi": [
+     "S019__live_06.txt",
+     "S019__live_07.txt",
+     "S019__r3_dok_lk_2.txt",
+     "S019__r3_dok_lk_2_ocr.txt",
+     "S019__r3_dok_lk_3.txt",
+     "S019__r3_dok_lk_3_ocr.txt"
+    ],
+    "tkb90": [
+     "S019__pinjaman_umkm_html.txt",
+     "S019__riplay_html.txt",
+     "S019__syarat_20dan_20ketentuan_html.txt"
+    ],
+    "akta_pendirian": [
+     "S019__r3_dok_lk_2.txt",
+     "S019__r3_dok_lk_2_ocr.txt",
+     "S019__r3_dok_lk_3.txt",
+     "S019__r3_dok_lk_3_ocr.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 24
+  },
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "aplikasi": "UKU",
+   "situs": "ukuindo.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S055__kebijakanprivasi.txt",
+     "S055__live_06.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 17
+  },
+  {
+   "kode": "S007",
+   "nama_pt": "PT JULO Teknologi Finansial",
+   "aplikasi": "JULO",
+   "situs": "https://www.julo.co.id/",
+   "isian_belum_ada": [
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 31
+  },
+  {
+   "kode": "S063",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "aplikasi": "DanaKredi",
+   "situs": "https://www.danakredi.com/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_data_lengkap",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "tahun_berdiri": [
+     "S063__live_02.txt"
+    ],
+    "akta_pendirian": [
+     "S063__live_pdf_01.txt",
+     "S063__live_pdf_06.txt",
+     "S063__r3_dok_riplay_1.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 32
+  }
+ ]
+}

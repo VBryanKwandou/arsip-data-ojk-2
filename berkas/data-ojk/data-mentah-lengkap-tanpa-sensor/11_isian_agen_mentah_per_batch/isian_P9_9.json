@@ -1,0 +1,315 @@
+{
+ "batch": "P9_9",
+ "entitas": [
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S039__p2_wb_20190817_tentang_2019.txt (halaman tentang kami 2019 hanya memuat alamat dan tim direksi, tanpa akta)",
+     "S039_pt_grha_dana_bersama.txt (dataset, tidak ada akta)",
+     "https://www.avantee.co.id (ERR_CERT_AUTHORITY_INVALID, tidak dilanjutkan)",
+     "https://avantee.co.id/tentang-kami (ERR_CERT_AUTHORITY_INVALID, tidak dilanjutkan)",
+     "arsip.py daftar avantee.co.id: tangkapan tentang-kami 2019 dan laporan 2021 tidak memuat akta"
+    ],
+    "pemegang_saham": [
+     "S039__p2_wb_20210919_lap_2021.txt (halaman laporan kosong)",
+     "S039__p2_wb_20190817_tentang_2019.txt (tidak ada daftar pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep S039 modal/saham: hanya kalimat blog umum, tidak ada angka modal",
+     "https://www.avantee.co.id (tidak bisa dibuka, sertifikat tidak valid)"
+    ],
+    "laporan_keuangan": [
+     "S039__p2_wb_20210919_lap_2021.txt (halaman laporan tanpa dokumen)",
+     "arsip.py daftar avantee.co.id: tidak ada tangkapan PDF laporan keuangan"
+    ],
+    "tahun_berdiri": [
+     "grep S039 berdiri/didirikan: tidak ada tahun pendirian"
+    ],
+    "keanggotaan_asosiasi": [
+     "S039__p2_wb_20190817_tentang_2019.txt (hanya logo 'Terdaftar dan Diawasi oleh', tanpa teks)"
+    ],
+    "sertifikasi": [
+     "grep S039 ISO/sertifikasi: tidak ditemukan"
+    ],
+    "mitra_kerja_sama": [
+     "S039__p2_wb_20190817_tentang_2019.txt (hanya label 'Partner Kami' tanpa daftar)"
+    ],
+    "wilayah": [
+     "grep S039 wilayah/provinsi: tidak ditemukan"
+    ]
+   },
+   "catatan": "Situs www.avantee.co.id menampilkan peringatan sertifikat tidak valid (ERR_CERT_AUTHORITY_INVALID) pada beranda dan halaman tentang kami; peringatan tidak dilewati. Arsip Wayback yang tersedia hanya 2019 dan 2021 dan tidak memuat dokumen akta atau laporan keuangan."
+  },
+  {
+   "kode": "S011",
+   "nama_pt": "PT Gradana Teknoruci Indonesia",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Halaman Statistik Kinerja Kami (perubahan terakhir 20 Desember 2026) mencatat akumulasi jumlah pinjaman tersalurkan sejak perusahaan berdiri sebesar Rp387.249.287.185.",
+     "kutipan": "Rp387.249.287.185 ... Akumulasi Jumlah pinjaman tersalurkan (Sejak perusahaan berdiri)",
+     "berkas": "S011__p2_board_of_management.txt",
+     "url": "https://www.gradana.co.id/board-of-management",
+     "jenis_sumber": "situs_resmi"
+    },
+    "pemegang_saham": {
+     "isi": "Halaman board of management situs resmi mencantumkan di bawah judul Pemegang Saham: Angela Oetama, William Susilo, dan Muljadi Tjandra (tanpa persentase kepemilikan).",
+     "kutipan": "Pemegang Saham ANGELA OETAMA WILLIAM SUSILO MULJADI TJANDRA",
+     "berkas": "S011__p2_board_of_management.txt",
+     "url": "https://www.gradana.co.id/board-of-management",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S011__p2_tentang_kami.txt dan S011__live_01.txt (hanya tanda terdaftar S-6297/NB.111/2017 dan izin KEP-67/D.05/2021, bukan akta pendirian)",
+     "grep S011 'akta|notaris|AHU': tidak ditemukan"
+    ],
+    "modal_disetor_aktual": [
+     "grep S011 'modal disetor|modal ditempatkan': tidak ditemukan",
+     "S011__p2_lk_publikasi_2025.txt (ringkasan posisi keuangan tanpa rincian modal)"
+    ],
+    "tahun_berdiri": [
+     "grep S011 'berdiri|didirikan': hanya 'Sejak perusahaan berdiri' tanpa tahun"
+    ],
+    "sertifikasi": [
+     "grep S011 'ISO|sertifikasi': tidak ditemukan"
+    ],
+    "mitra_kerja_sama": [
+     "S011__live_01.txt dan S011__p2_tentang_kami.txt (hanya judul menu KEMITRAAN tanpa daftar mitra)"
+    ],
+    "rencana_sdm": [
+     "grep S011 'karyawan|SDM': tidak ditemukan rencana SDM"
+    ]
+   },
+   "catatan": "Angka kinerja dan nama pemegang saham diambil dari satu halaman; daftar pemegang saham tanpa persentase. Laporan keuangan publikasi 2024 dan 2025 sudah ada di isian sebelumnya dan tidak ditulis ulang."
+  },
+  {
+   "kode": "S021",
+   "nama_pt": "PT Esta Kapital Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S021 'akta|notaris|AHU': tidak ditemukan pada faq, kebijakan privasi, beranda, dan tentang kami (S021__live_04.txt hanya menyebut 'berdiri sejak tahun 2017')"
+    ],
+    "modal_disetor_aktual": [
+     "grep S021 'modal': tidak ada angka modal disetor"
+    ],
+    "laporan_keuangan": [
+     "https://www.estakapital.co.id/laporan-keuangan (kosong, sudah tercatat di jejak_url_lama; tidak disimpan)",
+     "S021__live_04.txt (tentang kami menyebut bagian LAPORAN KEUANGAN tanpa dokumen)"
+    ],
+    "tkb90": [
+     "S021__live_01.txt (beranda 2026): 'Tingkat Keberhasilan < 90' tanpa angka TKB90",
+     "angka TKB90 90.13% ada pada dataset S021_pt_esta_kapital_fintek.txt, tetapi berkas itu tidak memuat baris Sumber, sehingga tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S021 'AFPI|AFTECH|anggota': tidak ditemukan"
+    ],
+    "sertifikasi": [
+     "grep S021 'ISO|tersertifikasi': tidak ditemukan"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan; laporan keuangan tidak tersedia di situs. Angka TKB90 dari dataset tidak dipakai karena tidak punya URL sumber."
+  },
+  {
+   "kode": "S051",
+   "nama_pt": "PT Sol Mitra Fintec",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S051 'akta|notaris': tidak ditemukan"
+    ],
+    "modal_disetor_aktual": [
+     "grep S051 'modal disetor|modal ditempatkan': tidak ditemukan"
+    ],
+    "kinerja_penyaluran": [
+     "grep S051 'tersalur|penyaluran': tidak ditemukan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S051__live_01.txt (beranda 2026-12-19): judul 'Anggota Terdaftar dari' hanya diikuti logo tanpa teks nama asosiasi",
+     "S051__registermember_indexpendana.txt (arsip 2022): tidak menyebut AFPI atau AFSI"
+    ],
+    "sertifikasi": [
+     "grep S051 'ISO|sertifikasi': tidak ditemukan"
+    ],
+    "rencana_sdm": [
+     "grep S051 'rencana': tidak ditemukan rencana SDM"
+    ]
+   },
+   "catatan": "Tidak ada fakta baru yang lolos kutipan. Halaman tentang kami (S051__p2_tentang_kami.txt) hanya memuat profil pendiri dan ketentuan tanda tangan elektronik."
+  },
+  {
+   "kode": "S071",
+   "nama_pt": "PT Oriente Mas Sejahtera",
+   "fakta": {
+    "tkb90": {
+     "isi": "Tangkapan arsip situs Finmas tanggal 25 Mei 2019 mencantumkan TKB90 sebesar 88,96% (tanggal posisi data tidak tertulis pada halaman).",
+     "kutipan": "Hubungi Finmas - Sahabat Finansial Indonesia ... TKB90=88.96%",
+     "berkas": "S071__p2_wb_20190525_wb_hubungi_kami.txt",
+     "url": "https://web.archive.org/web/20190525042102/https://www.finmas.co.id/hubungi-kami",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "grep S071 'AFPI|AFSI|asosiasi': tidak ada keanggotaan PT ini (hanya artikel umum)",
+     "https://www.finmas.co.id/ (2026): situs kini menampilkan layanan SaaS 'Super Charge' milik pihak lain, tidak dikutip"
+    ],
+    "sertifikasi": [
+     "grep S071 'ISO|sertifikasi': tidak ditemukan untuk PT ini",
+     "https://www.finmas.co.id/ (domain milik pihak lain, tidak dikutip)"
+    ],
+    "mitra_kerja_sama": [
+     "grep S071 'mitra|bekerja sama dengan': tidak ditemukan"
+    ],
+    "wilayah": [
+     "grep S071 'wilayah|provinsi|jangkauan': tidak ditemukan"
+    ]
+   },
+   "catatan": "Domain www.finmas.co.id sekarang dipakai layanan lain (Super Charge), sehingga tidak dijadikan sumber. Hanya TKB90 dari arsip 2019 yang tersedia. Laporan keuangan audit (S071__r3_dok_lk_1.txt) sudah ada di isian sebelumnya."
+  },
+  {
+   "kode": "S082",
+   "nama_pt": "PT Kuaikuai Tech Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "grep S082 'modal|disetor': tidak ada angka modal"
+    ],
+    "laporan_keuangan": [
+     "https://www.pinjamyuk.co.id/laporanpublikasi/ (404, tidak tersimpan)",
+     "S082__p2_wb_20220626_laporankeuangan_2022.txt (arsip 2022 tanpa angka keuangan)",
+     "S082__laporanpublikasi.txt (arsip 2025, tanpa angka keuangan)"
+    ],
+    "kinerja_penyaluran": [
+     "https://www.pinjamyuk.co.id/ (2026): angka TKB90 tampil '...' tanpa nilai penyaluran",
+     "grep S082 'penyaluran|tersalur': tidak ditemukan angka"
+    ],
+    "mitra_kerja_sama": [
+     "https://www.pinjamyuk.co.id/ (2026): bagian 'Anggota dari' hanya logo tanpa teks nama mitra"
+    ],
+    "akta_pendirian": [
+     "S082__index_privacypolicy.txt hanya menyebut tanggal pendirian (kutipan: \"didirikan pada 23 Januari 2018\"), tanpa nomor akta, notaris, atau pengesahan AHU; tidak dicatat sebagai akta pendirian (pemeriksaan koordinator 26 Des 2026)"
+    ]
+   },
+   "catatan": "Akta pendirian hanya berupa tanggal pendirian dari kebijakan privasi arsip 2024. Beranda live memuat klaim anggota AFPI dan sertifikasi ISO, tetapi kedua isian itu sudah ada sebelumnya."
+  },
+  {
+   "kode": "S085",
+   "nama_pt": "PT Intekno Raya",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "https://danamerdeka.co.id/ (2026, tersimpan S085__p2_beranda_p9.txt): angka TKB90 tidak tampil, hanya 'Kualitas Pendanaan' sebagai tautan kosong",
+     "https://danamerdeka.co.id/about (tersimpan S085__p2_about_p9.txt): tidak ada angka TKB90",
+     "klik 'Kualitas Pendanaan' tidak memunculkan angka"
+    ],
+    "keanggotaan_asosiasi": [
+     "https://afpi.or.id/profilemember/danamerdeka (404 Not Found)",
+     "beranda danamerdeka.co.id hanya memuat tautan ke profil AFPI tanpa teks keanggotaan"
+    ],
+    "sertifikasi": [
+     "grep S085 'ISO|sertifikasi|tersertifikasi': tidak ditemukan"
+    ],
+    "mitra_kerja_sama": [
+     "grep S085 'mitra|bekerja sama dengan': hanya kalimat visi umum, tidak ada daftar mitra"
+    ]
+   },
+   "catatan": "Halaman tentang kami memuat pemegang saham dan laporan keuangan audit 2020-2025 yang sudah tercatat di isian sebelumnya. Profil AFPI tidak tersedia (404)."
+  },
+  {
+   "kode": "S005",
+   "nama_pt": "PT Indonesia Fintopia Technology",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S005__manual_susunan_direksi_dan_komisaris_pt_indones_11_2.txt (arsip 2023): hanya RUPS Nomor 18 tanggal 16 Januari 2018 dengan Notaris Emmyra Fauzia Kariana terkait pengangkatan komisaris, bukan akta pendirian; tidak dikutip",
+     "https://www.easycash.id/about/us/compliance-qualifications (2026): tidak memuat akta"
+    ],
+    "modal_disetor_aktual": [
+     "grep S005 'modal disetor|modal ditempatkan|disetor': tidak ditemukan"
+    ],
+    "wilayah": [
+     "grep S005 'wilayah|provinsi|jangkauan': hanya alamat kantor di Setiabudi, Jakarta Selatan, bukan wilayah layanan"
+    ]
+   },
+   "catatan": "Halaman kepatuhan Easycash (2026) memuat klaim AFPI dan ISO/IEC 27001, namun kedua isian itu sudah ada sebelumnya. Akta pendirian belum ditemukan."
+  },
+  {
+   "kode": "S073",
+   "nama_pt": "PT Dana Pinjaman Inklusif",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S073__p2_tentang_putaran6.txt hanya menyebut tanggal pendirian (kutipan: \"13 November 2017 ... Pendirian PT Dana Pinjaman Inklusif dengan nama platform Pi\"), tanpa nomor akta, notaris, atau pengesahan AHU; tidak dicatat sebagai akta pendirian (pemeriksaan koordinator 26 Des 2026)"
+    ]
+   },
+   "catatan": "Nomor akta dan notaris pendirian tidak tercantum di situs maupun laporan keuangan OCR (S073__live_pdf_03_ocr.txt hanya memuat 'Didirikan sejak 13 november 2017')."
+  }
+ ]
+}

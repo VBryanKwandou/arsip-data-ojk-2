@@ -1,0 +1,684 @@
+{
+ "putaran": "P10_5",
+ "entitas": [
+  {
+   "kode": "G005",
+   "label": "gagal",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "aplikasi": "investree",
+   "situs": "https://www.investree.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "produk",
+    "putusan_pengadilan",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "status_likuidasi",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "G005__p2_uji_8df57acd.txt",
+     "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+     "G005__consumer_loan_pinjaman_personal_faq.txt"
+    ],
+    "pemegang_saham": [
+     "G005__p2_berita_bisnis_bubar_2025.txt",
+     "G005__p2_berita_cnn_bubar_2025.txt"
+    ],
+    "tahun_berdiri": [
+     "G005__p2_uji_8df57acd.txt",
+     "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+     "G005__consumer_loan_pinjaman_personal_faq.txt"
+    ],
+    "rencana_sdm": [
+     "G005__p2_uji_8df57acd.txt",
+     "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+     "G005__consumer_loan_pinjaman_personal_faq.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "G005__manual_putusan_pengadilan_pt_investree_radhika__2.txt",
+    "G005__manual_putusan_pengadilan_pt_investree_radhika__2_2.txt",
+    "G005__p2_wb_20260307_pdf_2026_investree_ocr.txt",
+    "G005__r3_dok_tahunan_1.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)",
+    "G005__consumer_loan_pinjaman_personal_faq.txt",
+    "G005__en_business_loan_pinjaman_bisnis_faq.txt",
+    "G005__id_how_it_works_working_capital_term_loan_faq.txt",
+    "G005__live_01.txt (hanya pengumuman likuidasi, tanpa laporan keuangan)"
+   ]
+  },
+  {
+   "kode": "S049",
+   "label": "sukses",
+   "nama_pt": "PT Mapan Global Reksa",
+   "aplikasi": "Findaya",
+   "situs": "https://www.findaya.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S049__live_09.txt",
+     "S049__syarat_ketentuan_index_html.txt",
+     "S049__kebijakan_privasi_index_html.txt"
+    ],
+    "kinerja_penyaluran": [
+     "S049__r3_dok_riplay_5_ocr.txt",
+     "S049__r3_dok_riplay_4_ocr.txt",
+     "S049__financial_reports_index_html.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S049__financial_reports_index_html.txt",
+    "S049__live_pdf_01_ocr.txt",
+    "S049__live_pdf_02_ocr.txt",
+    "S049__live_pdf_05_ocr.txt",
+    "S049__live_pdf_06_ocr.txt",
+    "S049__live_pdf_07_ocr.txt",
+    "S049__r3_dok_lk_1.txt",
+    "S049__r3_dok_lk_2.txt",
+    "S049__r3_dok_lk_2_ocr.txt",
+    "S049__r3_dok_lk_3.txt",
+    "S049__r3_dok_lk_3_ocr.txt",
+    "S049__r3_dok_riplay_4_ocr.txt",
+    "S049__r3_dok_riplay_5_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S049__live_02.txt",
+    "S049__live_pdf_03.txt",
+    "S049__live_pdf_04.txt",
+    "S049__r3_dok_lk_1.txt",
+    "S049__r3_dok_lk_2.txt",
+    "S049__live_01.txt",
+    "S049__live_03.txt",
+    "S049__financial_reports_index_html.txt (angka kosong)",
+    "S049__live_07.txt",
+    "S049__live_01.txt, S049__live_02.txt, S049__live_03.txt (keterbukaan), S049__live_04.txt (kontak): tidak ada angka penyaluran pinjaman",
+    "grep 'penyaluran|tersalurkan|disalurkan' di seluruh berkas S049: hanya kalimat visi tanpa angka",
+    "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
+    "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
+    "putaran 2: tidak ada unduhan baru",
+    "berkas diperiksa: S049__live_01.txt sampai S049__live_09.txt, S049__live_pdf_03_ocr.txt, S049__r3_dok_lk_2_ocr.txt",
+    "periksa.py grep S049 'Akta|Notaris|AHU|Direktur|Komisaris' (tidak ada baris cocok)",
+    "putaran 2: tidak ada unduhan baru"
+   ]
+  },
+  {
+   "kode": "S055",
+   "label": "sukses",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "aplikasi": "UKU",
+   "situs": "ukuindo.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S055__live_06.txt",
+     "S055__kebijakanprivasi.txt"
+    ],
+    "tahun_berdiri": [
+     "S055__live_06.txt",
+     "S055__kebijakanprivasi.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S055__live_pdf_02_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S055__live_01.txt",
+    "S055__live_02.txt",
+    "S055__live_03.txt",
+    "S055__live_07.txt",
+    "S055__riplay.txt",
+    "S055__live_03.txt",
+    "S055__r3_hal_1.txt",
+    "S055__r3_hal_2.txt",
+    "S055__live_pdf_01.txt",
+    "S055__live_pdf_02.txt",
+    "S055__live_03.txt",
+    "S055__live_pdf_01.txt",
+    "S055__live_pdf_02.txt",
+    "S055__live_01.txt sampai live_07.txt, S055__tentanguku.txt, S055__kontakkami.txt (tidak ada cakupan wilayah; alamat kontak Kota Malang bukan cakupan layanan)",
+    "S055__live_01.txt, S055__live_02.txt, S055__live_03.txt (hanya alamat kantor Jakarta Barat, tidak ada keterangan wilayah layanan)",
+    "S055__kontakkami.txt (alamat kantor Jakarta Barat dan Kota Malang, tidak ada keterangan wilayah layanan)",
+    "S055__live_07.txt (riplay, belum ada keterangan wilayah layanan yang ditemukan lewat grep)",
+    "S055__aboutus_news_html.txt (arsip 2019, hanya menyebut kegiatan 30 April 2019, bukan tahun berdiri)",
+    "S055__live_02.txt, S055__live_03.txt (tidak ada tahun berdiri; hanya \"sejak UKU berdiri\")",
+    "S055__live_pdf_01.txt (laporan keuangan 2023, tidak memuat tanggal pendirian)",
+    "S055__live_pdf_02.txt (laporan keuangan 2024, tidak memuat tanggal pendirian)",
+    "S055__live_05.txt (ukuindo.com/tkb, hanya rumus TKB tanpa angka perusahaan)",
+    "S055__live_02.txt memuat \"3.08%\" dengan label \"Tingkat Kualitas Pendanaan Macet\" per 17 Desember 2026. Ini metrik kualitas macet, bukan TKB90 yang dimaksud isian ini, sehingga tidak disalin sebagai tkb90",
+    "berkas diperiksa: S055__aboutus_news_html.txt, S055__kebijakanprivasi.txt, S055__kontakkami.txt, S055__live_01.txt, S055__live_02.txt, S055__live_03.txt, S055__live_04.txt, S055__live_05.txt, S055__live_06.txt, S055__liv",
+    "putaran 2: arsip.py daftar ukuindo.com (4 tangkapan)"
+   ]
+  },
+  {
+   "kode": "S045",
+   "label": "sukses",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "aplikasi": "Finplus",
+   "situs": "https://finplus.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "S045__p2_wb_20250625_gov_2025.txt",
+     "S045__live_05.txt",
+     "S045__live_04.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "S045__lk2_01.txt",
+    "S045__lk2_01.txt",
+    "S045__lk2_01.txt",
+    "periksa.py grep S045 'pemegang saham|kepemilikan saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+    "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+    "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+    "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham",
+    "periksa.py grep S045 'modal disetor|modal dasar|modal saham' pada 10 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+    "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+    "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+    "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham",
+    "periksa.py grep S045 'ISO|sertifikasi|PSE' pada 10 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+    "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+    "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+    "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham",
+    "periksa.py grep S045 'AFPI|asosiasi' pada 10 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi",
+    "S045__live_01.txt, S045__live_03.txt (governance), S045__live_04.txt (register): tidak memuat pemegang saham, modal disetor, atau sertifikasi",
+    "S045__live_05.txt (privacy): tidak memuat data kepemilikan",
+    "S045__about_html.txt (arsip 2020): tidak memuat modal disetor atau pemegang saham",
+    "S045__p2_wb_20200218_about_2020.txt (tidak ada pemegang saham)",
+    "S045__p2_wb_20250625_gov_2025.txt (hanya menyebut RUPS sebagai bagian GCG, tanpa nama pemegang saham)",
+    "grep S045 'modal|saham' (tidak ada angka modal)",
+    "S045__live_02.txt (laporan laba rugi 2025 tanpa angka modal)",
+    "S045__live_01.txt (hanya menyebut PSrE pihak lain yang tersertifikasi Kominfo, bukan sertifikasi perusahaan; tidak dipakai)",
+    "grep S045 'ISO' (tidak ada)"
+   ]
+  },
+  {
+   "kode": "S014",
+   "label": "sukses",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "aplikasi": "Modalku",
+   "situs": "https://modalku.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S014__e_commerce_loan_ketentuan_produk.txt"
+    ],
+    "keanggotaan_asosiasi": [
+     "S014__live_14.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "S014__lk2_01.txt",
+    "S014__lk2_01.txt",
+    "S014__lk2_01.txt dan sumber Google Drive pada fakta lama tidak ada di sumber_halaman (tidak bisa dikutip)",
+    "S014__live_01.txt sampai S014__live_15.txt (tidak ada laporan keuangan)",
+    "S014_pt_mitrausaha_indonesia_grup.txt (tidak ada angka modal disetor terkini)",
+    "S014__live_14.txt (AFPI disebut sebagai pihak yang menerima data, bukan keanggotaan)",
+    "periksa.py grep S014 'modal disetor|Modal Disetor|modal ditempatkan|Modal Saham' (0 baris di semua berkas S014)",
+    "periksa.py grep S014 'ISO|Sertifikasi|sertifikasi|Tersertifikasi' (0 baris sertifikasi perusahaan di semua berkas S014)",
+    "S014__live_13.txt baris 162 dan S014__live_14.txt baris 137: 'Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' hanya dalam daftar pihak penerima data pada klausul privasi, bukan pernyataan keanggotaan",
+    "periksa.py grep S014 'AFPI|Afpi|Asosiasi' (hanya klausul privasi dan kode etik, tanpa pernyataan keanggotaan)",
+    "periksa.py grep S014 'Laporan Keuangan|laporan keuangan' (19 baris: menu dan judul di S014__live_01.txt sampai S014__live_15.txt, serta kalimat produk 'modal laporan keuangan & penjualan'; tidak ada angka)",
+    "arsip.py daftar modalku.co.id 'laporan|keuangan|financial|audit|\\.pdf|riplay' (hasil di arsip_lk.txt pada folder tugas\\skrip_agen\\P3_7)",
+    "periksa grep S014 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+    "periksa grep S014 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+    "periksa grep S014 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+    "periksa grep S014 (akta/notaris/direktur/komisaris/pemegang saham/modal/karyawan/AFPI/ISO/TKB/biaya/tenor/plafon): tidak ada data untuk isian ini",
+    "S014_pt_mitrausaha_indonesia_grup.txt (hanya izin OJK KEP-81/D.05/2019 tanggal 30 September 2019, bukan akta); S014__live_13.txt",
+    "grep S014 modal disetor: tidak ada",
+    "grep S014 AFPI|AFSI|anggota: tidak ada",
+    "grep S014 ISO/sertifikasi: tidak ada"
+   ]
+  },
+  {
+   "kode": "X021",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Glotech Prima Vista",
+   "aplikasi": "do-it",
+   "situs": "http://www.do-it.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt",
+     "X021__syaratdan_html.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27.txt",
+    "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "X021__syaratdan_html.txt (memuat biaya Jasa 24% per tahun, tetapi pendapatan perusahaan tidak dirinci; belum dikutip karena bukan angka pendapatan)",
+    "X021__about_html.txt, X021__pinjaman_html.txt (tidak menyebut pendapatan perusahaan)",
+    "X021__about_html.txt, X021__kebijakanprivasi_html.txt (tidak ada modal disetor)",
+    "X021__p2_ch_profil.txt (companyhouse tidak menampilkan modal disetor pada halaman tersimpan)",
+    "cari: \"PT Glotech Prima Vista\" do-it OJK (tidak ada akta atau laporan keuangan tersimpan)",
+    "X021__about_html.txt (menyebut Direktur mempersiapkan laporan tahunan dan komisaris memeriksa laporan keuangan, tanpa angka)",
+    "arsip.py daftar do-it.id (13 tangkapan, tidak ada laporan keuangan atau PDF)",
+    "cari: \"PT Glotech Prima Vista\" do-it OJK (tidak ada laporan keuangan yang tersimpan)",
+    "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+    "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+    "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+    "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27",
+    "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+    "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+    "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+    "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27",
+    "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+    "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+    "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+    "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27",
+    "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt",
+    "periksa.py grep X021 'wilayah|Direktur|Komisaris|Akta|pendapatan' (tidak ada wilayah, direksi, atau akta)",
+    "cari: \"PT Glotech Prima Vista\" putusan pailit (hanya halaman pencarian putusan3 dan berita Katadata, tanpa amar putusan tersimpan)",
+    "putaran 2: ambil https://www.do-it.id/ gagal (ERR_CONNECTION_TIMED_OUT); diminta unduh manual #27",
+    "berkas diperiksa: X021__about_html.txt, X021__career_html.txt, X021__p2_ch_profil.txt, X021__p2_newall_ojk.txt"
+   ]
+  },
+  {
+   "kode": "S006",
+   "label": "sukses",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "aplikasi": "OVO Finansial",
+   "situs": "https://ovofinansial.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "keanggotaan_asosiasi": [
+     "S006__p2_afpi_beranda.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "S006__p2_beranda.txt",
+    "S006__p2_syarat_pdf.txt",
+    "S006__p2_uji_f99b1378.txt",
+    "S006__p2_uji_fa5b2d89.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S006__p2_beranda.txt",
+    "S006__p2_syarat_pdf.txt",
+    "S006__p2_uji_f99b1378.txt",
+    "S006__p2_uji_fa5b2d89.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S006__p2_beranda.txt",
+    "S006__p2_syarat_pdf.txt",
+    "S006__p2_uji_f99b1378.txt",
+    "S006__p2_uji_fa5b2d89.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S006__p2_beranda.txt",
+    "S006__p2_syarat_pdf.txt",
+    "S006__p2_uji_f99b1378.txt",
+    "S006__p2_uji_fa5b2d89.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S006__p2_beranda.txt",
+    "S006__p2_syarat_pdf.txt",
+    "S006__p2_uji_f99b1378.txt",
+    "S006__p2_uji_fa5b2d89.txt",
+    "tidak ada informasi yang relevan pada berkas di atas"
+   ]
+  },
+  {
+   "kode": "S068",
+   "label": "sukses",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "aplikasi": "DUMI",
+   "situs": "minjem.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "S068__p2_wb_20240808_lk_2023_ocr.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S068__p2_wb_20240808_lk_2023_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S068__id_syarat_ketentuan.txt",
+    "S068__id_kebijakan_privasi.txt",
+    "S068__r3_hal_1.txt",
+    "S068__tentang.txt",
+    "S068_pt_fidac_inovasi_teknologi.txt",
+    "S068__r3_lk_1.txt",
+    "S068__r3_hal_1.txt",
+    "S068__id_syarat_ketentuan.txt",
+    "S068_pt_fidac_inovasi_teknologi.txt",
+    "S068__r3_lk_1.txt",
+    "S068__tentang.txt",
+    "S068_pt_fidac_inovasi_teknologi.txt",
+    "S068__r3_hal_1.txt",
+    "S068__tentang.txt",
+    "S068__id_syarat_ketentuan.txt, S068__id_kebijakan_privasi.txt, S068__kontak_3_2.txt, S068__tentang.txt (tidak ada uraian sumber pendapatan)",
+    "S068__id_syarat_ketentuan.txt, S068__kontak_3_2.txt, S068__tentang.txt (tidak ada struktur biaya atau bunga)",
+    "S068__*.txt (tidak ada pemegang saham pada arsip ini)",
+    "S068__*.txt (tidak ada data modal)",
+    "S068__*.txt (tidak ada angka penyaluran; angka 'Rp 3.1T' hanya ada di berkas dataset entitas)",
+    "S068__*.txt (tidak ada pernyataan ISO pada arsip yang tersimpan)",
+    "S068__id_kebijakan_privasi.txt (AFPI hanya disebut sebagai penerima data, bukan keanggotaan)",
+    "S068__*.txt (tidak ada laporan keuangan)",
+    "S068__tentang.txt, S068__id_syarat_ketentuan.txt, S068__id_kebijakan_privasi.txt, S068__cara_menyiapkan_dana_darurat.txt, S068__kontak_3_2.txt (tidak ada sumber pendapatan)",
+    "S068__p2_wb_20240808_lk_2023.txt (hanya daftar isi laporan keuangan, angka laba rugi tidak terbaca)",
+    "S068__id_syarat_ketentuan.txt dan S068__id_kebijakan_privasi.txt (grep 'biaya|fee|bunga' tidak menemukan struktur biaya)"
+   ]
+  },
+  {
+   "kode": "X030",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Oke Ptop Indonesia",
+   "aplikasi": "OK!P2P",
+   "situs": "www.okp2p.co.id",
+   "isian_belum_ada": [
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "riwayat_perusahaan",
+    "saluran",
+    "tahun_berdiri",
+    "tenor_dan_plafon"
+   ],
+   "berkas_calon_per_isian": {
+    "tkb90": [
+     "X030__loan_installmentproduct.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "X030__p2_wb_20210728_laporan_keuangan_2020_pdf_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "X030__p2_wb_20210921_beranda.txt: rumus TKB90 = 100% - NPL90 ada, tetapi nilai ditampilkan sebagai templat {{lnBalAm}}% (tidak terisi)",
+    "X030__p2_wb_20210921_beranda.txt: label Pinjaman Yang Disalurkan Rp dan Pinjaman Tahun ini Rp tanpa angka (templat tidak terisi)",
+    "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+    "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+    "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+    "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+    "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+    "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+    "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+    "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+    "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+    "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+    "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+    "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)",
+    "diperiksa: X030__loan_installmentproduct.txt (produk Pribadi Cicilan, 10 Agustus 2020: plafon Rp 3.000.000 sampai Rp 30.000.000, bunga 4,13% per bulan, admin 9,0%; tidak dipakai karena satu isian satu berkas)",
+    "diperiksa: X030__p2_ojk_8sep2021.txt (rilis OJK)",
+    "diperiksa: X030_pt_oke_ptop_indonesia.txt (ENT: Direktori 2019-10-30 s.d. 2021-09-02)",
+    "situs: arsip.py daftar okp2p.co.id: 2 tangkapan (FAQ 2019; PDF laporan keuangan 2020 yang diunduh); beranda 2021 dan halaman produk 2020 juga diunduh",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X030__p2_wb_20210921_beranda.txt (beranda 21 Sep 2021)",
+    "diperiksa: X030__loan_paydayproduct.txt (produk, 10 Agustus 2020)"
+   ]
+  }
+ ]
+}

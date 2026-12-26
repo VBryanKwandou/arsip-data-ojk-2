@@ -1,0 +1,116 @@
+{"batch": "P9_8", "entitas": [
+  {"kode": "S025", "nama_pt": "PT Ammana Fintek Syariah",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "laporan_keuangan", "tahun_berdiri", "tkb90", "kinerja_penyaluran", "sertifikasi", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["S025__live_01.txt (beranda tidak memuat akta)", "S025__privacy_policy.txt (tidak memuat akta pendirian)", "https://ammana.id/tentang-kami (tab 2026-12-26: hanya beranda, tidak ada halaman profil)"],
+     "pemegang_saham": ["S025__privacy_policy.txt (kata pemegang saham hanya dalam klausul umum)", "https://ammana.id/tentang-kami (tidak ada daftar pemegang saham)"],
+     "modal_disetor_aktual": ["S025__live_01.txt (tidak ada angka modal)", "https://ammana.id/tentang-kami (tidak ada)"],
+     "laporan_keuangan": ["S025__p2_wb_20210918_laporan_keuangan_2021.txt (arsip 2021 hanya formulir biodata sebelum akses LK, isi tidak tampil)", "https://ammana.id/tentang-kami (tautan: Beranda, Keunggulan, FAQ, Hubungi Kami; tidak ada tautan LK)", "S025__p2_wb_20231117_profil_2023.txt (halaman tidak ditemukan)"],
+     "tahun_berdiri": ["grep berdiri|didirikan|tahun 20 pada S025: tidak ada tahun berdiri PT"],
+     "tkb90": ["S025__live_01.txt (TKB 90 tertulis dengan nilai 0%, penunjuk kosong, tidak dikutip)"],
+     "kinerja_penyaluran": ["S025__live_01.txt (Outstanding Pembiayaan tahun berjalan tertulis 0 M, penunjuk kosong, tidak dikutip)"],
+     "sertifikasi": ["grep ISO|sertifikat pada S025: tidak ada"],
+     "mitra_kerja_sama": ["grep mitra|bekerja sama pada S025: tidak ada daftar mitra; S025__p2_wb_20210918_laporan_keuangan_2021.txt hanya pilihan formulir 'Ingin menjadi mitra corporate lender'"]
+   },
+   "catatan": "Beranda ammana.id memuat 'ANGGOTA AFPI' dan 'BERIZIN & DIAWASI OJK' (keanggotaan_asosiasi sudah ada, tidak dikerjakan ulang). Arsip profil 2023 mati (halaman tidak ditemukan). Tidak ada isian yang terisi dari entitas ini."},
+
+  {"kode": "S015", "nama_pt": "PT KrediFazz Digital Indonesia",
+   "fakta": {
+     "laporan_keuangan_lengkap": {"isi": "Laporan keuangan tahunan PT Kredifazz Digital Indonesia untuk tahun buku 2025 (per 31 Desember 2025, dalam jutaan rupiah): Total Aset 470.416; Jumlah Pendapatan 1.059.751; Total Ekuitas 115.487; Laba bersih tahun berjalan 26.765. Opini audit 2025 tertera tanpa modifikasi.", "kutipan": "Total Aset 470,416 ... Jumlah Pendapatan 1,059,751 ... Total Ekuitas 115,487 ... Laba bersih tahun berjalan 26,765", "berkas": "S015__live_pdf_02.txt", "url": "https://www.kredifazz.id/docs/FinancialReporting2025.pdf", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "tahun_berdiri", "tkb90", "keanggotaan_asosiasi", "sertifikasi", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["S015__live_04.txt, S015__live_07.txt (tidak memuat akta)", "S015_pt_kredifazz_digital_indonesia.txt (direktori: tanda terdaftar S-236/NB.213/2018, bukan akta)", "S015__live_pdf_02.txt (ringkasan LK 2025 tanpa catatan Umum)"],
+     "pemegang_saham": ["S015__live_04.txt baris 109-111: judul 'Susunan Pemegang Saham PT Kredifazz Digital Indonesia' tanpa daftar nama dalam teks (kemungkinan gambar)"],
+     "modal_disetor_aktual": ["grep modal|disetor pada S015: tidak ada angka modal disetor; ringkasan LK 2025 tidak memuat modal saham"],
+     "tahun_berdiri": ["grep berdiri|didirikan|tahun 20 pada S015: tidak ada tahun berdiri; S015__faq_html.txt menyebut 'PT FinAccel Digital Indonesia (\"KrediFazz\")', nama PT berbeda, tidak dipakai"],
+     "tkb90": ["S015__live_04.txt 'Tingkat Kualitas Pendanaan' (Lancar 86.71%) bukan TKB90, tidak dipakai"],
+     "keanggotaan_asosiasi": ["S015__live_01.txt sampai S015__live_09.txt: 'Anggota dari' diikuti logo tanpa teks nama asosiasi, tidak dipakai", "grep AFPI pada S015: hanya 'Pelaporan data kredit ke ... AFPI' (bukan keanggotaan)"],
+     "sertifikasi": ["grep ISO|sertifikat pada S015: tidak ada"],
+     "mitra_kerja_sama": ["S015__live_07.txt: 'KrediFazz dapat bermitra dengan satu atau lebih bank atau lembaga keuangan' (tanpa nama mitra)"]
+   },
+   "catatan": "Ringkasan LK 2022-2024 (S015__live_pdf_03.txt sampai S015__live_pdf_05.txt) tidak dikutip karena isinya sama bentuknya; isian laporan_keuangan lama tidak diganti. Nama PT pada FAQ berbeda dari PT entitas, tidak dicampur. Laporan keuangan 2025 dibuka dari teks ringkasan; jika perlu rincian, pemeriksaan manual berkas aslinya."},
+
+  {"kode": "S012", "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "fakta": {
+     "modal_disetor_aktual": {"isi": "Modal ditempatkan dan disetor penuh 15.000 saham dengan nilai nominal Rp1.000.000 per saham (modal dasar 60.000 saham) per 31 Desember 2025, sesuai laporan keuangan 2025 yang diaudit Poltak Piter Henri & Rekan.", "kutipan": "nilai nominal Rp1.000.000 per saham ... Modal ditempatkan dan disetor ... penuh - 15.000 saham", "berkas": "S012__p2_lk_2025.txt", "url": "https://h5.rupiahcepatweb.com/dua2/help/doc/FS20250KUFI.pdf", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": ["akta_pendirian", "laporan_keuangan", "tkb90", "kinerja_penyaluran", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["S012__about.txt, S012__p2_live_about_ulang.txt (pemegang saham dan direksi tanpa akta)", "S012__p2_lk_2025.txt (tidak ada catatan Umum yang memuat akta)", "S012__p2_lk_2024.txt (teks hanya sampai laporan auditor)"],
+     "laporan_keuangan": ["S012__p2_lk_2025.txt (diunduh dari tautan Laporan tahunan 2025 di rupiahcepat.co.id/about/): angka aset, ekuitas, pendapatan, laba hasil ekstraksi kolom tergabung dan tidak konsisten (TOTAL ASET 388.646.230.462 tidak sejalan dengan TOTAL LIABILITAS DAN EKUITAS 130.966.818.084), tidak dikutip", "S012__p2_lk_2024.txt (diunduh dari Laporan tahunan 2024): teks hanya sampul dan laporan auditor, angka tidak terbaca"],
+     "tkb90": ["S012__about_index_html.txt (TKB0, TKB30, TKB60, TKB90 bernilai kosong '=')"],
+     "kinerja_penyaluran": ["grep penyaluran pada S012: tidak ada angka penyaluran; S012__p2_wb_20260715_ppp2025.txt hanya rekap pengaduan"],
+     "mitra_kerja_sama": ["S012_pt_kredit_utama_fintech_indonesia.txt baris 169: judul menu 'Mitra Dan Bagian Dari' tanpa nama mitra"]
+   },
+   "catatan": "Permintaan unduh manual tidak diajukan. PDF LK 2024 (S012__p2_lk_2024.txt) dan LK 2025 (S012__p2_lk_2025.txt) hasil ekstraksi teks buruk: perlu OCR ulang untuk angka pokok. Laporan tahunan 2023 ke bawah belum diunduh."},
+
+  {"kode": "S056", "nama_pt": "PT Tri Digi Fin",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "tahun_berdiri", "kinerja_penyaluran", "keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt (profil arsip 2023: direksi dan komisaris, tidak ada akta)", "S056__p2_wayback_20230528053210__teks_tab.txt (profil arsip 2023, tidak ada akta)"],
+     "modal_disetor_aktual": ["S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt: 'Modal Sendiri/Modal Disetor 112%' hanya rasio, tidak dikutip", "S056__p2_wb_20230528_profil.txt: rasio yang sama, tidak dikutip"],
+     "tahun_berdiri": ["S056__p2_dbs.txt: 'Berdiri sejak 2017' menyebut DigiAsia Bios, bukan PT Tri Digi Fin; tidak dipakai"],
+     "kinerja_penyaluran": ["grep penyaluran pada S056: tidak ada angka penyaluran entitas"],
+     "keanggotaan_asosiasi": ["grep AFPI|AFSI pada S056: tidak ada"],
+     "sertifikasi": ["grep ISO|sertifikat pada S056: tidak ada"]
+   },
+   "catatan": "Profil arsip 2023 memuat 'TKB Total = 99.16%' (bukan TKB90 dan tanpa tanggal posisi), tidak dipakai. Tidak ada isian terisi dari entitas ini."},
+
+  {"kode": "S068", "nama_pt": "PT Fidac Inovasi Teknologi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S068__tentang.txt, S068__p2_wb_20230608_tentang_wb.txt (tidak memuat akta)", "S068__p2_wb_20240808_lk_2023.txt (teks hanya sampul dan daftar isi, catatan Umum tidak terbaca)"],
+     "pemegang_saham": ["S068__tentang.txt baris 35: judul 'Pemegang Saham' tanpa isi teks", "S068__p2_wb_20230608_tentang_wb.txt baris 39: judul yang sama tanpa nama"],
+     "modal_disetor_aktual": ["S068__p2_wb_20240808_lk_2023.txt (teks tidak memuat catatan modal)"],
+     "keanggotaan_asosiasi": ["S068__id_kebijakan_privasi.txt baris 65: AFPI disebut sebagai penerima laporan informasi akun (bukan keanggotaan), tidak dipakai"],
+     "sertifikasi": ["grep ISO|sertifikat pada S068: tidak ada"]
+   },
+   "catatan": "PDF pindai, perlu OCR: S068__p2_wb_20240808_lk_2023.txt (LK audited 31 Desember 2023 dan 2022; PDF asli di mentah/S068/S068__p2_wb_20240808_lk_2023.pdf, teks tersimpan hanya sampul). Tidak ada isian terisi dari entitas ini."},
+
+  {"kode": "S088", "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "tahun_berdiri", "tkb90", "kinerja_penyaluran", "keanggotaan_asosiasi"],
+   "penelusuran": {
+     "akta_pendirian": ["https://komunal.co.id/tentang-kami (tab 2026-12-26): 'merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta", "S088__daftar_borrower.txt, S088__daftar_lender.txt (kolom 'Nomor Akta' pada formulir kosong)"],
+     "tahun_berdiri": ["https://komunal.co.id/tentang-kami: tidak ada tahun berdiri", "S088__daftar_borrower.txt (kolom 'Tanggal Berdiri' formulir kosong)"],
+     "tkb90": ["S088__live_02.txt baris 332: 'TKB90 — Per Des 2026' dengan nilai '—' (kosong)", "S088__daftar_borrower.txt: 'TKB90: 100.00%' pada arsip 2019-08-17, formulir tanpa tanggal posisi, tidak dikutip"],
+     "kinerja_penyaluran": ["S088__live_01.txt dan S088__live_02.txt: angka penyaluran tampil '—' (dimuat JavaScript, tidak terbaca)"],
+     "keanggotaan_asosiasi": ["https://komunal.co.id/tentang-kami: 'ANGGOTA TERDAFTAR DARI:' diikuti logo tanpa teks, tidak dipakai", "grep AFPI|AFSI pada S088: tidak ada"]
+   },
+   "catatan": "Halaman tentang-kami memuat 'TELAH TERSERTIFIKASI' dengan Cert. Number ISMS1001275, tetapi isian sertifikasi sudah ada sehingga tidak dikerjakan ulang. Tidak ada isian terisi dari entitas ini."},
+
+  {"kode": "S076", "nama_pt": "PT Aktivaku Investama Teknologi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "sertifikasi", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["S076__live_01.txt baris 238: nomor registrasi OJK 'S-8/NB.11/2018 pada 8 Januari 2018' (bukan akta pendirian, tidak dipakai)", "S076__r3_dok_lk_2_ocr.txt (LK 2020 hasil OCR, tanpa catatan Umum yang memuat akta)"],
+     "pemegang_saham": ["S076__r3_dok_lk_2_ocr.txt baris 106: judul 'Pemegang Saham, Komisaris dan Direksi' pada laporan auditor tanpa daftar nama", "S076__live_03.txt (profil tim, tanpa pemegang saham)"],
+     "sertifikasi": ["grep ISO|sertifikat pada S076: tidak ada"],
+     "mitra_kerja_sama": ["S076__live_01.txt baris 222: judul 'Mitra Kami' tanpa nama mitra dalam teks"]
+   },
+   "catatan": "LK 2020 (S076__r3_dok_lk_2_ocr.txt) adalah hasil OCR; isian laporan_keuangan dan modal sudah ada dan belum dibandingkan, sehingga tidak ditulis ulang. Tidak ada isian baru dari entitas ini."},
+
+  {"kode": "S024", "nama_pt": "PT Harapan Fintech Indonesia",
+   "fakta": {
+     "laporan_keuangan_lengkap": {"isi": "Laporan keuangan audit PT Harapan Fintech Indonesia per 31 Desember 2025 (kolom pertama, tahun buku 2025): Jumlah aset Rp38.358.268.630; jumlah liabilitas Rp3.964.291.577; jumlah ekuitas Rp34.393.977.053; pendapatan usaha Rp90.527.111.108; laba tahun berjalan Rp5.064.490.009.", "kutipan": "JUMLAH ASET 38.358.268.630 ... JUMLAH LIABILITAS 3.964.291.577 ... JUMLAH EKUITAS 34.393.977.053 ... PENDAPATAN USAHA 90.527.111.108 ... LABA TAHUN BERJALAN 5.064.490.009", "berkas": "S024__live_pdf_03.txt", "url": "https://www.klikkami.co.id/assets/img/LapAuditHFIWeb2025.pdf", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": ["akta_pendirian", "keanggotaan_asosiasi", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["S024__about.txt, S024__live_01.txt (tidak ada akta; hanya 'berdiri sejak tahun 2018')", "S024__live_pdf_03.txt dan S024__live_pdf_02_ocr.txt (LK 2024-2025, tidak ada catatan Umum yang memuat akta)"],
+     "keanggotaan_asosiasi": ["grep AFPI|AFSI pada S024: tidak ada"],
+     "mitra_kerja_sama": ["S024__about.txt, S024__contact.txt, S024__live_01.txt: judul 'Mitra Kami' tanpa nama mitra dalam teks"]
+   },
+   "catatan": "Isian laporan_keuangan sudah ada; hanya ditulis laporan_keuangan_lengkap dari LK 2025 yang teraudit. Angka diambil dari berkas teks S024__live_pdf_03.txt (lapisan teks PDF); versi OCR S024__live_pdf_03_ocr.txt tidak dipakai untuk kutipan."},
+
+  {"kode": "S031", "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {},
+   "masih_kosong": ["tkb90"],
+   "penelusuran": {
+     "tkb90": ["S031__p2_beranda.txt baris 22-25: 'TKB0 : --%' sampai 'TKB90 : --%' (belum ada angka)", "S031_pt_plus_ultra_abadi.txt baris 32-35: sama, '--%'", "S031__live_05.txt baris 21: FAQ 'Bagaimana cara membaca TKB0, TKB30, TKB60, dan TKB90?' tanpa angka"]
+   },
+   "catatan": "Nilai TKB90 di beranda tidak terisi ('--%'), belum ada angka yang bisa dikutip. Tidak ada isian terisi dari entitas ini."}
+]}

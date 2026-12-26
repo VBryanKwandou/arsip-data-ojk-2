@@ -1,0 +1,324 @@
+{
+ "batch": "P10_6",
+ "entitas": [
+  {
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Akta pendirian PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi; menurut halaman Tentang Kami indosaku.id, nama berubah pada 2024): Akta No. 27 tanggal 23 September 2019, dibuat dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang; disahkan Menteri Hukum dan Hak Asasi Manusia No. AHU-0049295.AH.01.01 tahun 2019 tanggal 27 September 2019. Sumber: catatan 1 laporan keuangan 2023 yang diunggah di indosaku.id (arsip Wayback 19 Mei 2025).",
+     "kutipan": "PT Sens Teknologi Indonesia (\"Perseroan\") adalah Perseroan terbatas yang didirikan berdasarkan akta pendirian Perseroan No. 27 tanggal 23 September 2019 dengan akta notaris Andhika Mayrizal Amir, S.H., M.Kn., Notaris di Tangerang. ... AHU- 0049295.AH.01.01 tahun 2019 tanggal 27 September 2019",
+     "berkas": "S019__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20250519173203/https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Pemegang saham PT Sens Teknologi Indonesia (nama lama PT Indosaku Digital Teknologi) pada 31 Desember 2023 dan 2022 menurut catatan 14 laporan keuangan 2023: Asiasens Investment Holding Company Pte Ltd dan Neldy Lion Zaldy. Persentase per nama tidak dikutip karena teks PDF memisahkan angka dari nama.",
+     "kutipan": "Pada tanggal 31 Desember 2023 dan 2022, rincian pemilikan saham Perseroan sebagai berikut ... Name of shareholders Percentage Asiasens Investment Holding Company Pte Ltd Neldy Lion Zaldy",
+     "berkas": "S019__r3_dok_lk_2.txt",
+     "url": "https://web.archive.org/web/20250519173203/https://indosaku.id/assets/laporan%20keuangan/Laporan%20Keuangan%20PT.%20Sens%20Teknologi%20Indonesia%202023.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "periksa.py grep S019 'AFPI|AFSI|asosiasi': tidak ada keanggotaan AFPI/AFSI PT entitas",
+     "S019__r3_dok_lk_2_ocr.txt baris 4227 'Asosiasi Fintech Pendanaan' (LK PT Sens Teknologi Indonesia, nama PT berbeda: ditolak)",
+     "S019__protokol_kebijakanprivasi_html.txt dan S019__ind_view_center_privacy_html.txt (hanya 'asosiasi penyedia industri' pada kebijakan privasi, bukan keanggotaan)"
+    ]
+   },
+   "catatan": "QA koordinator 26 Des 2026: halaman resmi S019__live_03.txt (https://indosaku.id/Tentang%20Kami.html) menulis 'Pada tahun 2024, PT Sens Teknologi Indonesia berubah nama menjadi PT Indosaku Digital Teknologi', dan laporan keuangan 2023 atas nama PT Sens Teknologi Indonesia diunggah di indosaku.id. Jadi akta dan pemegang saham di LK itu milik entitas yang sama dan dikutip. Keanggotaan asosiasi tetap kosong: 'Asosiasi Fintech Pendanaan Bersama Indonesia' di LK 2023 hanya muncul sebagai pihak piutang, bukan pernyataan keanggotaan.",
+   "kode": "S019",
+   "nama_pt": "PT Indosaku Digital Teknologi",
+   "masih_kosong": [
+    "keanggotaan_asosiasi"
+   ]
+  },
+  {
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit PT Sejahtera Sama Kita untuk tahun buku 31 Desember 2025 (dari OCR laporan audit 2025; angka dalam kutipan sama dengan dokumen): jumlah aset 53.829.565.461; jumlah liabilitas 23.337.555.283; jumlah ekuitas 30.492.010.178; pendapatan 103.906.974.070; laba tahun berjalan 13.158.495.009 (tahun 2025)",
+     "kutipan": "JUMLAH ASET   53.829.565.461 ... JUMLAH LIABILITAS   23.337.555.283 ... JUMLAH EKUITAS   30.492.010.178 ... PENDAPATAN   10   103.906.974.070 ... LABA TAHUN BERJALAN   13.158.495.009",
+     "berkas": "S052__live_pdf_07_ocr.txt",
+     "url": "https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "seluruh berkas S052 (periksa.py grep 'akta|notaris|AHU-'): tidak ada akta pendirian"
+    ],
+    "tahun_berdiri": [
+     "S052__live_01.txt dan S052__live_02.txt ('SEJAK BERDIRI' tanpa tahun; 'didirikan oleh tim' tanpa tahun)",
+     "S052__privasi_html.txt (tahun 1977 hanya milik BANI, bukan PT entitas: ditolak)"
+    ],
+    "tkb90": [
+     "periksa.py grep S052 'TKB|tingkat keberhasilan': tidak ada baris cocok"
+    ],
+    "laporan_keuangan_bagian_ocr_rusak": [
+     "S052__live_pdf_02_ocr.txt sampai S052__live_pdf_06_ocr.txt: angka OCR tidak terbaca pasti (contoh: 'Kas dan setara kas 21 814.335 800' dan '1 1.002.859.537'), tidak dikutip"
+    ]
+   },
+   "catatan": "Laporan keuangan diambil dari S052__live_pdf_07_ocr.txt (laporan audit 2025). Angka yang dikutip sudah dicek konsisten: jumlah aset = jumlah liabilitas + jumlah ekuitas, dan pendapatan - jumlah beban = laba sebelum pajak. Keanggotaan AFPI sudah ada di isian, tidak ditulis ulang.",
+   "kode": "S052",
+   "nama_pt": "PT Sejahtera Sama Kita",
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90"
+   ]
+  },
+  {
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep S063 'akta|notaris|AHU|pendirian': tidak ada akta pendirian PT Pindar Berbagi Bersama",
+     "S063__live_pdf_02.txt, S063__live_pdf_03.txt, S063__live_pdf_04.txt, S063__live_pdf_05.txt, S063__p2_wb_20260812_lkb_2024_ocr.txt (catatan umum LK tanpa akta; dicek grep)",
+     "S063__live_pdf_02.txt (LK 2025, 'Dahulu PT LAYANAN KEUANGAN BERBAGI' tanpa nomor akta: ditolak)"
+    ],
+    "tahun_berdiri": [
+     "S063__live_02.txt baris 53 'Didirikan pada 10 November 2017' menyebut Astral Technology Limited (pemegang saham), bukan PT entitas: ditolak",
+     "S063__p2_direktori_ojk_agu2026.txt: izin KEP-18/D.05/2020 tanggal 19 Mei 2020 (izin, bukan tanggal pendirian): ditolak",
+     "S063__r3_dok_riplay_1.txt, S063__live_pdf_06.txt: tanpa tahun pendirian"
+    ]
+   },
+   "catatan": "Tidak ada isian baru. Dokumen pendirian PT tidak ditemukan di berkas yang sudah tersimpan. Laporan keuangan 2022 sampai 2025 sudah ada tetapi tidak memuat catatan umum tentang akta.",
+   "kode": "S063",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri"
+   ]
+  },
+  {
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep S077 'akta|notaris|AHU|pendirian': tidak ada akta pendirian",
+     "S077__tambahan_1.txt baris 51 'didirikan pada Juli 2018' (halaman arsip 2022, tanpa nomor akta): ditolak",
+     "S077__live_pdf_01.txt dan S077__live_pdf_02.txt (ringkasan posisi keuangan 2024 dan 2025, tanpa catatan umum)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S077 'modal|disetor|ditempatkan': tidak ada angka modal",
+     "S077__live_pdf_01.txt dan S077__live_pdf_02.txt (ringkasan 2024 dan 2025 tanpa baris modal saham)"
+    ],
+    "tkb90": [
+     "S077__tambahan_1.txt, S077__tambahan_2.txt, S077__tambahan_3.txt baris 21 'TKB90:' tanpa nilai (angka dimuat skrip, tidak terbaca)",
+     "periksa.py grep S077 'TKB|tingkat keberhasilan': tidak ada angka TKB90 pada berkas S077 lain"
+    ]
+   },
+   "catatan": "Tidak ada isian baru. Label TKB90 pada arsip 2022 kosong dan tidak dikutip. Cairin menyebut keanggotaan AFPI pada S077__live_04.txt, tetapi isian itu sudah ada dan tidak ditulis ulang.",
+   "kode": "S077",
+   "nama_pt": "PT Idana Solusi Sejahtera",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tkb90"
+   ]
+  },
+  {
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Total penyaluran PT Satustop Finansial Solusi (Sanders) sejak didirikan tahun 2017: Rp 2.7T+ (halaman tentang kami, tanpa tanggal posisi tertulis)",
+     "kutipan": "TOTAL PENYALURAN Rp 2.7T+ ... Sejak didirikan tahun 2017",
+     "berkas": "S033__live_12.txt",
+     "url": "https://sanders.co.id/id/tentang-kami",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "S033__live_12.txt ('Resmi didirikan sebagai PT Satustop Finansial Solusi' tanpa nomor akta atau tanggal akta: ditolak)",
+     "S033__r3_dok_lk_1_ocr.txt (LK 2022, tanpa catatan akta; OCR)",
+     "periksa.py grep S033 'Akta|Notaris|AHU|Didirikan': tidak ada nomor akta"
+    ],
+    "pemegang_saham": [
+     "S033__r3_dok_lk_1_ocr.txt baris 59 (judul 'Pemegang Saham, Dewan Komisaris dan Direksi' tanpa nama dan persentase)",
+     "S033__r3_dok_lk_1_ocr.txt (blok Jumlah Saham hanya memuat judul kolom dan angka modal, tanpa nama pemegang saham)",
+     "S033__live_14.txt dan S033__p2_p8_manajemen.txt (manajemen tanpa daftar pemegang saham)"
+    ]
+   },
+   "catatan": "Isian kinerja_penyaluran diambil dari halaman tentang kami yang tersimpan (live_12). Angka Rp 2.7T+ dikutip apa adanya dari situs. Halaman portofolio (S033__live_13.txt) memuat angka per April 2026 dalam bentuk gambar/Rp kosong, tidak dikutip.",
+   "kode": "S033",
+   "nama_pt": "PT Satustop Finansial Solusi",
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham"
+   ]
+  },
+  {
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "X031__kebijakan_privasi.txt baris 89 'PT Pasar Dana Teknologi merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' (tanpa nomor akta): ditolak",
+     "periksa.py grep X031 'akta|notaris|AHU-': hanya kata akta umum dalam syarat privasi, bukan akta pendirian"
+    ],
+    "tahun_berdiri": [
+     "X031__p2_wb_20190507_tentang_kami.txt baris 66 'badan hukum yang didirikan' tanpa tahun: ditolak",
+     "X031__p2_bisnis_ojk_dibatalkan.txt dan X031__p2_katadata_tak_terdaftar.txt (berita 2023 sampai 2024, bukan tanggal pendirian)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X031 'modal|saham': tidak ada modal disetor PT entitas"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep X031 'pemegang saham|persentase': tidak ada daftar pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "seluruh berkas X031 (tanpa laporan keuangan PT entitas)"
+    ],
+    "direksi_komisaris": [
+     "seluruh berkas X031 (periksa.py grep 'Direktur|Komisaris'): tidak ada nama direksi atau komisaris PT entitas"
+    ],
+    "rencana_sdm": [
+     "seluruh berkas X031 (tanpa jumlah karyawan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X031 'AFPI|AFSI|asosiasi': tidak ada keanggotaan"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X031 'ISO|sertifikasi': tidak ada sertifikasi"
+    ]
+   },
+   "catatan": "Entitas keluar (OJK membatalkan tanda terdaftar, lihat X031__p2_bisnis_ojk_dibatalkan.txt). Tidak ada isian baru yang bisa dikutip persis dari sumber PT entitas.",
+   "kode": "X031",
+   "nama_pt": "PT Pasar Dana Teknologi",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ]
+  },
+  {
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audited PAPITUPI Syariah tahun buku 31 Desember 2025 (versi web, dalam jutaan rupiah): pendapatan 36; beban operasional (341); total aset 2.721 (aset lancar 2.707, aset tidak lancar 14); liabilitas jangka pendek 331 dan jangka panjang 275 (total 606); ekuitas 2.115; rugi komprehensif (300). Opini audit 2025: Wajar Dengan Pengecualian",
+     "kutipan": "ASSET Pendapatan 36 ... Asset Lancar 2,707 ... Beban Operational (341) ... Asset Tidak Lancar 14 ... 2,721 Rugi Komprehensif (300) ... Liabilitas Jangka Panjang 275 ... 606 EKUITAS 2,115 ... Opini Audit 2025 Wajar Dengan Pengecualian",
+     "berkas": "S013__p2_lk_audited_2025.txt",
+     "url": "https://drive.google.com/file/d/1R1EBPrSIHpDt5XJOUFoGwGmMSRVGRUmT/view",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "S013 seluruh berkas (periksa.py grep 'akta|notaris|AHU|pendirian'): tidak ada akta pendirian PT entitas",
+     "laporan keuangan 2025 (Drive, versi web) hanya ringkasan posisi keuangan, tanpa catatan umum"
+    ],
+    "modal_disetor_aktual": [
+     "S013__p2_lk_audited_2025.txt (ringkasan web tanpa catatan modal saham)",
+     "S013__live_04.txt (profil perusahaan: tanpa angka modal)"
+    ],
+    "pemegang_saham": [
+     "S013__live_04.txt (profil perusahaan: daftar dewan komisaris dan direksi, tanpa pemegang saham)",
+     "periksa.py grep S013 'pemegang saham|persentase': tidak ada daftar pemegang saham"
+    ],
+    "tahun_berdiri": [
+     "S013__live_01.txt ('Sejak Berdiri' tanpa tahun pada statistik beranda)",
+     "periksa.py grep S013 'didirikan|berdiri|pendirian': tidak ada tahun berdiri"
+    ],
+    "keanggotaan_asosiasi": [
+     "S013__live_01.txt dan halaman lain: 'Anggota dari' hanya logo tanpa nama asosiasi (ditolak)",
+     "periksa.py grep S013 'AFPI|AFSI|asosiasi': tidak ada teks keanggotaan"
+    ]
+   },
+   "catatan": "Laporan keuangan diambil dari arsip halaman Google Drive (tab agen, tersimpan sebagai S013__p2_lk_audited_2025.txt). Angka dalam jutaan rupiah. Konsistensi dicek: 2.707 + 14 = 2.721; 331 + 275 = 606; 606 + 2.115 = 2.721; 36 - 341 + 5 = -300. Kolom pendapatan dan beban pada ringkasan web bercampur dengan kolom aset, jadi pasangan angkanya dicocokkan dari hasil perhitungan. Laporan 2022 sampai 2024 tersedia di halaman yang sama, belum dibuka.",
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi"
+   ]
+  },
+  {
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep S072 'akta|notaris|AHU-': tidak ada akta pendirian",
+     "S072__p2_wb_20220523_profil_pdf_2022.txt (sertifikat ISO 27001 PT Pintar Inovasi Digital, bukan akta): ditolak"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S072 'modal disetor|ditempatkan|modal saham': tidak ada angka modal",
+     "S072__p2_about_live.txt dan S072__p2_wb_20241225_about_2024.txt (bagian Pemegang Saham tanpa angka modal)"
+    ],
+    "laporan_keuangan": [
+     "S072 seluruh berkas: tidak ada laporan keuangan PT Pintar Inovasi Digital (berkas live_pdf_01 sampai 07 adalah sertifikat ISO dan riplay)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S072__p2_wb_20241225_about_2024.txt baris 172 'Anggota Resmi:' diikuti alamat kantor tanpa menyebut AFPI: ditolak",
+     "S072__r3_dok_riplay_1.txt baris 113 dan S072__live_pdf_05.txt baris 115 menyebut batas bunga AFPI, bukan keanggotaan"
+    ]
+   },
+   "catatan": "Tidak ada isian baru. Tahun berdiri 2017 sudah ada di isian. Sertifikat ISO diperiksa dan tidak dipakai sebagai akta.",
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi"
+   ]
+  },
+  {
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "X034__p2_wb_20200327_syarat_pdf.txt baris 389 'PT PUNDIKU MITRA SEJAHTERA' tanpa nomor akta: ditolak",
+     "periksa.py grep X034 'akta|notaris|AHU-': tidak ada akta pendirian"
+    ],
+    "tahun_berdiri": [
+     "X034__p2_wb_20200322_about.txt dan seluruh berkas X034: tidak ada tahun pendirian PT entitas"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X034 'modal|saham': tidak ada modal disetor"
+    ],
+    "pemegang_saham": [
+     "periksa.py grep X034 'pemegang saham|persentase': tidak ada daftar pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "X034__p2_wb_20210918_keuangan_2021.txt (halaman Laporan Keuangan Tahun 2020 hanya tombol Download, tanpa angka)",
+     "X034__p2_cnbc_cabut_2021.txt (berita pencabutan izin, bukan laporan keuangan)"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep X034 'Direktur|Komisaris': tidak ada nama direksi atau komisaris"
+    ],
+    "rencana_sdm": [
+     "seluruh berkas X034: tidak ada jumlah karyawan"
+    ],
+    "tkb90": [
+     "periksa.py grep X034 'TKB': tidak ada angka TKB90"
+    ],
+    "keanggotaan_asosiasi": [
+     "X034__p2_wb_20210918_keuangan_2021.txt baris 'Anggota dari:' tanpa nama asosiasi (logo): ditolak"
+    ],
+    "sertifikasi": [
+     "X034__p2_wb_20210918_keuangan_2021.txt baris 'Tersertifikasi oleh:' tanpa nama lembaga (logo): ditolak"
+    ],
+    "kinerja_penyaluran": [
+     "seluruh berkas X034: tidak ada angka penyaluran"
+    ]
+   },
+   "catatan": "Entitas keluar (izin dicabut, lihat X034__p2_cnbc_cabut_2021.txt). Tidak ada isian baru yang dapat dikutip persis.",
+   "kode": "X034",
+   "nama_pt": "PT Pundiku Mitra Sejahtera",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ]
+  }
+ ]
+}

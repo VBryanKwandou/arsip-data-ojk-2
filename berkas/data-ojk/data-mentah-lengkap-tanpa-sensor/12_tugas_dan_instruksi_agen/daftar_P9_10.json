@@ -1,0 +1,423 @@
+{
+ "putaran": "P9_10",
+ "entitas": [
+  {
+   "kode": "S057",
+   "nama_pt": "PT Anugerah Digital Indonesia",
+   "aplikasi": "SOLUSIKU",
+   "situs": "www.solusi-ku.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama",
+    "rencana_sdm"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 3
+  },
+  {
+   "kode": "S070",
+   "nama_pt": "PT Kreditku Teknologi Indonesia",
+   "aplikasi": "Kredinesia",
+   "situs": "www.kredinesia.id",
+   "isian_belum_ada": [
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon"
+   ],
+   "petunjuk_di_disk": {
+    "sertifikasi": [
+     "S070__live_03.txt"
+    ]
+   },
+   "jejak_url_lama": [
+    "https://h5.kredinesia.id/regulations (hanya syarat WNI, tidak ada batas wilayah geografis)"
+   ],
+   "jumlah_berkas_sumber": 5
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "aplikasi": "ETHIS",
+   "situs": "ethis.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "sertifikasi": [
+     "S027__blog_mau_investasi_p2p_syariah_kenali_risiko_dan_m.txt",
+     "S027__en_kebijakan_privasi.txt",
+     "S027__live_01.txt",
+     "S027__live_02.txt",
+     "S027__live_03.txt",
+     "S027__live_04.txt"
+    ],
+    "akta_pendirian": [
+     "S027__live_04.txt",
+     "S027__live_10.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 14
+  },
+  {
+   "kode": "S046",
+   "nama_pt": "PT Fintek Digital Indonesia",
+   "aplikasi": "KREDITO",
+   "situs": "https://kredito.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "sertifikasi",
+    "rencana_sdm",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S046__live_01.txt",
+     "S046__live_02.txt",
+     "S046__live_03.txt",
+     "S046__live_04.txt",
+     "S046__live_05.txt",
+     "S046__live_06.txt"
+    ],
+    "pemegang_saham": [
+     "S046__live_04.txt",
+     "S046__live_pdf_02_ocr.txt",
+     "S046__live_pdf_03_ocr.txt",
+     "S046__live_pdf_04_ocr.txt",
+     "S046__live_pdf_05.txt",
+     "S046__live_pdf_05_ocr.txt"
+    ],
+    "sertifikasi": [
+     "S046__live_08.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 35
+  },
+  {
+   "kode": "S080",
+   "nama_pt": "PT Berdayakan Usaha Indonesia",
+   "aplikasi": "BATUMBU",
+   "situs": "www.batumbu.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 11
+  },
+  {
+   "kode": "S081",
+   "nama_pt": "PT Stanford Teknologi Indonesia",
+   "aplikasi": "PinjamDuit",
+   "situs": "https://pinjamduit.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "direksi_komisaris_lengkap",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_2",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 19
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "aplikasi": "Restock",
+   "situs": "Restock.ID",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "biaya_lengkap",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "ekuitas_2025",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S002__live_pdf_03.txt",
+     "S002__product_borrower.txt",
+     "S002__product_lender.txt",
+     "S002__r3_dok_riplay_4.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 38
+  },
+  {
+   "kode": "S003",
+   "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+   "aplikasi": "cicil",
+   "situs": "https://www.cicil.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S003__live_pdf_01.txt"
+    ],
+    "direksi_komisaris": [
+     "S003__live_pdf_05_ocr.txt",
+     "S003__live_pdf_06_ocr.txt",
+     "S003__live_pdf_07_ocr.txt",
+     "S003__p2_uji_b4053160_ocr.txt"
+    ],
+    "tkb90": [
+     "S003__p2_uji_65799de0.txt",
+     "S003__p2_uji_88a079d7.txt",
+     "S003__p2_uji_ac92338c.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 32
+  },
+  {
+   "kode": "S087",
+   "nama_pt": "PT Digital Micro Indonesia",
+   "aplikasi": "danabijak",
+   "situs": "danabijak.com",
+   "isian_belum_ada": [
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 12
+  }
+ ]
+}

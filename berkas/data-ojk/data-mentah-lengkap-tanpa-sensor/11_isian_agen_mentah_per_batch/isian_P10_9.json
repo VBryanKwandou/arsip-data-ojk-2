@@ -1,0 +1,315 @@
+{
+ "batch": "P10_9",
+ "entitas": [
+  {
+   "kode": "X039",
+   "nama_pt": "PT Sinergi Mitra finansial",
+   "fakta": {
+    "tkb90": {
+     "isi": "Statistik beranda situs Kredible (arsip Wayback 10 Mei 2021) menampilkan TKB 90: 93.68% (tanpa tanggal posisi).",
+     "kutipan": "Statistics TKB 90: 93.68%",
+     "berkas": "X039_pt_sinergi_mitra_finansial.txt",
+     "url": "https://web.archive.org/web/20210510174230/https://kredible.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "berkas diperiksa (13 berkas sumber + entitas): tidak ada akta pendirian, tanpa nomor/tanggal/notaris (cari: akta, Notaris, AHU)"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa (13 berkas sumber + entitas): tidak ada angka modal (cari: modal disetor/ditempatkan)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa (13 berkas sumber + entitas): tidak ada nama pemegang saham (cari: saham/pemegang saham)"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa (13 berkas sumber + entitas): tidak ada laporan keuangan tersimpan; manual_putusan_pengadilan dan putusan_ma tidak dikutip (captcha/tidak relevan)"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: hanya 'terdaftar dan diawasi OJK sejak April 2019' (tentang_kami_2) dan 'didirikan berdasarkan hukum RI' (syarat_dan_ketentuan) tanpa tanggal berdiri; tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: tidak ada teks AFPI/AFSI untuk entitas ini"
+    ],
+    "kinerja_penyaluran": [
+     "berkas blog dan halaman tentang kami diperiksa: tidak ada angka penyaluran"
+    ],
+    "sertifikasi": [
+     "X039__p2_wb_20200921_tentang_kami_2.txt: hanya teks 'Telah Tersertifikasi' tanpa nama sertifikasi atau lembaga; tidak dikutip (QA koordinator)"
+    ]
+   },
+   "catatan": "Isian dari dataset entitas (X039_pt_sinergi_mitra_finansial.txt) tanpa baris 'Sumber:'; url diambil dari 'Arsip situs'. Versi Singapura (about_us_2021, TKB 13,22%/93,68%) tidak dipakai. Web belum dibuka (opsional, berkas disk belum habis)."
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S027__live_10.txt (kebijakan privasi) hanya menyebut 'akta pendirian' sebagai dokumen yang diminta, bukan akta perusahaan; LK 2023 (p2_lk_2023) tidak memuat angka; manual laporan audit 2023 (PDF) hanya daftar judul"
+    ],
+    "modal_disetor_aktual": [
+     "S027__p2_lk_2023.txt hanya daftar judul laporan; tidak ada angka modal di berkas txt"
+    ],
+    "tahun_berdiri": [
+     "S027__live_01.txt, live_04 (profil): 'Sejak Berdiri' hanya label statistik tanpa tahun berdiri; tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas live_01..10 dan blog: tidak ada teks AFPI/AFSI (hanya label 'Tersertifikasi:' tanpa isi)"
+    ],
+    "sertifikasi": [
+     "live_01..10: label 'Tersertifikasi:' dan 'Telah Berizin & Diawasi Oleh' tanpa isi teks (logo); tidak dikutip"
+    ]
+   },
+   "catatan": "Berkas disk diperiksa; tidak ada isian yang terisi. Web tidak dibuka."
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "berkas diperiksa (sumber S002 termasuk LK OCR 2022, wayback list 2021, company_about): tidak ada akta perusahaan; 'Akta Pendirian' di product_borrower dan live_pdf_03 hanya syarat dokumen"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: tidak ada kalimat didirikan/berdiri dengan tahun untuk entitas ini"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: 'Sertifikasi Manajemen Resiko' hanya milik direktur (company_about), bukan sertifikasi perusahaan; tidak dikutip"
+    ]
+   },
+   "catatan": "Berkas disk diperiksa; tidak ada isian yang terisi. Web tidak dibuka."
+  },
+  {
+   "kode": "A001",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "A001__tentang_kami_profil_pemegang_saham.txt memuat 'Akta Pernyataan Keputusan Rapat ... Nomor 02 tanggal 4 Desember 2019' (akta rapat, bukan akta pendirian); tidak dikutip. LK 2023 (p2_wb_20241010_lk_2023) tidak memuat catatan Umum dengan nomor akta"
+    ],
+    "keanggotaan_asosiasi": [
+     "tentang_koinp2p.txt, A001_pt: label 'Anggota dari' tanpa nama asosiasi (logo). Teks AFPI hanya tentang FDC, bukan keanggotaan PT; tidak dikutip"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: tidak ada teks sertifikasi perusahaan (grep 'tersertifikasi' nihil)"
+    ]
+   },
+   "catatan": "LK 2023 (wayback 10 Okt 2024) memuat catatan modal saham, tetapi modal_disetor_aktual tidak termasuk isian yang diminta. Web tidak dibuka."
+  },
+  {
+   "kode": "G004",
+   "nama_pt": "PT Akur Dana Abadi",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "PT Akur Dana Abadi didirikan di Republik Indonesia pada 14 Agustus 2018 (laporan keuangan 2021).",
+     "kutipan": "didirikan di Republik Indonesia pada tanggal 14 Agustus 2018 berdasarkan akta pendirian nomor 04",
+     "berkas": "G004__p2_wb_20220624_lk_2021.txt",
+     "url": "https://web.archive.org/web/20220624230203/https://www.jembatanemas.id/wp-content/uploads/2022/04/LK_PT-Akur-Dana-Abadi_2021.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "G004__ketentuan_penggunaan_jembatan_emas.txt: label 'Anggota Terdaftar dari' tanpa nama asosiasi (logo); tidak dikutip"
+    ],
+    "sertifikasi": [
+     "G004__ketentuan_penggunaan_jembatan_emas.txt: label 'Tersertifikasi Oleh' tanpa nama lembaga (logo); tidak dikutip"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: hanya 'TKB90: 95.71%' pada halaman pengaduan (wayback 2020) dan kalimat rumus TKB90; tidak ada angka penyaluran; tidak dikutip"
+    ]
+   },
+   "catatan": "Akta pendirian nomor 04 (Notaris Herlina Latief) ada di LK 2021 tetapi akta_pendirian sudah ada, jadi tidak ditulis ulang."
+  },
+  {
+   "kode": "S050",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S050__live_01.txt: 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta/tanggal; tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: tidak ada angka modal; tidak ada LK tersimpan (berkas_lk 0)"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: tidak ada nama pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: tidak ada laporan keuangan tersimpan"
+    ],
+    "tahun_berdiri": [
+     "S050__live_01.txt: 'Total Akumulasi Pinjaman Sejak Berdiri' tanpa tahun berdiri; tidak dikutip"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa (live_01, p2_tab_beranda): tidak ada nama direksi/komisaris"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: hanya kata 'Karyawan' pada klausul disclaimer; tidak ada jumlah karyawan"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: tidak ada teks AFPI/AFSI"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: tidak ada teks sertifikasi perusahaan"
+    ]
+   },
+   "catatan": "Berkas disk diperiksa; tidak ada isian yang terisi. Web tidak dibuka."
+  },
+  {
+   "kode": "G013",
+   "nama_pt": "PT Perlu Fintech Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "berkas diperiksa (about_us, faq, contact_us, halaman syarat/kebijakan, newall, wayback pembiayaan): tidak ada akta pendirian; putusan MA memakai captcha (manual_putusan_pt_perlu_fintech_indonesia_kepai_41) tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: tidak ada angka modal disetor"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: tidak ada nama pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: tidak ada laporan keuangan tersimpan dengan angka"
+    ],
+    "direksi_komisaris": [
+     "berkas diperiksa: tidak ada nama direksi/komisaris"
+    ],
+    "tkb90": [
+     "berkas diperiksa: tidak ada angka TKB90 untuk iTernak (hanya rumus pada halaman lain)"
+    ],
+    "keanggotaan_asosiasi": [
+     "about_us, contact_us, faq, syarat_ketentuan: label 'Anggota dari:' tanpa nama asosiasi (logo); tidak dikutip"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: tidak ada teks sertifikasi perusahaan"
+    ]
+   },
+   "catatan": "Berkas disk diperiksa; tidak ada isian yang terisi. Web tidak dibuka."
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S031__p2_beranda.txt dan S031_pt_plus_ultra_abadi.txt: 'TKB90 : --%' (belum ada nilai); tidak dikutip"
+    ]
+   },
+   "catatan": "Halaman uatas.id hanya menampilkan TKB90 --%; tidak ada nilai."
+  },
+  {
+   "kode": "X005",
+   "nama_pt": "PT Asia Ocean Fintek",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Halaman Tentang Kami tolongku.asia (arsip Wayback 3 Des 2021) mencantumkan tim: Herman sebagai Direktur Utama, Regend Sia sebagai Direktur, Sheng Jun Feng sebagai Komisaris. Sebagian teks profil di halaman itu masih berupa teks contoh (lorem ipsum).",
+     "kutipan": "Herman Direktur Utama ... Regend Sia Direktur ... Sheng Jun Feng Komisaris",
+     "berkas": "X005__p2_wb_20211203_tentang_kami.txt",
+     "url": "https://web.archive.org/web/20211203135119/http://tolongku.asia/index_tentang_kami",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "X005__p2_wb_20211203_tentang_kami.txt: tidak ada akta; tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "berkas diperiksa: tidak ada angka modal"
+    ],
+    "pemegang_saham": [
+     "berkas diperiksa: tidak ada nama pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "berkas diperiksa: tidak ada laporan keuangan tersimpan"
+    ],
+    "tahun_berdiri": [
+     "berkas diperiksa: tidak ada kalimat didirikan/berdiri dengan tahun"
+    ],
+    "rencana_sdm": [
+     "berkas diperiksa: tidak ada jumlah karyawan"
+    ],
+    "keanggotaan_asosiasi": [
+     "berkas diperiksa: tidak ada teks AFPI/AFSI"
+    ],
+    "sertifikasi": [
+     "berkas diperiksa: tidak ada teks sertifikasi perusahaan"
+    ],
+    "kinerja_penyaluran": [
+     "berkas diperiksa: tidak ada angka penyaluran"
+    ]
+   },
+   "catatan": "Halaman Tentang Kami (wayback 2021) berisi teks lorem ipsum sebagai placeholder; nama direksi diambil dari bagian yang bukan placeholder, reliabilitas rendah."
+  }
+ ]
+}

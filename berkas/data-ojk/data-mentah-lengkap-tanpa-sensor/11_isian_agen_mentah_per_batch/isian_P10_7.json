@@ -1,0 +1,394 @@
+{
+ "batch": "P10_7",
+ "entitas": [
+  {
+   "kode": "G001",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "tkb90": {
+     "isi": "TKB90 UangTeman tertera 95.86% pada tangkapan arsip 23 Juli 2019 (TKB90 = 100% - TWP90).",
+     "kutipan": "TKB90 95.86% Tingkat Keberhasilan Sesuai dengan prinsip transparansi informasi",
+     "berkas": "G001__faq_apa_itu_biaya_layanan.txt",
+     "url": "https://web.archive.org/web/20190723053411/https://uangteman.com/faq/apa-itu-biaya-layanan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G001__manual_putusan_ptun_jakarta_perkara_125_g_2022__8_2.txt dan __8_5.txt (akta pendirian yang disebut hanya milik PT Wahana Integrasi Jaya dan Persekutuan Perdata RHP Law, bukan PT Digital Alpha Indonesia)",
+     "G001__faq_*.txt dan G001__live_01..04.txt (tidak ada akta)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G001 'modal|disetor' (tidak ada angka modal PT Digital Alpha)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk G001",
+     "G001__manual_putusan_ptun_*.txt (memuat dalil PKPU dan pailit, tanpa angka keuangan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G001__faq_berapa_biaya_layanan_yang_diberlakukan_uang_te.txt baris 65 (AFPI hanya disebut sebagai pemberi kode etik, bukan keanggotaan)",
+     "G001__live_01.txt (judul 'Anggota dari:' hanya logo, tanpa teks)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G001 'ISO|sertifikasi' (tidak ada hasil)"
+    ]
+   },
+   "catatan": "Isian tkb90 berasal dari tangkapan arsip FAQ 2019 (bukan data terbaru). Putusan PKPU/pailit G001 tersimpan, tetapi isian putusan_pengadilan sudah ada dan tidak dikerjakan ulang."
+  },
+  {
+   "kode": "X009",
+   "nama_pt": "PT Coco Digital Technology",
+   "fakta": {
+    "tkb90": {
+     "isi": "Header situs Kotakkoin pada tangkapan arsip 4 Februari 2020 menampilkan TKB90 = 100.00% (tanpa keterangan periode).",
+     "kutipan": "ENGLISH TKB90 = 100.00%",
+     "berkas": "X009__syarat.txt",
+     "url": "https://web.archive.org/web/20200204014643/http://kotakkoin.id:80/syarat",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "X009__syarat.txt baris 211 dan X009__faq_lender.txt baris 82 (badan hukum 'didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor atau tanggal akta)",
+     "periksa.py grep X009 akta|notaris|AHU (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X009 modal|disetor (tidak ada angka modal PT)",
+     "tidak ada laporan keuangan atau akta tersimpan untuk X009"
+    ],
+    "pemegang_saham": [
+     "X009__contact.txt, X009__faq_borrower.txt, X009__faq_lender.txt, X009__syarat.txt (tidak ada pemegang saham)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk X009",
+     "X009__p2_cnbc_5pinjol_2021.txt (berita pencabutan tanda daftar, tanpa angka keuangan)"
+    ],
+    "tahun_berdiri": [
+     "X009__syarat.txt baris 211 (didirikan tanpa tahun atau tanggal, tidak memenuhi syarat)",
+     "X009__p2_cnbc_5pinjol_2021.txt (berita 2021, bukan tahun berdiri)"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep X009 direktur|komisaris (hanya kata 'Direktur' dalam disclaimer umum)"
+    ],
+    "alamat_kantor": [
+     "X009__syarat.txt baris 180 (hanya penyebutan BANI di Jakarta, bukan alamat kantor)",
+     "periksa.py grep X009 'Jakarta|Jl.|Gedung' (tidak ada alamat kantor PT)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep X009 karyawan|pegawai (hanya disclaimer umum)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X009 AFPI|AFSI|asosiasi (tidak ada)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X009 ISO|sertifikasi (tidak ada)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep X009 penyaluran|pendanaan tersalur (tidak ada angka)"
+    ]
+   },
+   "catatan": "tkb90 diambil dari header situs di syarat.txt (baris 10), bukan dari contact.txt seperti catatan putaran lalu. Nilai tanpa keterangan periode, dan halaman tersimpan berupa arsip 2020. Isian tahun_berdiri ditolak karena kalimat 'didirikan' tidak memuat tanggal atau tahun."
+  },
+  {
+   "kode": "S086",
+   "nama_pt": "PT Dana Bagus Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa.py grep S086 'TKB|TWP' (tidak ada baris TKB90 di berkas S086__live_01..08, S086_pt_dana_bagus_indonesia.txt, atau laporan keuangan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S086__live_02.txt baris 34 ('Terdaftar di Lembaga yang telah bekerjasama dengan DanaBagus') tidak menyebut AFPI atau AFSI",
+     "S086__live_pdf_02.txt baris 9469-9493 (keputusan AFPI No. 001/TAP/AFPI/X/2021 tentang bunga pinjaman, tanpa pernyataan keanggotaan; tidak dikutip)",
+     "S086__live_08.txt baris 69 (FDC (AFPI) disebut sebagai pihak ketiga, bukan keanggotaan)"
+    ],
+    "sertifikasi": [
+     "S086__live_01.txt baris 90 dan S086__live_02.txt baris 64: 'Telah Terdaftar dan Tersertifikasi oleh' diikuti teks tanpa nama lembaga (kemungkinan logo); tidak dikutip karena lembaga pemberi sertifikat tidak tertulis",
+     "S086__live_04.txt, live_05.txt, live_06.txt, live_07.txt, live_08.txt: judul yang sama tanpa nama lembaga, tidak dikutip",
+     "periksa.py grep S086 'ISO|sertifikasi|sertifikat' (tidak ada sertifikasi ISO atau sejenisnya)"
+    ]
+   },
+   "catatan": "Tiga isian tetap kosong. Sumber laporan keuangan S086 (live_pdf_01..05 dan OCR) tidak memuat tkb90 atau sertifikasi. Isian lain milik S086 sudah ada dan tidak dikerjakan."
+  },
+  {
+   "kode": "X014",
+   "nama_pt": "PT Digital Bertahan Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "X014__p2_wb_20191018_syarat.txt baris 77 dan 342 ('didirikan berdasarkan hukum negara Republik Indonesia' tanpa nomor atau tanggal akta)",
+     "periksa.py grep X014 akta|notaris (tidak ada)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X014 modal (tidak ada angka modal)",
+     "tidak ada laporan keuangan tersimpan untuk X014"
+    ],
+    "pemegang_saham": [
+     "X014__p2_wb_20191018_syarat.txt baris 287 (hanya daftar pihak yang terkait secara umum, tanpa nama atau persentase)",
+     "X014__p2_wb_20191018_tentang.txt (tidak ada susunan pemegang saham)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk X014",
+     "X014__p2_cnbc_45_cabut_2021.txt (berita pencabutan izin, tanpa angka keuangan)"
+    ],
+    "tahun_berdiri": [
+     "X014__p2_wb_20191018_tentang.txt ('terdaftar dan diawasi oleh OJK sejak 1 Februari 2019' adalah tanggal pendaftaran OJK, bukan tahun berdiri)",
+     "X014__p2_wb_20191018_syarat.txt baris 77 dan 342 (didirikan tanpa tanggal)"
+    ],
+    "direksi_komisaris": [
+     "periksa.py grep X014 direktur|komisaris (hanya kata umum pada syarat, baris 287 dan 264)"
+    ],
+    "rencana_sdm": [
+     "periksa.py grep X014 karyawan|pegawai (hanya kata umum pada syarat, tanpa jumlah)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X014 AFPI|AFSI|asosiasi (tidak ada)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X014 ISO|sertifikasi|tersertifikasi (tidak ada)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep X014 penyaluran|tersalur (tidak ada angka)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang bisa dikutip. Kalimat 'didirikan' di syarat tidak memuat tanggal atau tahun, dan tanggal 1 Februari 2019 di halaman Tentang Kami adalah tanggal pendaftaran OJK. Tabel TKB90 pada tentang-kami tidak dipakai karena tkb90 sudah ada."
+  },
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "direksi_komisaris",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S037__r3_dok_tahunan_1_ocr.txt (Sustainability Report 2025 milik PT Amartha Financial Group, tanpa akta PT Amartha Mikro Fintek)",
+     "periksa.py grep S037 'Akta Pendirian|Notaris' (hanya blog balik nama rumah, bukan akta PT)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep S037 'modal disetor|modal ditempatkan' (tidak ada angka modal PT Amartha Mikro Fintek)",
+     "S037__p2_laporan_keuangan.txt (halaman laporan keuangan tanpa isi tabel, hanya navigasi)"
+    ],
+    "pemegang_saham": [
+     "S037__r3_dok_tahunan_1_ocr.txt baris 466-480 (daftar entitas anak dan 'Nature of Ownership' tanpa persentase kepemilikan)",
+     "S037__live_04.txt baris 34 ('Komisaris Utama Amartha Financial') dan S037__live_06.txt (tanpa susunan pemegang saham)"
+    ],
+    "direksi_komisaris": [
+     "S037__live_04.txt baris 34 dan S037__r3_dok_tahunan_1_ocr.txt baris 1852 (Komisaris Utama tingkat grup 'Amartha Financial' dan 'PT Amartha Nusantara Raya', bukan PT Amartha Mikro Fintek; tidak dikutip)"
+    ],
+    "tkb90": [
+     "periksa.py grep S037 'TKB|TWP|Tingkat Keberhasilan' (tidak ada hasil)"
+    ]
+   },
+   "catatan": "Berkas S037 yang tersimpan adalah laporan keberlanjutan grup Amartha Financial (bukan PT Amartha Mikro Fintek) dan halaman umum. Tidak ada kalimat yang sah untuk isian yang kosong. Isian lain milik S037 sudah ada."
+  },
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep G003 'akta|notaris|AHU' (tidak ada akta PT Tani Fund Madani Indonesia)",
+     "G003__p2_wb_20200919_tentang_kami.txt dan G003__p2_uji_f04b53b9.txt (hanya alamat kantor dan nama PT, tanpa akta)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G003 'modal|disetor' (hanya modal usaha petani dan nama rekening, tidak ada modal PT)",
+     "G003__manual_pt_tani_fund_madani_indonesia_putusan_pa_15.txt (dokumen perkara pidana, menyebut rekening PT Tani Supply Indonesia, bukan modal PT Tani Fund)"
+    ],
+    "laporan_keuangan": [
+     "G003__p2_uji_273fcca2.txt (berkas Scribd yang memuat sampul dan daftar isi LK PT Tani Fund Madani Indonesia per 31 Desember 2021, tanpa angka aset, liabilitas, pendapatan, atau laba rugi; tidak dikutip)"
+    ],
+    "tahun_berdiri": [
+     "G003__p2_uji_1a47da68.txt ('Sejak berdiri' tanpa tahun)",
+     "G003__p2_uji_1a47da68.txt ('sejak bulan April 2017' adalah awal pembiayaan proyek, bukan tahun berdiri)",
+     "G003__p2_wb_20200919_tentang_kami.txt dan G003__p2_uji_f04b53b9.txt (tidak ada tahun berdiri)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G003 'AFPI|AFSI|asosiasi' (tidak ada hasil)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G003 'ISO|sertifikasi|tersertifikasi' (hanya 'Bersertifikasi Dari' pada G003__live_01.txt baris 223, yaitu halaman judi daring pihak lain, dibuang)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang lolos aturan. Berkas G003__live_01.txt berasal dari situs lain (slot daring) dan tidak dipakai. Dokumen perkara G003 menyebut entitas lain (PT Tani Supply Indonesia)."
+  },
+  {
+   "kode": "G011",
+   "nama_pt": "PT BBX Digital Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep G011 'akta|notaris|AHU' (tidak ada)",
+     "G011__mobile_aboutus.txt baris 11 ('BBX Fintech didirikan dan dikelola oleh personel...' tanpa akta)",
+     "G011__p2_companyhouse.txt (tidak memuat akta yang bisa dikutip)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep G011 'modal|disetor' (tidak ada modal PT)",
+     "G011__mobile_aboutus.txt baris 23-24 ('Ekuitas 2,295', bukan modal disetor; tidak dikutip)"
+    ],
+    "pemegang_saham": [
+     "G011__p2_companyhouse.txt baris 198-206 (menu 'Shareholder Data' tanpa isi), dan baris 89-200 (hanya kata pemegang saham umum)",
+     "G011__p2_newall.txt (tidak ada daftar pemegang saham)"
+    ],
+    "tahun_berdiri": [
+     "G011__mobile_aboutus.txt baris 11 (didirikan tanpa tahun)",
+     "G011__p2_newall.txt baris 18 dan 34 (tanggal terdaftar OJK S-722/NB.213/2019 tanggal 20 Desember 2019, bukan tahun berdiri)",
+     "G011_pt_bbx_digital_teknologi.txt baris 55 (tahun lahir pendiri, bukan tahun berdiri)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang lolos aturan. Berkas G011__p2_companyhouse.txt tidak memuat data pemegang saham. Putusan pengadilan G011 (G011__manual_putusan_pengadilan_pt_bbx_digital_teknol_4.txt) berupa halaman pencarian tanpa hasil, bukan dokumen perkara."
+  },
+  {
+   "kode": "S023",
+   "nama_pt": "PT Bursa Akselerasi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "periksa.py grep S023 'TKB|TWP|Tingkat Keberhasilan' (tidak ada nilai TKB90 pada S023__live_01..15 maupun lainnya)",
+     "S023__live_12.txt (blog TKB90 umum, tanpa angka Indofund)",
+     "S023__p2_lk_s3_2022*.txt dan S023__p2_lk_2025*.txt (tidak memuat TKB90)"
+    ],
+    "kinerja_penyaluran": [
+     "periksa.py grep S023 'penyaluran|tersalur|total pendanaan|nilai pendanaan|miliar|triliun' (hanya 'penyaluran pinjaman' tanpa angka pada S023__p2_lk_s3_2022_ocr.txt baris 10151 dan S023__p2_lk_2025_ocr.txt baris 1808)",
+     "S023__live_01.txt baris 91 ('Nilai pendanaan yang sangat terjangkau' tanpa total)",
+     "S023__p2_lk_2025_ocr.txt dan S023__p2_lk_s3_2022_ocr.txt ('disalurkan', 'kumulatif' hanya untuk penyusutan dan amortisasi)"
+    ]
+   },
+   "catatan": "Dua isian tetap kosong. Pada S023__live_04 dan S023__p2_profil_www.txt terdapat persentase TKP (lancar dan macet) di baris terpisah, tetapi tidak terkait dengan isian kinerja_penyaluran atau tkb90 dan tidak dikutip."
+  },
+  {
+   "kode": "S076",
+   "nama_pt": "PT Aktivaku Investama Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S076__r3_dok_lk_2_ocr.txt (LK 2020 yang diaudit, halaman 1-3; tidak ada akta pendirian, nomor, atau notaris)",
+     "periksa.py grep S076 'akta|notaris|AHU' (tidak ada akta PT Aktivaku Investama Teknologi)"
+    ],
+    "pemegang_saham": [
+     "S076__r3_dok_lk_2_ocr.txt baris 106 (judul 'Pemegang Saham, Komisaris dan Direksi' tanpa nama pemegang saham)",
+     "S076__r3_dok_lk_2_ocr.txt baris 280-291 (modal saham 10.051 saham dan modal disetor, tanpa daftar pemegang saham; modal sudah ada)",
+     "S076__live_07.txt baris 80 (klausul jaminan, bukan susunan saham)",
+     "S076__live_03.txt (daftar tim, tanpa kepemilikan saham)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S076 'ISO|sertifikasi|tersertifikasi' (tidak ada hasil)"
+    ]
+   },
+   "catatan": "Nama direksi PT Aktivaku Investama Teknologi di surat pernyataan LK 2020 (S076__r3_dok_lk_2_ocr.txt baris 65-73) tidak dikutip karena direksi_komisaris sudah ada. Isian 'AFPI' di S076__live_03.txt menyebut jabatan seseorang, bukan keanggotaan PT."
+  },
+  {
+   "kode": "X043",
+   "nama_pt": "PT Syarfi Teknologi Finansial",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa.py grep X043 'akta|notaris|AHU' (tidak ada akta PT Syarfi Teknologi Finansial)",
+     "X043__p2_companyhouse.txt (direktori pihak ketiga tanpa akta yang bisa dikutip)"
+    ],
+    "modal_disetor_aktual": [
+     "periksa.py grep X043 'modal|disetor' (hanya kalimat umum tentang pemberian modal, tanpa angka modal PT)",
+     "tidak ada laporan keuangan tersimpan untuk X043"
+    ],
+    "pemegang_saham": [
+     "X043__p2_companyhouse.txt baris 188 (menu 'Shareholder Data' tanpa isi), dan baris 69-155 (hanya deskripsi isi laporan berbayar)",
+     "X043__tim.txt baris 26 ('pemegangsaham' sebagai kata umum dalam ucapan terima kasih, tanpa nama atau persentase)",
+     "X043__tentang.txt (hanya pendiri tanpa persentase saham)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk X043",
+     "periksa.py grep X043 'laporan keuangan' (tidak ada)",
+     "X043__p2_wb_20191020_investor_2019.txt (halaman investor tanpa angka modal atau laporan)"
+    ],
+    "tkb90": [
+     "periksa.py grep X043 'TKB|TWP' (tidak ada hasil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X043 'AFPI|AFSI|asosiasi|anggota' (tidak ada keanggotaan asosiasi perusahaan)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X043 'ISO|sertifikasi' (hanya sertifikat pribadi anggota tim, bukan sertifikasi perusahaan)"
+    ],
+    "kinerja_penyaluran": [
+     "X043_pt_syarfi_teknologi_finansial.txt (dataset_90_30/entitas) baris 25 'Dana Tersalurkan' tanpa angka",
+     "arsip syarfi.id (22 tangkapan, tidak ada halaman penyaluran dengan angka)"
+    ]
+   },
+   "catatan": "Tidak ada isian yang lolos aturan. Berkas X043 yang tersimpan adalah beranda, tentang, tim, dan investor tahun 2019 tanpa angka keuangan. Label 'Dana Tersalurkan' tidak punya nilai di teks yang tersimpan."
+  }
+ ]
+}

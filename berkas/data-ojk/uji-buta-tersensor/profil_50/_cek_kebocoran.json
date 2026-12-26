@@ -830,6 +830,14 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Laporan",
+   "jumlah": 1,
+   "entitas": [
+    "POP-036"
+   ],
+   "jumlah_entitas": 1
+  },
+  {
    "kata": "Rekening",
    "jumlah": 1,
    "entitas": [

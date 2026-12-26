@@ -1,0 +1,427 @@
+{
+ "putaran": "P9_2",
+ "entitas": [
+  {
+   "kode": "S050",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "aplikasi": "Pinjam Gampang",
+   "situs": "http://www.kreditplusteknologi.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "deskripsi_singkat",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S050__live_01.txt",
+     "S050__p2_tab_beranda.txt"
+    ]
+   },
+   "jejak_url_lama": [
+    "tab.py buka https://www.kreditplusteknologi.id/#/index lalu simpan S050 tab_beranda: beranda SPA tanpa tautan tentang/direksi; statistik pinjaman dan alamat kan"
+   ],
+   "jumlah_berkas_sumber": 3
+  },
+  {
+   "kode": "S001",
+   "nama_pt": "PT Artha Permata Makmur",
+   "aplikasi": "Cashcepat",
+   "situs": "http://cashcepat.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "rencana_sdm"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_2",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tkb90",
+    "tkb90_2",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S001__live_01.txt",
+     "S001__p2_uji_9ab2a88d.txt"
+    ],
+    "pemegang_saham": [
+     "S001__p2_direksi_komisaris_tab.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 13
+  },
+  {
+   "kode": "S047",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "aplikasi": "Tokomodal",
+   "situs": "https://www.tokomodal.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "rencana_sdm"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "alamat_kantor_2",
+    "calon_pelanggan_awal",
+    "calon_pelanggan_awal_2",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kinerja_penyaluran_2",
+    "kinerja_penyaluran_lengkap",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "layanan_2",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tahun_berdiri_2",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_2",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah",
+    "wilayah_2"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 7
+  },
+  {
+   "kode": "A003",
+   "nama_pt": "PT Pinduit Teknologi Indonesia",
+   "aplikasi": "Pintek",
+   "situs": "http://pintek.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "produk",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "petunjuk_di_disk": {
+    "keanggotaan_asosiasi": [
+     "A003__p2_p8_beranda.txt",
+     "A003__p2_p8_perusahaan.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 6
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "aplikasi": "Danain",
+   "situs": "www.danain.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "kontak_pengaduan_2",
+    "layanan",
+    "mitra_kerja_sama",
+    "mitra_kerja_sama_2",
+    "mitra_kerja_sama_lengkap",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah",
+    "wilayah_2"
+   ],
+   "petunjuk_di_disk": {
+    "sertifikasi": [
+     "S032__live_01.txt"
+    ]
+   },
+   "jejak_url_lama": [
+    "https://www.danain.co.id/syarat-dan-ketentuan (S032__p2_live_syarat_dan_ketentuan.txt, tidak memuat biaya)",
+    "https://www.danain.co.id/riplay (S032__p2_live_riplay.txt, halaman 404)",
+    "https://www.danain.co.id/laporan-keuangan (S032__p2_live_laporan_keuangan.txt, halaman 404)",
+    "S032__p2_live_laporan_keuangan.txt (https://www.danain.co.id/laporan-keuangan: halaman 404 'Tidak Ditemukan')"
+   ],
+   "jumlah_berkas_sumber": 10
+  },
+  {
+   "kode": "S033",
+   "nama_pt": "PT Satustop Finansial Solusi",
+   "aplikasi": "Sanders One Stop Solution",
+   "situs": "http://sanders.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "modal_disetor_aktual",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "kinerja_penyaluran": [
+     "S033__live_03.txt",
+     "S033__live_12.txt"
+    ],
+    "akta_pendirian": [
+     "S033__live_10.txt"
+    ],
+    "pemegang_saham": [
+     "S033__live_10.txt",
+     "S033__r3_dok_lk_1_ocr.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 24
+  },
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "aplikasi": "AdaModal",
+   "situs": "www.adamodal.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "direksi_komisaris_2",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pemegang_saham",
+    "pemegang_saham_2",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S042__kebijakanprivasi.txt",
+     "S042__p2_wb_20191208_r3_aboutus_2019.txt",
+     "S042__p2_wb_20191208_r3_teamus_2019.txt",
+     "S042__privacy_web.txt",
+     "S042__privasi.txt",
+     "S042__report.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 16
+  },
+  {
+   "kode": "S020",
+   "nama_pt": "PT Info Tekno Siaga",
+   "aplikasi": "AdaPundi",
+   "situs": "www.adapundi.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_gagal_bayar_lengkap",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 35
+  },
+  {
+   "kode": "S034",
+   "nama_pt": "PT Trust Teknologi Finansial",
+   "aplikasi": "Danaku",
+   "situs": "http://danaku.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [
+    "putaran 6: tab.py buka https://danaku.id/tentang, tautan Tim Pengurus, Pemegang Saham, Izin & Regulasi (tersimpan; tanpa wilayah layanan atau akta pendirian)"
+   ],
+   "jumlah_berkas_sumber": 25
+  }
+ ]
+}

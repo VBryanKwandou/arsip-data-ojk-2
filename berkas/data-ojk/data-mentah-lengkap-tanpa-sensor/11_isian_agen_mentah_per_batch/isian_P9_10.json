@@ -1,0 +1,297 @@
+{
+  "batch": "P9_10",
+  "entitas": [
+    {
+      "kode": "S057",
+      "nama_pt": "PT Anugerah Digital Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "direksi_komisaris",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "laporan_keuangan",
+        "tahun_berdiri",
+        "kinerja_penyaluran",
+        "mitra_kerja_sama",
+        "rencana_sdm"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S057__live_01.txt, S057__live_02.txt, S057__live_pdf_01.txt (tidak ada akta)",
+          "https://www.solusi-ku.id/tentang-kami (ambil: kosong/terlalu pendek)"
+        ],
+        "direksi_komisaris": [
+          "S057__live_01.txt, S057__live_02.txt (tidak ada nama direksi)"
+        ],
+        "pemegang_saham": [
+          "S057__live_01.txt, S057__live_02.txt (tidak ada)"
+        ],
+        "modal_disetor_aktual": [
+          "S057 berkas sumber (tidak ada modal)"
+        ],
+        "laporan_keuangan": [
+          "cari di S057 berkas (tidak ada LK)",
+          "https://www.solusi-ku.id/laporan-keuangan (ambil: kosong/terlalu pendek)"
+        ],
+        "tahun_berdiri": [
+          "S057__live_01.txt (hanya kegiatan sosialisasi 2020, bukan tahun berdiri)"
+        ],
+        "kinerja_penyaluran": [
+          "S057__live_01.txt, S057__live_02.txt (tidak ada angka penyaluran)"
+        ],
+        "mitra_kerja_sama": [
+          "S057__live_01.txt: judul 'Mitra & Asosiasi' tanpa nama mitra"
+        ],
+        "rencana_sdm": [
+          "S057 berkas sumber (tidak ada)"
+        ]
+      },
+      "catatan": "Beranda https://www.solusi-ku.id/halamandepan dibuka di tab P9_10 (teks terbaca: TKB90 97,33% sudah ada di disk; tidak ada akta, direksi, atau LK). https://www.solusi-ku.id/tentang-kami kosong (ambil). S057__live_01.txt memuat pengumuman penutupan kantor operasional Gedung Menara Prima per 30 September 2026 (bukan isian yang diminta). Tautan halaman profil tidak terbaca di tab."
+    },
+    {
+      "kode": "S070",
+      "nama_pt": "PT Kreditku Teknologi Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "direksi_komisaris",
+        "pemegang_saham",
+        "modal_disetor_aktual",
+        "laporan_keuangan",
+        "tkb90",
+        "sertifikasi",
+        "mitra_kerja_sama",
+        "rencana_sdm",
+        "wilayah"
+      ],
+      "penelusuran": {
+        "direksi_komisaris": [
+          "S070__p2_p8_tentang.txt (bagian Tim Kami tidak memuat nama)",
+          "S070__live_04.txt (tidak ada nama direksi)"
+        ],
+        "pemegang_saham": [
+          "S070 berkas sumber (tidak ada)"
+        ],
+        "modal_disetor_aktual": [
+          "S070 berkas sumber (tidak ada)"
+        ],
+        "laporan_keuangan": [
+          "S070__p2_p8_tentang.txt: menu LAPORAN KEUANGAN tanpa angka",
+          "S070__live_01.txt (tidak ada angka LK)"
+        ],
+        "tkb90": [
+          "grep TKB di S070 (tidak ada)"
+        ],
+        "sertifikasi": [
+          "S070__live_01.txt: 'rekening Escrow yang sudah memenuhi persyaratan sertifikasi ISO' (sertifikasi rekening escrow, bukan sertifikasi PT; tidak dikutip)"
+        ],
+        "mitra_kerja_sama": [
+          "S070__p2_p8_tentang.txt: 'Bekerja sama dengan' tanpa nama mitra (logo)"
+        ],
+        "rencana_sdm": [
+          "S070 berkas sumber (tidak ada)"
+        ],
+        "wilayah": [
+          "grep wilayah/seluruh/jangkauan di S070 (tidak ada)"
+        ]
+      },
+      "catatan": "Tab P9_10 membuka https://kredinesia.id/#/aboutUs (teks terbaca: menu TIM KAMI dan LAPORAN KEUANGAN tanpa nama direksi atau angka). Berkas S070__p2_p8_tentang.txt berasal dari agen lain (P4_13) dan tidak dikutip."
+    },
+    {
+      "kode": "S027",
+      "nama_pt": "PT Ethis Fintek Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "modal_disetor_aktual",
+        "tahun_berdiri",
+        "keanggotaan_asosiasi",
+        "sertifikasi",
+        "mitra_kerja_sama"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S027__live_01.txt sampai S027__live_10.txt (tidak ada akta PT Ethis Fintek Indonesia)",
+          "S027__live_04.txt: akta PT Baio Internasional (perusahaan lain, ditolak)"
+        ],
+        "modal_disetor_aktual": [
+          "S027__p2_lk_2023.txt (tidak ada angka modal; LK tidak tersimpan sebagai txt)",
+          "S027__manual_laporan_audit_keuangan_2023_pt_ethis_fin_23.txt (hanya daftar judul LK)"
+        ],
+        "tahun_berdiri": [
+          "grep berdiri/didirikan di S027 (tidak ada)"
+        ],
+        "keanggotaan_asosiasi": [
+          "grep AFPI/AFSI/Asosiasi di S027 (tidak ada)"
+        ],
+        "sertifikasi": [
+          "S027__p2_lk_2023.txt: label 'Tersertifikasi:' tanpa nama sertifikat"
+        ],
+        "mitra_kerja_sama": [
+          "S027__p2_lk_2023.txt: label 'Bagian Dari:' tanpa nama (logo)"
+        ]
+      },
+      "catatan": "Beranda profil ethis.co.id/profile dibuka di tab P9_10: memuat direksi dan komisaris (sudah ada di disk) tetapi tidak memuat akta, modal, atau tahun berdiri. Halaman laporan keuangan ethis.co.id/laporan-keuangan hanya memuat daftar judul LK 2019-2025 (tidak ada angka). Permintaan unduh manual dari P4_15 sudah ada (S027__manual_laporan_audit_keuangan_2023). Halaman profil ethis.co.id/profile tidak dikutip untuk isian ini (tidak memuat akta)."
+    },
+    {
+      "kode": "S046",
+      "nama_pt": "PT Fintek Digital Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "pemegang_saham",
+        "tahun_berdiri",
+        "sertifikasi",
+        "rencana_sdm",
+        "wilayah"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S046__live_01.txt sampai S046__live_06.txt: kalimat 'didirikan berdasarkan hukum negara' tanpa nomor akta; S046__live_05.txt hanya daftar dokumen syarat"
+        ],
+        "pemegang_saham": [
+          "S046__live_pdf_05_ocr.txt, S046__live_pdf_06_ocr.txt, S046__live_pdf_07_ocr.txt: tidak ada nama pemegang saham (hanya jumlah saham 24.000 dan 9.000 disetor)"
+        ],
+        "tahun_berdiri": [
+          "grep berdiri/didirikan tahun di S046 (tidak ada)"
+        ],
+        "sertifikasi": [
+          "S046__live_08.txt: tanda tangan elektronik tersertifikasi pihak ketiga (bukan sertifikasi PT)"
+        ],
+        "rencana_sdm": [
+          "S046 berkas sumber (tidak ada)"
+        ],
+        "wilayah": [
+          "grep seluruh wilayah/jangkauan di S046 (tidak ada)"
+        ]
+      },
+      "catatan": "Laporan keuangan audit 2020-2025 tersimpan sebagai OCR (S046__live_pdf_02_ocr.txt s.d. S046__live_pdf_07_ocr.txt). Teks catatan Umum tidak terbaca di OCR."
+    },
+    {
+      "kode": "S080",
+      "nama_pt": "PT Berdayakan Usaha Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "modal_disetor_aktual",
+        "keanggotaan_asosiasi",
+        "sertifikasi",
+        "wilayah"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S080__faq_items_apa_syarat_pengajuan_pembiayaan_di_batum.txt (hanya syarat dokumen, bukan akta PT)"
+        ],
+        "modal_disetor_aktual": [
+          "grep modal di S080 (tidak ada)"
+        ],
+        "keanggotaan_asosiasi": [
+          "grep AFPI/AFSI/Asosiasi di S080 (tidak ada)"
+        ],
+        "sertifikasi": [
+          "grep ISO/sertifikat di S080 (tidak ada)"
+        ],
+        "wilayah": [
+          "grep seluruh Indonesia/jangkauan di S080 (hanya 'jangkauan bisnis' pada produk pemasok)"
+        ]
+      },
+      "catatan": "Tab P9_10 membuka https://www.batumbu.id/tentang-kami: 404 page not found (penelusuran web). Beranda batumbu.id tidak dikutip untuk isian ini."
+    },
+    {
+      "kode": "S081",
+      "nama_pt": "PT Stanford Teknologi Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "modal_disetor_aktual",
+        "laporan_keuangan",
+        "tahun_berdiri",
+        "tkb90"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S081__about_html.txt dan S081__aboutus_html.txt memuat 'Akta Pernyataan Keputusan Para Pemegang Saham PT Stanford Teknologi Indonesia Nomor 28 Tanggal 20 Maret 2018' (akta keputusan pemegang saham, bukan akta pendirian; tidak dikutip sebagai akta pendirian)"
+        ],
+        "modal_disetor_aktual": [
+          "S081 berkas sumber (daftar komposisi pemegang saham tidak ikut tersimpan)"
+        ],
+        "laporan_keuangan": [
+          "S081 berkas sumber (tidak ada LK)"
+        ],
+        "tahun_berdiri": [
+          "S081__about_html.txt: 'Akta ... 20 Maret 2018' (tahun akta, bukan tahun berdiri; tidak dikutip)"
+        ],
+        "tkb90": [
+          "grep TKB di S081 (tidak ada)"
+        ]
+      },
+      "catatan": "S081__about_html.txt adalah tangkapan Wayback 2019 (web.archive.org/web/20190822073116). Beranda pinjamduit.co.id dibuka di tab P9_10: tidak ada isian belum ada yang terbaca di teksnya."
+    },
+    {
+      "kode": "S002",
+      "nama_pt": "PT Cerita Teknologi Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "akta_pendirian",
+        "tahun_berdiri",
+        "sertifikasi"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S002__live_pdf_03.txt, S002__product_borrower.txt, S002__product_lender.txt: hanya daftar syarat dokumen 'Akta Pendirian & SK-MENKUMHAM' (bukan fakta akta PT)",
+          "S002__r3_dok_riplay_4.txt (tidak ada akta PT)"
+        ],
+        "tahun_berdiri": [
+          "grep berdiri/didirikan di S002 (tidak ada)"
+        ],
+        "sertifikasi": [
+          "grep ISO/sertifikat di S002 (tidak ada)"
+        ]
+      },
+      "catatan": "Beranda https://restock.id/ dibuka di tab P9_10; teks yang terbaca tidak memuat akta, tahun berdiri, atau sertifikasi PT. Tab sempat tidak merespons (Chrome bersama) saat pembacaan."
+    },
+    {
+      "kode": "S003",
+      "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+      "fakta": {
+        "direksi_komisaris": {
+          "isi": "Yohanes Edward Widjonarko tercantum sebagai Direktur Utama dalam surat pernyataan tanggung jawab atas laporan keuangan PT Cicil Solusi Mitra Teknologi untuk tahun yang berakhir 31 Desember 2024 dan 2023.",
+          "kutipan": "Nama/Name   Yohanes Edward Widjonarko ... Direktur Utama/President Director",
+          "berkas": "S003__live_pdf_07_ocr.txt",
+          "url": "https://prod-b2b-cicil-1323082902.cos.ap-jakarta.myqcloud.com/financial_report/PT%20Cicil%20Solusi%20Mitra%20Teknologi%20-%2031%20Desember%202024%20-%20Completed-1-13.pdf",
+          "jenis_sumber": "laporan_keuangan"
+        }
+      },
+      "masih_kosong": [
+        "akta_pendirian",
+        "tkb90"
+      ],
+      "penelusuran": {
+        "akta_pendirian": [
+          "S003__live_pdf_01.txt: hanya daftar syarat 'Akta Pendirian dan SK Pengesahan' (bukan fakta akta PT)",
+          "grep Akta/Notaris/AHU di S003__live_pdf_05_ocr.txt s.d. S003__live_pdf_07_ocr.txt (tidak ada)"
+        ],
+        "tkb90": [
+          "S003__p2_uji_65799de0.txt, S003__p2_uji_88a079d7.txt, S003__p2_uji_ac92338c.txt: baris 'TKB90 = ' tanpa angka (tidak dikutip)"
+        ]
+      },
+      "catatan": "https://www.cicil.co.id/about-us diblokir WAF (pemeriksaan keamanan, bukan captcha): permintaan unduh manual #54 dicatat untuk direksi dan akta. Surat pernyataan direksi dari LK 2024 dibaca dari S003__live_pdf_07_ocr.txt (OCR). Berkas S003__p2_uji_b4053160_ocr.txt memuat tanda tangan Yohanes Edward Widionarko (OCR salah eja) dan tidak dipakai sebagai kutipan."
+    },
+    {
+      "kode": "S087",
+      "nama_pt": "PT Digital Micro Indonesia",
+      "fakta": {},
+      "masih_kosong": [
+        "tkb90"
+      ],
+      "penelusuran": {
+        "tkb90": [
+          "beranda https://danabijak.com/ dibuka di tab P9_10: hanya baris '= 0.00%' tanpa label",
+          "S087__live_01.txt dan S087__live_02.txt, S087__live_03.txt: baris '= 0.00%' tanpa label TKB90 (tidak dikutip)",
+          "grep TKB/Keberhasilan di S087 (tidak ada)"
+        ]
+      },
+      "catatan": "Laporan keuangan 2025 (S087__p2_lk_2025.txt) tidak memuat TKB90."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "putaran": "P11_4",
+ "entitas": [
+  {
+   "kode": "A001",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "aplikasi": "KoinP2P",
+   "situs": "https://koinp2p.com/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kinerja_penyaluran",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "jejak_url_lama": []
+  }
+ ]
+}

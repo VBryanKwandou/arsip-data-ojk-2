@@ -1,0 +1,301 @@
+{
+ "batch": "P9_3",
+ "entitas": [
+  {
+   "kode": "S062",
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "S062__live_01.txt dan S062__p2_tentang.txt: hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia', tanpa nomor akta, tanggal, atau notaris",
+     "S062__p2_beranda_p9.txt (beranda 26 Des 2026): tidak ada akta",
+     "periksa.py grep 'Akta|Notaris|AHU' pada S062__*: tidak ada hasil relevan"
+    ],
+    "direksi_komisaris": [
+     "S062__p2_beranda_p9.txt dan S062__p2_tentang.txt: tidak ada nama direksi atau komisaris",
+     "S062__p2_direktori_lpbbti_ags2026.txt (Direktori LPBBTI OJK Agustus 2026): hanya nomor, nama perusahaan, tanda terdaftar, tanggal, dan alamat situs, tanpa direksi"
+    ],
+    "pemegang_saham": [
+     "S062__p2_beranda_p9.txt dan S062__live_01.txt: tidak ada pemegang saham; grep 'saham' hanya menemukan klausul data pribadi"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta di disk maupun di beranda (tautan beranda diperiksa, 27 tautan)"
+    ],
+    "laporan_keuangan": [
+     "beranda S062__p2_beranda_p9.txt: tidak ada tautan laporan keuangan; https://igrow.asia/tentang mengembalikan 'Oops! Maaf, halaman yang Anda minta tidak tersedia' (404)"
+    ],
+    "tahun_berdiri": [
+     "beranda: 'Copyright 2014-2026' adalah rentang hak cipta, bukan tahun berdiri",
+     "S062__p2_tentang.txt: 'telah berizin di Otoritas Jasa Keuangan dengan Nomor KEP-75/D.05/2021 pada tanggal 19 Agustus 2021' adalah tanggal izin OJK, bukan tahun berdiri"
+    ],
+    "keanggotaan_asosiasi": [
+     "S062__p2_beranda_p9.txt: label 'Anggota Terdaftar dari' tampil dengan logo; tautan logo menuju afpi.or.id/profilemember/iGrow tanpa teks nama asosiasi, sehingga tidak dikutip (logo saja tidak cukup)"
+    ],
+    "sertifikasi": [
+     "beranda: logo certipedia.com/quality_marks tanpa teks; grep 'ISO|sertif' pada S062__*: tidak ada sertifikasi tertulis"
+    ],
+    "mitra_kerja_sama": [
+     "beranda: 'Mitra petani iGrow' merujuk petani penerima dana, bukan mitra usaha; tidak ada daftar mitra kerja sama"
+    ],
+    "rencana_sdm": [
+     "beranda: tautan 'Karir / We are Hiring!' menuju https://igrow.asia/# tanpa daftar; tidak ada rencana SDM"
+    ],
+    "wilayah": [
+     "beranda: 'Lihat Peta' dan alamat kantor di Jakarta Selatan (kantor pusat), tanpa wilayah layanan; grep 'wilayah|provinsi|Indonesia' tidak memberi wilayah layanan"
+    ]
+   },
+   "catatan": "Konflik nama PT: beranda dan halaman tentang kami memakai PT iGrow Resources Indonesia (izin KEP-75/D.05/2021), sedangkan daftar memakai PT LinkAja Modalin Nusantara. Beranda juga menulis 'PT Linkaja Modalin Nusantara (Igrow)' pada peringatan penipuan. Karena nama PT tidak sama dengan entitas di daftar, fakta tentang PT iGrow Resources Indonesia tidak dikutip. Situs igrow.asia sempat ERR_TIMED_OUT pada percobaan pertama, lalu terbuka pada percobaan ketiga (26 Des 2026). Beranda tersimpan sebagai sumber_halaman/S062__p2_beranda_p9.txt sebagai jejak.",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm",
+    "wilayah"
+   ]
+  },
+  {
+   "kode": "A002",
+   "fakta": {
+    "sertifikasi": {
+     "isi": "Kebijakan privasi KTA Kilat (arsip Wayback 1 Januari 2026) menyatakan bahwa perusahaan bersertifikat dan mematuhi ISO 27001.",
+     "kutipan": "Kami bersertifikat dan mematuhi ISO 27001",
+     "berkas": "A002__p2_wb_20260101_privasi.txt",
+     "url": "https://web.archive.org/web/20260101200328/https://www.pendanaan.com/privasi",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "kinerja_penyaluran": {
+     "isi": "Beranda pendanaan.com dalam arsip 19 Juni 2021 mencantumkan Total Akumulasi Pinjaman Sejak Berdiri sebesar 4,594 Billion (tanpa mata uang tertulis). Data posisi per tanggal arsip, bukan per akhir tahun buku.",
+     "kutipan": "4,594 Billion Total Akumulasi Pinjaman Sejak Berdiri",
+     "berkas": "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt",
+     "url": "https://web.archive.org/web/20210619123609/https://www.pendanaan.com/index.htm",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt: hanya sampul 'Laporan Keuangan yang Diaudit Tahun 2020' tanpa catatan Umum atau akta",
+     "A002__p2_about_us_r3.txt dan A002__p2_tentang_kami.txt: hanya 'memulai bisnis sejak tahun 2017' dan 'izin resmi dari OJK sejak 2019', tanpa nomor akta",
+     "https://www.pendanaan.com/about-us: menu Laporan Audit Keuangan 2025 sampai 2021 membuka penampil /viewing-report yang kosong (klik, lalu simpan gagal: KOSONG/terlalu pendek); diminta unduh manual #52"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada modal disetor dalam berkas disk A002 (grep 'modal|disetor|saham' hanya menyebut kepemilikan 85% dan 15%)",
+     "diminta unduh manual #52 (modal disetor hanya bisa dikutip dari laporan audit yang belum terbaca)"
+    ],
+    "laporan_keuangan": [
+     "https://www.pendanaan.com/about-us: tautan 'Laporan Audit Keuangan Pendanaan 2025' tidak berisi href PDF; klik membuka https://www.pendanaan.com/viewing-report yang kosong",
+     "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt: hanya sampul, tanpa angka aset, ekuitas, pendapatan, atau laba",
+     "diminta unduh manual #52"
+    ],
+    "keanggotaan_asosiasi": [
+     "A002__p2_tentang_kami.txt: label 'Menjadi Anggota:' hanya tampil sebagai logo tanpa nama asosiasi",
+     "A002__p2_wb_20260101_privasi.txt baris 80: AFPI mengelola Fintech Data Center untuk pelaporan kredit, bukan keanggotaan",
+     "A002__manual_laporan_tahunan_2020_pt_pendanaan_teknol_50.txt: 'Dewan Pengawas AFPI' dikaitkan dengan CEO, bukan keanggotaan perusahaan; tidak dikutip"
+    ],
+    "rencana_sdm": [
+     "https://www.pendanaan.com/life-at-pendanaan (Karir): dibuka pada tab, tetapi tab kembali memuat beranda sehingga teks karir tidak terbaca",
+     "grep 'karir|karier|rencana|lowongan' pada A002__*: tidak ada rencana SDM"
+    ]
+   },
+   "catatan": "Kalimat 'Kami bersertifikat...' berasal dari kebijakan privasi KTA Kilat, merek aplikasi yang dioperasikan PT Pendanaan Teknologi Nusa (halaman tentang kami menyebut merek KTA Kilat). Angka kinerja hanya dari arsip 2021 dan tidak ada tanggal posisi di halaman. Laporan keuangan dan akta menunggu unduh manual #52.",
+   "nama_pt": "PT Pendanaan Teknologi Nusa",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "rencana_sdm"
+   ]
+  },
+  {
+   "kode": "S065",
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "S065__live_04.txt (about-us, pengumuman Direksi 27 Okt 2023): hanya RUPS 23 Okt 2023 dan kepemilikan saham, tanpa akta pendirian; S065__p2_wb_20190301_tentang_2019.txt: alamat dan email, tanpa akta",
+     "periksa.py grep 'Akta|Notaris|AHU' pada S065__*: tidak ada akta pendirian",
+     "diminta unduh manual #55 (laporan audit 2020, catatan Umum memuat akta) dan #56 (about-us, 6 tautan Drive)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada angka modal disetor di disk; S065__p2_wb_20230127_about_us_2023.txt hanya menunjukkan daftar 'Laporan Keuangan PT. Solusi Teknologi Finansial' tanpa angka",
+     "diminta unduh manual #55 dan #56"
+    ],
+    "laporan_keuangan": [
+     "https://www.modalnasional.co.id/about-us: 6 tautan Google Drive tanpa teks, dan arsip 27 Jan 2023 (S065__p2_wb_20230127_about_us_2023.txt) menyebut Tahun 2020 dan Tahun 2021 'Preview', Tahun 2022 'Cooming Soon!'",
+     "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view (tersimpan S065__p2_drive_1.txt): hanya kerangka penampil 'Laporan audit PT Solusi Teknologi Finansial 2020(KAP MSH).pdf', 33 halaman, perlu login; diminta unduh manual #55",
+     "diminta unduh manual #56"
+    ],
+    "tahun_berdiri": [
+     "S065__live_04.txt, S065__p2_wb_20230127_about_us_2023.txt, S065__p2_wb_20190301_tentang_2019.txt: tidak ada tahun berdiri atau tanggal pendirian; kalimat 'mendirikan perusahaan financial...' tanpa tahun"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|AFSI|anggota' pada S065__*: tidak ada keterangan keanggotaan asosiasi"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada S065__*: hanya 'penyelenggara sertifikasi elektronik' (PT Privy Identitas Digital) dan 'nomor surat 01184/DJAI.PSE/10/2018' (pendaftaran PSE Kominfo, bukan sertifikasi); tidak dikutip"
+    ],
+    "rencana_sdm": [
+     "https://www.modalnasional.co.id/career: S065__live_06.txt (https://www.modalnasional.co.id/career, 19 Des 2026) berisi formulir Privy dan kebijakan data, tanpa rencana SDM yang tertulis"
+    ]
+   },
+   "catatan": "Berkas S065 di disk tidak memuat akta, modal, atau laporan keuangan. Permintaan unduh manual #55 (laporan audit 2020 di Google Drive) dan #56 (tentang kami, 6 tautan Drive) sudah dicatat. Pemegang saham dan direksi S065 sudah ada di isian lama dan tidak ditulis ulang.",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "rencana_sdm"
+   ]
+  },
+  {
+   "kode": "A001",
+   "fakta": {
+    "tkb90": {
+     "isi": "Tingkat keberhasilan TKB90 tertulis 19,73% pada halaman FAQ KoinP2P (KoinWorks). Kolom 'TKB diperbaharui pada' pada halaman itu kosong, jadi tanggal posisi data tidak tercantum.",
+     "kutipan": "TKB 90 = 19.73%",
+     "berkas": "A001__p2_r3_faq_koinp2p.txt",
+     "url": "https://koinp2p.com/faq-koinp2p/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "mitra_kerja_sama": {
+     "isi": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa bagi setiap Peminjam sepanjang proses pembayaran pinjaman.",
+     "kutipan": "KoinWorks bekerja sama dengan Bank Mega dan Sinarmas sebagai mitra penyedia asuransi jiwa",
+     "berkas": "A001__p2_r3_faq_koinp2p.txt",
+     "url": "https://koinp2p.com/faq-koinp2p/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "A001__faq_kategori_koinp2p.txt, A001__kebijakan_privasi.txt, A001__p2_r3_faq_koinp2p.txt, A001__p2_wb_20200804_r3_tentang_kami_2020.txt: hanya kalimat 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia', tanpa nomor akta, tanggal, atau notaris",
+     "A001__p2_p8_lk_des2024.txt: tidak ada catatan Umum atau akta",
+     "periksa.py grep: 'Akta|Notaris|AHU|pendirian' tidak menemukan nomor akta di berkas A001"
+    ],
+    "keanggotaan_asosiasi": [
+     "A001__p2_r3_faq_koinp2p.txt: label 'Anggota dari' hanya tampil sebagai logo tanpa nama asosiasi",
+     "A001__p2_r3_faq_koinp2p.txt baris 140: 'Fintech Data Center (FDC) yang didirikan oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' menyebut pelaporan data, bukan keanggotaan; tidak dikutip"
+    ],
+    "sertifikasi": [
+     "periksa.py grep ISO|tersertifikasi|sertifikat pada A001__*: tidak ada sertifikasi perusahaan; hanya 'penyelenggara sertifikasi elektronik' generik"
+    ]
+   },
+   "catatan": "Tab situs koinp2p.com tidak dibuka pada putaran ini; isian kosong hanya dari berkas di disk. Kalimat mitra dan TKB90 tercantum di halaman FAQ resmi KoinP2P, dan halaman itu menyebut PT Lunaria Annua Teknologi sebagai Perusahaan.",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "masih_kosong": [
+    "akta_pendirian",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ]
+  },
+  {
+   "kode": "S036",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor 31.166.500.000 untuk 200.000 saham, tercatat pada laporan keuangan audit tahun buku 31 Desember 2025 (angka kolom pertama, pembanding 2024).",
+     "kutipan": "Modal ditempatkan dan disetor - Issued and fully paid - 200,000 200.000 saham 12a 31.166.500.000",
+     "berkas": "S036__p2_lk_2025.txt",
+     "url": "https://static.modalrakyat.id/laporan/2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan audit PT Modal Rakyat Indonesia tahun buku 31 Desember 2025 (pembanding 2024): pendapatan 5.857.655.295; jumlah aset 23.786.302.455; jumlah ekuitas 22.305.794.578; rugi tahun berjalan (7.225.233.695).",
+     "kutipan": "PENDAPATAN 13 5.857.655.295 19.395.524.742 ... JUMLAH ASET 23.786.302.455 ... JUMLAH EKUITAS 22.305.794.578 ... RUGI TAHUN BERJALAN ... (7.225.233.695 )",
+     "berkas": "S036__p2_lk_2025.txt",
+     "url": "https://static.modalrakyat.id/laporan/2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "penelusuran": {
+    "akta_pendirian": [
+     "S036__p2_lk_2025.txt dan S036__p2_lk_2021.txt: tidak ada catatan akta, notaris, atau AHU (grep 'Akta|Notaris|AHU|Umum|didirikan' hanya menemukan 'Beban umum')",
+     "S036__live_pdf_01.txt (RIPLAY): 'Akta Pendirian dan SK Pengesahan' hanya sebagai syarat dokumen peminjam, bukan akta perusahaan ini",
+     "https://www.modalrakyat.id/about-us: tidak ada nomor akta"
+    ],
+    "tkb90": [
+     "S036__p2_laporan_keuangan_page.txt (laporan keuangan situs): kualitas pendanaan Lancar 55,31%, DPK 1,42%, Macet 41,08%, bukan TKB90",
+     "https://www.modalrakyat.id/statistics dan beranda: tidak ada TKB90 tertulis; grep 'TKB|Tingkat Keberhasilan' pada S036__*: tidak ada"
+    ],
+    "wilayah": [
+     "https://www.modalrakyat.id/about-us: tidak ada wilayah layanan tertulis; kalimat 'mempertemukan para peminjam (UMKM) dan pendana' tanpa wilayah",
+     "S036__live_pdf_01.txt: 'mendukung inklusi keuangan di wilayah yang dilayani' tanpa menyebut wilayah"
+    ]
+   },
+   "catatan": "Halaman statistik (Keterbukaan Informasi) memuat tautan laporan keuangan audit 2021 sampai 2025. PDF 2025 (static.modalrakyat.id/laporan/2025.pdf) dan 2021 diunduh dengan ambil.py: S036__p2_lk_2025.txt dan S036__p2_lk_2021.txt. Catatan Umum (akta) tidak terbaca di teks hasil unduhan. Akta pendirian perlu dicari di catatan Umum LK 2022-2024 atau di dokumen lain bila tersedia.",
+   "nama_pt": "PT Modal Rakyat Indonesia",
+   "masih_kosong": [
+    "akta_pendirian",
+    "tkb90",
+    "wilayah"
+   ]
+  },
+  {
+   "kode": "S022",
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "https://www.lenteradana.co.id/about-us (tersimpan S022__p2_about_p9.txt): 'Didirikan pada tahun 2018' tanpa nomor akta, tanggal, atau notaris",
+     "S022__p2_lk_2025.txt dan S022__r3_dok_lk_2.txt (LK 2024 arsip): tidak ada catatan Umum atau akta (grep 'Akta|Notaris|AHU|pendirian' kosong)"
+    ],
+    "tkb90": [
+     "beranda https://www.lenteradana.co.id/, halaman lender, dan about-us: tidak ada TKB90 tertulis (grep 'TKB|tingkat keberhasilan')",
+     "S022__p2_lk_2025.txt: tidak memuat TKB90"
+    ],
+    "kinerja_penyaluran": [
+     "S022__p2_lk_2025.txt dan S022__r3_dok_lk_2.txt: hanya pendapatan komisi dan laba tahun berjalan, tanpa angka penyaluran pinjaman per tahun",
+     "beranda, about-us, dan halaman lender: tidak ada angka penyaluran; tidak ada yang dikutip"
+    ],
+    "wilayah": [
+     "https://www.lenteradana.co.id/lender/: alamat kantor di Jakarta Selatan dan Jakarta Pusat tanpa wilayah layanan",
+     "grep 'wilayah|provinsi|seluruh Indonesia' pada S022__live_*.txt: tidak ada wilayah layanan"
+    ]
+   },
+   "catatan": "Situs lenteradana.co.id hidup dan tidak memuat TKB90 maupun angka penyaluran. Laporan keuangan 2025 (S022__p2_lk_2025.txt) tidak memuat catatan akta. Tidak ada permintaan manual karena situs dan dokumen resmi dapat dibuka.",
+   "nama_pt": "PT Lentera Dana Nusantara",
+   "masih_kosong": [
+    "akta_pendirian",
+    "tkb90",
+    "kinerja_penyaluran",
+    "wilayah"
+   ]
+  },
+  {
+   "kode": "S052",
+   "fakta": {},
+   "penelusuran": {
+    "akta_pendirian": [
+     "S052__live_pdf_02_ocr.txt sampai S052__live_pdf_06.txt (laporan audit 2020-2024): tidak ada catatan akta, notaris, atau AHU (grep 'Akta|Notaris|AHU|Umum|pendirian')",
+     "https://samakita.co.id/about (tersimpan teks_about_S052.txt): 'SAMAKITA didirikan oleh tim dari berbagai latar belakang' tanpa akta",
+     "laporan audit 2025 sudah ada di disk: S052__live_pdf_07_ocr.txt (OCR dari dokumen_resmi/S052/live_07_Laporan-Audit-Samakita-2025.pdf), dikutip di gelombang P10"
+    ],
+    "laporan_keuangan": [
+     "S052__live_pdf_06.txt (LK 2024, teks non-OCR): angka 23.897.951.340 muncul dekat 'JUMLAH ASET' tetapi pemetaan label, kolom tahun, dan nilai pada teks hasil PDF tidak pasti, sehingga tidak dikutip",
+     "S052__live_pdf_05.txt (LK 2023): label 'Jumlah aset' dan angka terpisah baris tanpa pemetaan tahun yang pasti",
+     "S052__live_pdf_02_ocr.txt, _03_ocr, _04_ocr (LK 2020-2022 hasil OCR tabel): kolom tidak terbaca pasti; tidak dikutip",
+     "https://samakita.co.id/about: tautan 'Laporan Audit Tahun 2025' mengarah ke https://samakita.co.id/files/audit/Laporan-Audit-Samakita-2025.pdf yang sudah tersimpan (S052__live_pdf_07_ocr.txt)"
+    ],
+    "tahun_berdiri": [
+     "https://samakita.co.id/about dan S052__faq_html.txt: tidak ada tahun berdiri; 'Copyright © 2018 SamaKita' adalah hak cipta, bukan tahun berdiri; 'Copyright © 2025' di beranda juga bukan tahun berdiri"
+    ],
+    "tkb90": [
+     "beranda https://samakita.co.id/ dan about: tidak ada TKB90 tertulis (grep 'TKB|tingkat keberhasilan' kosong); S052__live_01.txt: 'SEJAK BERDIRI' tanpa angka TKB90"
+    ]
+   },
+   "catatan": "Situs samakita.co.id hidup. Beranda dan about dibuka di tab (tersimpan teks). Laporan audit 2020-2024 ada di disk, tetapi tabel OCR dan teks PDF tidak memberi pemetaan angka ke tahun yang pasti, sehingga tidak ada angka yang dikutip. Laporan audit 2025 sudah tersimpan (S052__live_pdf_07_ocr.txt) dan dikutip di gelombang P10; tidak perlu unduh manual.",
+   "nama_pt": "PT Sejahtera Sama Kita",
+   "masih_kosong": [
+    "akta_pendirian",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90"
+   ]
+  }
+ ]
+}

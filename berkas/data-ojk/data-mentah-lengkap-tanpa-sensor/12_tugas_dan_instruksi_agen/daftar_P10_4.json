@@ -1,0 +1,585 @@
+{
+ "putaran": "P10_4",
+ "entitas": [
+  {
+   "kode": "S088",
+   "label": "sukses",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "aplikasi": "Komunal",
+   "situs": "www.komunal.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S088__live_12.txt",
+     "S088__live_11.txt",
+     "S088__live_10.txt",
+     "S088__live_09.txt",
+     "S088__live_08.txt"
+    ],
+    "tahun_berdiri": [
+     "S088__live_12.txt",
+     "S088__live_11.txt",
+     "S088__live_10.txt",
+     "S088__live_09.txt",
+     "S088__live_08.txt"
+    ],
+    "tkb90": [
+     "S088__live_12.txt",
+     "S088__live_11.txt",
+     "S088__live_09.txt",
+     "S088__live_08.txt",
+     "S088__live_06.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S088__live_pdf_01_ocr.txt",
+    "S088__live_pdf_02_ocr.txt",
+    "S088__live_pdf_03_ocr.txt",
+    "S088__live_pdf_04_ocr.txt",
+    "S088__live_pdf_05_ocr.txt",
+    "S088__live_pdf_06_ocr.txt",
+    "S088__live_pdf_07_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S088__daftar_borrower.txt",
+    "S088__daftar_lender.txt",
+    "S088__live_01.txt",
+    "S088__live_02.txt",
+    "S088__live_03.txt",
+    "S088__live_04.txt",
+    "S088__live_05.txt",
+    "S088__live_06.txt",
+    "S088__live_07.txt",
+    "S088__live_08.txt",
+    "S088__live_09.txt",
+    "S088__live_10.txt",
+    "tidak ada informasi yang relevan pada berkas di atas",
+    "S088__daftar_borrower.txt",
+    "S088__daftar_lender.txt",
+    "S088__live_01.txt",
+    "S088__live_02.txt",
+    "S088__live_03.txt",
+    "S088__live_04.txt",
+    "S088__live_05.txt",
+    "S088__live_06.txt",
+    "S088__live_07.txt",
+    "S088__live_08.txt",
+    "S088__live_09.txt",
+    "S088__live_10.txt"
+   ]
+  },
+  {
+   "kode": "A002",
+   "label": "aktif_tambahan",
+   "nama_pt": "PT Pendanaan Teknologi Nusa",
+   "aplikasi": "KTA Kilat",
+   "situs": "https://www.pendanaan.com/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "rencana_sdm",
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "modal_disetor_aktual": [
+     "A002__p2_laporan_tahunan_2023.txt",
+     "A002__p2_laporan_tahunan_2024.txt"
+    ],
+    "laporan_keuangan": [
+     "A002__p2_laporan_tahunan_2023.txt",
+     "A002__p2_laporan_tahunan_2024.txt",
+     "A002__p2_laporan_tahunan_2025.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "A002__p2_laporan_tahunan_2023.txt",
+    "A002__p2_laporan_tahunan_2024.txt",
+    "A002__p2_laporan_tahunan_2025.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "A002__p2_tentang_kami.txt (tidak ada daftar direksi atau komisaris dalam teks; bagian Jajaran Direksi dan Komisaris hanya tombol tanpa isi)",
+    "A002__p2_wb_20260101_privasi.txt (kebijakan privasi, tidak memuat jumlah karyawan atau direksi)",
+    "https://web.archive.org/web/20260810130936/https://www.pendanaan.com/ (arsip beranda: halaman JavaScript tanpa teks, 1451 byte)",
+    "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada hasil mengenai jumlah karyawan)",
+    "https://www.pendanaan.com/static/pdf/LAPORAN_%20TAHUNAN_2020.pdf (Wayback 20210726234947: berkas PDF rusak, ekstraksi teks gagal dengan error zlib, tidak dipakai)",
+    "A002__p2_tentang_kami.txt (laporan audit 2020-2025 hanya tombol tanpa URL)",
+    "A002__p2_tentang_kami.txt (tidak ada angka penyaluran)",
+    "A002__p2_riplay_2026.txt (tidak ada angka penyaluran)",
+    "https://web.archive.org/web/20260810130516id_/https://www.pendanaan.com/llms.txt (arsip hanya halaman JavaScript 1451 byte)",
+    "A002__p2_tentang_kami.txt (hanya tombol Periksa TKB, tanpa angka TKB90)",
+    "A002__p2_tentang_kami.txt (judul Tersertifikasi oleh dan Terdaftar di hanya berisi logo gambar tanpa nama lembaga dalam teks)",
+    "A002__p2_tentang_kami.txt (judul Menjadi Anggota hanya berisi logo gambar; nama AFPI tidak tertulis dalam teks)",
+    "A002__p2_tentang_kami.txt (daftar Laporan Audit Keuangan Pendanaan 2020 sampai 2025 berbentuk tombol tanpa URL)",
+    "https://www.pendanaan.com/static/pdf/LAPORAN_%20TAHUNAN_2020.pdf (arsip Wayback rusak, tidak terbaca)",
+    "cari.py \"PT Pendanaan Teknologi Nusa KTA Kilat\" (tidak ada tautan PDF laporan keuangan)",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat rencana_sdm",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat modal_disetor_aktual",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat kinerja_penyaluran",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat tkb90",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat sertifikasi",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat keanggotaan_asosiasi",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat laporan_keuangan",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat direksi_komisaris",
+    "periksa.py grep A002 atas 6 berkas sumber: tidak ada baris yang memuat akta_pendirian",
+    "Laporan Tahunan 2020 pendanaan.com hanya ada di Wayback sebagai tangkapan terpotong 1 MB (rusak, tidak bisa dibaca); beranda arsip 2021 tidak memuat akta."
+   ]
+  },
+  {
+   "kode": "X037",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Semangat Gotong Royong",
+   "aplikasi": "Dhanapala",
+   "situs": "www.dhanapala.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "deskripsi_singkat",
+    "kontak_pengaduan",
+    "rencana_data",
+    "riwayat_perusahaan"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "X037__p2_media_bisnis_likuidasi.txt"
+    ],
+    "pemegang_saham": [
+     "X037__p2_media_katadata_tutup.txt",
+     "X037__p2_media_bisnis_likuidasi.txt"
+    ],
+    "tahun_berdiri": [
+     "X037__p2_media_katadata_tutup.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "X037__kebijakan_privasi.txt (tidak ada sasaran pasar)",
+    "X037__syarat_dan_ketentuan.txt (syarat umum tanpa sasaran pasar fintech; halaman judi tidak dipakai)",
+    "X037__kebijakan_privasi.txt (tidak ada syarat peminjam)",
+    "X037__desktop_slots_big_time_gaming.txt, X037__desktop_terms_of_use.txt, X037__mobile_casino_sexy_baccarat.txt (konten judi online, halaman dihapus dari batch dan tidak dipakai)",
+    "X037__kebijakan_privasi.txt (tidak ada produk pinjaman)",
+    "X037__desktop_terms_of_use.txt (konten judi online, tidak dipakai)",
+    "X037__desktop_terms_of_use.txt (konten judi online, tidak dipakai)",
+    "X037__kebijakan_privasi.txt (tidak ada wilayah layanan)",
+    "X037__kebijakan_privasi.txt (tidak ada jenis pendanaan)",
+    "X037__kebijakan_privasi.txt (tidak ada sumber pendapatan)",
+    "X037__syarat_dan_ketentuan.txt (tidak ada biaya pinjaman)",
+    "X037__syarat_dan_ketentuan.txt (tidak ada tenor atau plafon pinjaman)",
+    "X037__syarat_dan_ketentuan.txt (tidak ada rencana gagal bayar)",
+    "X037__kebijakan_privasi.txt (tidak ada nama direksi)",
+    "X037__kebijakan_privasi.txt (tidak ada tahun berdiri)",
+    "X037_pt_semangat_gotong_royong.txt (hanya pemberitahuan domain habis, tidak dipakai)",
+    "X037__kebijakan_privasi.txt (tidak ada alamat)",
+    "X037__kebijakan_privasi.txt (tidak ada pemegang saham)",
+    "X037__kebijakan_privasi.txt (tidak ada modal)",
+    "X037__kebijakan_privasi.txt (tidak ada angka penyaluran)",
+    "X037__kebijakan_privasi.txt (tidak ada TKB90)",
+    "X037__kebijakan_privasi.txt (tidak ada sertifikat)",
+    "X037__kebijakan_privasi.txt (tidak ada keanggotaan asosiasi)",
+    "X037__kebijakan_privasi.txt (tidak ada mitra)",
+    "X037__kebijakan_privasi.txt (tidak ada kanal pengaduan)"
+   ]
+  },
+  {
+   "kode": "S011",
+   "label": "sukses",
+   "nama_pt": "PT Gradana Teknoruci Indonesia",
+   "aplikasi": "Gradana",
+   "situs": "gradana.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S011__p2_tentang_kami.txt"
+    ],
+    "tahun_berdiri": [
+     "S011__p2_tentang_kami.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "CDX PDF domain: 0 PDF laporan",
+    "S011__r3_hal_2.txt",
+    "CDX PDF domain: 0 PDF laporan",
+    "S011__r3_hal_2.txt",
+    "S011__live_01.txt",
+    "S011__live_pdf_01.txt",
+    "S011__live_01.txt"
+   ]
+  },
+  {
+   "kode": "X020",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Global Kapital Tech",
+   "aplikasi": "finsy",
+   "situs": "finsy.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "deskripsi_singkat",
+    "riwayat_perusahaan",
+    "saluran"
+   ],
+   "berkas_calon_per_isian": {
+    "tkb90": [
+     "X020__category_investasi_reksa_dana.txt",
+     "X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+    "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+    "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_bia",
+    "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+    "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+    "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+    "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_bia",
+    "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+    "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+    "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+    "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_bia",
+    "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+    "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)",
+    "diperiksa: X020__p2_ojk_22jan2021.txt (rilis OJK)",
+    "diperiksa: X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt, X020__cara_menggunakan_layanan_call_center_mandiri.txt, X020__category_investasi_reksa_dana.txt, X020__strategi_terbaik_mengoptimalkan_pengeluaran_bia",
+    "diperiksa: dataset_90_30/entitas/X020_pt_global_kapital_tech.txt (aplikasi finsy, situs finsy.co.id, Direktori 2019-10-30 s.d. 2021-01-10)",
+    "situs: arsip.py daftar finsy.co.id (saring tentang, laporan, faq, kontak, pdf): 12 tangkapan, semuanya artikel blog; tidak ada halaman profil",
+    "isian ini tidak tercantum pada sumber di atas",
+    "diperiksa: X020__p2_wb_20201031_beranda.txt (beranda finsy.co.id 31 Okt 2020; hanya CSS dan kode, tanpa teks usaha)"
+   ]
+  },
+  {
+   "kode": "G029",
+   "label": "gagal",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "aplikasi": "iKredo",
+   "situs": "www.ikredo.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "keanggotaan_asosiasi",
+    "layanan",
+    "riwayat_perusahaan",
+    "segmen",
+    "tahun_berdiri"
+   ],
+   "berkas_calon_per_isian": {
+    "rencana_sdm": [
+     "G029__p2_jobindo.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "G029__tambahan_1.txt (arsip FAQ 2022, isi kosong)",
+    "https://www.ikredo.id/ dan /about (ERR_CONNECTION_TIMED_OUT)",
+    "arsip Wayback ikredo.id (7 tangkapan, unduhan kosong)",
+    "cari.py: tidak ada dokumen laporan keuangan yang ditemukan di hasil pencarian",
+    "G029__p2_bareksa_ojk.txt (tidak ada nama produk pinjaman; baris produk hanya menu Bareksa)",
+    "G029__p2_detik_ojk.txt (tidak ada info produk)",
+    "G029__tambahan_1.txt (hanya baris Sumber, tanpa isi)",
+    "ambil.py G029 https://web.archive.org/web/20201204203842/https://www.ikredo.id/ (0 karakter, gagal)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info wilayah)",
+    "G029__p2_detik_ojk.txt (tidak ada info wilayah)",
+    "ambil.py beranda Wayback 2020-12-04 (0 karakter, gagal)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info pendapatan)",
+    "G029__p2_detik_ojk.txt (tidak ada info pendapatan)",
+    "ambil.py beranda Wayback 2020-12-04 (0 karakter, gagal)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info biaya)",
+    "G029__p2_detik_ojk.txt (tidak ada info biaya)",
+    "G029__tambahan_1.txt (kosong)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info tenor)",
+    "G029__p2_detik_ojk.txt (tidak ada info tenor)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info gagal bayar)",
+    "G029__p2_detik_ojk.txt (tidak ada info gagal bayar)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info perlindungan data)",
+    "G029__p2_detik_ojk.txt (tidak ada info perlindungan data)",
+    "G029__p2_bareksa_ojk.txt (tidak ada info SDM)",
+    "G029__p2_detik_ojk.txt (tidak ada info SDM)"
+   ]
+  },
+  {
+   "kode": "S064",
+   "label": "sukses",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "aplikasi": "AdaKami",
+   "situs": "https://www.adakami.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "S064__p2_about_tab.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_3.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S064__live_03.txt (halaman About: garis waktu 2018 sampai 2025 tanpa kalimat pendirian; tahun berdiri tidak dinyatakan)",
+    "S064__live_01.txt, S064__live_05.txt (FAQ) dan S064__live_04.txt (RIPLAY): tidak ada tahun berdiri",
+    "S064__live_03.txt (hanya judul 'Informasi Pemegang Saham' tanpa nama atau persentase di teks tersimpan)",
+    "S064__live_pdf_01.txt sampai S064__live_pdf_03.txt (ringkasan laporan posisi keuangan tanpa rincian saham)",
+    "S064__live_pdf_01.txt sampai S064__live_pdf_03.txt (ringkasan tanpa angka modal disetor)",
+    "S064__live_03.txt (hanya 'Rp 82,77 Triliun' nilai pendanaan tersalurkan, bukan modal)",
+    "grep 'TKB' pada seluruh berkas S064 (hanya label 'Periksa TKB' pada blog, tanpa nilai)",
+    "S064__live_01.txt dan S064__live_03.txt (tidak ada nilai TKB90 pada teks tersimpan)",
+    "S064__live_01.txt (bagian 'Regulator, Keanggotaan, dan Sertifikasi' hanya menyebut 'Rekanan' tanpa nama)",
+    "S064__live_03.txt (kegiatan dengan PT BNI Tbk untuk penghargaan, bukan kerja sama usaha; tidak dipakai)",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "periksa.py grep S064 (akta/notaris/AHU/direktur/komisaris/pemegang saham/modal): tidak ada kutipan yang memadai untuk isian ini",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About hanya menyebut 'pioneer member AdaKami sejak 2019' untuk salah satu pengurus, bukan tahun pendirian PT)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt, _3, _4 (laporan keuangan, tidak ada tahun pendirian)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About memuat tim eksekutif dan komisaris, tidak ada daftar pemegang saham)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt, _3, _4 (laporan posisi keuangan tanpa rincian modal disetor)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (halaman About memuat 'Kualitas Dana: Lancar 81.29%, Dalam Perhatian Khusus 6.76%, Kurang Lancar 5.62%, Diragukan 6.34%, Macet 0%' tanpa angka TKB90)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (hanya penghargaan BNIdirect dan sertifikasi ISO 27001:2022, bukan kemitraan kerja sama)",
+    "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt (tidak ada nomor atau tanggal akta)",
+    "kata kunci 'Akta', 'Notaris', 'AHU-' pada keempat berkas manual S064 tidak cocok",
+    "grep 'akta|notaris' pada berkas S064: tidak ada akta pendirian"
+   ]
+  },
+  {
+   "kode": "X027",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Minitech Finance Indonesia",
+   "aplikasi": "Saya Modalin",
+   "situs": "http://sayamodalin.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "kontak_pengaduan",
+    "layanan",
+    "produk",
+    "rencana_data",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "berkas_calon_per_isian": {
+    "tkb90": [
+     "X027__p2_wb_20200812_home.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada pernyataan konsumtif/produktif atau syariah/konvensional)",
+    "X027__kebijakan_privasi_html.txt (tidak ada jenis pendanaan)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada sumber pendapatan)",
+    "X027__borrow_html.txt (menyebut biaya lain tanpa angka; tidak ada struktur biaya)",
+    "X027__syarat_ketentuan_html.txt (tidak dibuka khusus untuk biaya; tidak dipakai)",
+    "X027__borrow_html.txt (hanya link Standar penagihan tanpa isi)",
+    "X027__aboutus_html.txt (link Standar penagihan tanpa isi)",
+    "X027__aboutus_html.txt (tidak ada nama direksi atau jumlah karyawan)",
+    "X027__aboutus_html.txt (hanya Copyright 2018, bukan tahun berdiri)",
+    "X027__kebijakan_privasi_html.txt (tidak ada tahun berdiri)",
+    "X027__aboutus_html.txt (tidak ada pemegang saham)",
+    "X027__aboutus_html.txt (tidak ada laporan keuangan atau modal)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada angka penyaluran)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada TKB90)",
+    "X027__aboutus_html.txt (tidak ada sertifikat)",
+    "X027__kebijakan_privasi_html.txt (tidak ada sertifikat)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada keanggotaan asosiasi)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt (tidak ada nama mitra)",
+    "X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt (tidak ada laporan keuangan)",
+    "cari: \"PT Minitech Finance Indonesia\" \"Saya Modalin\" (lihat hasil cari_X027 di folder skrip)",
+    "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027",
+    "periksa.py grep X027 \"pendapatan|penjualan bersih\": tidak ada kutipan yang memenuhi isi",
+    "cari di arsip/situs: belum ada sumber resmi yang tersimpan untuk isian ini",
+    "berkas diperiksa: X027__aboutus_html.txt, X027__borrow_html.txt, X027__kebijakan_privasi_html.txt, X027__p2_ojk_14okt2020.txt, X027__p2_putusan_ma.txt, X027__p2_wb_20200812_home.txt, X027__syarat_ketentuan_html.txt, X027",
+    "periksa.py grep X027 \"biaya|bunga|admin\": tidak ada kutipan yang memenuhi isi"
+   ]
+  }
+ ]
+}

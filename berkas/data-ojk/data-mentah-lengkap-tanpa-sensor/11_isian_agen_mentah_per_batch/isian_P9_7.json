@@ -1,0 +1,306 @@
+{
+ "batch": "P9_7",
+ "entitas": [
+  {
+   "kode": "S016",
+   "nama_pt": "PT Finansia Aira Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Halaman RIPLAY ivoji.id (diakses 2026-12-19) menyatakan PT Finansia Aira Teknologi sebagai anggota aktif AFPI.",
+     "kutipan": "sebagai anggota aktif Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "S016__live_05.txt",
+     "url": "https://www.ivoji.id/pinjaman",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S016__live_02.txt, S016__p2_tab_perusahaan.txt (hanya tanggal berdiri 29 Januari 2019 dan tanggal izin OJK; tanpa nomor akta)"
+    ],
+    "direksi_komisaris": [
+     "S016__live_02.txt, S016__p2_tab_perusahaan.txt (judul 'Direksi' dan 'Dewan Komisaris' tanpa nama)"
+    ],
+    "pemegang_saham": [
+     "S016__live_02.txt, S016__p2_tab_perusahaan.txt (judul 'Pemegang Saham' tanpa nama)"
+    ],
+    "modal_disetor_aktual": [
+     "S016__live_pdf_01.txt (LK 2025 tanpa catatan modal saham yang terbaca)"
+    ],
+    "kinerja_penyaluran": [
+     "S016__live_04.txt (halaman pendanaan, tanpa angka penyaluran)"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikasi' pada berkas S016: tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "grep 'bekerja sama' pada berkas S016: hanya klausul umum penggunaan data"
+    ],
+    "rencana_sdm": [
+     "grep 'karyawan|karier|rekrut' pada berkas S016: tidak ada"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 (S016__live_pdf_01.txt) beropini 'Wajar Dengan Pengecualian', belum diubah karena isian laporan_keuangan sudah ada. Permintaan unduh manual belum diajukan untuk S016."
+  },
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "FAQ ALAMI (arsip Wayback 5 Desember 2022) menyatakan ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder dan sudah bekerja sama dengan asuransi Jamkrindo Syariah.",
+     "kutipan": "ALAMI bekerja sama dengan BNI untuk Rekening Dana Funder ... ALAMI sudah bekerja sama dengan asuransi Jamkrindo Syariah",
+     "berkas": "S026__p2_wb_20221205_faq_penerima_2022.txt",
+     "url": "https://web.archive.org/web/20221205141550/https://alamisharia.co.id/bantuan/frequently-asked-questions/?target=faq-penerima-pembiayaan",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (hanya syarat dokumen legal UKM, bukan akta ALAMI); grep 'akta|notaris' pada berkas S026: tidak ada akta ALAMI"
+    ],
+    "direksi_komisaris": [
+     "berkas S026 yang dicek (grep akta, saham, AFPI, ISO): tidak ada nama direksi atau komisaris"
+    ],
+    "pemegang_saham": [
+     "grep 'saham|share' pada berkas S026: tidak ada pemegang saham ALAMI"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'modal' belum menemukan angka modal disetor pada berkas S026"
+    ],
+    "laporan_keuangan": [
+     "S026__p2_wb_20220606_lk2021.txt (halaman navigasi laporan keuangan 2021, tanpa angka aset, ekuitas, atau laba)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|AFSI|anggota' pada berkas S026: tidak ada keanggotaan asosiasi ALAMI"
+    ],
+    "sertifikasi": [
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt menyebut izin OJK (KEP-21/D.05/2020), bukan sertifikasi; tidak dicatat sebagai sertifikasi"
+    ]
+   },
+   "catatan": "Situs alamisharia.co.id pada berkas live (S026__live_01.txt) tertahan pemeriksaan Cloudflare; tab resmi tidak dibuka karena Chrome bersama tidak merespons (tab.py)."
+  },
+  {
+   "kode": "S090",
+   "nama_pt": "PT Smartec Teknologi Indonesia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018, jadi tahun berdiri 2018 (laporan keuangan 2022 yang diarsipkan Wayback 1 Juni 2023).",
+     "kutipan": "PT Smartec Teknologi Indonesia (“Perusahaan”) didirikan berdasarkan Akta No. 146 tanggal 13 Desember 2018",
+     "berkas": "S090__p2_wb_20230601_lk_2022.txt",
+     "url": "https://web.archive.org/web/20230601024953/https://bantusaku.id/arsip/files/Final%20Report%20PT%20Smartec%20Teknologi%20Indonesia_2022.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "tkb90",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S090__live_01.txt, S090__about.txt, S090__lender.txt: tertulis 'TKB90=100%' (10 karakter, di bawah batas 15 karakter) tanpa tanggal posisi; tidak dikutip"
+    ],
+    "kinerja_penyaluran": [
+     "S090__live_01.txt (beranda, tanpa angka penyaluran)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep 'AFPI|AFSI|anggota' pada berkas S090: tidak ada"
+    ],
+    "sertifikasi": [
+     "grep 'ISO|sertifikat' pada berkas S090: tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "grep 'bekerja sama|mitra' pada berkas S090 belum menemukan mitra perusahaan"
+    ],
+    "wilayah": [
+     "berkas S090 yang dicek: tidak ada informasi wilayah layanan"
+    ]
+   },
+   "catatan": "Laporan keuangan 2022 (S090__p2_wb_20230601_lk_2022.txt) dipakai hanya untuk tahun berdiri. Laporan keuangan tidak terbaca sebagai PDF pindai."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "tkb90",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep 'akta|notaris' pada berkas S064: tidak ada akta pendirian"
+    ],
+    "pemegang_saham": [
+     "S064__live_03.txt (judul 'Informasi Pemegang Saham' tanpa nama pemegang)"
+    ],
+    "modal_disetor_aktual": [
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44.txt (baris 'Jumlah Aset' tanpa catatan modal yang terbaca)"
+    ],
+    "tahun_berdiri": [
+     "S064__live_03.txt (linimasa 2018 sampai 2025 tanpa tanggal berdiri)"
+    ],
+    "tkb90": [
+     "grep 'TKB' pada berkas S064: hanya 'Periksa TKB Kontak' di blog tanpa angka"
+    ],
+    "mitra_kerja_sama": [
+     "S064__live_03.txt: 'Penghargaan ... dari PT BNI Tbk' adalah penghargaan, bukan kerja sama"
+    ]
+   },
+   "catatan": "Tab resmi adakami.id tidak dapat dibuka: tab.py gagal karena Chrome bersama tidak merespons."
+  },
+  {
+   "kode": "S061",
+   "nama_pt": "PT Progo Puncak Group",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep 'akta|notaris|berdiri|didirikan' pada berkas S061: tidak ada"
+    ],
+    "pemegang_saham": [
+     "S061__p2_lk_2024.txt, S061__p2_p8_tentang.txt: tidak ada nama pemegang saham yang terbaca"
+    ],
+    "modal_disetor_aktual": [
+     "S061__p2_lk_2024.txt: catatan modal memuat dua baris (125.000 saham dan 2.500 saham) tanpa total rupiah yang jelas; tidak dikutip"
+    ],
+    "tahun_berdiri": [
+     "grep 'berdiri|didirikan' pada berkas S061: tidak ada"
+    ],
+    "tkb90": [
+     "grep 'TKB' pada berkas S061: tidak ada"
+    ]
+   },
+   "catatan": "Laporan keuangan audit (S061__manual_laporan_keuangan_yang_telah_diaudit_pt_p_7.txt) dicek sebagian; tidak ada catatan akta atau pemegang saham yang terbaca."
+  },
+  {
+   "kode": "A004",
+   "nama_pt": "PT Simplefi Teknologi Indonesia",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Laporan keuangan 2025 mencatat modal ditempatkan dan disetor 11.070 saham seri A dan 532 saham seri B, senilai 37.670.000.000 (dinyatakan dalam rupiah).",
+     "kutipan": "Issued and paid-in 11,070 shares ... 37.670.000.000  37.670.000.000 series A and 532 shares series B",
+     "berkas": "A004__p2_lk_2025.txt",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "direksi_komisaris": {
+     "isi": "Tabel susunan Dewan Komisaris dan Direksi di laporan keuangan 2025 (kolom 2025 lalu 2024): Komisaris Dino Setiawan (2025 dan 2024); satu kursi komisaris kosong (-) pada 2025 dan diisi Rico Usthavia Frans pada 2024; Direktur Christian Chandra Gunawan dan Prada Novan Irfani (2025 dan 2024).",
+     "kutipan": "Komisaris : Dino Setiawan Dino Setiawan : Commissioner Komisaris : - Rico Usthavia Frans : Commissioner Direktur : Christian Chandra Gunawan Christian Chandra Gunawan : Director Direktur : Prada Novan Irfani Prada Novan Irfani : Director",
+     "berkas": "A004__p2_lk_2025.txt",
+     "url": "https://awantunai.co.id/wp-content/uploads/2026/11/Laporan-Keuangan-PT-Simplefi-Teknologi-Indonesia-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "A004__p2_p8_tentang.txt, A004__p2_wb_20240525_tentang_kami_en.txt: hanya judul 'Anggota Dari' dengan logo, tanpa nama asosiasi di teks; grep 'AFPI' pada berkas A004: tidak ada"
+    ],
+    "sertifikasi": [
+     "A004__p2_p8_tentang.txt: hanya judul menu 'Sertifikasi' tanpa nama sertifikat"
+    ]
+   },
+   "catatan": "Opini audit LK 2024 tertera di halaman tentang (A004__p2_p8_tentang.txt): 'Wajar Tanpa Pengecualian'."
+  },
+  {
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep 'akta|notaris' pada berkas S072: tidak ada akta pendirian"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'modal disetor|modal ditempatkan' pada berkas S072: tidak ada"
+    ],
+    "laporan_keuangan": [
+     "tidak ada berkas laporan keuangan S072 di sumber_halaman; S072__p2_about_live.txt hanya memuat tautan 'Laporan Keuangan'"
+    ],
+    "keanggotaan_asosiasi": [
+     "S072__live_pdf_05.txt dan S072__r3_dok_riplay_1.txt menyebut AFPI hanya sebagai batas bunga regulasi, bukan keanggotaan; S072__p2_wb_20241225_about_2024.txt hanya memuat riwayat kegiatan AFPI"
+    ]
+   },
+   "catatan": "Sertifikat ISO 27001:2022 (S072__live_pdf_02.txt) untuk PT Pintar Inovasi Digital sudah ada di sertifikasi, tidak diulang."
+  },
+  {
+   "kode": "S044",
+   "nama_pt": "PT Pohon Dana Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S044__live_02.txt, S044__register_borrower_employee.txt, S044__syarat_dan_ketentuan.txt: grep 'akta' tidak menemukan akta pendirian"
+    ],
+    "modal_disetor_aktual": [
+     "S044__live_02.txt: grep 'modal' tidak menemukan modal disetor"
+    ],
+    "sertifikasi": [
+     "S044__live_08.txt, S044__live_09.txt: 'tanda tangan elektronik tersertifikasi' merujuk tanda tangan, bukan sertifikasi perusahaan; tidak dicatat"
+    ]
+   },
+   "catatan": "Laporan keuangan manual (S044__manual_laporan_keuangan_audit_lengkap_tahun_202_30.txt) belum diperiksa untuk modal."
+  },
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S079__p2_biaya.txt, S079__p2_cara_pinjam.txt, S079__p2_lk.txt, S079__p2_struktur.txt, S079__syarat_ketentuan.txt: hanya kewajiban pelaporan kepada OJK dan AFPI, bukan keanggotaan"
+    ],
+    "wilayah": [
+     "S079__p2_beranda.txt, S079__p2_cara_pinjam.txt: grep 'wilayah|provinsi|seluruh Indonesia|kota' tidak menemukan informasi wilayah layanan"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 (S079__p2_lk2025_pdf.txt) belum dicek untuk wilayah."
+  }
+ ]
+}

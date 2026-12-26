@@ -1,0 +1,86 @@
+{
+ "batch": "P11_3",
+ "entitas": [
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (hanya menyebut Akta Pendirian sebagai syarat dokumen UKM peminjam, bukan akta ALAMI)",
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt (menyebut SK OJK KEP-21/D.05/2020 tanggal 27 Mei 2020, bukan akta pendirian; tidak ada nomor akta, notaris, atau AHU)",
+     "grep \"Akta|Notaris|AHU|Menteri\" S026: tidak ada akta ALAMI",
+     "https://alamisharia.co.id/ (tab 26 Des 2026: tertahan pemeriksaan Cloudflare, tidak diklik)"
+    ],
+    "direksi_komisaris": [
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt (menyebut Harza Sandityo sebagai COO dan Co-Founder, Bembi Juniar sebagai CBO dan Co-Founder, Arief Setiabudi sebagai CIO, Mutia Azizah Karim sebagai Legal Manager, tanpa menyebut direksi atau komisaris: tidak dikutip)",
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (Margani Muhammad Iqbal sebagai Head of Risk, bukan direksi/komisaris: tidak dikutip)",
+     "grep \"Direktur|Komisaris|Direksi|CEO\" S026: tidak ada baris direksi ALAMI",
+     "https://alamisharia.co.id/ (Cloudflare, tidak terbaca)"
+    ],
+    "pemegang_saham": [
+     "S026__en_hijrahfinansial_tentang_alami_ini_7_cara_alami_.txt (\"pemegang saham\" hanya pada konteks jaminan UKM peminjam: bukan fakta ALAMI)",
+     "grep \"saham|modal\" S026: tidak ada daftar pemegang saham ALAMI"
+    ],
+    "modal_disetor_aktual": [
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt (menyebut perubahan permodalan disetujui OJK sekitar April 2020 tanpa angka modal: tidak dikutip)",
+     "S026__p2_p2_laporan_keuangan.txt (halaman Cloudflare, tidak memuat angka)"
+    ],
+    "laporan_keuangan": [
+     "S026__p2_wb_20220606_lk2021.txt (halaman judul \"Laporan Keuangan PT ALAMI Fintek Sharia Tahun 2021\" tanpa angka dalam teks: tidak dikutip)",
+     "S026__p2_p2_laporan_keuangan.txt (Cloudflare, tertahan)",
+     "https://alamisharia.co.id/laporan-keuangan (tab tertahan Cloudflare): diminta unduh manual #57 (menunggu, status belum selesai)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep \"AFPI|AFSI|asosiasi|anggota\" S026: tidak ada keanggotaan AFPI/AFSI",
+     "https://alamisharia.co.id/ (Cloudflare, tidak terbaca)"
+    ],
+    "sertifikasi": [
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt (baris 178 hanya judul artikel terkait \"Mengawal Sistem Manajemen Keamanan Informasi ISO 27001\", tidak menyatakan ALAMI bersertifikat: tidak dikutip)",
+     "S026__live_01.txt (halaman Cloudflare, 526 B)"
+    ]
+   },
+   "catatan": "Situs alamisharia.co.id tertahan pemeriksaan Cloudflare saat dibuka di tab P11_3 (26 Des 2026). Tidak diklik. Permintaan unduh manual #57 untuk halaman laporan keuangan dicatat. Kutipan tidak ada yang lolos ke fakta: seluruh isian kosong menunggu berkas manual. Isian yang sudah ada tidak dikerjakan ulang. Artikel 2023 (S026__p2_wb_20230610_berizin_ojk_2023.txt) menyebut ALAMI memiliki izin OJK, tetapi itu bukan isian yang diminta."
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S002__live_pdf_03.txt (baris 140 dan 155 hanya daftar dokumen yang diminta RIPLAY, bukan akta PT: tidak dikutip)",
+     "S002__p2_mintos_b.txt (baris 20 menyebut PT Cerita Teknologi Indonesia sebagai \"limited liability company established under the laws of the Republic of Indonesia\" tanpa nomor akta, tanggal, notaris, atau AHU: tidak memenuhi isian)",
+     "S002__r3_dok_lk_2_ocr.txt (OCR LK 2021, halaman 4 rusak dan tidak memuat catatan Umum: grep \"Umum|Notaris|Akta\" nihil)",
+     "S002__r3_dok_lk_1.txt (188 B, gagal diekstrak) dan dokumen_resmi/S002/lk_20230921_LaporanKeuanganRestockID-20230711222533045251.pdf belum ada teks: belum bisa diperiksa catatan Umum"
+    ],
+    "tahun_berdiri": [
+     "S002__live_01.txt dan S002__live_09.txt (\"Copyright © 2019 - 2026\": tahun hak cipta situs, bukan tahun berdiri PT: tidak dikutip)",
+     "S002__p2_uji_659ba933.txt (\"Sebelum mendirikan Restock\" tanpa tahun pendirian: tidak dikutip)",
+     "S002__company_about.txt (\"Copyright © 2019 - 2024\", tidak memuat tahun berdiri)",
+     "grep \"berdiri|didirikan|dirikan|establish|founded|sejak 20\" S002: tidak ada tahun berdiri PT",
+     "https://restock.id/company/about (tab P11_3 26 Des 2026, dibuka ulang): tautan halaman resmi terbaca; isi tentang kami sama dengan S002__live_09.txt yang tidak memuat tahun berdiri"
+    ],
+    "sertifikasi": [
+     "S002__live_09.txt dan S002__company_about.txt (sertifikasi pribadi direksi dan komisaris, bukan sertifikasi PT: tidak dikutip)",
+     "S002__p2_uji_659ba933.txt (\"Sertifikasi Fintech P2P Lending\" milik Muhammad Farid Andika, perorangan: tidak dikutip)",
+     "grep \"ISO|sertifikasi|tersertifikasi\" S002: tidak ada sertifikasi ISO atau lembaga untuk PT"
+    ]
+   },
+   "catatan": "Situs restock.id bisa dibuka di tab P11_3 dan tidak tertahan. Tautan halaman resmi: Tentang Kami, Laporan Keuangan, Ketentuan Penggunaan, Ketentuan Layanan Pengaduan Pengguna, Kebijakan Privasi, Kebijakan Cookie, Kebijakan PrivyID, Ketentuan Asuransi Kredit. Laporan keuangan 2021 dari halaman resmi sudah ada di isian laporan_keuangan dan tidak dikerjakan ulang. Tidak ada isian baru yang lolos kutipan. Permintaan unduh manual S002 #6 (laporan keuangan 2023 dan 2024) sudah selesai sebelumnya; berkasnya hanya berisi angka 2021."
+  }
+ ]
+}

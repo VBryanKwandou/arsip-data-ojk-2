@@ -1,0 +1,273 @@
+{
+ "batch": "P10_5",
+ "entitas": [
+  {
+   "kode": "G005",
+   "nama_pt": "PT Investree Radhika Jaya",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G005__p2_berita_bisnis_bubar_2025.txt dan G005__p2_berita_cnn_bubar_2025.txt: hanya menyebut Akta Pernyataan Keputusan RUPS No. 44 (27 Maret 2025), bukan akta pendirian",
+     "G005__p2_uji_8df57acd.txt, G005__consumer_loan_pinjaman_personal_faq.txt, G005__en_business_loan_pinjaman_bisnis_faq.txt: tidak memuat nomor/tanggal akta pendirian",
+     "G005__r3_dok_tahunan_1.txt, G005__p2_wb_20260307_pdf_2026_investree_ocr.txt: tidak memuat akta"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'modal (disetor|ditempatkan)' dan 'saham' di seluruh berkas G005: tidak ada angka modal disetor perusahaan",
+     "tidak ada laporan keuangan audit G005 di sumber_halaman (r3_dok_tahunan_1 adalah laporan riset Tenggara, bukan LK)"
+    ],
+    "pemegang_saham": [
+     "G005__p2_berita_bisnis_bubar_2025.txt, G005__p2_berita_cnn_bubar_2025.txt: hanya 'Seluruh Pemegang Saham', tanpa nama atau jumlah saham/persentase"
+    ],
+    "tahun_berdiri": [
+     "G005__p2_uji_3a2e8486.txt: 'Kami mulai dari pertengahan 2016' (tanpa kata didirikan/berdiri)",
+     "G005_pt_investree_radhika_jaya.txt, G005__consumer_loan_pinjaman_personal_faq.txt: 'didirikan berdasarkan Hukum Republik Indonesia' dan 'berdiri lebih dari 5 tahun' tanpa tahun"
+    ],
+    "rencana_sdm": [
+     "'Jumlah Pegawai: 150' di G005__consumer_loan_pinjaman_personal_faq.txt, G005__en_business_loan_pinjaman_bisnis_faq.txt, G005__id_how_it_works_working_capital_term_loan_faq.txt: DITOLAK, itu data peminjam PT Saka Digital Arsana (bukan PT Investree)",
+     "G005__p2_uji_8df57acd.txt, G005__p2_uji_7ced21d0.txt, G005__p2_uji_a3e3f28b.txt, G005__p2_uji_dd55f787.txt: 'Jumlah Pegawai:' tanpa angka"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI/asosiasi di G005: 'AFPI: Ada kepastian pengurusan izin usaha' (judul berita G005__p2_uji_b80b1fe1.txt) bukan pernyataan keanggotaan"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat di G005: tidak ada sertifikasi perusahaan"
+    ]
+   },
+   "catatan": "Entitas gagal (dicabut izin OJK 2024, likuidasi 2025). Tidak ada isian yang lolos aturan kutipan dari berkas yang tersedia. Berkas manual putusan pengadilan belum dikutip karena bukan isian yang diminta. Pencarian web (tab.py) tidak dilakukan pada putaran ini."
+  },
+  {
+   "kode": "S049",
+   "nama_pt": "PT Mapan Global Reksa",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S049__live_09.txt, S049__syarat_ketentuan_index_html.txt, S049__kebijakan_privasi_index_html.txt: hanya 'PT Mapan Global Reksa, suatu perusahaan yang didirikan berdasarkan hukum Negara Republik Indonesia' tanpa nomor/tanggal akta",
+     "LK audited S049__live_pdf_03.txt (2025), S049__live_pdf_04..08, S049__r3_dok_lk_1..3: grep akta/notaris/AHU/pendirian tanpa hasil"
+    ],
+    "kinerja_penyaluran": [
+     "S049__financial_reports_index_html.txt: label 'Total Akumulasi Pinjaman Sejak Berdiri' dan 'Total Outstanding Pinjaman' tanpa angka",
+     "S049__r3_dok_riplay_4_ocr.txt, S049__r3_dok_riplay_5_ocr.txt, S049__live_pdf_01_ocr.txt: angka contoh produk pinjaman, bukan kinerja penyaluran perusahaan (ditolak)",
+     "LK 2021-2025: tidak memuat data penyaluran pinjaman (hanya laporan posisi keuangan dan laba rugi)"
+    ]
+   },
+   "catatan": "Angka OCR pada S049__live_pdf_01_ocr.txt dan riplay tidak dipakai karena rusak dan bukan data penyaluran perusahaan."
+  },
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S055__live_06.txt, S055__kebijakanprivasi.txt: tidak memuat akta pendirian",
+     "S055__live_pdf_01.txt, S055__live_pdf_02.txt, S055__live_pdf_02_ocr.txt: grep akta/notaris/pendirian/AHU tanpa hasil (catatan Umum tidak terbaca)"
+    ],
+    "tahun_berdiri": [
+     "S055__live_02.txt: 'Akumulasi Pendanaan Sejak UKU Berdiri' tanpa tanggal berdiri",
+     "S055__aboutus_news_html.txt: hanya kegiatan 30 April 2019, bukan tanggal pendirian"
+    ],
+    "tkb90": [
+     "S055__live_05.txt (halaman TKB, hanya rumus tanpa angka perusahaan)",
+     "grep persentase di S055: tidak ada nilai TKB90 perusahaan (angka 3,08% di live_02 bukan TKB90)"
+    ]
+   },
+   "catatan": "Pemegang saham dan modal tidak diisi karena bukan isian yang diminta pada putaran ini."
+  },
+  {
+   "kode": "S045",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S045__about_html.txt, S045__live_01.txt, S045__p2_wb_20200218_about_2020.txt: 'FinPlus didirikan pada tahun 2018 dibawah naungan PT. Rezeki Bersama Teknologi' tanpa nomor/tanggal akta",
+     "grep akta/notaris/AHU di S045: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor/ditempatkan di S045: tidak ada; tidak ada laporan keuangan S045 di sumber_halaman"
+    ],
+    "pemegang_saham": [
+     "S045__p2_wb_20250625_gov_2025.txt, S045__live_04.txt, S045__live_05.txt: hanya 'Rapat Umum Pemegang Saham' generik, tanpa nama atau persentase"
+    ],
+    "keanggotaan_asosiasi": [
+     "S045__live_05.txt baris 83: AFPI hanya disebut sebagai pihak penerima pengecekan (klausul privasi), bukan keanggotaan"
+    ],
+    "sertifikasi": [
+     "S045__live_01.txt: 'Penyelenggara Sertifikat Elektronik (PSrE)' itu rekanan VIDA, bukan sertifikasi PT RBT"
+    ]
+   },
+   "catatan": "Tahun didirikan 2018 ada di berkas, tetapi isian tahun_berdiri tidak termasuk isian yang diminta putaran ini."
+  },
+  {
+   "kode": "S014",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S014__e_commerce_loan_ketentuan_produk.txt, S014__borrow_sme_loan.txt: tidak memuat akta",
+     "S014_pt_mitrausaha_indonesia_grup.txt baris 9: 'Tanda terdaftar: S-2493/NB.111/2017' (bukan akta pendirian, ditolak)",
+     "grep akta/notaris/AHU di S014: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor/ditempatkan di S014: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "S014__live_14.txt baris 137: AFPI hanya sebagai penerima informasi (klausul privasi), bukan keanggotaan"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat di S014: tidak ada"
+    ]
+   },
+   "catatan": "Halaman tentang (S014__p2_tentang_tab.txt) memuat daftar pemegang saham, tetapi tidak ada isian pemegang_saham yang diminta putaran ini."
+  },
+  {
+   "kode": "X021",
+   "nama_pt": "PT Glotech Prima Vista",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "grep modal disetor/ditempatkan/saham di X021: tidak ada angka modal disetor",
+     "X021__manual_akta_pendirian_direksi_dan_komisaris_lap_27_2.txt, X021__about_html.txt: hanya nama pemegang saham tanpa angka modal"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan X021 di sumber_halaman",
+     "X021__p2_wb_20191206_r3_wb_statistik.txt: statistik pinjaman (akumulasi Rp 767.847.261.300 sejak berdiri), bukan laporan keuangan, ditolak",
+     "X021__p2_newall_ojk.txt: status daftar OJK, bukan laporan keuangan"
+    ],
+    "akta_pendirian": [
+     "X021__p2_ch_profil.txt (companyhouse.id, direktori pihak ketiga): 'SK Number AHU-AH.01.03-0101275 SK Date 19 February 2019 Deed Number 25 Deed Date 19 February 2019'; tidak dinyatakan sebagai akta pendirian, jadi tidak diisikan sebagai akta_pendirian (QA koordinator)"
+    ]
+   },
+   "catatan": "Berkas X021__manual_akta_pendirian_*.txt bernama akta tetapi isinya halaman tentang kami dan tidak memuat akta; tidak dikutip untuk akta_pendirian. Akta dari companyhouse tidak memuat nama notaris. Entitas keluar (tambahan)."
+  },
+  {
+   "kode": "S006",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S006__p2_about.txt, S006__p2_beranda.txt: 'PT Indonusa Bara Sejahtera adalah badan hukum Indonesia' tanpa nomor/tanggal akta",
+     "S006__p2_uji_f99b1378.txt: SK KEP-19/D.05/2020 adalah izin OJK, bukan akta pendirian (ditolak)"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor/ditempatkan di S006: tidak ada"
+    ],
+    "tahun_berdiri": [
+     "S006__p2_beranda.txt: label 'Sejak Berdiri' tanpa tahun pendirian",
+     "S006__p2_uji_f99b1378.txt: berita lisensi 2020 tanpa tahun pendirian PT"
+    ],
+    "keanggotaan_asosiasi": [
+     "S006__p2_about.txt, S006__p2_beranda.txt: 'Anggota dari' hanya diikuti logo tanpa nama asosiasi (tidak cukup)",
+     "S006__p2_afpi_beranda.txt: situs AFPI sedang pemeliharaan, tidak ada daftar anggota"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat di S006: tidak ada sertifikasi perusahaan"
+    ]
+   },
+   "catatan": "Logo 'Anggota dari' tidak dikutip. Tidak ada laporan keuangan S006 di sumber_halaman."
+  },
+  {
+   "kode": "S068",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta/notaris/AHU/didirikan di S068: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "S068__p2_wb_20240808_lk_2023_ocr.txt (336 baris): hanya halaman judul dan surat pernyataan, tidak ada catatan modal saham terbaca"
+    ],
+    "pemegang_saham": [
+     "S068__tentang.txt, S068__p2_wb_20230608_tentang_wb.txt: hanya judul 'Pemegang Saham' tanpa nama atau persentase",
+     "S068__p2_wb_20240808_lk_2023.txt dan _ocr: catatan modal saham tidak terbaca"
+    ],
+    "keanggotaan_asosiasi": [
+     "S068__id_kebijakan_privasi.txt baris 65: AFPI hanya sebagai penerima informasi (klausul privasi), bukan keanggotaan"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat di S068: tidak ada"
+    ]
+   },
+   "catatan": "Laporan keuangan 2023 OCR tidak memuat catatan modal yang bisa dikutip; angka OCR dalam LK tidak dipakai."
+  },
+  {
+   "kode": "X030",
+   "nama_pt": "PT Oke Ptop Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "rencana_sdm": [
+     "X030__p2_wb_20210728_laporan_keuangan_2020_pdf.txt (LK 2020) catatan 1 Umum: tidak memuat jumlah karyawan; grep karyawan/pegawai hanya imbalan kerja"
+    ],
+    "tkb90": [
+     "X030__loan_installmentproduct.txt, X030__loan_paydayproduct.txt, X030__p2_wb_20210921_beranda.txt: nilai TKB90 hanya placeholder '{{lnBalAm}}%' (tidak terisi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI/asosiasi di X030: tidak ada"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat di X030: tidak ada"
+    ],
+    "kinerja_penyaluran": [
+     "X030__p2_wb_20210921_beranda.txt dan dataset: placeholder '{{totYearAmt}}' dan '{{totAm}}' tidak terisi",
+     "LK 2020: tidak memuat data penyaluran pinjaman"
+    ]
+   },
+   "catatan": "Dokumen LK 2020 memuat akta perubahan (No. 02 tanggal 07 Desember 2020) dan modal saham; isian itu sudah ada di putaran sebelumnya dan tidak diulang."
+  }
+ ]
+}

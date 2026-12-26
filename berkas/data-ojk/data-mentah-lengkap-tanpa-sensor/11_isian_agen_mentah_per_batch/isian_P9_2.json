@@ -1,0 +1,113 @@
+{"batch": "P9_2", "entitas": [
+  {"kode": "S050", "nama_pt": "PT Kredit Plus Teknologi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "direksi_komisaris", "pemegang_saham", "modal_disetor_aktual", "laporan_keuangan", "tahun_berdiri", "keanggotaan_asosiasi", "sertifikasi", "mitra_kerja_sama", "rencana_sdm", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["S050__live_01.txt, S050__p2_tab_beranda.txt: hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta", "https://www.kreditplusteknologi.id/#/index: situs SPA, tab.py tautan 0 tautan tentang/direksi/legal", "S050__tambahan_1.txt: arsip 2018, isi kosong"],
+     "tahun_berdiri": ["S050__live_01.txt: tidak ada tahun berdiri", "S050__tambahan_1.txt: arsip 2018, isi kosong"],
+     "direksi_komisaris": ["https://www.kreditplusteknologi.id/#/index: tidak ada halaman direksi (tab.py tautan 0)"],
+     "pemegang_saham": ["grep S050 'Pemegang|Modal|Saham': tidak ada fakta; situs tanpa halaman profil"],
+     "modal_disetor_aktual": ["grep S050 'Modal|Akta|Notaris|AHU': tidak ada fakta"],
+     "laporan_keuangan": ["grep S050 'Laporan Keuangan|Tahun Buku': tidak ada dokumen LK; situs tanpa tautan LK"],
+     "keanggotaan_asosiasi": ["grep S050 'AFPI|AFSI|Asosiasi': tidak ada hit yang menyatakan keanggotaan"],
+     "sertifikasi": ["grep S050 'ISO|Sertifikasi': tidak ada hit"],
+     "mitra_kerja_sama": ["grep S050 'Mitra|Kerja sama': tidak ada nama mitra"],
+     "rencana_sdm": ["grep S050 'Karyawan|Pegawai': hanya disclaimer 'Direktur, Pegawai, Karyawan' tanpa jumlah"],
+     "wilayah": ["S050__live_01.txt baris 138: hanya sosialisasi POJK 13/2018 di wilayah Sumatera, bukan wilayah layanan"]
+   },
+   "catatan": "Situs resmi berupa SPA tanpa halaman profil, manajemen, atau laporan keuangan yang bisa dibuka. Tidak ada isian baru yang lolos kutipan."},
+
+  {"kode": "S001", "nama_pt": "PT Artha Permata Makmur",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "laporan_keuangan", "tahun_berdiri", "kinerja_penyaluran", "rencana_sdm"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S001 'Akta|Notaris|AHU|Pendirian': tidak ada fakta akta"],
+     "pemegang_saham": ["S001__p2_direksi_komisaris_tab.txt: label 'PEMEGANG SAHAM' ada, tetapi pemetaan nama ke jabatan tidak terbaca pasti dari teks sehingga tidak dikutip"],
+     "modal_disetor_aktual": ["grep S001 'Modal|Disetor': tidak ada angka modal"],
+     "laporan_keuangan": ["grep S001 'Laporan Keuangan|Total Aset': tidak ada dokumen LK di berkas S001"],
+     "tahun_berdiri": ["S001__live_01.txt baris 22: 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa tahun"],
+     "kinerja_penyaluran": ["S001__live_01.txt, S001__p2_faq_tab.txt: hanya Informasi TKB (TKB90 = 14.35 %), tidak ada angka penyaluran"],
+     "rencana_sdm": ["S001__p2_uji_127c3e72.txt: ulasan karyawan dari pihak ketiga (Jobstreet), tidak dikutip; tidak ada jumlah karyawan dari perusahaan"]
+   },
+   "catatan": "Direksi dan komisaris sudah terisi (tidak ditulis ulang). Tidak ada isian baru yang lolos kutipan."},
+
+  {"kode": "S047", "nama_pt": "PT Toko Modal Mitra Usaha",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "laporan_keuangan", "keanggotaan_asosiasi", "sertifikasi", "rencana_sdm"],
+   "penelusuran": {
+     "akta_pendirian": ["S047__live_pdf_01.txt baris 16: 'berdiri pada tanggal 23 Oktober 2017' dan izin KEP-49/D.05/2019; bukan akta pendirian, tidak dikutip", "grep S047 'Akta|Notaris|AHU': tidak ada hit"],
+     "pemegang_saham": ["grep S047 'Pemegang|Saham': tidak ada fakta pemegang saham"],
+     "modal_disetor_aktual": ["grep S047 'Modal': tidak ada angka modal disetor"],
+     "laporan_keuangan": ["S047__live_01.txt baris 127: 'Laporan Keuangan' hanya tautan tanpa dokumen"],
+     "keanggotaan_asosiasi": ["grep S047 'AFPI|ISO': tidak ada hit"],
+     "sertifikasi": ["grep S047 'ISO|Sertifikasi': tidak ada hit"],
+     "rencana_sdm": ["grep S047 'Karyawan|Pegawai': tidak ada jumlah karyawan"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."},
+
+  {"kode": "A003", "nama_pt": "PT Pinduit Teknologi Indonesia",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "laporan_keuangan", "keanggotaan_asosiasi", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["grep A003 'Akta|Notaris|AHU|Pendirian': tidak ada fakta akta"],
+     "modal_disetor_aktual": ["grep A003 'Modal': hanya istilah umum di blog, tanpa angka modal perusahaan"],
+     "laporan_keuangan": ["grep A003 'Laporan Keuangan|Total Aset': tidak ada dokumen LK"],
+     "keanggotaan_asosiasi": ["A003__p2_p8_beranda.txt baris 47: 'Berizin & Diawasi oleh OJK, dan Tersertifikasi ISO/IEC 27001:2022' tanpa menyebut keanggotaan AFPI", "A003__p2_p8_beranda.txt baris 173: pelaporan ke AFPI untuk Pusdafil, bukan keanggotaan; tidak dikutip"],
+     "wilayah": ["A003__p2_p8_perusahaan.txt baris 81: hanya alamat kantor pusat di Jakarta Pusat, tanpa keterangan wilayah layanan"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."},
+
+  {"kode": "S032", "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "laporan_keuangan", "keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S032 'Akta|Notaris|AHU': tidak ada fakta"],
+     "modal_disetor_aktual": ["grep S032 'Modal': tidak ada angka modal"],
+     "laporan_keuangan": ["S032__live_01.txt baris 95 dan S032__p2_live_tentang_kami.txt baris 47: 'Laporan Keuangan' hanya tautan", "https://www.danain.co.id/laporan-keuangan: jejak sebelumnya 404"],
+     "keanggotaan_asosiasi": ["grep S032 'AFPI|Asosiasi|Anggota': tidak ada hit"],
+     "sertifikasi": ["S032__live_01.txt baris 84-88: label 'Tersertifikasi oleh' dan 'Berizin dan diawasi oleh' tanpa nama lembaga dalam teks (logo)"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."},
+
+  {"kode": "S033", "nama_pt": "PT Satustop Finansial Solusi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "kinerja_penyaluran", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S033 'Akta|Notaris|AHU|Didirikan': tidak ada fakta akta pada S033__live_10.txt maupun S033__r3_dok_lk_1_ocr.txt"],
+     "pemegang_saham": ["S033__r3_dok_lk_1_ocr.txt baris 59: hanya judul alamat auditor 'Pemegang Saham, Dewan Komisaris dan Direksi' tanpa nama pemegang saham", "S033__live_10.txt baris 155-163: hanya syarat KTP dan NPWP pemegang saham tanpa nama"],
+     "kinerja_penyaluran": ["S033__live_13.txt baris 118-128: judul 'Pendanaan Sanders' dengan label 'Data per April 2026', angka Rp tidak terbaca di teks (grafis)"],
+     "mitra_kerja_sama": ["S033__live_01.txt baris 312-314: 'MITRA KAMI' dengan teks 'Terhubung dengan mitra strategis.' tanpa nama mitra", "grep S033 'PT [A-Z]': hanya nama PT Satustop sendiri"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."},
+
+  {"kode": "S042", "nama_pt": "PT Solid Fintek Indonesia",
+   "fakta": {
+     "laporan_keuangan_lengkap": {"isi": "Laporan posisi keuangan dan laporan laba rugi PT Solid Fintek Indonesia per 31 Desember 2024 (opini audit 2024 tercatat Wajar Dengan Pengecualian): total aset Rp9.952.432.273, total ekuitas Rp9.940.121.676, jumlah pendapatan Rp6.550.876.361.", "kutipan": "Total Aset 9.952.432.273 ... Total Ekuitas 9.940.121.676 ... Jumlah Pendapatan 6.550.876.361", "berkas": "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt", "url": "https://drive.usercontent.google.com/download?id=1JPRfAi3Et4gHeNEFV_sFPrtDjqzMgyby&export=download", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "tahun_berdiri", "mitra_kerja_sama"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S042 'Akta|Notaris|AHU|Pendirian': tidak ada fakta akta; S042__kebijakanprivasi.txt dan S042__privasi.txt berisi kebijakan privasi, bukan akta"],
+     "modal_disetor_aktual": ["S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt: laporan posisi keuangan 2024 tidak memuat baris modal disetor pada teks", "grep S042 'Modal Disetor|Modal Saham': tidak ada hit"],
+     "tahun_berdiri": ["S042__p2_wb_20191208_r3_aboutus_2019.txt: hanya 'sejak berdiri.' tanpa tahun", "S042_pt_solid_fintek_indonesia.txt: 'Telah menjadi anggota AFPI sejak 2019' bukan tahun berdiri"],
+     "mitra_kerja_sama": ["S042__live_04.txt baris 235: 'Penyedia Pinjaman / Lembaga Keuangan Mitra' bersifat umum tanpa nama mitra", "grep S042 'Mitra|Bekerja sama': tidak ada nama mitra"]
+   },
+   "catatan": "Laporan keuangan 2024 diambil dari berkas manual (permintaan unduh manual #51 dari agen P4_6) sebagai laporan_keuangan_lengkap. Sumber tersimpan sebagai txt dan PDF."},
+
+  {"kode": "S020", "nama_pt": "PT Info Tekno Siaga",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "tkb90"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S020 'Akta|Notaris|AHU|didirikan|Pendirian|Menteri': tidak ada fakta akta pada berkas S020"],
+     "tkb90": ["grep S020 'TKB|Tingkat Keberhasilan': tidak ada angka TKB90 pada berkas S020 (TKB90 hanya ada di berkas S001 dan S032)"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."},
+
+  {"kode": "S034", "nama_pt": "PT Trust Teknologi Finansial",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["grep S034 'Akta|Notaris|AHU|Pendirian|didirikan|Umum': tidak ada fakta akta pada berkas S034, termasuk laporan keuangan OCR"],
+     "wilayah": ["grep S034 'seluruh Indonesia|Provinsi|Jangkauan|wilayah': hanya S034__live_04.txt baris 396 tentang memperluas jangkauan layanan, bukan wilayah layanan"]
+   },
+   "catatan": "Tidak ada isian baru yang lolos kutipan dari berkas yang ada."}
+]}

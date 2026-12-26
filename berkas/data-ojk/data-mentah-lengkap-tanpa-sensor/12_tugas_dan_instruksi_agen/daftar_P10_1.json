@@ -1,0 +1,326 @@
+{
+ "putaran": "P10_1",
+ "entitas": [
+  {
+   "kode": "S040",
+   "label": "sukses",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "aplikasi": "Indodana",
+   "situs": "https://www.indodanafintech.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [],
+   "berkas_calon_per_isian": {
+    "akta_pendirian": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt",
+     "S040__p2_riplay_umum.txt"
+    ],
+    "modal_disetor_aktual": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt"
+    ],
+    "pemegang_saham": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt"
+    ],
+    "laporan_keuangan": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt",
+     "S040__p2_rakb.txt"
+    ],
+    "tahun_berdiri": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt"
+    ],
+    "direksi_komisaris": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt",
+     "S040__p2_rakb.txt",
+     "S040__p2_tentang_kami.txt"
+    ],
+    "alamat_kantor": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt",
+     "S040__p2_laporan_keuangan.txt",
+     "S040__p2_riplay_umum.txt",
+     "S040__p2_rakb.txt"
+    ],
+    "rencana_sdm": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt"
+    ],
+    "sertifikasi": [
+     "S040__p2_rakb.txt",
+     "S040__p2_syarat.txt"
+    ],
+    "kinerja_penyaluran": [
+     "S040__p2_lk_audited_2025_ocr.txt",
+     "S040__p2_lk_audited_2025.txt",
+     "S040__p2_rakb.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S040__p2_laporan_keuangan.txt",
+    "S040__p2_lk_audited_2025.txt",
+    "S040__p2_lk_audited_2025_ocr.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S040__p2_live_beranda.txt (halaman indodana.id, operator tertulis PT Indodana Multi Finance; bukan PT Artha Dana Teknologi)",
+    "https://www.indodanafintech.id (gagal: ERR_CONNECTION_REFUSED)",
+    "arsip Wayback indodanafintech.id (timeout, tidak ada tangkapan terbaca)",
+    "S040__p2_live_beranda.txt, S040__p2_faq.txt, S040__p2_syarat.txt, S040__p2_privasi.txt, S040__p2_rakb.txt, S040__p2_tentang_kami.txt, S040__p2_riplay_umum.txt, S040__p2_lk_audited_2025.txt (tidak ada TKB90 atau tingkat k",
+    "https://www.indodana.id/laporan-keuangan (tersimpan; tidak memuat TKB90)",
+    "cari: \"PT Indodana Multi Finance AFPI TKB90\" (hasil di cari_S040_afpi.txt): hanya 'indodana TKB90 P2P (2023)' dari duwitmu.com (direktori pihak ketiga, tidak diunduh dan tidak dipakai; angka TKB90 dari situs resmi tidak ",
+    "S040__p2_live_beranda.txt, S040__p2_faq.txt, S040__p2_tentang_kami.txt, S040__p2_rakb.txt (tidak ada penyebutan AFPI atau keanggotaan asosiasi; kata 'asosiasi' di privasi dan syarat hanya konteks umum)",
+    "cari: \"PT Indodana Multi Finance AFPI TKB90\" (hasil di cari_S040_afpi.txt): pada 5 hasil teratas tidak ada halaman AFPI yang memuat keanggotaan",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek",
+    "Ditolak pemberi tugas 22 Des 2026: sumber (indodana.id, indodanafinance.com, RIPLAY/RAKB/laporan keuangan) milik PT Indodana Multi Finance (perusahaan pembiayaan, dahulu PT Triprima Multifinance), bukan PT Artha Dana Tek"
+   ]
+  },
+  {
+   "kode": "G019",
+   "label": "gagal",
+   "nama_pt": "PT Maslahat Indonesia Mandiri",
+   "aplikasi": "bsalam",
+   "situs": "www.bsalam.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "G019__terms.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "periksa.py grep G019 'wilayah|seluruh Indonesia|jangkauan|provinsi|Jabodetabek' pada 6 berkas sumber entitas: tidak ada baris yang memuat wilayah",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'biaya|bunga|admin|provisi|denda' pada 6 berkas sumber entitas: tidak ada baris yang memuat biaya",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'pemegang saham|kepemilikan saham' pada 6 berkas sumber entitas: tidak ada baris yang memuat pemegang_saham",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'modal disetor|modal dasar|modal saham' pada 6 berkas sumber entitas: tidak ada baris yang memuat modal_disetor_aktual",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'penyaluran|outstanding|total pendanaan' pada 6 berkas sumber entitas: tidak ada baris yang memuat kinerja_penyaluran",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'ISO|sertifikasi|PSE' pada 6 berkas sumber entitas: tidak ada baris yang memuat sertifikasi",
+    "G019__faq.txt, G019__how_it_works.txt (arsip 2019): tidak memuat wilayah atau biaya dengan angka",
+    "G019__terms.txt (syarat, arsip 2019): tidak memuat biaya dengan angka",
+    "G019__contact_us.txt, G019__privacy_policy.txt: tidak memuat data yang dibutuhkan",
+    "periksa.py grep G019 'AFPI|asosiasi' pada 6 berkas sumber entitas: tidak ada baris yang memuat keanggotaan_asosiasi"
+   ]
+  },
+  {
+   "kode": "S059",
+   "label": "sukses",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "aplikasi": "qazwa",
+   "situs": "qazwa.id",
+   "isian_belum_ada": [
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah",
+    "wilayah_sosialisasi"
+   ],
+   "berkas_calon_per_isian": {
+    "keanggotaan_asosiasi": [
+     "S059__live_06.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [
+    "S059__live_pdf_02_ocr.txt",
+    "S059__live_pdf_03_ocr.txt",
+    "S059__live_pdf_05_ocr.txt",
+    "S059__r3_dok_lk_1_ocr.txt",
+    "S059__r3_dok_lk_3.txt"
+   ],
+   "catatan_putaran_lalu": [
+    "S059__live_01.txt sampai live_05.txt (tidak ada tahun berdiri pada teks yang tersimpan)",
+    "S059__live_01.txt sampai live_05.txt, S059__faq_*.txt (tidak ada ISO atau sertifikasi; sertifikasi ISO 27001 dan ISO 37001 pada fakta lama berasal dari berkas r3_play yang tidak ada di sumber_halaman)",
+    "S059__live_*.txt (tidak ada keanggotaan AFPI atau LAPS yang tertulis)",
+    "S059__live_01.txt (istilah 'Mitra Kredibel' merujuk ke mitra UMKM peminjam, bukan mitra kerja sama perusahaan)",
+    "S059__live_02.txt (hanya judul 'Laporan Audit Keuangan Qazwa Tahun 2020' sampai 2025 tanpa angka)",
+    "grep 'ISO|sertifikat' pada seluruh berkas S059: hanya definisi 'Sertifikat Elektronik' di syarat dan ketentuan (S059__live_06.txt), tanpa sertifikasi perusahaan",
+    "S059__live_01.txt sampai S059__live_07.txt (beranda, tentang kami, FAQ, kebijakan: tidak ada sertifikasi)",
+    "S059__live_06.txt: AFPI disebut sebagai 'asosiasi resmi' dalam definisi, tanpa pernyataan Qazwa sebagai anggota; tidak dipakai",
+    "S059__live_02.txt (tentang kami) dan S059__live_01.txt (beranda): tidak ada pernyataan keanggotaan asosiasi",
+    "grep 'anggota AFPI|terdaftar sebagai anggota|AFTECH' pada seluruh berkas S059 (tidak ada hasil)",
+    "S059__live_01.txt dan S059__live_02.txt (hanya 'Mitra Kredibel' yang merujuk UMKM dan properti, tanpa nama mitra korporasi)",
+    "S059__live_02.txt baris 45 sampai 46 berisi nama pemegang saham (PT Indo Mitra Hasanah, PT Tekno Mitra Hasanah), bukan mitra kerja sama; tidak dipakai",
+    "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.t",
+    "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+    "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)",
+    "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.t",
+    "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+    "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)",
+    "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.t",
+    "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+    "putaran 3: arsip.py daftar qazwa.id (25 tangkapan, termasuk LK 2021 PDF dan LAI 2022-2024 yang sudah tersimpan sebagian)",
+    "berkas diperiksa: S059__faq_apa_saja_produk_qazwa.txt, S059__faq_bagaimana_cara_saya_menghapus_akun.txt, S059__faq_cara_topup_saldo_dari_bank_lain.txt, S059__faq_category_pendanaan.txt, S059__live_01.txt, S059__live_02.t",
+    "putaran 2: belum diproses pada putaran 2 (cari dan unduh laporan keuangan belum dijalankan)",
+    "S059__live_06.txt baris 45-46: definisi 'Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' dan FDC, bukan keanggotaan Qazwa",
+    "grep AFPI/anggota S059 selain definisi: tidak ada"
+   ]
+  },
+  {
+   "kode": "X011",
+   "label": "keluar_tambahan",
+   "nama_pt": "PT Danakoo Mitra Artha",
+   "aplikasi": "Danakoo",
+   "situs": "www.danakoo.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "riwayat_perusahaan",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon"
+   ],
+   "berkas_calon_per_isian": {
+    "pemegang_saham": [
+     "X011__p2_ch_profil.txt"
+    ]
+   },
+   "berkas_lk_belum_dikutip": [],
+   "catatan_putaran_lalu": [
+    "X011__landingpage_syaratketentuan.txt, X011__application_public_landingpage_syaratketentuan.txt (tidak menyebut cakupan wilayah; hanya kalimat libur bank di Jakarta)",
+    "X011__landingpage_kebijakanprivasi.txt (hanya alamat kantor di Jakarta Selatan)",
+    "X011__landingpage_kebijakanprivasi.txt (menyebut tarif dan biaya secara umum tanpa angka)",
+    "X011__application_public_landingpage_syaratketentuan.txt (tidak ada angka biaya)",
+    "X011__p2_ch_profil.txt (companyhouse menyebut direktur dan komisaris, tetapi nama tidak tampak pada halaman yang tersimpan)",
+    "X011__landingpage_kebijakanprivasi.txt (tidak ada daftar direksi)",
+    "X011__p2_ch_profil.txt (tidak ada tanggal pendirian pada halaman yang tersimpan)",
+    "cari: \"PT Danakoo Mitra Artha\" danakoo syariah (tidak ada tahun pendirian dalam snippet yang tersimpan)",
+    "X011__p2_ch_profil.txt (judul bagian pemegang saham ada, daftar nama tidak tampak)",
+    "cari: \"PT Danakoo Mitra Artha\" danakoo syariah (companyhouse, tidak dikutip)",
+    "tidak ada akta atau laporan keuangan tersimpan untuk X011",
+    "arsip.py daftar danakoo.id (0 tangkapan dengan saring)",
+    "cari: \"PT Danakoo Mitra Artha\" danakoo syariah (tidak ada angka penyaluran dalam snippet tersimpan)",
+    "X011__landingpage_syaratketentuan.txt, X011__landingpage_kebijakanprivasi.txt (tidak memuat TKB90)",
+    "X011 berkas yang tersimpan (tidak ada sertifikasi)",
+    "X011 berkas yang tersimpan (hanya teks Member of tanpa nama asosiasi)",
+    "X011 berkas yang tersimpan (tidak ada mitra kerja sama yang disebut)",
+    "arsip.py daftar danakoo.id (0 tangkapan)",
+    "cari: \"PT Danakoo Mitra Artha\" laporan keuangan (tidak ada dokumen tersimpan)",
+    "X011__application_public_landingpage_syaratketentuan.txt (hanya klausul 'provinsi, wilayah, kotamadya' pada pengecualian hukum; bukan wilayah layanan)",
+    "periksa grep X011 wilayah|provinsi (tidak ada wilayah layanan)",
+    "X011__application_public_landingpage_syaratketentuan.txt (tidak ada angka biaya)",
+    "dataset entitas X011 menyebut 'biaya transaksi yang terjangkau' tanpa sumber URL, ditolak",
+    "periksa grep X011 karyawan|rekrut|karir|lowongan (0 hasil)",
+    "X011__p2_ch_profil.txt (direktori pihak ketiga companyhouse.id, hanya status Active tanpa tanggal)"
+   ]
+  }
+ ]
+}

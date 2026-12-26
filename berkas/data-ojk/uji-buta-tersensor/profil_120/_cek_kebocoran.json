@@ -12,6 +12,16 @@
    "jumlah_entitas": 1
   },
   {
+   "kata": "Angka",
+   "jumlah": 4,
+   "entitas": [
+    "ENT-033",
+    "ENT-039",
+    "ENT-118"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
    "kata": "Juni",
    "jumlah": 4,
    "entitas": [
@@ -72,6 +82,16 @@
    "jumlah_entitas": 3
   },
   {
+   "kata": "Rekan",
+   "jumlah": 3,
+   "entitas": [
+    "ENT-016",
+    "ENT-018",
+    "ENT-106"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
    "kata": "Perlindungan",
    "jumlah": 3,
    "entitas": [
@@ -122,6 +142,16 @@
    "jumlah_entitas": 3
   },
   {
+   "kata": "Umum",
+   "jumlah": 3,
+   "entitas": [
+    "ENT-026",
+    "ENT-045",
+    "ENT-066"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
    "kata": "Maret",
    "jumlah": 3,
    "entitas": [
@@ -140,15 +170,6 @@
     "ENT-058"
    ],
    "jumlah_entitas": 3
-  },
-  {
-   "kata": "Angka",
-   "jumlah": 3,
-   "entitas": [
-    "ENT-033",
-    "ENT-039"
-   ],
-   "jumlah_entitas": 2
   },
   {
    "kata": "Setiawan",
@@ -177,6 +198,16 @@
     "ENT-044",
     "ENT-082",
     "ENT-107"
+   ],
+   "jumlah_entitas": 3
+  },
+  {
+   "kata": "Pada",
+   "jumlah": 3,
+   "entitas": [
+    "ENT-045",
+    "ENT-091",
+    "ENT-103"
    ],
    "jumlah_entitas": 3
   },
@@ -451,15 +482,6 @@
    "jumlah_entitas": 2
   },
   {
-   "kata": "Rekan",
-   "jumlah": 2,
-   "entitas": [
-    "ENT-016",
-    "ENT-018"
-   ],
-   "jumlah_entitas": 2
-  },
-  {
    "kata": "Inventory",
    "jumlah": 2,
    "entitas": [
@@ -527,15 +549,6 @@
    "entitas": [
     "ENT-026",
     "ENT-033"
-   ],
-   "jumlah_entitas": 2
-  },
-  {
-   "kata": "Umum",
-   "jumlah": 2,
-   "entitas": [
-    "ENT-026",
-    "ENT-066"
    ],
    "jumlah_entitas": 2
   },
@@ -3126,14 +3139,6 @@
    "jumlah": 1,
    "entitas": [
     "ENT-090"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Pada",
-   "jumlah": 1,
-   "entitas": [
-    "ENT-091"
    ],
    "jumlah_entitas": 1
   },

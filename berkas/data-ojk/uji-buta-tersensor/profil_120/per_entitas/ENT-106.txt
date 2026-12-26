@@ -28,5 +28,5 @@ Perlindungan data: Data dan informasi pribadi pengguna disimpan dengan aman di w
 
 SDM: [nama] menempati posisi Direktur PT [platform] Indonesia dengan pengalaman lebih dari sembilan belas tahun di perbankan dan keuangan.
 
-Modal disetor (laporan keuangan): (tidak ada data publik)
+Modal disetor (laporan keuangan): Modal ditempatkan dan disetor penuh 15.000 saham dengan nilai nominal Rp1.000.000 per saham (modal dasar 60.000 saham) per 31 Desember 2025, sesuai laporan keuangan 2025 yang diaudit [nama] & Rekan.
 

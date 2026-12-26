@@ -1,0 +1,85 @@
+{
+ "batch": "P10_1",
+ "entitas": [
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "tahun_berdiri", "direksi_komisaris", "alamat_kantor", "rencana_sdm", "tkb90", "keanggotaan_asosiasi", "sertifikasi", "kinerja_penyaluran"],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S040__p2_lk_audited_2025.txt dan S040__p2_lk_audited_2025_ocr.txt baris 449-479: akta notaris Elza Gazali nomor 10 (1994) dan AHU-AH.01.03-0255609 milik PT Indodana Multi Finance (PT Triprima Multifinance), bukan PT Artha Dana Teknologi: ditolak",
+     "https://www.indodanafintech.id (situs entitas, ERR_CONNECTION_REFUSED pada putaran sebelumnya): tidak bisa diambil, arsip Wayback tidak ada"
+    ],
+    "modal_disetor_aktual": ["S040__p2_lk_audited_2025.txt dan _ocr.txt: modal PT Indodana Multi Finance, bukan PT Artha Dana Teknologi: ditolak"],
+    "pemegang_saham": ["S040__p2_lk_audited_2025.txt dan _ocr.txt: tidak memuat nama PT Artha Dana Teknologi (grep Artha|Dana Teknologi: hanya direktori OJK)"],
+    "laporan_keuangan": [
+     "S040__p2_lk_audited_2025.txt dan _ocr.txt: laporan keuangan PT Indodana Multi Finance, PT lain: ditolak",
+     "S040__p2_laporan_keuangan.txt dan S040__p2_rakb.txt: halaman situs indodana.id (PT Indodana Multi Finance): ditolak"
+    ],
+    "tahun_berdiri": ["grep didirikan|berdiri S040: hanya akta PT Triprima Multifinance (1994) milik PT lain, dan tanggal tercatat di Direktori OJK (bukan tanggal pendirian): ditolak"],
+    "direksi_komisaris": ["S040__p2_lk_audited_2025.txt dan S040__p2_tentang_kami.txt: direksi PT Indodana Multi Finance, PT lain: ditolak"],
+    "alamat_kantor": ["S040__p2_laporan_keuangan.txt, S040__p2_riplay_umum.txt, S040__p2_rakb.txt, S040__p2_lk_audited_2025.txt: alamat milik PT Indodana Multi Finance, PT lain: ditolak"],
+    "rencana_sdm": ["S040__p2_lk_audited_2025.txt dan _ocr.txt: jumlah karyawan PT Indodana Multi Finance, PT lain: ditolak"],
+    "tkb90": ["S040 seluruh berkas (beranda, faq, syarat, privasi, rakb, tentang_kami, riplay_umum, lk): tidak ada TKB90 untuk PT Artha Dana Teknologi"],
+    "keanggotaan_asosiasi": ["S040 seluruh berkas: tidak ada penyebutan AFPI atau AFSI sebagai keanggotaan"],
+    "sertifikasi": ["S040 seluruh berkas: tidak ada sertifikasi yang disebut untuk PT Artha Dana Teknologi"],
+    "kinerja_penyaluran": ["S040__p2_lk_audited_2025.txt dan _ocr.txt: angka penyaluran PT Indodana Multi Finance, PT lain: ditolak"]
+   },
+   "catatan": "Semua berkas S040 (indodana.id, RIPLAY, RAKB, laporan keuangan audit 2025) milik PT Indodana Multi Finance, bukan PT Artha Dana Teknologi, sesuai catatan penolakan pemberi tugas 22 Des 2026. Situs indodanafintech.id tidak bisa dijangkau dan tidak ada arsip Wayback. Tidak ada isian yang dikutip. Opsi tab.py tidak dijalankan karena situs resmi entitas mati."
+  },
+  {
+   "kode": "G019",
+   "nama_pt": "PT Maslahat Indonesia Mandiri",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "keanggotaan_asosiasi", "sertifikasi", "kinerja_penyaluran"],
+   "penelusuran": {
+    "akta_pendirian": ["periksa.py grep G019 'akta|notaris|AHU|didirikan' pada 6 berkas arsip Wayback 2019 (G019__faq, G019__how_it_works, G019__terms, G019__privacy_policy, G019__contact_us, G019__p2_wb_20191112_wb_about_us): tidak ada akta pendirian"],
+    "modal_disetor_aktual": ["periksa.py grep G019 'modal disetor|modal dasar|modal saham': tidak ada baris yang memuat modal disetor"],
+    "pemegang_saham": ["G019__p2_wb_20191112_wb_about_us.txt baris 82-83: hanya menyebut co-founder Bsalam, bukan pemegang saham: tidak dipakai", "periksa.py grep G019 'pemegang saham|kepemilikan saham': tidak ada"],
+    "laporan_keuangan": ["periksa.py grep G019 untuk laporan keuangan: tidak ada berkas laporan keuangan tersimpan"],
+    "keanggotaan_asosiasi": ["periksa.py grep G019 'AFPI|asosiasi': tidak ada baris yang memuat keanggotaan"],
+    "sertifikasi": ["periksa.py grep G019 'ISO|sertifikasi|PSE': tidak ada baris yang memuat sertifikasi"],
+    "kinerja_penyaluran": ["periksa.py grep G019 'penyaluran|outstanding|total pendanaan': tidak ada angka penyaluran"]
+   },
+   "catatan": "Entitas gagal (tanda terdaftar S-441/NB.213/2019, hilang dari Direktori OJK 2021). Seluruh berkas sumber adalah arsip Wayback 2019. Tidak ada isian yang bisa dikutip dari berkas yang tersimpan."
+  },
+  {
+   "kode": "S059",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "fakta": {},
+   "masih_kosong": ["keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S059__live_06.txt baris 45-46: definisi AFPI dan FDC sebagai asosiasi dan pusat data, bukan pernyataan keanggotaan Qazwa: tidak dipakai",
+     "periksa.py grep S059 'anggota AFPI|terdaftar sebagai anggota|AFTECH|keanggotaan|LAPS': tidak ada pernyataan keanggotaan"
+    ],
+    "sertifikasi": [
+     "S059__live_01.txt baris 71 dan S059_pt_qazwa_mitra_hasanah.txt baris 63: 'bersertifikasi internasional' tanpa menyebut nama sertifikasi, tidak dikutip",
+     "periksa.py grep S059 'ISO|sertifikasi|sertifikat': hanya definisi Sertifikat Elektronik di S059__live_06.txt baris 43 dan NPWP di laporan keuangan, bukan sertifikasi perusahaan"
+    ]
+   },
+   "catatan": "Dua isian sisa tidak punya kutipan yang memenuhi aturan. Kalimat 'bersertifikasi internasional' terlalu umum untuk isian sertifikasi."
+  },
+  {
+   "kode": "X011",
+   "nama_pt": "PT Danakoo Mitra Artha",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "tahun_berdiri", "direksi_komisaris", "rencana_sdm", "tkb90", "keanggotaan_asosiasi", "sertifikasi", "kinerja_penyaluran"],
+   "penelusuran": {
+    "akta_pendirian": ["X011__p2_ch_profil.txt (companyhouse): hanya teks umum tanpa nomor akta atau tanggal pendirian; tidak ada akta tersimpan"],
+    "modal_disetor_aktual": ["X011__p2_ch_profil.txt: bagian modal ada sebagai judul tanpa angka; tidak ada LK atau akta tersimpan"],
+    "pemegang_saham": ["X011__p2_ch_profil.txt baris 77-92 dan 155-188: hanya label 'Shareholders' dan 'Shareholder Data' tanpa nama pemegang saham; tidak dipakai"],
+    "laporan_keuangan": ["X011: tidak ada laporan keuangan tersimpan; arsip.py daftar danakoo.id (0 tangkapan dengan saring)"],
+    "tahun_berdiri": ["X011__p2_ch_profil.txt: tidak ada tanggal pendirian; X011__p2_wb_20230127_about.txt milik danakoo.id (situs media referensi fintech, bukan PT Danakoo Mitra Artha): ditolak"],
+    "direksi_komisaris": ["X011__landingpage_syaratketentuan.txt baris 32-34 dan X011__landingpage_kebijakanprivasi.txt: hanya kata 'direktur' umum, tanpa nama; X011__p2_ch_profil.txt tanpa nama direktur"],
+    "rencana_sdm": ["periksa.py grep X011 'karyawan|rekrut|karir|lowongan': 0 hasil"],
+    "tkb90": ["X011__landingpage_syaratketentuan.txt dan X011__landingpage_kebijakanprivasi.txt: tidak memuat TKB90"],
+    "keanggotaan_asosiasi": ["X011_pt_danakoo_mitra_artha.txt baris 50: 'Member of:' tanpa nama asosiasi; tidak dikutip"],
+    "sertifikasi": ["berkas X011 yang tersimpan: tidak ada sertifikasi"],
+    "kinerja_penyaluran": ["berkas X011 yang tersimpan: tidak ada angka penyaluran; hasil cari 'PT Danakoo Mitra Artha' laporan keuangan tidak ada dokumen tersimpan"]
+   },
+   "catatan": "Entitas keluar tambahan (tanda terdaftar S-67/NB.213/2019, tercatat di Direktori OJK sampai 2020-11-05). Sumber yang tersimpan hanya situs danakoo.id dan halaman companyhouse yang tidak berisi nama pemegang saham, direksi, atau akta. Tidak ada isian yang dikutip."
+  }
+ ]
+}

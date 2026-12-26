@@ -1,0 +1,80 @@
+{
+ "batch": "P11_2",
+ "entitas": [
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S055__live_pdf_01.txt dan S055__live_pdf_02_ocr.txt (LK 2023 dan 2024 hanya 6 halaman: neraca, laba rugi, dan kas; tidak ada catatan Umum atau akta; diperiksa dengan pypdf)",
+     "dataset_90_30/entitas/S055_pt_teknologi_merlin_sejahtera.txt (hanya data direktori OJK: tanda terdaftar S-58/NB.213/2019, izin KEP-46/D.05/2021; bukan akta pendirian)",
+     "grep \"akta|notaris|AHU|didirikan|berdiri\" S055: tidak ada hasil relevan",
+     "https://ukuindo.com/ dan https://ukuindo.com/tentanguku (dibuka tab P11_2: tidak memuat akta)"
+    ],
+    "tahun_berdiri": [
+     "grep \"didirikan|berdiri|sejak\" S055: hanya \"Akumulasi Pendanaan Sejak UKU Berdiri\" di S055__live_02.txt, tanpa tahun",
+     "https://ukuindo.com/tentanguku (dibuka tab P11_2: tidak memuat tahun pendirian)"
+    ],
+    "tkb90": [
+     "https://ukuindo.com/tkb (dibuka tab P11_2, teks 0-30000: hanya definisi dan rumus kategori Lancar, Dalam Perhatian Khusus, Kurang Lancar, Diragukan, Macet; tidak ada angka persentase atau tanggal posisi)",
+     "S055__live_05.txt (berkas yang sama, tanpa angka TKB)",
+     "https://ukuindo.com/ (dibuka tab P11_2: tidak ada angka TKB90 di beranda)"
+    ],
+    "wilayah": [
+     "grep \"wilayah|provinsi|seluruh indonesia|kota\" S055: tidak ada pernyataan cakupan wilayah layanan",
+     "S055__live_07.txt dan S055__tentanguku.txt (hanya alamat kantor Jakarta Barat, bukan wilayah layanan; tidak dipakai)"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang punya kutipan persis dari sumber. Isian laporan_keuangan, pemegang_saham, dan modal_disetor_aktual yang sudah ada tetap dibiarkan. Halaman tkb dan beranda dibuka di tab P11_2 (3 halaman), tidak ada captcha."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S078__p2_beranda.txt dan S078__live_01.txt (\"Akta pendirian usaha\" hanya daftar syarat dokumen pengajuan pinjaman, bukan akta PT)",
+     "S078__p2_tentang_kami.txt, S078__p2_riplay.txt (tanpa nomor, tanggal, atau notaris akta)",
+     "arsip_situs/pt_indo_fin_tek.txt (tanpa akta)"
+    ],
+    "pemegang_saham": [
+     "grep \"saham|pemegang\" S078: tidak ada hasil",
+     "https://dompetkilat.co.id/tentang-kami (berkas S078__p2_tentang_kami.txt: hanya direksi dan dewan komisaris, tanpa pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta yang memuat modal di sumber S078",
+     "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, S078__p2_laporan_keuangan.txt dan S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt)"
+    ],
+    "laporan_keuangan": [
+     "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, S078__p2_laporan_keuangan.txt; sama dengan jejak_url_lama)",
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (halaman 404 dengan cetakan PDF, tanpa angka keuangan)",
+     "arsip_situs/pt_indo_fin_tek.txt (tidak memuat laporan keuangan)"
+    ],
+    "tkb90": [
+     "S078__live_01.txt dan S078__p2_beranda.txt: \"Lancar = 31.60%\" tanpa label periode 90 hari dan tanpa tanggal posisi, tidak dikutip sebagai TKB90",
+     "https://dompetkilat.co.id/ (dibuka tab P11_2: teks yang sama, tanpa label periode)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S078__p2_beranda.txt baris \"Anggota dari\": hanya logo, tanpa nama AFPI atau AFSI dalam teks (tidak cukup menurut aturan)",
+     "https://dompetkilat.co.id/ (dibuka tab P11_2: tidak ada teks AFPI atau AFSI)"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang punya kutipan persis. Situs dompetkilat.co.id/laporan-keuangan 404 dan tidak ada akta atau pemegang saham di sumber. Angka \"Lancar = 31.60%\" tidak diberi label periode, jadi tidak diisi ke tkb90. Halaman beranda dibuka di tab P11_2 (1 halaman), tidak ada captcha."
+  }
+ ]
+}

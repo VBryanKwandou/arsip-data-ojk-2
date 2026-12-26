@@ -1,0 +1,376 @@
+{
+ "batch": "P10_8",
+ "entitas": [
+  {
+   "kode": "G008",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Susunan pengurus PT Astra WeLab Digital Arta (AWDA) menurut halaman Tentang Kami (arsip 18 September 2020): Presiden Komisaris Margono Tanuwijaya; Komisaris Indra Gunawan dan Ip Teen Che (Paul Ip); Presiden Direktur Rina Apriana; Direktur Daniel Hartono, Freddy Lee, Budi Hasitiam, dan Michael Sidartawan.",
+     "kutipan": "Margono Tanuwijaya merupakan Presiden Komisaris AWDA. ... Indra Gunawan Komisaris Indra Gunawan menyelesaikan studi ... Ip Teen Che (Paul Ip) Komisaris Paul Ip bergabung dengan WeLab pada September 2015 ... Rina Apriana Presiden Direktur Rina Apriana menyelesaikan studi ... Daniel Hartono Direktur Daniel Hartono memiliki pengalaman 12 tahun ... Freddy Lee Direktur Freddy Lee memiliki pengalaman 13 tahun ... Budi Hasitiam Direktur Budi Hasitiam menyelesaikan pendidikan ... Michael Sidartawan Direktur Michael Sidartawan menyelesaikan studi",
+     "berkas": "G008__p2_wb_20200918_tentang_kami_2020.txt",
+     "url": "https://web.archive.org/web/20200918155632/https://maucash.id/tentang-kami",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "sertifikasi": {
+     "isi": "Ringkasan Informasi Produk dan Layanan Maumodal (produk PT Astra WeLab Digital Arta, arsip 2025) menyatakan Maucash telah berizin dan diawasi OJK serta memiliki sertifikasi ISO 27001.",
+     "kutipan": "maucash sudah berizin dan diawasi Otoritas Jasa Keuangan (OJK) dan memiliki sertifikasi ISO 27001",
+     "berkas": "G008__r3_dok_riplay_1.txt",
+     "url": "https://web.archive.org/web/20250804173125/https://maucash.id/wp-content/uploads/2024/09/Ringkasan-Informasi-Produk-dan-Layanan-Maumodal-1.pdf",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G008__manual_putusan_pengadilan_pt_astra_welab_digita_10*.txt (akta Nomor 2 tanggal 4 April 2018 di dalamnya milik PT Asli Rancangan Indonesia, bukan AWDA: tidak dikutip)",
+     "G008__live_01.txt (hanya akta pernyataan pembubaran No. 07 tanggal 12 Mei 2026, bukan akta pendirian: tidak dikutip)",
+     "cari: akta pendirian PT Astra Welab Digital Arta (tidak ada di berkas)"
+    ],
+    "modal_disetor_aktual": [
+     "G008 seluruh berkas: tidak ada angka modal ditempatkan dan disetor",
+     "G008__p2_uji_e8b22729.txt (laporan laba rugi 2024 saja, tanpa modal disetor)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G008 seluruh berkas (cari AFPI|AFSI|asosiasi): tidak ada penyebutan keanggotaan"
+    ]
+   },
+   "catatan": "Putusan MA (G008__manual_putusan_*) memuat PT Asli Rancangan Indonesia, perusahaan lain: tidak dipakai. Entitas sudah dalam likuidasi (pembubaran 2026)."
+  },
+  {
+   "kode": "S015",
+   "nama_pt": "PT KrediFazz Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S015 akta|notaris|AHU|pendirian di seluruh berkas: nihil"
+    ],
+    "modal_disetor_aktual": [
+     "grep S015 modal|disetor: nihil angka modal"
+    ],
+    "pemegang_saham": [
+     "S015__live_04.txt (judul 'Susunan Pemegang Saham PT Kredifazz Digital Indonesia' tanpa daftar nama atau persentase)"
+    ],
+    "tahun_berdiri": [
+     "S015__live_04.txt ('Sejak Berdiri' tanpa tahun); grep didirikan|berdiri: tidak ada tahun pendirian"
+    ],
+    "tkb90": [
+     "grep TKB|tingkat keberhasilan: nihil angka TKB90 di berkas sumber"
+    ],
+    "keanggotaan_asosiasi": [
+     "S015__live_01..09 (AFPI hanya disebut sebagai tujuan pelaporan data kredit, bukan keanggotaan): tidak dikutip"
+    ],
+    "sertifikasi": [
+     "grep ISO|sertifikat: nihil (sertifikat elektronik di S015__live_08 hanya tentang tanda tangan elektronik)"
+    ]
+   },
+   "catatan": "Bukti sumber S015 sebagian besar dari halaman situs dan dokumen OJK; belum ada laporan keuangan dan akta di disk."
+  },
+  {
+   "kode": "S021",
+   "nama_pt": "PT Esta Kapital Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S021__faq_administrasi.txt, S021__faq_angsuran.txt, S021__faq_pemberian_pinjaman.txt ('didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor/tanggal akta): tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan di seluruh berkas: nihil"
+    ],
+    "laporan_keuangan": [
+     "tidak ada berkas laporan keuangan S021 di sumber_halaman (berkas_lk_belum_dikutip kosong)"
+    ],
+    "tkb90": [
+     "dataset_90_30/entitas/S021_pt_esta_kapital_fintek.txt memuat 'TKB90: 90.13%' tetapi tanpa baris 'Sumber:' sehingga tidak ada url: tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI|asosiasi: nihil di berkas S021"
+    ],
+    "sertifikasi": [
+     "grep ISO|sertifikat: nihil"
+    ]
+   },
+   "catatan": "Kutipan akta dan TKB90 tidak bisa dipakai: tidak ada akta di disk dan berkas TKB tidak punya baris Sumber."
+  },
+  {
+   "kode": "X023",
+   "nama_pt": "PT Kapital Boost Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris di berkas X023: nihil"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan: nihil angka modal"
+    ],
+    "pemegang_saham": [
+     "X023__p2_wb_20190917_faq_2019.txt (hanya judul 'Struktur permodalan' tanpa angka dan nama pemegang saham): tidak dikutip"
+    ],
+    "laporan_keuangan": [
+     "X023__blog_* dan X023__p2_* bukan laporan keuangan; tidak ada LK di sumber_halaman"
+    ],
+    "tahun_berdiri": [
+     "grep didirikan|berdiri: nihil tahun pendirian PT (X023__p2_wb_20190917_tentang_kami_2019.txt hanya 'Copyright 2019')"
+    ],
+    "keanggotaan_asosiasi": [
+     "X023__p2_wb_20240913_tentang_kami_2024.txt ('Anggota Dari:' hanya logo, tanpa teks): tidak dikutip"
+    ],
+    "sertifikasi": [
+     "X023__p2_wb_20240913_tentang_kami_2024.txt dan X023__p2_wb_20240913_syarat_2024.txt ('Tersertifikasi:' hanya label logo tanpa teks): tidak dikutip"
+    ],
+    "kinerja_penyaluran": [
+     "grep penyaluran: nihil angka penyaluran di berkas X023"
+    ]
+   },
+   "catatan": "Entitas keluar tambahan. Berkas mayoritas berupa arsip beranda dan FAQ tanpa data perusahaan."
+  },
+  {
+   "kode": "S044",
+   "nama_pt": "PT Pohon Dana Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris: nihil; S044__live_02.txt menyebut PT Mentos Ekspress dan PT Cahayabaru Duta Pratama (perusahaan lain): tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "manual_laporan_keuangan_audit_lengkap_tahun_202_30.txt (4,8 KB, hanya halaman pembuka tanpa angka modal): tidak ada angka"
+    ],
+    "sertifikasi": [
+     "S044__live_08.txt dan S044__live_09.txt ('tanda tangan elektronik tersertifikasi' tentang penyedia pihak ketiga, bukan sertifikasi perusahaan): tidak dikutip"
+    ]
+   },
+   "catatan": "Laporan keuangan di disk hanya stub tanpa angka; PDF lengkap tidak ada di disk."
+  },
+  {
+   "kode": "G006",
+   "nama_pt": "PT Crowde Membangun Bangsa",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris: nihil; izin KEP-102/D.05/2021 hanya di dataset (tidak ada baris Sumber)"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan: nihil"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas G006: tidak ada informasi pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "seluruh berkas G006: tidak ada laporan keuangan"
+    ],
+    "direksi_komisaris": [
+     "G006__ketentuan_layanan_pengaduan_pengguna.txt hanya menyebut 'direksi CROWDE' tanpa nama: tidak dikutip"
+    ],
+    "rencana_sdm": [
+     "grep karyawan|pegawai: nihil jumlah karyawan"
+    ],
+    "keanggotaan_asosiasi": [
+     "G006__en_privacy_policy.txt (AFPI hanya sebagai pendiri FDC, bukan keanggotaan): tidak dikutip"
+    ]
+   },
+   "catatan": "Entitas gagal (pencabutan izin OJK). Berkas OJK (siaran pers, direktori 7 Nov 2025) tidak memuat data pemegang saham atau direksi."
+  },
+  {
+   "kode": "G012",
+   "nama_pt": "PT Anantara Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris: nihil; kalimat 'didirikan berdasarkan Hukum Indonesia' tanpa nomor akta: tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan: nihil"
+    ],
+    "pemegang_saham": [
+     "G012__menu_page_privacy_policy.txt (menyebut 'pemegang saham dari PT. Anantara Digital Indonesia' tanpa nama atau persentase): tidak dikutip"
+    ],
+    "laporan_keuangan": [
+     "tidak ada berkas laporan keuangan G012 di sumber_halaman"
+    ],
+    "tahun_berdiri": [
+     "grep didirikan|berdiri: nihil tahun pendirian"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI|asosiasi: nihil"
+    ],
+    "sertifikasi": [
+     "grep ISO|sertifikat: nihil"
+    ],
+    "kinerja_penyaluran": [
+     "G012__menu_page_about.txt hanya kalimat deskripsi umum, tanpa angka penyaluran: tidak dikutip"
+    ]
+   },
+   "catatan": "Entitas gagal. Berkas G012 berupa halaman S&K dan kebijakan privasi arsip 2019-2020."
+  },
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris|didirikan: nihil akta PT Alami Fintek Sharia"
+    ],
+    "modal_disetor_aktual": [
+     "S026__p2_p2_laporan_keuangan.txt (1,1 KB, halaman pembuka tanpa angka) dan S026__live_06.txt (hanya ekuitas 15.133 juta, tanpa modal disetor): tidak dikutip"
+    ],
+    "pemegang_saham": [
+     "grep saham|pemegang: nihil daftar pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "S026__p2_p2_laporan_keuangan.txt tidak memuat angka; PDF 2020-2024 tidak ada di disk"
+    ],
+    "direksi_komisaris": [
+     "grep direktur|komisaris: nihil nama pengurus PT"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI|asosiasi: nihil keanggotaan"
+    ],
+    "sertifikasi": [
+     "S026__p2_wb_20230610_berizin_ojk_2023.txt memuat judul blog 'Mengawal Sistem Manajemen Keamanan Informasi ISO 27001' (judul artikel, bukan pernyataan sertifikasi): tidak dikutip"
+    ]
+   },
+   "catatan": "Laporan keuangan di disk berupa stub tanpa angka."
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S078__p2_beranda.txt ('Akta pendirian usaha' hanya daftar syarat dokumen peminjam, bukan akta PT): tidak dikutip"
+    ],
+    "modal_disetor_aktual": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt dan S078__p2_laporan_keuangan.txt tanpa angka modal: tidak ada"
+    ],
+    "pemegang_saham": [
+     "grep saham|pemegang: nihil"
+    ],
+    "laporan_keuangan": [
+     "S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt (3,7 KB) dan S078__p2_laporan_keuangan.txt (3,5 KB) tanpa angka laporan keuangan"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI|asosiasi: nihil"
+    ]
+   },
+   "catatan": "Laporan keuangan di disk berupa halaman pembuka tanpa angka."
+  },
+  {
+   "kode": "X046",
+   "nama_pt": "PT Unikas Indonesia Pasifik",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris: nihil"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan: nihil"
+    ],
+    "pemegang_saham": [
+     "grep saham|pemegang: nihil"
+    ],
+    "laporan_keuangan": [
+     "tidak ada berkas laporan keuangan X046 di sumber_halaman"
+    ],
+    "tahun_berdiri": [
+     "X046__p2_wb_20190717_wb_beranda_2019.txt hanya 'Terdaftar di OJK Melalui Surat No.S-57/NB.213/2019' (bukan tahun pendirian): tidak dikutip"
+    ],
+    "direksi_komisaris": [
+     "grep direktur|komisaris: nihil nama pengurus"
+    ],
+    "rencana_sdm": [
+     "grep karyawan|pegawai: nihil"
+    ],
+    "keanggotaan_asosiasi": [
+     "X046__p2_wb_20190717_wb_beranda_2019.txt dan X046__p2_wb_20191114_wb_home.txt (AFPI hanya dalam berita media visit, 'AdaKita turut hadir', bukan pernyataan keanggotaan): tidak dikutip"
+    ],
+    "sertifikasi": [
+     "grep ISO|sertifikat: nihil"
+    ]
+   },
+   "catatan": "Entitas keluar tambahan. Tidak ada laporan keuangan atau akta di disk."
+  }
+ ]
+}

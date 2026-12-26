@@ -1,0 +1,393 @@
+{
+ "batch": "P10_10",
+ "entitas": [
+  {
+   "kode": "S042",
+   "nama_pt": "PT Solid Fintek Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S042__p2_wb_20191208_r3_aboutus_2019.txt, S042__p2_wb_20191208_r3_teamus_2019.txt, S042__riplay.txt, S042__privasi.txt, S042__kebijakanprivasi.txt: hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor dan tanggal akta, notaris, atau AHU",
+     "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt (diminta unduh manual #51, selesai): hanya laporan posisi keuangan dan laba rugi 2024, tanpa catatan umum; tidak ada akta",
+     "periksa.py grep S042 'Notaris|AHU' (0 baris); berkas PDF mentah/S042 tidak bisa dirender di mesin ini, jadi catatan lain di PDF tidak dapat dibaca"
+    ],
+    "modal_disetor_aktual": [
+     "S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt: hanya total aset Rp9.952.432.273, liabilitas Rp12.310.597, ekuitas Rp9.940.121.676 (31 Des 2024); tanpa angka modal ditempatkan dan disetor",
+     "periksa.py grep S042 'modal disetor|modal ditempatkan' (tidak ada baris cocok)"
+    ],
+    "tahun_berdiri": [
+     "S042__p2_wb_20191208_r3_aboutus_2019.txt dan S042__live_01.txt: hanya 'sejak berdiri' tanpa tanggal atau tahun",
+     "dataset_90_30/entitas/S042_pt_solid_fintek_indonesia.txt: baris 'Berdirinya PT.Solid Fintek Indonesia (AdaModal) 12 April 2019' tidak dikutip karena tidak ada halaman sumber tersimpan (sumbernya tidak tercatat di berkas itu)",
+     "S042__report.txt (judul 'Laporan Keuangan Tahun 2019' tanpa tanggal pendirian)"
+    ]
+   },
+   "catatan": "Isian sudah_ada tidak dikerjakan. Diminta unduh manual #51 (selesai) menghasilkan S042__manual_laporan_keuangan_laporan_tahunan_2024_pt_51.txt, tetapi isinya hanya laporan posisi keuangan dan laba rugi 2024. Tidak ada kutipan baru yang memenuhi aturan untuk tiga isian."
+  },
+  {
+   "kode": "S062",
+   "nama_pt": "PT LinkAja Modalin Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S062__p2_tentang.txt, S062__p2_beranda_p9.txt, S062__live_01.txt, S062__live_02.txt: hanya 'PT iGrow Resources Indonesia merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor dan tanggal akta, notaris, atau AHU",
+     "S062__p2_direktori_lpbbti_ags2026.txt (daftar OJK): tidak memuat akta"
+    ],
+    "modal_disetor_aktual": [
+     "S062__live_01.txt, S062__p2_tentang.txt: tidak ada angka modal",
+     "periksa.py grep S062 'modal (disetor|ditempatkan)' (hanya kata 'Tidak Punya modal' dan nama usaha, tidak relevan)"
+    ],
+    "pemegang_saham": [
+     "S062__live_01.txt, S062__p2_tentang.txt, S062__p2_beranda_p9.txt: tidak ada susunan pemegang saham",
+     "S062_pt_linkaja_modalin_nusantara.txt (profil direktori): tidak memuat pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan yang tersimpan sebagai berkas sumber (berkas_lk_belum_dikutip kosong); cari 'laporan keuangan' di S062 tidak menghasilkan kutipan",
+     "S062__p2_direktori_lpbbti_ags2026.txt: hanya daftar penyelenggara OJK, tanpa angka keuangan"
+    ],
+    "tahun_berdiri": [
+     "S062__p2_tentang.txt dan S062__live_01.txt: hanya 'didirikan berdasarkan Hukum Republik Indonesia' tanpa tahun; tanggal 19 Agustus 2021 di halaman tentang tidak menyatakan tanggal berdiri",
+     "periksa.py grep S062 'berdiri|didirikan' (tidak ada tahun pendirian)"
+    ],
+    "direksi_komisaris": [
+     "S062__p2_tentang.txt dan S062__live_01.txt: hanya kata 'Direktur' dan 'Karyawan' dalam klausul umum, tanpa nama atau jabatan orang tertentu",
+     "cari: \"PT iGrow Resources Indonesia\" direksi (tidak ada hasil yang bisa dikutip, lihat catatan putaran lalu)"
+    ],
+    "rencana_sdm": [
+     "S062__p2_tentang.txt dan S062__live_01.txt: tidak ada jumlah karyawan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S062__p2_beranda_p9.txt baris 119 dan S062__live_01.txt baris 122: 'Anggota Terdaftar dari' hanya tampil sebagai logo tanpa nama asosiasi (tidak cukup)"
+    ],
+    "sertifikasi": [
+     "S062__live_01.txt, S062__p2_tentang.txt: tidak ada sertifikasi yang disebut (grep ISO|sertifikasi)"
+    ]
+   },
+   "catatan": "Semua isian belum_ada tetap kosong. Entitas memakai nama lain iGrow Resources Indonesia pada beberapa halaman. Snippet pencarian yang menyebut laporan keuangan 31 Desember 2022 tidak dipakai karena tidak tersimpan sebagai berkas sumber."
+  },
+  {
+   "kode": "S008",
+   "nama_pt": "PT Klikcair Magga Jaya",
+   "fakta": {
+    "modal_disetor_aktual": {
+     "isi": "Modal ditempatkan dan disetor sebesar Rp11.000.000.000 (11.000 saham) per 31 Desember 2023, menurut laporan posisi keuangan audit tahun 2023 (catatan 14). Pada 31 Desember 2022 modal ditempatkan dan disetor Rp10.000.000.000 (10.000 saham).",
+     "kutipan": "Modal Ditempatkan dan Disetor 11.000 Saham pada Tanggal 31 Desember 2023 ... 14 11.000.000.000 10.000.000.000",
+     "berkas": "S008__p2_lk_2023.txt",
+     "url": "https://cms.klikcair.id/uploads/financial_reports/m9tdgyqw75pjfql5ok7hnxatq.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2023 (tanggal 31 Desember 2023 dan tahun yang berakhir pada tanggal tersebut), beserta laporan auditor independen. Jumlah aset Rp3.028.088.174 (2022: Rp4.946.941.687); jumlah ekuitas Rp2.541.431.127 (2022: Rp4.400.348.310); jumlah pendapatan usaha 2023 Rp4.657.820.985; rugi tahun berjalan 2023 Rp(2.885.906.036).",
+     "kutipan": "LAPORAN KEUANGAN TANGGAL 31 DESEMBER 2023 ... JUMLAH ASET 3.028.088.174 4.946.941.687 ... JUMLAH EKUITAS 2.541.431.127 4.400.348.310 ... Jumlah Pendapatan Usaha 4.657.820.985 ... RUGI TAHUN BERJALAN (2.885.906.036)",
+     "berkas": "S008__p2_lk_2023.txt",
+     "url": "https://cms.klikcair.id/uploads/financial_reports/m9tdgyqw75pjfql5ok7hnxatq.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S008__p2_lk_2023.txt (laporan posisi keuangan, laba rugi, dan perubahan ekuitas saja; catatan 1 Umum tidak tersimpan): tidak ada nomor akta, notaris, atau AHU",
+     "S008__live_11.txt, S008__syarat_ketentuan.txt, S008__live_04.txt, S008__p2_wb_20260606_profil_2026b.txt, S008__p2_wb_20260114_tentang_2026.txt: tidak ada akta pendirian",
+     "periksa.py grep S008 'Akta|Notaris|AHU-|didirikan' (tidak ada kutipan akta yang memadai)"
+    ]
+   },
+   "catatan": "LK 2023 dipakai dari S008__p2_lk_2023.txt (PDF dengan lapisan teks, bukan hasil OCR; angka utuh). LK 2024 dan 2025 tidak diunduh ulang sesuai catatan (ditolak server 403). Tidak ada angka OCR rusak yang dikutip."
+  },
+  {
+   "kode": "S012",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "laporan_keuangan",
+    "tkb90",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S012__p2_live_about_ulang.txt, S012__about.txt, S012__about_index_html.txt: tidak ada nomor atau tanggal akta PT KUFI; 'didirikan berdasarkan hukum' pada S012__about.txt baris 70-72 hanya menyebut pemegang saham (PT Teknologi Tropis Indonesia dan Green Mobile Limited), bukan PT entitas",
+     "periksa.py grep S012 'akta|notaris|AHU' (tidak ada baris cocok untuk akta PT KUFI)"
+    ],
+    "laporan_keuangan": [
+     "S012__p2_lk_2024.txt (berkas_lk_belum_dikutip): hanya surat pernyataan direksi dan judul laporan auditor; tidak ada angka (grep angka format 1.000.000 nol baris)",
+     "S012__p2_lk_2025.txt baris 487-812 (laporan posisi keuangan dan laba rugi 2025): angka tersusun terpisah dari label pada teks PDF (tata letak kolom rusak), pemetaan angka ke baris label tidak pasti sehingga tidak dikutip"
+    ],
+    "tkb90": [
+     "S012__about_index_html.txt baris 20-43, S012__p2_wb2024_about.txt baris 25-52, S012__en_privacy_index_html.txt baris 37-60: tabel 'TKB0 =', 'TKB30 =', 'TKB60 =', 'TKB90 =' tanpa angka",
+     "periksa.py grep S012 'TKB|keberhasilan' (hanya tabel kosong tersebut)"
+    ],
+    "kinerja_penyaluran": [
+     "S012__p2_wb_20260715_ppp2025.txt dan S012__p2_wb_20251011_ppp2023_2024.txt: hanya data pengaduan konsumen 2023-2025, bukan data penyaluran pinjaman",
+     "periksa.py grep S012 'penyaluran|disalurkan|tersalur' (tidak ada baris yang memuat total penyaluran)"
+    ]
+   },
+   "catatan": "Isian sudah_ada tidak dikerjakan. Laporan keuangan 2025 memuat angka tetapi tata letak kolomnya tidak bisa dipetakan dengan pasti, sehingga tidak ada kutipan. Perlu berkas LK 2025 versi lain (tabel tidak rusak) untuk melengkapi isian laporan_keuangan."
+  },
+  {
+   "kode": "G023",
+   "nama_pt": "PT Digital Yinshan Technology",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "seluruh berkas G023 (G023_pt_digital_yinshan_technology.txt, G023__p2_ojk_*.txt, G023__p2_wb_*.txt): tidak ada nomor atau tanggal akta, notaris, atau AHU",
+     "periksa.py grep G023 'Akta|Notaris|AHU' (0 baris)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta yang tersimpan untuk G023; grep 'modal (disetor|ditempatkan)' tidak menghasilkan baris"
+    ],
+    "pemegang_saham": [
+     "tidak ada susunan pemegang saham pada berkas G023 (grep 'pemegang saham' 0 baris)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk G023 (berkas_lk_belum_dikutip kosong)"
+    ],
+    "tahun_berdiri": [
+     "G023__p2_wb_20190922_beranda_2019.txt dan G023__p2_wb_20200809_beranda_2020.txt: tidak ada tanggal atau tahun berdiri PT",
+     "periksa.py grep G023 'berdiri|didirikan' (tidak ada kalimat tentang PT)"
+    ],
+    "direksi_komisaris": [
+     "G023_pt_digital_yinshan_technology.txt: tidak ada nama direksi atau komisaris (catatan putaran lalu)"
+    ],
+    "alamat_kantor": [
+     "G023__p2_ojk_21apr2021.txt, G023__p2_ojk_batal5.txt, G023__p2_ojk_direktori_4mei2021.txt: 'Daftar Alamat Kantor' hanya daftar bank umum dan BPR, tidak memuat PT Digital Yinshan Technology; grep 'Yinshan|Ladang' hanya menemukan nama di daftar pembatalan",
+     "G023__p2_wb_20190922_beranda_2019.txt, G023__p2_wb_20200809_beranda_2020.txt: tidak ada alamat kantor PT (grep Jl|Jakarta|alamat tidak menghasilkan alamat perusahaan)",
+     "G023_pt_digital_yinshan_technology.txt: tidak ada alamat kantor"
+    ],
+    "rencana_sdm": [
+     "G023_pt_digital_yinshan_technology.txt: tidak ada jumlah karyawan atau rencana SDM"
+    ],
+    "tkb90": [
+     "G023 berkas sumber: tidak ada tabel atau angka TKB90"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G023 'AFPI|AFSI|anggota' (tidak ada keanggotaan asosiasi yang tertulis)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G023 'ISO|sertifikasi' (0 baris)"
+    ],
+    "kinerja_penyaluran": [
+     "G023 berkas sumber: tidak ada data penyaluran pinjaman (catatan putaran lalu: tidak ada angka)"
+    ]
+   },
+   "catatan": "Entitas sudah dicabut (G). Daftar OJK yang tersimpan (G023__p2_ojk_*) hanya memuat daftar umum dan pembatalan, tanpa alamat atau data perusahaan ini. Arsip situs www.ladangmodal.com (Wayback 2020) sudah tersimpan sebagai G023__p2_wb_20200809_beranda_2020.txt dan tidak memuat alamat."
+  },
+  {
+   "kode": "S051",
+   "nama_pt": "PT Sol Mitra Fintec",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "rencana_sdm",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S051__about.txt dan S051__p2_tentang_kami.txt: hanya 'Didirikan tahun 2015 dan mulai beroperasi pada tahun 2016' tanpa nomor atau tanggal akta, notaris, atau AHU",
+     "periksa.py grep S051 'Akta|Notaris|AHU-' (0 baris)"
+    ],
+    "modal_disetor_aktual": [
+     "S051__p2_lk_2025_pdf.txt (497 B) dan S051__r3_dok_lk_1.txt: deretan angka tanpa label kolom (tata letak PDF rusak), tidak dapat dipetakan ke modal disetor, tidak dikutip",
+     "S051__r3_dok_lk_2.txt dan S051__r3_dok_lk_3.txt (ringkasan audit 2023): angka neraca tanpa label modal, tidak dikutip",
+     "periksa.py grep S051 'modal disetor|modal saham' (tidak ada baris cocok)"
+    ],
+    "rencana_sdm": [
+     "S051__about.txt, S051__carakerja.txt, S051__live_01.txt: tidak ada jumlah karyawan atau rencana SDM; 'anggota tim kami' hanya pada bagian mitigasi bencana",
+     "periksa.py grep S051 'karyawan|rekrut|lowongan' (tidak ada hasil relevan)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S051__live_01.txt baris 60 dan S051_pt_sol_mitra_fintec.txt baris 59: 'Anggota Terdaftar dari' hanya tampil sebagai logo tanpa nama asosiasi (tidak cukup)",
+     "S051__registermember_indexpendana.txt dan S051__persyaratan.txt: tidak ada sebutan AFPI atau AFSI"
+    ],
+    "sertifikasi": [
+     "periksa.py grep S051 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "kinerja_penyaluran": [
+     "S051__live_01.txt dan S051__p2_tentang_kami.txt: tidak ada total penyaluran pinjaman; angka persentase di halaman (TKP) bukan data penyaluran, tidak dipakai",
+     "S051__faq.txt: hanya plafon pinjaman, bukan total penyaluran"
+    ]
+   },
+   "catatan": "Berkas LK 2025 dan ringkasan audit tersimpan sebagai potongan teks tanpa label kolom sehingga angka tidak dikutip. Isian sudah_ada tidak dikerjakan."
+  },
+  {
+   "kode": "G014",
+   "nama_pt": "PT Satrio Jaya Persada",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G014__p2_wb_20190902_index_2019.txt, G014__p2_wb_20190902_faq_2019.txt, G014__contact_html.txt: hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor dan tanggal akta, notaris, atau AHU",
+     "G014__manual_putusan_pt_satrio_jaya_persada_kepailita_38.txt (diminta unduh manual #38, selesai): tidak memuat akta pendirian"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas G014: tidak ada angka modal ditempatkan atau disetor (periksa.py grep 'modal')"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas G014: tidak ada susunan pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk G014 (berkas_lk_belum_dikutip hanya putusan pengadilan)"
+    ],
+    "tahun_berdiri": [
+     "G014__about_us.txt (arsip 2021): 'TreePlus.id didirikan pada tanggal 08 Maret 2021' menyatakan berdirinya situs TreePlus.id, bukan PT Satrio Jaya Persada; ditolak",
+     "G014__contact.txt: 'TreePlus, Inc.' dengan alamat Bandung, nama perusahaan berbeda dari PT entitas; ditolak",
+     "G014__p2_wb_20190902_index_2019.txt dan G014__p2_wb_20190902_faq_2019.txt: 'badan hukum yang didirikan' tanpa tanggal"
+    ],
+    "direksi_komisaris": [
+     "seluruh berkas G014: tidak ada nama direksi atau komisaris (periksa.py grep 'direktur|komisaris' tidak menghasilkan nama)"
+    ],
+    "rencana_sdm": [
+     "seluruh berkas G014: tidak ada jumlah karyawan atau rencana SDM"
+    ],
+    "tkb90": [
+     "seluruh berkas G014: tidak ada angka TKB90"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep G014 'AFPI|AFSI' (tidak ada sebutan keanggotaan)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep G014 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "kinerja_penyaluran": [
+     "seluruh berkas G014: tidak ada data penyaluran pinjaman"
+    ]
+   },
+   "catatan": "Entitas gagal (G). Situs treeplus.id memuat disclaimer PT Satrio Jaya Persada, tetapi halaman tentang dan kontak memakai nama TreePlus, sehingga tidak dipakai untuk tahun berdiri. Putusan pengadilan sudah tersimpan dan tidak dikutip untuk isian ini karena tidak termasuk isian yang belum ada."
+  },
+  {
+   "kode": "S041",
+   "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+    "rencana_sdm": {
+     "isi": "Pada 31 Desember 2025 dan 2024, perusahaan mempunyai karyawan sekitar 234 orang (2025) dan 165 orang (2024), menurut catatan atas laporan keuangan.",
+     "kutipan": "Pada tanggal 31 Desember 2025 dan 2024, Perusahaan mempunyai karyawan sekitar 234 dan 165 orang.",
+     "berkas": "S041__p2_lk_2025.txt",
+     "url": "https://www.uangme.id/report/report-2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S041__live_01.txt, S041__live_02.txt, S041__live_03.txt, S041_pt_uangme_fintek_indonesia.txt: 'Anggota dari' hanya tampil sebagai logo tanpa nama asosiasi (tidak cukup)",
+     "periksa.py grep S041 'AFPI|AFSI|anggota' (satu-satunya sebutan AFPI: S041__live_01.txt baris 141, judul berita talk show penagihan, bukan keanggotaan; tidak dipakai)"
+    ],
+    "kinerja_penyaluran": [
+     "S041__live_01.txt baris 85-93: 'Total Pinjaman Sejak Didirikan' dan 'Total Pinjaman Tahun ini' tertulis 'Rp 0' (tanpa tanggal data)",
+     "S041__live_02.txt baris 14-24: 'Rp 20.5 T' di dekat 'Total Pinjaman Sejak Didirikan' (tanpa tanggal data); angka kedua halaman bertentangan dan urutan label-angka tidak pasti, tidak dikutip",
+     "S041__p2_lk_2025.txt: tidak ada total penyaluran pinjaman (hanya definisi penyaluran kredit kerja sama)"
+    ]
+   },
+   "catatan": "Isian rencana_sdm diambil dari catatan 1e laporan keuangan 2025 (sumber publikasi perusahaan, PDF tersimpan sebagai txt). Isian keanggotaan_asosiasi dan kinerja_penyaluran tetap kosong."
+  },
+  {
+   "kode": "X010",
+   "nama_pt": "PT Danakita Data Prima",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "seluruh berkas X010: tidak ada nomor atau tanggal akta, notaris, atau AHU (periksa.py grep 'Akta|Notaris|AHU' tidak menghasilkan baris PT)"
+    ],
+    "modal_disetor_aktual": [
+     "seluruh berkas X010: tidak ada angka modal ditempatkan atau disetor"
+    ],
+    "pemegang_saham": [
+     "seluruh berkas X010: tidak ada susunan pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "tidak ada laporan keuangan tersimpan untuk X010"
+    ],
+    "tahun_berdiri": [
+     "seluruh berkas X010: tidak ada tahun atau tanggal berdiri PT Danakita Data Prima"
+    ],
+    "direksi_komisaris": [
+     "seluruh berkas X010: tidak ada nama direksi atau komisaris PT Danakita Data Prima (nama 'Direktur' di CNBC adalah pejabat OJK)"
+    ],
+    "alamat_kantor": [
+     "X010__manual_putusan_pailit_pkpu_pidana_pt_danakita_d_1.txt baris 12-13: 'Jl. Medan Merdeka Utara No. 9-13, Jakarta Pusat' adalah alamat pengadilan, bukan kantor PT; ditolak",
+     "X010__p2_cnbc_danakita.txt, X010__p2_ojk_tolak_danakita.txt: tidak ada alamat kantor PT Danakita Data Prima",
+     "X010__p2_live_beranda.txt: halaman parkir domain (danakita.com dijual), bukan situs perusahaan; ditolak"
+    ],
+    "rencana_sdm": [
+     "seluruh berkas X010: tidak ada jumlah karyawan atau rencana SDM"
+    ],
+    "tkb90": [
+     "seluruh berkas X010: tidak ada angka TKB90"
+    ],
+    "keanggotaan_asosiasi": [
+     "periksa.py grep X010 'AFPI|AFSI' (tidak ada sebutan keanggotaan)"
+    ],
+    "sertifikasi": [
+     "periksa.py grep X010 'ISO|sertifikasi' (tidak ada baris cocok)"
+    ],
+    "kinerja_penyaluran": [
+     "seluruh berkas X010: tidak ada data penyaluran pinjaman"
+    ]
+   },
+   "catatan": "Entitas keluar (X). Izin ditolak dan tanda terdaftar dibatalkan OJK (berkas X010__p2_ojk_tolak_danakita.txt dan X010__p2_cnbc_danakita.txt). Putusan pengadilan manual sudah tersimpan dan hanya dipakai untuk isian putusan_pengadilan, yang tidak termasuk isian belum ada."
+  }
+ ]
+}

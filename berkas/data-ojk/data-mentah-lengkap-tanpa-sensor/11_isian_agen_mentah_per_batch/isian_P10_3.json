@@ -1,0 +1,102 @@
+{"batch": "P10_3", "entitas": [
+  {"kode": "S046", "nama_pt": "PT Fintek Digital Indonesia",
+   "fakta": {
+     "pemegang_saham": {"isi": "Halaman Shareholder kredito.id mencantumkan tiga nama: PT Ytech Lab Indonesia; L.P. Technology; L.P. Technology Holdings Limited. Jumlah saham dan persentase tidak tercantum; tanggal posisi tidak tercantum (halaman diakses 26 Desember 2026).", "kutipan": "PT Ytech Lab Indonesia L.P. Technology L.P. Technology Holdings Limited", "berkas": "S046__p2_profil_shareholder.txt", "url": "https://kredito.id/profil.html", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["akta_pendirian", "tahun_berdiri", "rencana_sdm", "sertifikasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S046__live_01..09, S046__live_pdf_02/05/07_ocr, S046__r3_dok_lk_1..3_ocr: kata akta/notaris/AHU hanya muncul sebagai klausul generik (S046__live_09 baris 19 dan 35) tanpa nomor dan tanggal akta", "https://kredito.id/profil.html (tab About Us dan Shareholder): tidak ada akta"],
+     "tahun_berdiri": ["S046 (grep didirikan/berdiri): hanya 'didirikan berdasarkan hukum negara Republik Indonesia' tanpa tahun"],
+     "rencana_sdm": ["LK audit 2020 sampai 2025 (S046__live_pdf_02/05/07_ocr, S046__r3_dok_lk_3_ocr): grep karyawan/employee hanya menemukan 'Employee Benefits Liability' tanpa jumlah karyawan"],
+     "sertifikasi": ["S046__live_08.txt: 'sertifikat elektronik' adalah sertifikat tanda tangan pengguna (PSrE), bukan sertifikasi perusahaan; tidak dikutip"]
+   },
+   "catatan": "Nama pemegang saham dikutip dari tab Shareholder situs resmi, tanpa jumlah saham dan persentase. Dikutip dari tampilan halaman, bukan dari LK."},
+  {"kode": "S017", "nama_pt": "PT Abadi Sejahtera Finansindo",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "direksi_komisaris", "rencana_sdm"],
+   "penelusuran": {
+     "akta_pendirian": ["S017__p2_laporan_keuangan.txt, S017__p2_p8_tentang.txt, S017__live_12/13/15.txt: hanya kalimat 'merupakan penyelenggara LPBBTI yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta"],
+     "modal_disetor_aktual": ["S017__r3_dok_riplay_1_ocr.txt dan S017__r3_dok_riplay_2_ocr.txt: hanya baris sumber, isi OCR kosong"],
+     "pemegang_saham": ["S017 (semua berkas): tidak ada daftar pemegang saham"],
+     "laporan_keuangan": ["S017__p2_laporan_keuangan.txt: halaman kebijakan tanpa angka; S017__r3_dok_riplay_1_ocr.txt dan _2_ocr.txt: isi OCR kosong"],
+     "direksi_komisaris": ["S017 (semua berkas): tidak ada nama direksi atau komisaris"],
+     "rencana_sdm": ["S017 (semua berkas): tidak ada jumlah karyawan"]
+   },
+   "catatan": "Tahun berdiri 2018 ada di S017__p2_p8_tentang.txt, tetapi isian tahun_berdiri sudah terisi sehingga tidak ditulis ulang. Berkas dokumen RIPLAY tidak terbaca (OCR kosong)."},
+  {"kode": "S028", "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "tahun_berdiri", "keanggotaan_asosiasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S028__live_04.txt: hanya 'PT Pinjaman Kemakmuran Rakyat, suatu perseroan terbatas yang didirikan berdasarkan hukum negara Republik Indonesia' tanpa nomor akta"],
+     "pemegang_saham": ["S028__manual_laporan_keuangan_tahunan_2025_audited_pt_31_ocr.txt: tidak ada nama pemegang saham (hanya judul bagian)"],
+     "tahun_berdiri": ["S028__live_04.txt dan S028 semua berkas: tidak ada tahun pendirian"],
+     "keanggotaan_asosiasi": ["S028__live_03.txt baris 80: 'Asosiasi Fintech Pendanaan Bersama Indonesia' hanya tercantum sebagai penerima data dalam kebijakan privasi, bukan pernyataan keanggotaan; ditolak"]
+   },
+   "catatan": "Tidak ada kutipan yang memenuhi syarat. Kata AFPI ditemukan tetapi konteksnya bukan keanggotaan."},
+  {"kode": "S004", "nama_pt": "PT Duha Madani Syariah",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "tahun_berdiri", "rencana_sdm", "keanggotaan_asosiasi", "kinerja_penyaluran"],
+   "penelusuran": {
+     "akta_pendirian": ["S004__p2_wb_20181220_tentang_kami_2018.txt: 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta"],
+     "modal_disetor_aktual": ["S004 (semua berkas): tidak ada angka modal"],
+     "pemegang_saham": ["S004 (semua berkas): tidak ada nama pemegang saham"],
+     "laporan_keuangan": ["S004 (semua berkas): tidak ada laporan keuangan; CDX PDF duhasyariah.com tidak menghasilkan PDF LK"],
+     "tahun_berdiri": ["S004__p2_wb_20181220_tentang_kami_2018.txt: kalimat 'didirikan' tanpa tahun atau tanggal, tidak dikutip; S004_pt_duha_madani_syariah.txt baris 209 dan 247 hanya label formulir 'Tahun Berdiri'"],
+     "rencana_sdm": ["S004__p2_wb_20181222_faq_2018.txt: 'karyawan' hanya pada uraian slip gaji, bukan jumlah karyawan perusahaan"],
+     "keanggotaan_asosiasi": ["S004 (grep AFPI/AFSI/Asosiasi): tidak ada baris cocok"],
+     "kinerja_penyaluran": ["S004 (semua berkas): tidak ada angka penyaluran perusahaan; S004__margin_biaya.txt dan S004__p2_uji_e999fd67.txt tidak memuat angka akumulasi"]
+   },
+   "catatan": "Tahun berdiri belum bisa dikutip: kalimat pendirian di halaman tentang kami 2018 tidak menyebut tahun."},
+  {"kode": "S089", "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "laporan_keuangan", "tahun_berdiri", "tkb90", "sertifikasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S089__index_php_contact_us.txt baris 47: 'merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta; S089_pt_creative_mobile_adventure.txt sama"],
+     "modal_disetor_aktual": ["S089 (semua berkas): tidak ada angka modal"],
+     "laporan_keuangan": ["S089__lk2_01..04.txt (putaran lalu) dan S089__live_03.txt: daftar LK hanya judul tautan tanpa angka"],
+     "tahun_berdiri": ["S089 (grep didirikan/berdiri/tahun): tidak ada tahun pendirian perusahaan; S089__live_03.txt baris 70 tentang PT Monetrans Mitra Indonesia (pihak lain), tidak dipakai"],
+     "tkb90": ["S089 (grep TKB90): tidak ada baris cocok"],
+     "sertifikasi": ["S089__live_pdf_01.txt (ABAC policy) dan S089__live_pdf_02.txt (whistleblowing) bukan sertifikat"]
+   },
+   "catatan": "Tidak ada kutipan yang memenuhi syarat."},
+  {"kode": "G025", "nama_pt": "PT Jayindo Fintek Pratama",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "keanggotaan_asosiasi", "sertifikasi", "kinerja_penyaluran"],
+   "penelusuran": {
+     "akta_pendirian": ["G025__p2_companyhouse.txt: hanya nomor usaha 960072 dan alamat, tanpa nomor akta; grep Notaris/AHU/akta: tidak ada"],
+     "modal_disetor_aktual": ["G025 (semua berkas): tidak ada angka modal"],
+     "pemegang_saham": ["G025__p2_companyhouse.txt: 'Shareholders (Directors, Commissioners)' hanya deskripsi jenis data, tanpa nama pemegang saham"],
+     "laporan_keuangan": ["G025 (semua berkas): tidak ada LK; angka Rp di companyhouse adalah tagihan layanan, bukan LK"],
+     "keanggotaan_asosiasi": ["G025 (grep AFPI/AFSI/Asosiasi): tidak ada baris cocok"],
+     "sertifikasi": ["G025__p2_ojk_direktori_20des2019.txt baris 142: 'Lembaga Sertifikasi Profesi (LSP) Terdaftar di OJK' adalah judul direktori OJK, bukan sertifikat perusahaan; tidak dikutip"],
+     "kinerja_penyaluran": ["G025__borrow_html.txt, G025__contactus_html.txt: tidak ada angka penyaluran"]
+   },
+   "catatan": "Entitas gagal. 'Didirikan pada tahun 2018' ada di G025_pt_jayindo_fintek_pratama.txt dan G025__p2_linkedin.txt, tetapi tahun_berdiri sudah terisi sehingga tidak ditulis ulang."},
+  {"kode": "S061", "nama_pt": "PT Progo Puncak Group",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "pemegang_saham", "tahun_berdiri", "tkb90"],
+   "penelusuran": {
+     "akta_pendirian": ["S061__p2_lk_2024.txt: alamat Jl. Mampang Prapatan adalah alamat KAP auditor; tidak ada nomor akta; S061_pt_progo_puncak_group.txt: hanya 'Izin usaha KEP-17/D.05/2020 2020-05-19' (bukan akta)"],
+     "modal_disetor_aktual": ["S061__p2_lk_2024.txt baris 463-471 dan 553-555: dua catatan modal (125.000 saham dan 2.500 saham) dengan nilai 2.500.000.000 dan 12.500.000.000, kolom tahun dan keterkaitan antar-baris tidak terbaca pasti; tidak dikutip"],
+     "pemegang_saham": ["S061__p2_p8_tentang.txt (pinjamin.com/tentang-kami): judul 'Shareholders' tanpa nama; Radityo Utomo Suhud disebut Komisaris, bukan pemegang saham"],
+     "tahun_berdiri": ["S061 (grep berdiri/didirikan): tidak ditemukan. 'Tercatat di Direktori OJK: 2018-01-25' dan tanda terdaftar 2019-02-01 bukan tahun pendirian"],
+     "tkb90": ["S061_pt_progo_puncak_group.txt: 'TKB90=100%' tanpa tanggal dan tanpa baris Sumber; tidak dikutip"]
+   },
+   "catatan": "Tidak ada kutipan yang memenuhi syarat. Modal disetor tidak dikutip karena angka OCR tidak terbaca pasti: S061__p2_lk_2024.txt baris 463-471 dan 553-555."},
+  {"kode": "X022", "nama_pt": "PT Indo Fintek Digital",
+   "fakta": {
+     "kinerja_penyaluran": {"isi": "Halaman Tentang Kami (arsip Wayback 30 September 2020) mencantumkan total akumulasi pinjaman sejak berdiri sebesar 21.126 Juta.", "kutipan": "21.126 Juta Total Akumulasi Pinjaman sejak berdiri.", "berkas": "X022__p2_wb_20200930_r3_wb_tentang.txt", "url": "https://web.archive.org/web/20200930052753/http://modalusaha.id/tentang-kami", "jenis_sumber": "arsip_wayback"}
+   },
+   "masih_kosong": ["modal_disetor_aktual", "pemegang_saham", "laporan_keuangan", "tahun_berdiri", "direksi_komisaris", "rencana_sdm", "keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+     "modal_disetor_aktual": ["X022__faq.txt, X022__kontak.txt, X022__privasi.txt: tidak ada angka modal (putaran lalu)"],
+     "pemegang_saham": ["X022 (semua berkas): tidak ada nama pemegang saham"],
+     "laporan_keuangan": ["X022 (semua berkas): tidak ada LK; X022__p2_ojk_10jun2021.txt dan X022__p2_companyhouse.txt tidak memuat angka LK"],
+     "tahun_berdiri": ["X022__p2_wb_20200930_r3_wb_tentang.txt: 'Total Akumulasi Pinjaman sejak berdiri' tanpa tahun; X022__faq.txt, X022__kontak.txt, X022__privasi.txt: tidak ada tahun"],
+     "direksi_komisaris": ["X022 (semua berkas): tidak ada nama direksi atau komisaris"],
+     "rencana_sdm": ["X022 (semua berkas): tidak ada jumlah karyawan"],
+     "keanggotaan_asosiasi": ["X022 (grep AFPI/AFSI/Asosiasi): tidak ada baris cocok"],
+     "sertifikasi": ["X022__privasi.txt: hanya pernyataan terdaftar dan diawasi OJK, bukan sertifikat"]
+   },
+   "catatan": "Kutipan memakai istilah 'pinjaman' sesuai halaman; isian kinerja_penyaluran diisi dengan total akumulasi yang tertulis. Data berasal dari arsip 2020."}
+]}

@@ -1,0 +1,323 @@
+{
+ "batch": "P9_1",
+ "entitas": [
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "tkb90",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S040__p2_lk_audited_2025.txt (akta Triprima/Indodana Multi Finance, PT lain: ditolak)",
+     "https://www.indodanafintech.id (ERR_CONNECTION_REFUSED, ambil.py 26 Des 2026)"
+    ],
+    "direksi_komisaris": [
+     "S040__p2_lk_audited_2025.txt dan S040__p2_tentang_kami.txt (direksi PT Indodana Multi Finance, PT lain: ditolak)"
+    ],
+    "pemegang_saham": [
+     "S040__p2_lk_audited_2025.txt (tidak memuat PT Artha Dana Teknologi)",
+     "grep \"Artha|Dana Teknologi\" S040: hanya dari direktori OJK"
+    ],
+    "modal_disetor_aktual": [
+     "S040__p2_lk_audited_2025.txt (modal PT Indodana Multi Finance, PT lain: ditolak)"
+    ],
+    "laporan_keuangan": [
+     "S040__p2_lk_audited_2025.txt (PT Indodana Multi Finance, PT lain: ditolak)",
+     "https://www.indodana.id/laporan-keuangan (situs PT lain)"
+    ],
+    "tahun_berdiri": [
+     "grep \"didirikan|berdiri\" S040: hanya akta PT Triprima (1994), PT lain"
+    ],
+    "alamat_kantor": [
+     "S040__p2_laporan_keuangan.txt (alamat PT Indodana Multi Finance, PT lain: ditolak)",
+     "https://www.indodanafintech.id mati"
+    ],
+    "tkb90": [
+     "S040__p2_live_beranda: tidak memuat TKB90",
+     "https://www.indodanafintech.id mati"
+    ],
+    "kinerja_penyaluran": [
+     "S040__p2_lk_audited_2025.txt (PT lain: ditolak)",
+     "S040__p2_rakb.txt (tidak memuat angka penyaluran PT entitas)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S040__p2_syarat.txt (menyebut PT Indodana Multi Finance, bukan PT entitas)"
+    ],
+    "sertifikasi": [
+     "S040__p2_rakb.txt dan S040__p2_syarat.txt (PT lain: ditolak)"
+    ],
+    "mitra_kerja_sama": [
+     "S040__p2_faq.txt menyebut mitra Blibli dan tiket.com (milik PT Indodana Multi Finance, bukan PT entitas)"
+    ],
+    "rencana_sdm": [
+     "tidak ditemukan di berkas S040"
+    ],
+    "wilayah": [
+     "S040__p2_live_beranda.txt: layanan Jakarta, Bogor, Depok, Tangerang, Bekasi (PT Indodana Multi Finance: ditolak)"
+    ]
+   },
+   "catatan": "Situs entitas (indodanafintech.id) mati (ERR_CONNECTION_REFUSED). Seluruh berkas indodana.id dan laporan keuangan 2025 memuat PT Indodana Multi Finance (akta Triprima Multifinance 1994), bukan PT Artha Dana Teknologi; karena itu semua fakta dari sana ditolak. Tab situs tidak bisa dibuka (Chrome bersama tidak merespons)."
+  },
+  {
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "periksa grep \"Akta|Notaris|didirikan\" S013: tidak ada hasil untuk entitas"
+    ],
+    "pemegang_saham": [
+     "S013__live_06.txt (hanya klausul pembebasan tanggung jawab, bukan daftar pemegang saham)"
+    ],
+    "modal_disetor_aktual": [
+     "grep \"modal|disetor\" S013: tidak ada angka modal"
+    ],
+    "laporan_keuangan": [
+     "S013__live_05.txt (halaman daftar LK Audited 2022-2025, PDF belum ada di sumber_halaman)"
+    ],
+    "tahun_berdiri": [
+     "S013__live_01.txt (\"Sejak Berdiri\" tanpa tahun)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI S013: tidak ada; S013__live_05.txt hanya logo \"Anggota dari\""
+    ],
+    "wilayah": [
+     "S013__live_06.txt (alamat kantor operasional saja, bukan wilayah layanan)"
+    ]
+   },
+   "catatan": "Tidak ada isian kosong yang bisa dikutip dari berkas yang sudah ada. Halaman Laporan Keuangan (live_05) memuat daftar PDF LK 2022-2025, tetapi URL PDF tidak tersimpan; belum diunduh."
+  },
+  {
+   "kode": "S017",
+   "nama_pt": "PT Abadi Sejahtera Finansindo",
+   "fakta": {
+    "tkb90": {
+     "isi": "TKB90 = 97,58% (tangkapan Wayback 18 Nov 2025; tanggal posisi tidak tertulis di halaman)",
+     "kutipan": "TKB90 = 97.58% TKB60 = 87.56%",
+     "berkas": "S017__cara_atur_portofolio_pendanaan_p2p_sesuai_profil_r.txt",
+     "url": "https://web.archive.org/web/20251118011708/https://www.singa.id/cara-atur-portofolio-pendanaan-p2p-sesuai-profil-risiko/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep \"Akta|Notaris|AHU\" S017: tidak ada",
+     "S017__p2_laporan_keuangan.txt (halaman tidak ada)"
+    ],
+    "direksi_komisaris": [
+     "grep \"Direktur|Komisaris\" S017 tentang kami, karir, FAQ: tidak ada nama direksi/komisaris"
+    ],
+    "pemegang_saham": [
+     "S017__live_14.txt (hanya klausul pembebasan tanggung jawab)"
+    ],
+    "modal_disetor_aktual": [
+     "grep \"modal|saham\" S017: tidak ada angka modal"
+    ],
+    "laporan_keuangan": [
+     "https://www.singa.id/laporan-keuangan/ (halaman tidak ada, sudah tercatat)",
+     "S017__r3_dok_riplay_*_ocr.txt (dokumen RIPLAY, bukan LK)"
+    ],
+    "rencana_sdm": [
+     "S017__live_05.txt (halaman karir: ajakan bergabung dan job portal, tanpa rencana atau angka tenaga kerja)"
+    ]
+   },
+   "catatan": "Sumber TKB90 berupa tangkapan blog singa.id (Wayback), bukan beranda langsung; nilai TKB90 dari beberapa tangkapan berbeda (97,58% hingga 98,42%). Dipilih tangkapan terbaru 18 Nov 2025."
+  },
+  {
+   "kode": "S006",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep \"Akta|Notaris|didiri|pendirian\" S006: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "grep \"modal|disetor\" S006: tidak ada angka modal PT Indonusa Bara Sejahtera"
+    ],
+    "tahun_berdiri": [
+     "S006__p2_beranda.txt (\"Sejak Berdiri\" tanpa tahun)",
+     "S006__p2_uji_f99b1378.txt (Bareksa 2020: lisensi OJK, bukan tahun berdiri)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S006__p2_about.txt (\"Anggota dari\" hanya logo)",
+     "https://www.afpi.or.id/ sedang pemeliharaan (S006__p2_afpi_beranda.txt)"
+    ],
+    "sertifikasi": [
+     "grep \"ISO|sertifikasi\" S006: tidak ada"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 sudah ada di isian; tidak ada tambahan dari berkas sumber."
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {
+    "tkb90": {
+     "isi": "tkb90 = 0,9944 (99,44%) pada data beranda situs klikUMKM; tanggal posisi tidak tertulis di data, diambil 22 Des 2026",
+     "kutipan": "\"tkb60\":1,\"tkb90\":0.9944,\"tkb30\":0.999",
+     "berkas": "S028__p2_beranda_tab.txt",
+     "url": "https://www.klikumkm.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S028__live_04.txt (\"perseroan terbatas yang didirikan berdasarkan hukum\" tanpa nomor akta)"
+    ],
+    "pemegang_saham": [
+     "S028__about_us.txt (judul \"Profil Direksi, Komisaris dan Pemegang Saham\" tanpa daftar pemegang saham)"
+    ],
+    "tahun_berdiri": [
+     "grep \"didiri|berdiri|sejak 20\" S028: tidak ada tahun berdiri PT"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI S028 (live_03, live_04, about_us): tidak ada"
+    ]
+   },
+   "catatan": "Nilai tkb90 berupa rasio pada JSON beranda klikumkm.co.id; tidak ada tanggal posisi yang terikat pada nilai itu."
+  },
+  {
+   "kode": "S035",
+   "nama_pt": "PT Lampung Berkah Finansial Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Situs lahansikam.co.id (arsip snapshot 16 Mei 2026) menyatakan terdaftar dan termasuk anggota AFPI",
+     "kutipan": "Terdaftar dan termasuk anggota dari Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)",
+     "berkas": "S035__p2_wb_beranda_p9.txt",
+     "url": "https://web.archive.org/web/20260516175805/https://lahansikam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "sertifikasi": {
+     "isi": "Situs lahansikam.co.id (arsip snapshot 16 Mei 2026) menyatakan sertifikasi ISO 27001:2022",
+     "kutipan": "Sertifikasi ISO 27001:2022",
+     "berkas": "S035__p2_wb_beranda_p9.txt",
+     "url": "https://web.archive.org/web/20260516175805/https://lahansikam.co.id/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S035__p2_wb_beranda_p9.txt (\"Rp. 0\" pada kolom Dana Tersalurkan, nilai nol dari snapshot tidak dikutip)",
+     "S035__informasi_syarat_dan_ketentuan.txt (tanpa angka penyaluran)"
+    ],
+    "mitra_kerja_sama": [
+     "grep \"mitra|kerja sama\" S035: hanya \"Media Partner\" pada blok berita dan klausul perjanjian umum, tidak ada daftar mitra"
+    ]
+   },
+   "catatan": "Keanggotaan dan sertifikasi diambil dari tangkapan Wayback beranda, dengan kutipan teks (bukan hanya logo). Tautan live www.lahansikam.co.id tidak dicoba ulang."
+  },
+  {
+   "kode": "S038",
+   "nama_pt": "PT Inovasi Terdepan Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tkb90",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S038__gateway_idn_app_server_agreement_privacy_ios.txt (\"didirikan sebagai perseroan terbatas\" tanpa nomor akta)",
+     "S038__live_02.txt (Akta Pendirian No. 11 tanggal 25 Juli 2019 milik PT Solusi Perkasa Manajemen, PT lain: ditolak)"
+    ],
+    "tkb90": [
+     "grep \"TKB|Tingkat Keberhasilan\" S038: tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "S038__live_01.txt (blok \"Mitra\" berisi logo tanpa nama)"
+    ],
+    "wilayah": [
+     "grep \"wilayah|Provinsi|Kota\" S038: hanya alamat kantor dan contoh testimoni"
+    ]
+   },
+   "catatan": "Pemegang saham utama (XINFEI DIGITAL PTE. LTD, 85%) sudah ada di isian. Laporan keuangan 2023 sudah ada di isian."
+  },
+  {
+   "kode": "S023",
+   "nama_pt": "PT Bursa Akselerasi Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "S023__live_01.txt dan S023__live_12.txt: blok \"TKP LANCAR/DPK/KURANG LANCAR/DIRAGUKAN/MACET\" (bukan TKB90)",
+     "grep \"TKB\" S023: tidak ada nilai TKB90"
+    ],
+    "kinerja_penyaluran": [
+     "grep \"tersalurkan|penyaluran|Total\" S023: tidak ada angka penyaluran total"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 (S023__p2_lk_2025.txt) sudah ada di isian dan tidak dipakai ulang untuk kinerja penyaluran."
+  },
+  {
+   "kode": "S029",
+   "nama_pt": "PT Sahabat Mikro Fintek",
+   "fakta": {},
+   "masih_kosong": [
+    "sertifikasi",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "sertifikasi": [
+     "S029__live_01.txt (\"Tersertifikasi dengan\" hanya logo, tanpa nama sertifikasi)"
+    ],
+    "rencana_sdm": [
+     "grep \"SDM|karyawan|rekrut|karir\" S029: hanya tautan Karir dan klausul pegawai umum"
+    ]
+   },
+   "catatan": "Entitas dengan dokumen S&K menyebut PT Sejahtera Sama Kita (merek Samir); nama itu tidak dipakai karena daftar memakai PT Sahabat Mikro Fintek dan belum ada bukti tautan di berkas."
+  }
+ ]
+}

@@ -26,7 +26,7 @@ Penanganan gagal bayar: [kalimat tentang status regulator disamarkan]
 
 Perlindungan data: Informasi pribadi pengguna tidak akan diungkapkan ke pihak ketiga tanpa izin pengguna.
 
-SDM: (tidak ada data publik)
+SDM: Perusahaan memiliki 42 karyawan tetap per 31 Desember 2022 (LK 2022, tidak diaudit).
 
-Modal disetor (laporan keuangan): (tidak ada data publik)
+Modal disetor (laporan keuangan): Modal dasar Rp10.000.000.000 (10.000 lembar, nilai nominal Rp1.000.000) yang ditempatkan dan disetor penuh, posisi 31 Desember 2020 menurut LK 2020 (disajikan kembali). Angka baris '[nama]' pada neraca tidak terbaca di OCR.
 

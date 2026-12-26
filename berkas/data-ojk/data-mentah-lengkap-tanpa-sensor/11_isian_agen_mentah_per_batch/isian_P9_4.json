@@ -1,0 +1,116 @@
+{"batch": "P9_4", "entitas": [
+  {"kode": "S041", "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+     "akta_pendirian": {"isi": "PT Uangme Fintek Indonesia didirikan 10 Januari 2018 berdasarkan akta notaris No. 5 oleh Liestiani Wang, S.H., M.Kn., di Jakarta; pengesahan Menteri Hukum dan HAM dengan surat keputusan No. AHU-0000831.AH.01.01.TAHUN 2018 tertanggal 11 Januari 2018 (Laporan Keuangan 2025 yang diaudit, catatan 1 Umum).", "kutipan": "PT Uangme Fintek Indonesia didirikan pada tanggal 10 Januari 2018 berdasarkan akta notaris No. 5 oleh Liestiani Wang ... telah disahkan oleh Menteri Hukum dan Hak Azasi Manusia ... AHU-0000831.AH.01.01.TAHUN", "berkas": "S041__p2_lk_2025.txt", "url": "https://www.uangme.id/report/report-2025.pdf", "jenis_sumber": "laporan_keuangan"},
+     "tkb90": {"isi": "TKB90 100,00% tercantum di halaman situs UangMe pada tangkapan Wayback 14 Agustus 2020 (angka posisi tanggal arsip, bukan angka terkini).", "kutipan": "Home Borrow Lender About us TKB90= 100.00%", "berkas": "S041__p2_wb_20200814_about.txt", "url": "https://web.archive.org/web/20200814230754/https://www.uangme.id/aboutus", "jenis_sumber": "arsip_wayback"},
+     "tahun_berdiri": {"isi": "Tahun berdiri 2018: PT Uangme Fintek Indonesia didirikan 10 Januari 2018 (Laporan Keuangan 2025, catatan 1 Umum).", "kutipan": "PT Uangme Fintek Indonesia didirikan pada tanggal 10 Januari 2018 berdasarkan akta notaris No. 5", "berkas": "S041__p2_lk_2025.txt", "url": "https://www.uangme.id/report/report-2025.pdf", "jenis_sumber": "laporan_keuangan"},
+     "pemegang_saham": {"isi": "Pemegang saham dan pendiri (Laporan Keuangan 2025, catatan 1 Umum): Pixiu Tehnology Limited dan PT Intidana Wijaya; persentase per pemegang tidak dipastikan dari urutan teks PDF; kepemilikan total 100%.", "kutipan": "1. Pixiu Tehnology Limited ... 2. PT Intidana Wijaya", "berkas": "S041__p2_lk_2025.txt", "url": "https://www.uangme.id/report/report-2025.pdf", "jenis_sumber": "laporan_keuangan"},
+     "modal_disetor_aktual": {"isi": "Modal ditempatkan dan disetor 100% atau Rp54.272.000.000 yang terbagi atas 542.720 lembar saham biasa dengan nilai nominal Rp100.000 per lembar (Laporan Keuangan 2025, catatan 1 Umum).", "kutipan": "sebesar Rp54.272.000.000 yang terbagi atas 542.720 lembar saham biasa", "berkas": "S041__p2_lk_2025.txt", "url": "https://www.uangme.id/report/report-2025.pdf", "jenis_sumber": "laporan_keuangan"},
+     "laporan_keuangan": {"isi": "Laporan keuangan tahun buku 2025 (diaudit, tahun berakhir 31 Desember 2025), dalam rupiah: jumlah aset 26.982.188.612; jumlah ekuitas 16.134.408.507; penjualan usaha bersih 148.381.686.198; laba (rugi) tahun berjalan 9.412.064.310.", "kutipan": "JUMLAH ASET 26.982.188.612 ... JUMLAH EKUITAS 16.134.408.507 ... PENJUALAN USAHA - BERSIH 148.381.686.198", "berkas": "S041__p2_lk_2025.txt", "url": "https://www.uangme.id/report/report-2025.pdf", "jenis_sumber": "laporan_keuangan"}
+   },
+   "masih_kosong": ["kinerja_penyaluran", "keanggotaan_asosiasi", "mitra_kerja_sama", "rencana_sdm"],
+   "penelusuran": {
+     "kinerja_penyaluran": ["S041__live_01.txt (angka Total Penerima Dana dan Total Pinjaman Sejak Didirikan bernilai 0 pada tangkapan; tidak dikutip)", "S041__p2_lk_2025.txt (tidak memuat angka penyaluran pinjaman)"],
+     "keanggotaan_asosiasi": ["S041__live_01.txt (hanya judul berita Talk Show Penagihan Beretika Industri Pindar AFPI, bukan keanggotaan; tidak dikutip)", "S041__p2_lk_2025.txt (tidak menyebut AFPI)"],
+     "mitra_kerja_sama": ["S041__live_01.txt (Mitra Resmi UangMe tanpa nama mitra dalam teks)", "https://www.uangme.id/explore/about/financial-report (diambil ambil.py ke S041__p2_p9_lapkeu.txt, tidak memuat daftar mitra)"],
+     "rencana_sdm": ["cari disk: periksa.py grep S041 tidak memuat rencana SDM"]
+   },
+   "catatan": "Laporan keuangan 2025 diunduh dari https://www.uangme.id/report/report-2025.pdf (teks, tidak perlu OCR). Persentase pemegang saham tidak dipetakan ke nama karena urutan tabel PDF tidak jelas. Tab Chrome bersama macet karena kunci agen lain, tidak ada tab terbuka."},
+
+  {"kode": "S084", "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "laporan_keuangan", "tahun_berdiri", "tkb90", "keanggotaan_asosiasi", "mitra_kerja_sama", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["S084__laporan_keuangan.txt (arsip 2021, tanpa akta)", "S084__syarat_dan_ketentuan_pengguna.txt (tidak memuat akta)", "ambil.py https://kawancicil.co.id/laporan-keuangan (hasil 0 karakter, halaman dinamis, tersimpan kosong)"],
+     "modal_disetor_aktual": ["cari disk S084: tidak ada modal disetor atau ditempatkan", "S084__r3_dok_lk_1.txt (PDF Laporan Keuangan 2020 berupa gambar tanpa lapisan teks)"],
+     "laporan_keuangan": ["S084__r3_dok_lk_1.txt (PDF pindai, perlu OCR: Laporan-Keuangan-2020.pdf dari arsip 23 Juni 2021)", "https://kawancicil.co.id/laporan-keuangan (kosong saat diambil ambil.py)"],
+     "tahun_berdiri": ["S084__live_01.txt (tertulis 'Sejak berdiri' tanpa tahun)", "S084__laporan_keuangan.txt (S-387/NB.213/2018 tanggal 8 Juni 2018 adalah tanda terdaftar OJK, bukan tahun berdiri; tidak dikutip)"],
+     "tkb90": ["cari disk S084: tidak ada TKB90", "S084__live_01.txt dan S084__live_02.txt (tanpa angka TKB90)"],
+     "keanggotaan_asosiasi": ["cari disk S084: tidak ada AFPI atau AFSI pada berkas S084"],
+     "mitra_kerja_sama": ["S084__live_05.txt (Mitra Kami hanya memuat PT Kawan Cicil sendiri dan pemegang saham PT Mitra Dinamika Kapital, bukan mitra kerja sama; tidak dikutip)"],
+     "wilayah": ["cari disk S084: tidak ada informasi wilayah layanan"]
+   },
+   "catatan": "Tidak ada kutipan valid untuk 8 isian kosong. Laporan keuangan 2020 pindai perlu OCR (S084__r3_dok_lk_1.txt). Pemegang saham dan direksi sudah ada di isian lama."},
+
+  {"kode": "S078", "nama_pt": "PT Indo Fin Tek",
+   "fakta": {
+     "direksi_komisaris": {"isi": "Direksi: Sunu Widyatmoko dan Sandrine Azhar. Dewan Komisaris: Endra Masagung dan Arif Medianto (halaman Tentang Kami dompetkilat.co.id, diakses 22 Desember 2026).", "kutipan": "Sunu Widyatmoko Direksi ... Endra Masagung Dewan Komisaris ... Arif Medianto Dewan Komisaris ... Sandrine Azhar Direksi", "berkas": "S078__p2_tentang_kami.txt", "url": "https://dompetkilat.co.id/tentang-kami", "jenis_sumber": "situs_resmi"}
+   },
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "modal_disetor_aktual", "laporan_keuangan", "tkb90", "keanggotaan_asosiasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S078__live_01.txt dan S078__p2_beranda.txt (hanya persyaratan Akta pendirian usaha bagi calon mitra, bukan akta PT; tidak dikutip)", "S078__p2_tentang_kami.txt (tidak memuat akta)", "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, S078__p2_laporan_keuangan.txt dan S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt)"],
+     "pemegang_saham": ["cari disk S078: tidak ada daftar pemegang saham", "S078__p2_tentang_kami.txt (hanya direksi dan dewan komisaris)"],
+     "modal_disetor_aktual": ["cari disk S078: tidak ada modal disetor"],
+     "laporan_keuangan": ["https://dompetkilat.co.id/laporan-keuangan (Page Not Found)", "cari disk S078: tidak ada PDF laporan keuangan PT Indo Fin Tek"],
+     "tkb90": ["S078__tambahan_1.txt (arsip 19 November 2019) memuat 100% TKB tanpa menyebut TKB90; tidak dikutip"],
+     "keanggotaan_asosiasi": ["cari disk S078: tidak ada AFPI atau AFSI pada berkas S078"]
+   },
+   "catatan": "Situs dompetkilat.co.id hidup. Halaman laporan keuangan tidak ditemukan (Page Not Found). Tab Chrome bersama macet."},
+
+  {"kode": "S077", "nama_pt": "PT Idana Solusi Sejahtera",
+   "fakta": {
+     "direksi_komisaris": {"isi": "Susunan direksi dan komisaris pada arsip situs cairin.id tanggal 27 Januari 2022 antara lain: Syam Agus Chandra (Presiden Komisaris), Charles Chow Chun Hoong (Presiden Direktur), Kent Geoffrey (Direktur), Antonius Gunawan (Direktur). Data ini dari arsip 2022 dan belum diverifikasi ke tanggal terkini.", "kutipan": "Syam Agus Chandra Presiden Komisaris ... Charles Chow Chun Hoong Presiden Direktur ... Kent Geoffrey Direktur ... Antonius Gunawan Direktur", "berkas": "S077__tambahan_1.txt", "url": "https://web.archive.org/web/20220127134257/https://www.cairin.id/about/", "jenis_sumber": "arsip_wayback"}
+   },
+   "masih_kosong": ["akta_pendirian", "modal_disetor_aktual", "tkb90", "mitra_kerja_sama", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["S077__live_08.txt dan S077__live_09.txt (hanya menyebut didirikan berdasarkan hukum negara Republik Indonesia tanpa nomor akta; tidak dikutip)", "S077__live_pdf_01.txt (LK 2024 hanya halaman posisi keuangan dan laba rugi, tanpa catatan Umum)"],
+     "modal_disetor_aktual": ["S077__live_pdf_01.txt (LK 2024 tidak memuat catatan modal saham)", "cari disk S077: tidak ada modal disetor"],
+     "tkb90": ["cari disk S077: tidak ada TKB90 pada berkas S077"],
+     "mitra_kerja_sama": ["S077__live_01.txt (Mitra Kami tanpa nama mitra dalam teks)", "S077__tambahan_1.txt (kata AFPI hanya pada judul kegiatan Dengan AFPI, bukan daftar mitra kerja sama)"],
+     "wilayah": ["cari disk S077: tidak ada informasi wilayah layanan"]
+   },
+   "catatan": "LK 2024 audited (S077__live_pdf_01.txt, KAP Kanaka Puradiredja Suhartono) hanya memuat posisi keuangan dan laba rugi. Direksi diambil dari arsip 2022 karena halaman live tidak memuatnya sebagai teks. Tab Chrome bersama macet."},
+
+  {"kode": "S037", "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "direksi_komisaris", "pemegang_saham", "modal_disetor_aktual", "tkb90"],
+   "penelusuran": {
+     "akta_pendirian": ["S037__p2_syarat_dan_ketentuan.txt (menyebut PT Amartha Mikro Fintek sebagai pemilik layanan, tanpa akta; tidak dikutip)", "S037__r3_dok_tahunan_1_ocr.txt (laporan keberlanjutan 2025, tanpa akta)"],
+     "direksi_komisaris": ["S037__live_02.txt dan S037__p2_p8_tentang.txt memuat Founder and CEO Amartha tanpa nama dan jabatan Amartha Financial; Amartha Financial adalah entitas lain dan ditolak", "S037__live_04.txt (Rudiantara Komisaris Utama Amartha Financial) ditolak, entitas lain"],
+     "pemegang_saham": ["S037__live_06.txt (kebijakan privasi, bukan daftar pemegang saham)"],
+     "modal_disetor_aktual": ["cari disk S037: tidak ada modal disetor"],
+     "tkb90": ["cari disk S037: tidak ada TKB90"]
+   },
+   "catatan": "Tidak ada laporan keuangan PT Amartha Mikro Fintek di disk untuk isian modal atau akta. Tab Chrome bersama macet."},
+
+  {"kode": "S019", "nama_pt": "PT Indosaku Digital Teknologi",
+   "fakta": {
+     "tkb90": {"isi": "TKB90 100% tercantum di halaman RIPLAY situs Indosaku pada tangkapan Wayback 8 Oktober 2024 (angka posisi tanggal arsip).", "kutipan": "Hubungi Kami TKB90 : 100%", "berkas": "S019__riplay_html.txt", "url": "https://web.archive.org/web/20241008202457/https://www.indosaku.id/riplay.html", "jenis_sumber": "arsip_wayback"}
+   },
+   "masih_kosong": ["akta_pendirian", "pemegang_saham", "keanggotaan_asosiasi"],
+   "penelusuran": {
+     "akta_pendirian": ["S019__r3_dok_lk_2.txt dan S019__r3_dok_lk_3.txt (LK 2023 PT Sens Teknologi Indonesia, tanpa catatan akta pada grep)", "S019__live_03.txt (hanya berdiri pada tahun 2019 dengan nama PT Sens Teknologi Indonesia, tanpa nomor akta)"],
+     "pemegang_saham": ["S019__live_03.txt (heading PEMEGANG SAHAM tanpa nama dalam teks)", "S019__r3_dok_lk_1_ocr.txt (LK 2025 OCR tanpa daftar pemegang saham)"],
+     "keanggotaan_asosiasi": ["cari disk S019: tidak ada AFPI atau AFSI pada berkas S019"]
+   },
+   "catatan": "Nama PT berubah dari PT Sens Teknologi Indonesia (2024) menjadi PT Indosaku Digital Teknologi (S019__live_03.txt). Tab Chrome bersama macet."},
+
+  {"kode": "S055", "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "tahun_berdiri", "tkb90", "wilayah"],
+   "penelusuran": {
+     "akta_pendirian": ["S055__kebijakanprivasi.txt dan S055__live_06.txt (menyebut PT Teknologi Merlin Sejahtera, tanpa akta; tidak dikutip)", "cari disk S055: tidak ada akta atau notaris"],
+     "tahun_berdiri": ["S055__live_02.txt (Sejak UKU Berdiri tanpa tahun)", "S055__aboutus_news_html.txt (kegiatan 30 April 2019, bukan tahun berdiri; tidak dikutip)"],
+     "tkb90": ["S055__live_05.txt (ukuindo.com/tkb) hanya menjelaskan kategori TKB tanpa angka perusahaan"],
+     "wilayah": ["S055__kontakkami.txt (alamat Kota Malang, sudah di alamat_kantor; tidak ada informasi wilayah layanan)"]
+   },
+   "catatan": "Tidak ada laporan keuangan UKU di disk. Hanya penelusuran disk; tab Chrome bersama macet."},
+
+  {"kode": "S007", "nama_pt": "PT JULO Teknologi Finansial",
+   "fakta": {},
+   "masih_kosong": ["modal_disetor_aktual", "laporan_keuangan"],
+   "penelusuran": {
+     "modal_disetor_aktual": ["cari disk S007: tidak ada modal disetor pada berkas JULO (hanya blog dan FAQ)"],
+     "laporan_keuangan": ["cari disk S007: tidak ada laporan keuangan PT JULO Teknologi Finansial", "tab.py tidak dapat dipakai (Chrome bersama macet)"]
+   },
+   "catatan": "Berkas S007 berupa blog dan FAQ; tidak ada dokumen perusahaan untuk modal atau laporan keuangan."},
+
+  {"kode": "S063", "nama_pt": "PT Pindar Berbagi Bersama",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "tahun_berdiri"],
+   "penelusuran": {
+     "akta_pendirian": ["S063__live_pdf_02.txt (LK 2025 diaudit, dahulu PT Layanan Keuangan Berbagi, tanpa catatan akta pendirian)", "cari disk S063: tidak ada akta, AHU, atau notaris PT Pindar Berbagi Bersama"],
+     "tahun_berdiri": ["S063__live_02.txt (Didirikan pada 10 November 2017 menyebut Astral Technology Limited, pemegang saham, bukan PT; ditolak)", "S063__live_pdf_01.txt (catatan badan hukum didirikan berdasarkan Hukum Republik Indonesia tanpa tahun)"]
+   },
+   "catatan": "LK 2025 diaudit (https://danakredi.com/wp-content/uploads/2026/08/Signed-Audit-Report-PT-Pindar-Berbagi-Bersama-31-Des-2025-Upload-website.pdf) sudah ada di isian lama, tidak ditulis ulang."}
+]}

@@ -1,0 +1,348 @@
+{
+ "batch": "P10_2",
+ "entitas": [
+  {
+   "kode": "S065",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Didirikan berdasarkan Akta Pendirian Perusahaan Nomor 10 tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H., M.Kn., Notaris di Kabupaten Karawang; pengesahan Menteri dengan Surat Keputusan yang di teks OCR tertulis 'AHU-044908.AH.01 .01 Tahun 20138' tanggal 21 September 2018. Sumber: catatan 1 laporan keuangan tahun buku 2020 (disajikan kembali).",
+     "kutipan": "PT SOLUSI TEKNOLOGI FINANSIAL didirikan berdasarkan Akta Pendirian Perusahaan Nomor 10 pada tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H. ,M.Kn., Notaris di Kabupaten Karawang ... dengan Surat Keputusan AHU-044908.AH.01 .01 Tahun 20138 tanggal 21 September 2018",
+     "berkas": "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "tahun_berdiri": {
+     "isi": "Didirikan pada 17 September 2018 (Akta Pendirian Nomor 10), menurut catatan 1 LK tahun buku 2020 (disajikan kembali).",
+     "kutipan": "PT SOLUSI TEKNOLOGI FINANSIAL didirikan berdasarkan Akta Pendirian Perusahaan Nomor   10 pada ... tanggal 17 September 2018 yang dibuat di hadapan Notaris Hendra Justin FU, S.H. ,M.Kn.",
+     "berkas": "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar Rp10.000.000.000 (10.000 lembar, nilai nominal Rp1.000.000) yang ditempatkan dan disetor penuh, posisi 31 Desember 2020 menurut LK 2020 (disajikan kembali). Angka baris 'Modal Disetor' pada neraca tidak terbaca di OCR.",
+     "kutipan": "Rp10.000.000.000,- terbagi atas 10.000 dengan nilai ... nominal Rp. 1.000.000,- per lembar saham telah ditempak=tkan dan disetor penuh.",
+     "berkas": "S065__manual_laporan_audit_pt_solusi_teknologi_finans_55.txt",
+     "url": "https://drive.google.com/file/d/1xIIbJ0SlE2fkOpmBF-tt0_Byo2togJ9s/view?usp=sharing",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan": {
+     "isi": "LK tahun buku 2023 (PT Solusi Teknologi Finansial, auditor Andi Ruswandi Wisnu & Rekan, opini Wajar dengan Pengecualian): per 31 Desember 2023 total aset Rp10.450.927.578, total liabilitas Rp2.489.572.353, total ekuitas Rp7.961.355.225; rugi tahun berjalan (1.405.132.174).",
+     "kutipan": "Laporan Posisi Keuangan Per 31 Desember 2023 (dalam mata uang Rupiah) TOTAL ASET 10.450.927.578 TOTAL LIABILITAS 2.489.572.353 TOTAL EKUITAS 7.961.355.225 ... RUGI TAHUN BERJALAN (1.405.132.174) ... Opini Wajar dengan Pengecualian Kami telah mengaudit laporan keuangan PT Solusi Teknologi Finansial ... Kantor Akuntan Publik Andi Ruswandi Wisnu & Rekan",
+     "berkas": "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_2_ocr.txt",
+     "url": "https://drive.google.com/file/d/112pJ2YZlLH6SdNNcc77vIPegzjcc3tfw/view?usp=sharing",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "rencana_sdm": {
+     "isi": "Perusahaan memiliki 42 karyawan tetap per 31 Desember 2022 (LK 2022, tidak diaudit).",
+     "kutipan": "Pada tanggal 31 Desember 2022 dan 2021, Perusahaan memiliki masing-masing 42 karyawan tetap (tidak",
+     "berkas": "S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt",
+     "url": "https://drive.google.com/file/d/1_0OtyyzSuBDl0w8x6mGuPHPz93VwzlCB/view?usp=sharing",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S065 seluruh berkas (grep AFPI|AFSI|asosiasi|anggota): tidak ada keanggotaan AFPI/AFSI milik PT; 'Pefindo' hanya perjanjian keanggotaan biro kredit (S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56.txt), bukan asosiasi"
+    ],
+    "sertifikasi": [
+     "S065 seluruh berkas (grep sertifikasi|ISO): hanya 'Beban Sertifikasi' sebagai baris biaya tanpa keterangan sertifikasi (S065__manual_laporan_audit_2024_atau_2025_akta_pendir_56_5.txt), dan S065__live_06.txt yang menyebut penyelenggara tanda tangan elektronik tersertifikasi milik pihak lain; tidak dikutip"
+    ]
+   },
+   "catatan": "LK yang dikutip: 2020 (_55), 2021 dan 2022 (_56_5, _56), 2023 (_56_2_ocr). LK 2024 (_56_3_ocr): total aset 8.479.695.769 dan pendapatan 8.068.857.271 terbaca, tetapi liabilitas dan ekuitas rusak, tidak dikutip. LK 2025 (_56_4_ocr): angka rusak, tidak dikutip. Modal dasar pada catatan 12 LK 2022 tertulis Rp.2.500.OOO.000 (OCR rusak), tidak dikutip. Nomor AHU pada OCR tertulis 'AHU-044908.AH.01 .01 Tahun 20138' (digit rusak), tidak dikutip."
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt (cetak halaman tentang-kami, hanya judul Direksi/Dewan Komisaris/Pemegang Saham tanpa isi), S030__p2_tentang_kami_r3.txt (sama), S030__live_01..15.txt (grep akta|notaris|AHU|didirikan: nihil untuk PT ini)"
+    ],
+    "modal_disetor_aktual": [
+     "S030 seluruh berkas (grep modal disetor|ditempatkan|disetor): tidak ada angka modal PT; berkas LK tidak tersedia di sumber_halaman (hanya cetak halaman tentang-kami)"
+    ],
+    "pemegang_saham": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt baris 50 dan S030__p2_tentang_kami_r3.txt baris 19 dan S030__live_04.txt baris 19: hanya judul 'Pemegang Saham' tanpa nama atau persentase"
+    ],
+    "laporan_keuangan": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt: judul berkas menyebut LK audit 2024 dan 2025, tetapi isinya halaman tentang-kami; tidak ada angka aset, liabilitas, ekuitas, atau laba (grep TOTAL ASET|LABA|RUGI: nihil)"
+    ],
+    "tahun_berdiri": [
+     "S030 seluruh berkas (grep didirikan|berdiri|tahun berdiri): hanya S030__live_13.txt 'Fintech Data Center (FDC) yang didirikan oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)', bukan tanggal berdiri PT Akseleran; tidak dikutip"
+    ],
+    "direksi_komisaris": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt baris 48-49 dan S030__p2_tentang_kami_r3.txt baris 17-18: hanya judul Direksi dan Dewan Komisaris tanpa nama dan jabatan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S030__live_10.txt baris 38-41 (teks 'Anggota dari' diikuti logo tanpa nama asosiasi; sama di live_11 baris 70, live_12 baris 25), S030__live_10.txt baris 30 (laporan kredit ke Asosiasi Fintech Pendanaan Bersama Indonesia, bukan pernyataan keanggotaan): tidak dikutip karena logo saja tidak cukup"
+    ],
+    "sertifikasi": [
+     "S030__live_13.txt baris 46 'enkripsi sesuai standar ISO 27001' (standar enkripsi yang dipakai, bukan sertifikat PT); grep sertifikasi|ISO|izin: tidak ada sertifikat milik PT; tidak dikutip"
+    ]
+   },
+   "catatan": "Entitas ini tidak punya laporan keuangan atau akta di sumber_halaman. Berkas S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt diberi judul LK, tetapi isinya cetakan halaman tentang-kami (dicetak dari browser 23-12-2026). Isian yang kosong tidak diisi dari judul atau logo."
+  },
+  {
+   "kode": "S022",
+   "nama_pt": "PT Lentera Dana Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tkb90",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S022__live_04.txt baris 202 (Akta Pendirian hanya disebut sebagai contoh dokumen pendaftaran usaha untuk pengguna, bukan akta PT), S022__p2_lk_2025_ocr.txt dan S022__r3_dok_lk_1_ocr.txt (grep akta|notaris|AHU|pendirian: nihil), S022_pt_lentera_dana_nusantara.txt baris 22 ('didirikan pada 2018' tanpa nomor akta)"
+    ],
+    "kinerja_penyaluran": [
+     "S022__p2_lk_2025_ocr.txt dan S022__r3_dok_lk_1_ocr.txt (grep penyaluran|pinjaman|pendanaan|piutang: hanya tarif komisi dan 'total pinjaman' di kebijakan akuntansi, tanpa angka penyaluran), S022__live_pdf_01.txt (LK 2025 versi teks, tidak ada angka penyaluran), S022 seluruh berkas (grep tersalurkan|disalurkan: nihil)"
+    ],
+    "tkb90": [
+     "S022 seluruh berkas (grep TKB|TKB90|tingkat keberhasilan): nihil"
+    ]
+   },
+   "catatan": "Isian tahun_berdiri, laporan_keuangan, modal_disetor_aktual, pemegang_saham, direksi_komisaris, keanggotaan_asosiasi, sertifikasi, dan rencana_sdm sudah ada, tidak ditulis ulang. Ketiga isian kosong di atas tidak punya angka atau teks yang memenuhi aturan kutipan."
+  },
+  {
+   "kode": "G027",
+   "nama_pt": "PT Amanah Karyananta Nusantara",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Alamat PT Amanah Karyananta Nusantara menurut kontak pemegang sertifikat pada halaman validasi CBQA Global: Puri Indah Financial Tower Lt.5, Puri Indah Raya Blok T no. 8, Kembangan Selatan, Jakarta Barat.",
+     "kutipan": "Puri Indah Financial Tower Lt.5, Puri Indah Raya Blok T no. 8, Kembangan Selatan Jakarta Barat",
+     "berkas": "G027__p2_cbqa_iso.txt",
+     "url": "https://validation.cbqaglobal.com/verify/ISMS1001114",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    },
+    "sertifikasi": {
+     "isi": "Sertifikat ISO/IEC 27001:2013 (sistem manajemen keamanan informasi) nomor ISMS1001114 dari CBQA Global, lingkup layanan Peer-to-Peer Lending. Status pada halaman validasi: Not Active (tidak aktif).",
+     "kutipan": "Information Security Management Systems – ISO/IEC 27001:2013 ... The Provision of Information Security Management Systems for Peer-to-Peer Lending System Service based on Information Technology",
+     "berkas": "G027__p2_cbqa_iso.txt",
+     "url": "https://validation.cbqaglobal.com/verify/ISMS1001114",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G027 seluruh berkas (grep akta|notaris|didirikan): nihil untuk PT ini; G027__p2_ojk_daftar_2020.txt baris 1011-1016 hanya baris pendaftaran OJK (Mopinjam, S-604/NB.213/2019, 30 Oktober 2019)"
+    ],
+    "modal_disetor_aktual": [
+     "G027 seluruh berkas (grep modal disetor|ditempatkan): nihil; tidak ada LK"
+    ],
+    "pemegang_saham": [
+     "G027 seluruh berkas (grep saham|pemegang): nihil untuk PT ini"
+    ],
+    "laporan_keuangan": [
+     "G027 tidak punya berkas LK (berkas_lk_belum_dikutip kosong)"
+    ],
+    "tahun_berdiri": [
+     "G027__p2_newall_riwayat.txt (tidak memuat tanggal berdiri), G027__p2_ojk_daftar_2020.txt (hanya tanggal surat OJK 30 Oktober 2019), G027__p2_cbqa_iso.txt (tidak memuat tahun berdiri)"
+    ],
+    "direksi_komisaris": [
+     "G027 seluruh berkas (grep direktur|komisaris): nihil untuk PT ini"
+    ],
+    "rencana_sdm": [
+     "G027 seluruh berkas (grep karyawan): nihil"
+    ],
+    "tkb90": [
+     "G027__live_01.txt (domain parkir, tidak ada TKB90)"
+    ],
+    "keanggotaan_asosiasi": [
+     "G027 seluruh berkas (grep AFPI|AFSI|asosiasi): nihil untuk PT ini"
+    ],
+    "kinerja_penyaluran": [
+     "G027 seluruh berkas (grep penyaluran|pinjaman): nihil angka penyaluran"
+    ]
+   },
+   "catatan": "Entitas gagal (G). Halaman live mopinjam.id sudah parkir domain. Alamat dan sertifikasi diambil dari berkas validasi CBQA Global yang sudah tersimpan (txt dan PDF). Status sertifikat 'Not Active' ditulis apa adanya di isi. G027__p2_infobelpro.txt: halaman direktori Infobel umum, tidak memuat PT ini; tidak dipakai untuk alamat"
+  },
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S079__p2_lk.txt baris 68, S079__p2_struktur.txt baris 76, S079__p2_biaya.txt baris 69, S079__p2_cara_pinjam.txt baris 52, S079_pt_finansial_integrasi_teknologi.txt baris 111 (semua kalimat kewajiban pelaporan kredit ke OJK dan/atau Asosiasi Fintech Pendanaan Bersama Indonesia, bukan pernyataan keanggotaan), S079__p2_lk2025_pdf_ocr.txt (grep AFPI|asosiasi|anggota: hanya istilah PSAK tentang entitas asosiasi dan 'Keanggotaan dan langganan' sebagai nama beban), S079 seluruh berkas (grep 'Anggota dari|terdaftar di'): nihil"
+    ]
+   },
+   "catatan": "Isian lain sudah ada dan tidak ditulis ulang. Kalimat pelaporan ke asosiasi tidak dipakai sebagai bukti keanggotaan."
+  },
+  {
+   "kode": "G024",
+   "nama_pt": "PT Teknologi Finansial Asia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Gerald Hutagalung menjabat Chief Executive Director dan Dr. H. Taridi Kasbi Ridho, S.E, MBA menjabat Director, menurut halaman tim domain tfa.co.id (arsip Wayback 17 Januari 2020). Halaman itu tidak menyebut nama PT; keterkaitan dengan PiNBee didasarkan domain yang sama di daftar OJK.",
+     "kutipan": "Gerald Hutagalung Chief Executive Director ... Dr. H. Taridi Kasbi Ridho, S.E, MBA Director",
+     "berkas": "G024__p2_wb_20200117_r3_team_2020.txt",
+     "url": "https://web.archive.org/web/20200117073958/http://tfa.co.id:80/team/",
+     "jenis_sumber": "arsip_wayback"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "G024 seluruh berkas (grep akta|notaris|didirikan|berdiri): nihil untuk PT ini"
+    ],
+    "modal_disetor_aktual": [
+     "G024 seluruh berkas (grep modal|disetor): nihil"
+    ],
+    "pemegang_saham": [
+     "G024 seluruh berkas (grep saham|pemegang): nihil"
+    ],
+    "laporan_keuangan": [
+     "G024 tidak punya berkas LK (berkas_lk_belum_dikutip kosong)"
+    ],
+    "tahun_berdiri": [
+     "G024__about_us_html.txt (arsip 2011, profil PT Teleforindo Asia, ditolak), G024__p2_direktori_newall.txt (tidak memuat tanggal berdiri), G024__p2_wb_20200117_r3_team_2020.txt (tidak memuat tahun berdiri perusahaan)"
+    ],
+    "alamat_kantor": [
+     "G024 seluruh berkas (grep alamat|Jakarta|kantor): tidak ada alamat PT; G024__p2_direktori_newall.txt hanya nama dan jenis usaha"
+    ],
+    "rencana_sdm": [
+     "G024 seluruh berkas (grep karyawan|pegawai): nihil"
+    ],
+    "tkb90": [
+     "G024 seluruh berkas (grep TKB|tingkat keberhasilan): nihil"
+    ],
+    "keanggotaan_asosiasi": [
+     "G024 seluruh berkas (grep AFPI|AFSI|asosiasi): nihil"
+    ],
+    "sertifikasi": [
+     "G024 seluruh berkas (grep sertifikasi|ISO): nihil"
+    ],
+    "kinerja_penyaluran": [
+     "G024 seluruh berkas (grep penyaluran|pinjaman): nihil"
+    ]
+   },
+   "catatan": "Entitas gagal. Berkas G024__about_us_html.txt (arsip 2011) ditolak karena profil PT Teleforindo Asia. Halaman tim arsip 2020 dipakai untuk direksi dengan catatan: halaman tidak menyebut nama PT atau aplikasi, dan domain tfa.co.id dipakai PiNBee menurut daftar OJK di G024__p2_direktori_newall.txt. Penguji perlu memastikan keterkaitannya."
+  },
+  {
+   "kode": "S060",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S060__live_pdf_01.txt (RIPLAY, grep akta|notaris|AHU|pendirian: tidak ada akta PT), S060__live_01.txt baris 307 ('PT Adiwisista Finansial Teknologi resmi berdiri di Jakarta', tanpa nomor atau tanggal akta), S060 seluruh berkas (grep akta|notaris|AHU): nihil untuk akta PT"
+    ],
+    "modal_disetor_aktual": [
+     "S060 seluruh berkas (grep modal disetor|modal dasar|ditempatkan|disetor): nihil; S060__live_02.txt (laporan posisi keuangan 2025 tanpa rincian modal disetor, sudah tercatat)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S060__live_01.txt baris 353 ('Anggota dari:' diikuti logo tanpa nama asosiasi) dan baris 'Sertifikasi:' tanpa isi, grep AFPI|AFTECH|asosiasi: tidak ada nama asosiasi; tidak dikutip karena logo saja tidak cukup"
+    ],
+    "kinerja_penyaluran": [
+     "S060__live_01.txt baris 153-200 (blok 'Nilai Pendanaan Tersalurkan' dan 'Jumlah Pemberi/Penerima Dana' berisi 'Rp -' dan '-' tanpa angka), S060__live_02.txt sampai live_11.txt (blok Informasi Statistik kosong atau sama, tidak ada angka)"
+    ]
+   },
+   "catatan": "Sumber yang memuat nilai penyaluran pada halaman sudah kosong (tampil Rp - dan -), jadi tidak ada angka yang bisa dikutip. Isian tahun_berdiri dan lainnya sudah ada dan tidak ditulis ulang."
+  },
+  {
+   "kode": "X016",
+   "nama_pt": "PT Digital Synergy Technology",
+   "fakta": {
+    "alamat_kantor": {
+     "isi": "Kedudukan PT Digital Synergy Technology di Jakarta Barat, menurut direktori sini.id. Direktori hanya memberi tingkat kota, bukan alamat gedung.",
+     "kutipan": "Jakarta Barat location precision: city centroid Jakarta Barat — not a building location",
+     "berkas": "X016__p2_sini.txt",
+     "url": "https://sini.id/en/company/pt-digital-synergy-technology-4acvu8",
+     "jenis_sumber": "direktori_pihak_ketiga"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "X016 seluruh berkas (grep akta|notaris|didirikan): nihil; X016__p2_preqin.txt hanya 'Established 2017' tanpa akta"
+    ],
+    "modal_disetor_aktual": [
+     "X016 seluruh berkas (grep modal disetor|disetor): nihil"
+    ],
+    "pemegang_saham": [
+     "X016 seluruh berkas (grep saham|pemegang): nihil untuk PT ini; X016__p2_preqin.txt memuat daftar investor, bukan pemegang saham"
+    ],
+    "laporan_keuangan": [
+     "X016 tidak punya berkas LK (berkas_lk_belum_dikutip kosong)"
+    ],
+    "direksi_komisaris": [
+     "X016 seluruh berkas (grep direktur|komisaris|CEO|founder): nihil untuk PT ini"
+    ],
+    "rencana_sdm": [
+     "X016__p2_preqin.txt (blok 'employee data' tanpa angka yang dapat dikutip)"
+    ],
+    "tkb90": [
+     "X016 seluruh berkas (grep TKB): nihil"
+    ],
+    "keanggotaan_asosiasi": [
+     "X016 seluruh berkas (grep AFPI|AFSI|asosiasi): nihil"
+    ],
+    "sertifikasi": [
+     "X016 seluruh berkas (grep sertifikasi|ISO): nihil"
+    ],
+    "kinerja_penyaluran": [
+     "X016__p2_preqin.txt (ringkasan 'completed a total of 3 deals' dan dana tidak berbentuk angka penyaluran), X016__p2_newall_ojk.txt (hanya data pendaftaran OJK S-59/NB.213/2018)"
+    ]
+   },
+   "catatan": "Entitas keluar tambahan (X). Alamat hanya tingkat kota dari direktori pihak ketiga, tidak dianggap alamat gedung. Domain di sini (pyxis.world) tidak sama dengan situs produk Rupiahplus; tidak dipakai. Halaman Preqin menyebut Rupiahplus didirikan 2017 di Jakarta, tetapi tidak dikutip karena bukan isian yang dibutuhkan. X016__p2_infobelpro.txt: halaman direktori umum, tidak memuat PT ini; tidak dipakai"
+  }
+ ]
+}

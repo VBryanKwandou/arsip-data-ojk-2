@@ -1,0 +1,462 @@
+{
+ "putaran": "P9_8",
+ "entitas": [
+  {
+   "kode": "S025",
+   "nama_pt": "PT Ammana Fintek Syariah",
+   "aplikasi": "Ammana",
+   "situs": "https://ammana.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90",
+    "kinerja_penyaluran",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "tkb90": [
+     "S025__blog_post_gambaran_berapa_estimasi_biaya_berangkat.txt",
+     "S025__live_01.txt"
+    ],
+    "pemegang_saham": [
+     "S025__privacy_policy.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 6
+  },
+  {
+   "kode": "S015",
+   "nama_pt": "PT KrediFazz Digital Indonesia",
+   "aplikasi": "KrediFazz",
+   "situs": "www.kredifazz.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "kepatuhan_regulasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "keanggotaan_asosiasi": [
+     "S015__live_01.txt",
+     "S015__live_02.txt",
+     "S015__live_03.txt",
+     "S015__live_04.txt",
+     "S015__live_05.txt",
+     "S015__live_06.txt"
+    ],
+    "pemegang_saham": [
+     "S015__live_04.txt",
+     "S015__live_07.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 19
+  },
+  {
+   "kode": "S012",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "aplikasi": "RupiahCepat",
+   "situs": "https://www.rupiahcepat.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "kinerja_penyaluran",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kontak_pengaduan",
+    "layanan",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S012__about.txt",
+     "S012__p2_live_about_ulang.txt"
+    ],
+    "tkb90": [
+     "S012__about_index_html.txt",
+     "S012__en_privacy_index_html.txt",
+     "S012__faq.txt",
+     "S012__p2_wb2024_about.txt",
+     "S012__privacy.txt",
+     "S012__riplay_index_html.txt"
+    ]
+   },
+   "jejak_url_lama": [
+    "arsip.py ambil S012 20260715221833 https://rupiahcepat.co.id/pdf/ppp2023-2025.pdf (tersimpan S012__p2_wb_20260715_ppp2025.txt, isinya rekap pengaduan, bukan lap",
+    "ambil.py S012 https://www.rupiahcepat.co.id/tkb90 (hasil lihat unduhan tkb90_live)"
+   ],
+   "jumlah_berkas_sumber": 18
+  },
+  {
+   "kode": "S056",
+   "nama_pt": "PT Tri Digi Fin",
+   "aplikasi": "KreditPro",
+   "situs": "www.kreditpro.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "izin_usaha",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "modal_disetor_aktual": [
+     "S056__manual_profil_perusahaan_akta_pendirian_susunan_42_2.txt",
+     "S056__p2_wb_20230528_profil.txt"
+    ],
+    "tahun_berdiri": [
+     "S056__p2_dbs.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 12
+  },
+  {
+   "kode": "S068",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "aplikasi": "DUMI",
+   "situs": "minjem.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "rencana_sdm_lengkap",
+    "saluran",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "keanggotaan_asosiasi": [
+     "S068__id_kebijakan_privasi.txt"
+    ],
+    "pemegang_saham": [
+     "S068__p2_wb_20230608_tentang_wb.txt",
+     "S068__tentang.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 8
+  },
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "aplikasi": "Komunal",
+   "situs": "www.komunal.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt"
+    ],
+    "tkb90": [
+     "S088__daftar_borrower.txt",
+     "S088__daftar_lender.txt",
+     "S088__live_01.txt",
+     "S088__live_02.txt",
+     "S088__live_03.txt",
+     "S088__live_04.txt"
+    ],
+    "kinerja_penyaluran": [
+     "S088__live_01.txt",
+     "S088__live_02.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 32
+  },
+  {
+   "kode": "S076",
+   "nama_pt": "PT Aktivaku Investama Teknologi",
+   "aplikasi": "Aktivaku",
+   "situs": "aktivaku.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "modal_disetor_aktual",
+    "pendapatan",
+    "pendapatan_lengkap",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tenor_dan_plafon_lengkap",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "akta_pendirian": [
+     "S076__live_01.txt"
+    ],
+    "pemegang_saham": [
+     "S076__live_03.txt",
+     "S076__live_07.txt",
+     "S076__r3_dok_lk_2_ocr.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 22
+  },
+  {
+   "kode": "S024",
+   "nama_pt": "PT Harapan Fintech Indonesia",
+   "aplikasi": "KLIK KAMI",
+   "situs": "www.klikkami.co.id",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "keanggotaan_asosiasi",
+    "mitra_kerja_sama"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "pendapatan_info",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "tkb90",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {},
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 20
+  },
+  {
+   "kode": "S031",
+   "nama_pt": "PT Plus Ultra Abadi",
+   "aplikasi": "UATAS",
+   "situs": "www.uatas.id",
+   "isian_belum_ada": [
+    "tkb90"
+   ],
+   "isian_sudah_ada": [
+    "akta_pendirian",
+    "alamat_kantor",
+    "asuransi_info",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon_lengkap",
+    "wilayah"
+   ],
+   "petunjuk_di_disk": {
+    "tkb90": [
+     "S031__live_05.txt",
+     "S031__p2_beranda.txt",
+     "S031__webofficial_layanan_pengaduan.txt",
+     "S031__webofficial_privasi.txt",
+     "S031__webofficial_syarat_ketentuan.txt"
+    ]
+   },
+   "jejak_url_lama": [],
+   "jumlah_berkas_sumber": 19
+  }
+ ]
+}

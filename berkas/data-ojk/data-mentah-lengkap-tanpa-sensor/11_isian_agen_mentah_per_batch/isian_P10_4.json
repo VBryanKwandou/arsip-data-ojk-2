@@ -1,0 +1,370 @@
+{
+ "batch": "P10_4",
+ "entitas": [
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S088__daftar_borrower.txt dan S088__daftar_lender.txt (formulir pendaftaran, label 'Nomor Akta' tanpa isi)",
+     "S088__live_01.txt (hanya kalimat 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor atau tanggal akta)",
+     "S088__live_pdf_01_ocr.txt sampai S088__live_pdf_07_ocr.txt: grep akta|notaris|AHU|Menteri Hukum nihil"
+    ],
+    "tahun_berdiri": [
+     "S088__daftar_borrower.txt baris 67 'Tanggal Berdiri' (label formulir kosong)",
+     "S088__live_01.txt baris 70 'Total Akumulasi Pinjaman Sejak Berdiri' bernilai '—' (tanpa tahun)",
+     "S088__p2_wb_20181005_profil_2018.txt (tidak ada tahun berdiri)",
+     "grep berdiri|didirikan pada S088: hanya 'Berdiri sebagai perusahaan' tanpa tanggal; 'sejak tahun 2021' di live_01 baris 108 menyangkut kerja sama Nusumma Jatim, bukan tahun berdiri"
+    ],
+    "tkb90": [
+     "S088__live_02.txt baris 332-346: nilai TKB90 'TKB90 — Per Des 2026' bernilai '—' (belum tampil)",
+     "S088__live_01.txt baris 11 dan S088__live_04.txt: label TKB90 tanpa angka"
+    ],
+    "keanggotaan_asosiasi": [
+     "S088__live_01.txt baris 173 'ANGGOTA TERDAFTAR DARI:' diikuti logo tanpa nama asosiasi dalam teks",
+     "grep AFPI|AFSI|asosiasi pada seluruh berkas S088: nihil"
+    ],
+    "kinerja_penyaluran": [
+     "S088__live_02.txt baris 322 'Total Penyaluran Dana' bernilai '—'",
+     "S088__live_01.txt baris 66 hanya kalimat 'Kinerja penyaluran dana ... dimuat dari sistem' tanpa angka"
+    ]
+   },
+   "catatan": "Lima isian belum ada tetap kosong: seluruh berkas disk (formulir, beranda, halaman TKB90, laporan keuangan OCR 2019-2025) tidak memuat angka atau tanggal yang bisa dikutip. Angka OCR modal pada LK 2025 tidak dipakai karena modal bukan isian kosong untuk entitas ini. Web tidak dibuka pada putaran ini."
+  },
+  {
+   "kode": "A002",
+   "nama_pt": "PT Pendanaan Teknologi Nusa",
+   "fakta": {
+    "laporan_keuangan": {
+     "isi": "Laporan keuangan tahun buku 2025 (dengan pembanding 2024) PT Pendanaan Teknologi Nusa: pendapatan Rp58.634.397.900; laba tahun berjalan Rp2.983.470.781; jumlah liabilitas dan ekuitas (total aset) Rp61.732.627.877 per 31 Desember 2025.",
+     "kutipan": "YANG BERAKHIR PADA 31 DESEMBER 2025 DAN 2024 ... PENDAPATAN 58.634.397.900 ... LABA TAHUN BERJALAN 2.983.470.781 ... Jumlah Liabilitas dan Ekuitas 61.732.627.877",
+     "berkas": "A002__p2_laporan_tahunan_2025.txt",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "modal_disetor_aktual": {
+     "isi": "Modal dasar, ditempatkan dan disetor penuh sebesar Rp15.000.000.000 (nilai nominal Rp10.000 per lembar saham) pada 31 Desember 2025, dengan angka pembanding 31 Desember 2024 yang sama.",
+     "kutipan": "Modal dasar, ditempatkan dan ... Rp 10.000,- per lembar saham 15.000.000.000",
+     "berkas": "A002__p2_laporan_tahunan_2025.txt",
+     "url": "https://www.pendanaan.com/static/media/laporan_tahunan_2025.9a1ba32999dbcce1d8ed.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "rencana_sdm",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "A002__p2_laporan_tahunan_2023.txt, _2024.txt, _2025.txt: grep notaris|akta|AHU|didirik|pendirian|Menteri Hukum nihil",
+     "A002__p2_tentang_kami.txt dan A002__p2_wb_20260101_privasi.txt: tidak memuat akta (catatan putaran lalu)"
+    ],
+    "rencana_sdm": [
+     "A002__p2_laporan_tahunan_2023.txt, _2024.txt, _2025.txt: grep karyawan|pegawai|employees nihil",
+     "A002__p2_tentang_kami.txt: tidak ada jumlah karyawan (catatan putaran lalu)"
+    ],
+    "keanggotaan_asosiasi": [
+     "A002__p2_laporan_tahunan_2023.txt, _2024.txt, _2025.txt: grep AFPI|AFSI|asosiasi nihil",
+     "A002__p2_tentang_kami.txt: judul 'Menjadi Anggota' hanya berisi logo gambar tanpa nama AFPI dalam teks (catatan putaran lalu)"
+    ]
+   },
+   "catatan": "Laporan tahunan 2023-2025 berupa teks PDF asli (bukan OCR). Angka 2025 diambil dari kolom 2025 pada laporan auditor 2025 dan konsisten: liabilitas 11.722.628.887 + ekuitas 50.009.998.990 = 61.732.627.877. Laporan tahunan tidak memuat catatan akta atau jumlah karyawan."
+  },
+  {
+   "kode": "X037",
+   "nama_pt": "PT Semangat Gotong Royong",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "Layanan pinjol Dhanapala (PT Semangat Gotong Royong, menurut Katadata) didirikan pada Mei 2019 dan mendapat izin OJK pada Agustus 2019.",
+     "kutipan": "Startup fintech lending itu didirikan pada Mei 2019, dan mendapatkan izin dari OJK pada Agustus 2019.",
+     "berkas": "X037__p2_media_katadata_tutup.txt",
+     "url": "https://katadata.co.id/digital/fintech/669f55f09b5fd/pinjol-dhanapala-yang-terafiliasi-tokopedia-tutup",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "X037__p2_media_bisnis_likuidasi.txt baris 36: 'akta notaris' hanya untuk keputusan likuidasi 4 Agustus 2024, bukan akta pendirian (tidak dikutip)",
+     "X037__p2_putusan_ma.txt, X037__kebijakan_privasi.txt, X037__syarat_dan_ketentuan.txt: tidak memuat akta pendirian"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal|disetor pada X037 media: hanya 'Modal Toko' dan 'Modal Kreditplus' (bukan modal PT)",
+     "X037_pt_semangat_gotong_royong.txt: hanya pemberitahuan domain, tidak ada modal"
+    ],
+    "pemegang_saham": [
+     "X037__p2_media_bisnis_likuidasi.txt baris 36 dan 44: 'pemegang saham' tanpa nama atau persentase",
+     "X037__p2_media_katadata_tutup.txt baris 127: 'grup pemegang saham' tanpa nama atau persentase"
+    ],
+    "laporan_keuangan": [
+     "berkas_lk_belum_dikutip kosong: tidak ada laporan keuangan tersimpan untuk X037"
+    ],
+    "direksi_komisaris": [
+     "X037__kebijakan_privasi.txt: tidak ada nama direksi (catatan putaran lalu)",
+     "grep direktur|komisaris pada X037 media dan OJK: nihil"
+    ],
+    "rencana_sdm": [
+     "X037__p2_ojk_pengembalian_2024.txt baris 1397: 'pegawai Jembatan Emas dan Dhanapala' tanpa jumlah karyawan"
+    ],
+    "tkb90": [
+     "grep TKB90 pada X037: nihil (catatan putaran lalu juga nihil)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI|asosiasi pada X037: nihil"
+    ],
+    "sertifikasi": [
+     "X037__kebijakan_privasi.txt: tidak ada sertifikat (catatan putaran lalu)"
+    ],
+    "kinerja_penyaluran": [
+     "X037__kebijakan_privasi.txt: tidak ada angka penyaluran (catatan putaran lalu)"
+    ]
+   },
+   "catatan": "Entitas keluar (izin dicabut OJK, Juli 2024). Kalimat tahun berdiri berasal dari Katadata yang menyebut Dhanapala, nama layanan PT Semangat Gotong Royong, dan dicatat sebagai jenis sumber media. Halaman judi online di berkas X037 tidak dipakai."
+  },
+  {
+   "kode": "S011",
+   "nama_pt": "PT Gradana Teknoruci Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "rencana_sdm",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S011__p2_tentang_kami.txt baris 253 dan S011__p2_board_of_management.txt baris 151: 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor atau tanggal akta (tidak memenuhi)",
+     "grep akta|notaris|AHU pada seluruh berkas S011: nihil"
+    ],
+    "modal_disetor_aktual": [
+     "S011__p2_lk_publikasi_2024.txt dan S011__p2_lk_publikasi_2025.txt: ringkasan posisi keuangan tanpa modal ditempatkan dan disetor",
+     "grep modal disetor|ditempatkan pada S011: nihil"
+    ],
+    "tahun_berdiri": [
+     "S011__p2_tentang_kami.txt baris 257: 'Hak Cipta © 2017-2026' (tahun hak cipta, bukan tanggal berdiri, tidak dikutip)",
+     "S011__p2_board_of_management.txt baris 84 'Sejak perusahaan berdiri' tanpa tanggal",
+     "S011__p2_tentang_kami.txt baris 253 'didirikan berdasarkan Hukum Republik Indonesia' tanpa tanggal atau tahun"
+    ],
+    "rencana_sdm": [
+     "grep karyawan|pegawai pada S011: hanya klausul 'Direktur, Pegawai, Karyawan' (S011__live_01.txt baris 264) tanpa jumlah"
+    ],
+    "sertifikasi": [
+     "grep sertifikat|ISO|ISMS pada S011: nihil. 'Terdaftar dan Berizin di OJK' (tentang_kami baris 240) adalah izin OJK, bukan sertifikasi"
+    ]
+   },
+   "catatan": "Entitas sukses. Dua laporan keuangan publikasi (2024 dan 2025) hanya ringkasan tanpa akta, modal, atau jumlah karyawan. Angka LK 2025 tidak dikutip karena bukan isian kosong entitas ini. Web tidak dibuka pada putaran ini."
+  },
+  {
+   "kode": "X020",
+   "nama_pt": "PT Global Kapital Tech",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "alamat_kantor",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris|didirik|berdiri pada X020 (manual putusan, OJK 22 Jan 2021, arsip beranda 2020): nihil untuk PT ini"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan pada X020: nihil"
+    ],
+    "pemegang_saham": [
+     "grep pemegang saham pada X020: nihil"
+    ],
+    "laporan_keuangan": [
+     "X020__manual_pt_global_kapital_tech_putusan_pailit_pk_19.txt: pencarian MA untuk 'Global Kapital Tech' tanpa hasil (kata kunci tidak ditemukan)",
+     "berkas_lk_belum_dikutip hanya berisi halaman pencarian putusan itu; tidak ada laporan keuangan"
+    ],
+    "tahun_berdiri": [
+     "grep didirik|berdiri pada X020: nihil untuk PT ini"
+    ],
+    "direksi_komisaris": [
+     "grep direktur|komisaris pada X020: nihil untuk PT ini"
+    ],
+    "alamat_kantor": [
+     "grep alamat pada X020__p2_ojk_22jan2021.txt: hanya daftar alamat kantor bank, tanpa PT ini"
+    ],
+    "rencana_sdm": [
+     "grep karyawan|pegawai pada X020: hanya Kode Etik Pegawai OJK (bukan PT ini)"
+    ],
+    "tkb90": [
+     "X020__category_investasi_reksa_dana.txt dan X020__5_kesalahan_umum_dalam_mengajukan_pinjaman_dana.txt: kandidat kata kunci salah sasaran (artikel finsy), tidak dikutip"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI pada X020: nihil"
+    ],
+    "sertifikasi": [
+     "grep sertifikat|ISO pada X020: nihil untuk PT ini"
+    ],
+    "kinerja_penyaluran": [
+     "grep penyaluran pada X020: nihil untuk PT ini"
+    ]
+   },
+   "catatan": "Entitas keluar. Satu-satunya fakta terkait PT ini di berkas: OJK (22 Januari 2021) mencatat 'PT Global Kapital Tech' sebagai penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu bukan isian belum ada, jadi tidak dikutip. Halaman finsy.co.id adalah milik pihak lain dan tidak dipakai."
+  },
+  {
+   "kode": "G029",
+   "nama_pt": "PT Investdana Fintek Nusantara",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris pada G029 (alamat_perusahaan, bareksa, detik, kontan, newall, jobindo): nihil untuk PT ini"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan pada G029: nihil"
+    ],
+    "pemegang_saham": [
+     "grep pemegang saham pada G029: nihil"
+    ],
+    "laporan_keuangan": [
+     "berkas_lk_belum_dikutip kosong; tidak ada laporan keuangan tersimpan untuk G029"
+    ],
+    "direksi_komisaris": [
+     "grep direktur|komisaris pada G029: nihil untuk PT ini"
+    ],
+    "rencana_sdm": [
+     "G029__p2_jobindo.txt baris 20 'Jumlah karyawan Kecil (0–49 Pegawai)': kategori rentang dari direktori pihak ketiga tanpa tanggal posisi, tidak dikutip"
+    ],
+    "tkb90": [
+     "grep TKB90 pada G029: nihil"
+    ],
+    "sertifikasi": [
+     "grep sertifikat|ISO pada G029: nihil"
+    ],
+    "kinerja_penyaluran": [
+     "grep penyaluran pada G029: nihil untuk PT ini"
+    ]
+   },
+   "catatan": "Entitas gagal. Sumber di disk hanya direktori dan berita pihak ketiga, tanpa laporan keuangan atau akta. Web tidak dibuka pada putaran ini."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "tahun_berdiri",
+    "tkb90"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris|AHU pada S064 (p2_about_tab, live_03, manual laporan posisi keuangan 2023-2025): nihil"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan pada S064: nihil",
+     "S064__p2_lk_2025.txt: ringkasan posisi keuangan 31 Desember 2025 tanpa baris modal"
+    ],
+    "pemegang_saham": [
+     "S064__p2_about_tab.txt baris 42 dan S064__live_03.txt baris 42: hanya judul 'Informasi Pemegang Saham' tanpa nama atau persentase"
+    ],
+    "tahun_berdiri": [
+     "S064__p2_about_tab.txt: 'Sejak melakukan kegiatan usaha' tanpa tahun",
+     "S064__manual_laporan_posisi_keuangan_2023_2024_2025_s_44_2.txt baris 114 'pioneer member AdaKami sejak 2019' adalah bio seorang pengurus, bukan tahun berdiri PT (tidak dikutip)"
+    ],
+    "tkb90": [
+     "grep TKB pada seluruh berkas S064: nihil"
+    ]
+   },
+   "catatan": "Entitas sukses. Laporan keuangan 2023-2025 tersedia dalam jutaan dan tidak memuat isian yang kosong ini. Web tidak dibuka pada putaran ini."
+  },
+  {
+   "kode": "X027",
+   "nama_pt": "PT Minitech Finance Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "direksi_komisaris",
+    "rencana_sdm",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "kinerja_penyaluran"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep akta|notaris|didirik|berdiri pada X027 (aboutus, borrow, OJK 14 Okt 2020, arsip beranda 2020): nihil untuk PT ini"
+    ],
+    "modal_disetor_aktual": [
+     "grep modal disetor|ditempatkan pada X027: nihil. 'Pendanaan Modal' pada aboutus_html.txt adalah nama layanan, bukan modal PT"
+    ],
+    "pemegang_saham": [
+     "grep pemegang saham pada X027: nihil"
+    ],
+    "laporan_keuangan": [
+     "berkas_lk_belum_dikutip kosong; tidak ada laporan keuangan tersimpan untuk X027"
+    ],
+    "tahun_berdiri": [
+     "grep didirik|berdiri pada X027: nihil untuk PT ini"
+    ],
+    "direksi_komisaris": [
+     "grep direktur|komisaris pada X027: nihil untuk PT ini"
+    ],
+    "rencana_sdm": [
+     "grep karyawan|pegawai pada X027: hanya 'Kode Etik Pegawai' OJK (X027__p2_ojk_14okt2020.txt baris 21), bukan jumlah"
+    ],
+    "tkb90": [
+     "X027__p2_wb_20200812_home.txt baris 11 'TKB90:' tanpa angka (kosong)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI|AFSI pada X027: nihil"
+    ],
+    "sertifikasi": [
+     "grep sertifikat|ISO pada X027: nihil"
+    ],
+    "kinerja_penyaluran": [
+     "grep penyaluran pada X027: nihil"
+    ]
+   },
+   "catatan": "Entitas keluar. OJK (14 Oktober 2020) mencatat PT Minitech Finance Indonesia sebagai salah satu penyelenggara yang Surat Tanda Bukti Terdaftarnya dibatalkan. Itu status, bukan isian belum ada, jadi tidak dikutip. Berkas putusan MA kosong dari hasil."
+  }
+ ]
+}

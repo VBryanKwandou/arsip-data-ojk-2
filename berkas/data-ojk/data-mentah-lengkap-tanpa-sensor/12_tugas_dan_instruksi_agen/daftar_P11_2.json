@@ -1,0 +1,82 @@
+{
+ "putaran": "P11_2",
+ "entitas": [
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "aplikasi": "UKU",
+   "situs": "ukuindo.com",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "tahun_berdiri",
+    "tkb90",
+    "wilayah"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "biaya",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "laporan_keuangan",
+    "layanan",
+    "mitra_kerja_sama",
+    "modal_disetor_aktual",
+    "pemegang_saham",
+    "pendapatan",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "saluran",
+    "segmen",
+    "sertifikasi",
+    "tenor_dan_plafon"
+   ],
+   "jejak_url_lama": []
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "aplikasi": "Dompet Kilat",
+   "situs": "https://dompetkilat.co.id/",
+   "isian_belum_ada": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tkb90",
+    "keanggotaan_asosiasi"
+   ],
+   "isian_sudah_ada": [
+    "alamat_kantor",
+    "calon_pelanggan_awal",
+    "deskripsi_singkat",
+    "direksi_komisaris",
+    "jenis_pendanaan",
+    "kinerja_penyaluran",
+    "kontak_pengaduan",
+    "layanan",
+    "mitra_kerja_sama",
+    "produk",
+    "rencana_data",
+    "rencana_gagal_bayar",
+    "rencana_sdm",
+    "segmen",
+    "sertifikasi",
+    "tahun_berdiri",
+    "tenor_dan_plafon",
+    "wilayah"
+   ],
+   "jejak_url_lama": [
+    "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, tersimpan S078__p2_laporan_keuangan.txt); arsip.py daftar dompetkilat.co.id \"laporan|keuangan|financial|audit|\\.pdf\" (hasil: 0 tangkapan, ar",
+    "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, tersimpan S078__p2_laporan_keuangan.txt; tidak dipakai)",
+    "https://dompetkilat.co.id/laporan-keuangan (Page Not Found, S078__p2_laporan_keuangan.txt dan S078__manual_laporan_keuangan_publikasi_pt_indo_fin_t_25.txt)",
+    "https://dompetkilat.co.id/laporan-keuangan (Page Not Found)"
+   ]
+  }
+ ]
+}

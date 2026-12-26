@@ -1,0 +1,29 @@
+{
+ "batch": "P11_4",
+ "entitas": [
+  {
+   "kode": "A001",
+   "nama_pt": "PT Lunaria Annua Teknologi",
+   "fakta": {},
+   "masih_kosong": ["akta_pendirian", "keanggotaan_asosiasi", "sertifikasi"],
+   "penelusuran": {
+    "akta_pendirian": [
+     "A001__p2_profil_pemegang_saham_p11.txt (https://koinp2p.com/tentang-kami/profil-pemegang-saham/, dibuka 2026-12-26): hanya memuat akta Pernyataan Keputusan Pemegang Saham di Luar Rapat Nomor 03 tanggal 19 Desember 2023 dan pengesahan AHU-0258027.AH.01.11.TAHUN 2023; itu bukan akta pendirian PT, tidak dikutip",
+     "A001__p2_wb_20241010_lk_2023.txt dan mentah/A001/A001__p2_wb_20241010_lk_2023.pdf (10 halaman): tidak ada catatan Umum, akta pendirian, atau notaris",
+     "A001__p2_tentang_kami_p11.txt (https://koinp2p.com/tentang-kami/, dibuka 2026-12-26): tidak memuat akta atau nomor AHU pendirian",
+     "periksa.py grep A001 \"Akta|Notaris|AHU|Menteri Hukum|pendirian\": hanya kalimat generik 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa nomor akta, tanggal, atau notaris"
+    ],
+    "keanggotaan_asosiasi": [
+     "A001__p2_r3_faq_koinp2p.txt dan A001__p2_tentang_koinp2p_p11.txt: label 'Anggota dari' hanya diikuti logo (img class=afpi), tanpa nama asosiasi dalam teks; logo saja tidak dikutip",
+     "A001__p2_tentang_koinp2p_p11.txt baris 142 dan A001__p2_r3_faq_koinp2p.txt baris 140: AFPI disebut sebagai pendiri Fintech Data Center untuk pelaporan data kredit, bukan keanggotaan PT A001; tidak dikutip",
+     "https://koinp2p.com/tentang-koinp2p/ (dibuka 2026-12-26) dan https://koinp2p.com/ (beranda_p11): tidak ada teks keanggotaan AFPI atau AFSI"
+    ],
+    "sertifikasi": [
+     "periksa.py grep A001 \"ISO|27001|sertifikat|Sertifikasi\": tidak ada ISO 27001 atau sertifikasi perusahaan; yang muncul hanya 'penyelenggara sertifikasi elektronik' (generik) dan 'Lembaga Sertifikasi Profesi (LSP) Terdaftar di OJK' (daftar OJK, bukan sertifikat milik A001)",
+     "https://koinp2p.com/ (A001__p2_beranda_p11.txt), https://koinp2p.com/tentang-kami/, https://koinp2p.com/tentang-koinp2p/, dan https://koinp2p.com/tentang-kami/profil-pemegang-saham/ (dibuka 2026-12-26): tidak ada ISO 27001 atau sertifikasi lain"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang memenuhi aturan kutipan. Ketiga isian tetap kosong dengan jejak. Halaman live yang dibuka dan disimpan: beranda (A001__p2_beranda_p11.txt), Tentang Kami (A001__p2_tentang_kami_p11.txt), Profil Pemegang Saham (A001__p2_profil_pemegang_saham_p11.txt), dan Tentang KoinP2P (A001__p2_tentang_koinp2p_p11.txt). Isian sudah_ada tidak ditulis ulang. Laporan keuangan 2024 (A001__p2_p8_lk_des2024.txt, 39 baris) tidak diurai untuk isian ini."
+   }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "batch": "P9_6",
+ "entitas": [
+  {
+   "kode": "S004",
+   "nama_pt": "PT Duha Madani Syariah",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Chairul Aslam disebut sebagai Komisaris Duha Syariah (pernyataan tertulis dalam berita Republika, tanggal berita tertulis 'Jumat (10/7)', tahun tidak tertulis di teks).",
+     "kutipan": "kata Chairul Aslam selaku Komisaris Duha Syariah melalui keterangan tertulis",
+     "berkas": "S004__p2_uji_e999fd67.txt",
+     "url": "https://ekonomi.republika.co.id/berita/qda9ot383/duha-syariah-tawarkan-pembiayaan-online-bebas-riba",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S004__p2_wb_20181220_tentang_kami_2018.txt (hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia', tanpa nomor/tanggal akta)",
+     "https://www.duhasyariah.com/ (DNS_PROBE_FINISHED_NXDOMAIN, situs mati)"
+    ],
+    "pemegang_saham": [
+     "S004__p2_uji_e999fd67.txt (tidak ada daftar pemegang saham)",
+     "https://www.duhasyariah.com/ (situs mati)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada LK di disk untuk S004",
+     "https://www.duhasyariah.com/ (situs mati)"
+    ],
+    "laporan_keuangan": [
+     "tidak ada berkas laporan keuangan S004 di sumber_halaman",
+     "https://www.duhasyariah.com/ (situs mati)"
+    ],
+    "tahun_berdiri": [
+     "dataset_90_30 entitas S004 hanya memuat label formulir 'Tahun Berdiri' tanpa nilai",
+     "S004__p2_wb_20181220_tentang_kami_2018.txt (tidak ada tahun pendirian)"
+    ],
+    "kinerja_penyaluran": [
+     "S004__p2_uji_e999fd67.txt (hanya 'banyak pengguna', tanpa angka penyaluran)",
+     "https://www.duhasyariah.com/ (situs mati)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI/AFSI/asosiasi S004: tidak ada hasil relevan"
+    ],
+    "rencana_sdm": [
+     "grep karyawan S004: hanya FAQ slip gaji nasabah, bukan data perusahaan"
+    ]
+   },
+   "catatan": "Situs www.duhasyariah.com tidak bisa dijangkau (DNS NXDOMAIN) saat dibuka via tab.py; isian dari situs resmi tidak bisa diambil. Arsip Wayback 2018 di disk tidak memuat akta. Isian direksi/komisaris bersumber berita media, tanggal tahun tidak tertulis."
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "direksi_komisaris",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep Akta/Notaris/AHU S030 (semua berkas): tidak ada",
+     "S030_pt_akseleran_keuangan_inklusif_indonesia.txt (dataset): hanya 'Tanda terdaftar: S-2983/NB.111/2017 2017-06-21', bukan akta",
+     "https://www.akseleran.co.id/tentang-kami (dibuka tab P9_6): tidak memuat akta"
+    ],
+    "direksi_komisaris": [
+     "S030__p2_tentang_kami_r3.txt dan S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt: hanya judul 'Direksi', 'Dewan Komisaris', 'Pemegang Saham' tanpa nama (daftar terlipat)",
+     "https://www.akseleran.co.id/tentang-kami: klik 'Direksi' tidak ditemukan, daftar tidak terbuka"
+    ],
+    "pemegang_saham": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt (judul 'Pemegang Saham' tanpa isi)",
+     "S030__live_04.txt dan S030__live_10.txt: hanya navigasi"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta S030 yang memuat modal di disk"
+    ],
+    "laporan_keuangan": [
+     "S030__manual_laporan_keuangan_audit_2024_dan_2025_nam_24.txt: sebenarnya halaman Tentang Kami (bukan laporan keuangan)",
+     "S030__blog_cara_menilai_laporan_keuangan_borrower.txt: artikel tentang penilaian borrower, bukan LK perusahaan",
+     "tidak ada permintaan unduh manual yang baru dibuat"
+    ],
+    "tahun_berdiri": [
+     "grep 'berdiri|Berdiri' S030: tidak ada tahun pendirian perusahaan"
+    ],
+    "keanggotaan_asosiasi": [
+     "S030__live_01.txt baris 62 dan S030__live_02.txt baris 145: 'Anggota Terdaftar dari' / 'Anggota dari' diikuti logo tanpa nama asosiasi (logo saja tidak cukup)",
+     "S030__live_13.txt baris 53: AFPI hanya disebut sebagai pendiri FDC, bukan keanggotaan Akseleran"
+    ],
+    "sertifikasi": [
+     "S030__live_13.txt baris 46: 'enkripsi sesuai standar ISO 27001' (standar enkripsi, bukan sertifikat perusahaan)"
+    ]
+   },
+   "catatan": "Halaman Tentang Kami (https://www.akseleran.co.id/tentang-kami) dibuka tab P9_6 dan teksnya terbaca, tetapi daftar Direksi/Dewan Komisaris/Pemegang Saham tidak terbuka; tidak ada laporan keuangan audit S030 di disk. Tidak ada isian baru yang lolos kutipan."
+  },
+  {
+   "kode": "S089",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {
+    "kinerja_penyaluran": {
+     "isi": "Beranda Boost (diakses 2026-12-19, tanpa tanggal posisi tertulis) mencantumkan nilai Rp 8.282.574.522.022 dengan label 'Total Akumulasi Pendanaan Sejak Berdiri' (pasangan nilai-label diambil dari urutan teks halaman).",
+     "kutipan": "Rp 8.282.574.522.022 ... Total Akumulasi Pendanaan Sejak Berdiri",
+     "berkas": "S089__live_01.txt",
+     "url": "https://myboost.co.id/",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S089__index_php_contact_us.txt, S089__live_03.txt, S089__live_04.txt: hanya 'badan hukum yang didirikan berdasarkan Hukum Republik Indonesia' tanpa akta",
+     "S089__live_03.txt baris 70: 'PT Monetrans Mitra Indonesia ... Akta Pendirian No. 70 tanggal 22 Februari 2016' DITOLAK karena nama PT lain",
+     "https://myboost.co.id/tentang-kami: 'Site under maintenance' (dibuka tab P9_6)"
+    ],
+    "modal_disetor_aktual": [
+     "tidak ada laporan keuangan atau akta PT Creative Mobile Adventure di disk",
+     "https://myboost.co.id/tentang-kami: under maintenance"
+    ],
+    "laporan_keuangan": [
+     "S089__live_03.txt baris 100-106: daftar tautan 'Laporan Keuangan 2020-2025' tanpa isi berkas",
+     "https://myboost.co.id/tentang-kami: under maintenance, tautan LK tidak tersedia",
+     "tidak ada permintaan unduh manual dibuat"
+    ],
+    "tahun_berdiri": [
+     "S089__live_01.txt: 'Total Akumulasi Pendanaan Sejak Berdiri' tanpa tahun",
+     "grep S089 'didirikan|berdiri' tidak memuat tahun pendirian"
+    ],
+    "tkb90": [
+     "S089__live_01.txt: '0.79% Macet', '1.33% Kurang Lancar', '1.87% Diragukan' tanpa label TKB 90 (tidak dikutip sebagai TKB90)"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat S089: tidak ada hasil"
+    ]
+   },
+   "catatan": "Situs myboost.co.id/tentang-kami menampilkan 'Site under maintenance' saat dibuka tab P9_6. Beranda live_01 terbaca tanpa tanggal posisi. Nilai beranda diambil dari urutan teks dump (nilai sebelum label); mohon diverifikasi ulang bila dipakai."
+  },
+  {
+   "kode": "S067",
+   "nama_pt": "PT IKI Karunia Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "PT IKI Karunia didirikan berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019, disahkan Menteri Hukum dan HAM dengan Surat Keputusan No. AHU-0032323.AH.01.01. Tahun 2019 tanggal 8 Juli 2019 (laporan keuangan audited 2024, catatan Pendirian dan Informasi Umum; nama PT berubah dari PT IKI Dana Indonesia lewat Akta No. 03 tanggal 14 Agustus 2019).",
+     "kutipan": "didirikan berdasarkan Akta Notaris Sriwi Bawana Nawaksari, S.H., M.Kn. No. 02 tanggal 3 Juli 2019 ... Surat Keputusan No. AHU-0032323.AH.01.01. Tahun 2019 tanggal 8 Juli 2019",
+     "berkas": "S067__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "pemegang_saham": {
+     "isi": "Per 31 Desember 2024 dan 2023 (Akta Notaris Sriwi Bawana Nawaksari No. 51 tanggal 22 Juni 2022): PT Emporia Digital Raya 18.000 saham (60,00%); PT Sinergi Karya Infolestari 6.000 saham (20,00%); Vanguard Technology Nusa PTE. LTD., Singapura 6.000 saham (20,00%); jumlah 30.000 saham (100,00%).",
+     "kutipan": "PT Emporia Digital Raya 18.000 60,00% ... Vanguard Technology Nusa PTE. LTD., Singapura 6.000 20,00% ... Jumlah 30.000 100,00%",
+     "berkas": "S067__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "alamat_kantor": {
+     "isi": "Perusahaan berkedudukan di Graha Anabatic, Lantai 5, Jalan Scientia Boulevard Kaveling (Summarecon Serpong, Tangerang), menurut catatan Umum laporan keuangan audited 2024.",
+     "kutipan": "berkedudukan di Graha Anabatic, Lantai 5, Jalan Scientia Boulevard Kaveling",
+     "berkas": "S067__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    },
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan audited tahun buku 31 Desember 2024 (dengan pembanding 2023): jumlah aset Rp9.320.797.110 (2023: Rp12.322.370.312); jumlah ekuitas neto Rp7.866.615.977 (2023: Rp11.065.884.302); pendapatan neto Rp1.012.542.673 (2023: Rp1.471.251.800); rugi neto tahun berjalan Rp(5.221.008.045); auditor mencatat rugi usaha Rp5.303.679.734 untuk tahun 2024.",
+     "kutipan": "JUMLAH ASET 9.320.797.110 ... JUMLAH EKUITAS - NETO 7.866.615.977 ... PENDAPATAN NETO 1.012.542.673 ... rugi usaha sebesar Rp5.303.679.734",
+     "berkas": "S067__r3_dok_lk_1_ocr.txt",
+     "url": "https://web.archive.org/web/20260720134042/https://pijar.com/wp-content/uploads/2026/02/Laporan-Keuangan-Audited-PT-IKI-Karunia-Indonesia-2024.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "kinerja_penyaluran": [
+     "S067__blog_cara_mengelola_keuangan_dengan_financial_heal.txt: artikel umum, bukan data penyaluran",
+     "tidak ada angka penyaluran di laporan keuangan 2024 (hanya pendapatan)",
+     "https://www.pijar.com/ (putaran 6: lander tanpa tautan, dicatat di jejak_url_lama)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI/AFSI di semua berkas S067: tidak ada hasil",
+     "https://www.pijar.com/ (lander tanpa tautan)"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat S067: tidak ada hasil",
+     "https://www.pijar.com/ (lander tanpa tautan)"
+    ],
+    "mitra_kerja_sama": [
+     "grep 'mitra' S067: hanya artikel blog 'Mitra finansial' (bukan kerja sama Pijar)",
+     "https://www.pijar.com/ (lander tanpa tautan)"
+    ]
+   },
+   "catatan": "Isian akta dan pemegang saham diambil dari laporan keuangan audited 2024 (PDF arsip Wayback, teks OCR) yang sudah ada di disk. laporan_keuangan_lengkap ditulis karena LK audited 2024 lebih kuat dari isian laporan_keuangan yang sudah ada. Nama 'PT IKI Karunia' di awal kalimat akta adalah nama sebelum penyebutan lengkap; isi tetap PT IKI Karunia Indonesia menurut Akta No. 03 tahun 2019."
+  },
+  {
+   "kode": "S008",
+   "nama_pt": "PT Klikcair Magga Jaya",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S008__live_11.txt baris 29 dan S008__syarat_ketentuan.txt baris 47: 'PT KLIKCAIR MAGGA JAYA yang didirikan berdasarkan hukum Indonesia' tanpa nomor/tanggal akta (tidak cukup)",
+     "https://klikcair.com/profil-perusahaan (dibuka tab P9_6): 'didirikan di Jakarta pada tahun 2018' tanpa akta",
+     "grep Akta/Notaris/AHU S008: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'modal' S008: tidak ada angka modal disetor",
+     "https://klikcair.com/profil-perusahaan: tidak memuat modal"
+    ],
+    "laporan_keuangan": [
+     "https://klikcair.com/kinerja-perusahaan (dibuka tab P9_6): daftar 'Laporan Keuangan 2025/2024/2023' dengan tombol 'Lihat Detail' yang tidak memberi tautan PDF (klik tombol tidak membuka tautan)",
+     "permintaan unduh manual #53 dicatat untuk https://klikcair.com/kinerja-perusahaan (laporan keuangan audited 2025 dan 2024), status menunggu"
+    ],
+    "wilayah": [
+     "grep 'seluruh Indonesia|jangkauan|wilayah' S008: tidak ada pernyataan cakupan wilayah",
+     "https://klikcair.com/profil-perusahaan: hanya alamat kantor Jakarta Barat"
+    ]
+   },
+   "catatan": "Situs klikcair.com hidup. Profil dan kinerja dibuka di tab P9_6. Tidak ada isian baru yang lolos kutipan; permintaan unduh manual #53 diajukan untuk laporan keuangan. Halaman kinerja menampilkan 'Rp0' dan '0' untuk total pinjaman dan borrower per 22 Desember 2026 (tidak dikutip)."
+  },
+  {
+   "kode": "S060",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S060__live_pdf_01.txt: PDF produk RIPLAY (baris 182 'Badan hukum: Akta Pendirian dan perubahan' hanya syarat dokumen, bukan akta perusahaan)",
+     "S060__tambahan_3.txt baris 65: 'telah terdaftar secara resmi di OJK dengan nomor registrasi S-960/NB.213/2018' (bukan akta)",
+     "https://www.danai.id/tentang-kami (dibuka tab P9_6): tidak memuat akta"
+    ],
+    "modal_disetor_aktual": [
+     "grep 'disetor|ditempatkan' S060: tidak ada hasil",
+     "S060__live_02.txt baris 278-300: 'Laporan Posisi Keuangan Tahun 2025' hanya memuat Ekuitas 16.182.045.426 tanpa rincian modal disetor (tidak dikutip)"
+    ],
+    "kinerja_penyaluran": [
+     "S060__live_01.txt baris 157-192: 'Nilai Pendanaan Tersalurkan Sejak Tahun Berdiri Rp -' (nilai strip, tidak ada angka)",
+     "https://www.danai.id/ (dibuka tab P9_6): statistik kualitas pendanaan '-%' tanpa angka"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep AFPI/AFSI/asosiasi S060: tidak ada keanggotaan asosiasi",
+     "https://www.danai.id/tentang-kami: hanya ISO 37001:2016 (sertifikasi anti-penyuapan, bukan keanggotaan asosiasi)"
+    ]
+   },
+   "catatan": "Situs www.danai.id hidup dan dibuka di tab P9_6. Halaman tentang-kami memuat 'Sertifikasi ISO 37001:2016' (isian sertifikasi tidak termasuk daftar kosong S060, tidak dicatat sebagai fakta). Statistik penyaluran di beranda bernilai strip."
+  },
+  {
+   "kode": "S059",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "fakta": {
+    "mitra_kerja_sama": {
+     "isi": "Dokumen Ringkasan Informasi Produk dan Layanan Umum (RIPLAY) PT Qazwa Mitra Hasanah menyebut produk Ecosystem Financing ditawarkan melalui kerja sama dengan mitra komunitas, untuk pembiayaan anggota ekosistem mitra tersebut (mitra komunitas tidak disebut namanya).",
+     "kutipan": "kerja sama dengan mitra komunitas, bertujuan untuk menyediakan pembiayaan bagi anggota",
+     "berkas": "S059__live_pdf_01.txt",
+     "url": "https://qazwa.id/documents/Ringkasan%20Informasi%20Produk%20dan%20Layanan%20Umum%20(RIPLAY)%20ver1%20-%20PT%20QMH.pdf",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "keanggotaan_asosiasi": [
+     "S059__live_06.txt baris 45-46: definisi 'Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI)' dan FDC, bukan keanggotaan Qazwa",
+     "grep AFPI/anggota S059 selain definisi: tidak ada",
+     "https://qazwa.id/ (dibuka tab P9_6): tidak menyebut AFPI/AFSI"
+    ],
+    "sertifikasi": [
+     "https://qazwa.id/ (dibuka tab P9_6): 'bersertifikasi internasional' tanpa nama sertifikasi (tidak cukup)",
+     "grep ISO/Sertifikat S059: hanya definisi 'Sertifikat Elektronik' di S059__live_06.txt (bukan sertifikasi perusahaan)"
+    ]
+   },
+   "catatan": "Situs qazwa.id hidup dan dibuka di tab P9_6. Beranda memuat statistik disbursement (Rp 545.3M) yang sudah ada di profil; tidak ditulis ulang."
+  },
+  {
+   "kode": "S074",
+   "nama_pt": "PT Lumbung Dana Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "grep 'TKB' S074 (semua berkas): tidak ada angka TKB90",
+     "http://rpdana.co.id/ (dibuka tab P9_6): hanya 'DIRAGUKAN: 0.77%' dan 'LANCAR: 85.10%' tanpa label TKB90 (tidak dikutip)",
+     "https://rpdana.co.id/tentang-kami/ (dibuka tab P9_6): 'KURANG LANCAR: 2.29%', 'DIRAGUKAN: 11.08%' tanpa label TKB90"
+    ],
+    "mitra_kerja_sama": [
+     "S074__live_01.txt baris 214: 'Kami membangun kolaborasi dengan berbagai institusi dan mitra' (generik, tanpa nama mitra, tidak dikutip)",
+     "grep 'kerja sama|mitra' S074: tidak ada nama mitra; S074__live_pdf_02.txt baris 542 hanya ketentuan umum POJK",
+     "https://rpdana.co.id/ dan https://rpdana.co.id/tentang-kami/ (dibuka tab P9_6): tidak ada daftar mitra"
+    ]
+   },
+   "catatan": "Situs rpdana.co.id hidup dan dibuka di tab P9_6. Isian keanggotaan AFPI sudah ada di profil (beranda menyebut RpDana anggota resmi AFPI) dan tidak ditulis ulang. Tidak ada isian baru yang lolos kutipan."
+  },
+  {
+   "kode": "S048",
+   "nama_pt": "PT Kreasi Anak Indonesia",
+   "fakta": {
+    "laporan_keuangan_lengkap": {
+     "isi": "Laporan keuangan audited tahun buku 31 Desember 2025 (pembanding 2024, opini wajar, auditor HLB Hadori Sugiarto Adi & Rekan): jumlah aset Rp25.101.343.740 (2024: Rp5.788.578.321); jumlah ekuitas Rp24.483.039.043 (2024: Rp5.293.249.807); tambahan modal disetor Rp21.500.000.000 pada 2025; jumlah laba (rugi) komprehensif tahun berjalan (2.310.210.764) pada 2025.",
+     "kutipan": "JUMLAH ASET 25.101.343.740 ... Jumlah Ekuitas 24.483.039.043 ... JUMLAH LABA (RUGI) KOMPREHENSIF TAHUN BERJALAN (2.310.210.764)",
+     "berkas": "S048__live_pdf_02_ocr.txt",
+     "url": "https://gandengtangan.oss-ap-southeast-5.aliyuncs.com/documents/laporan_keuangan_2025.pdf",
+     "jenis_sumber": "laporan_keuangan"
+    }
+   },
+   "masih_kosong": [
+    "pemegang_saham",
+    "tkb90",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "pemegang_saham": [
+     "S048__live_pdf_02_ocr.txt: judul 'Pemegang Saham, Komisaris dan Dewan Direksi' di laporan auditor tanpa daftar pemegang saham",
+     "S048__live_04.txt baris 25-26: judul 'Pemegang Saham' di halaman tentang-kami diikuti nama Mushfi Ridho sebagai Direktur Utama (bukan daftar kepemilikan, tidak dikutip)",
+     "grep 'persentase|kepemilikan|%' S048: tidak ada daftar kepemilikan",
+     "https://www.gandengtangan.co.id/id/tentang-kami (dibuka tab P9_6): judul Pemegang Saham tanpa daftar kepemilikan (akordion tidak terbuka)"
+    ],
+    "tkb90": [
+     "S048__live_04.txt baris 48: 'rasio NPL/TKB90 berada pada level yang aman dan terkendali' tanpa angka dan tanggal (tidak memenuhi syarat angka)",
+     "S048_pt_kreasi_anak_indonesia.txt (dataset) baris 26 hanya label 'TKB 90'"
+    ],
+    "kinerja_penyaluran": [
+     "grep 'penyaluran|Rp' S048 live_01-04: tidak ada angka total penyaluran",
+     "S048__live_02.txt baris 25 dan S048__live_03.txt baris 54: kalimat umum tanpa angka"
+    ],
+    "keanggotaan_asosiasi": [
+     "S048__live_04.txt baris 106, S048__live_01.txt baris 157 dan lainnya: 'Anggota Terdaftar Dari:' diikuti logo tanpa nama asosiasi (tidak cukup)",
+     "grep AFPI/AFSI S048: hanya 'FDC - AFPI' di S048__live_09.txt baris 25 sebagai sumber data kredit, bukan keanggotaan"
+    ],
+    "sertifikasi": [
+     "grep ISO/sertifikat S048: tidak ada hasil"
+    ]
+   },
+   "catatan": "Situs gandengtangan.co.id/id/tentang-kami dibuka tab P9_6 (judul Pemegang Saham dan Komisaris tanpa daftar isi). Angka ekuitas dan modal disetor dikutip dari LK audited 2025 di disk."
+  }
+ ]
+}

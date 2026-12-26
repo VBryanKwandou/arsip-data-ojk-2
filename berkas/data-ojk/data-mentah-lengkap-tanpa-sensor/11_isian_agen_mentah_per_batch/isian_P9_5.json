@@ -1,0 +1,297 @@
+{
+ "batch": "P9_5",
+ "entitas": [
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S066__p2_about_pemegang_saham_tim_eksekutif.txt, S066__live_01.txt, S066__p2_faq.txt (tidak ada akta)",
+     "tidak diunduh: sumber yang tersimpan menyebut PT. KAMI INOVASI FINTEK (BantuFazz), bukan PT Dana Kini Indonesia"
+    ],
+    "modal_disetor_aktual": [
+     "S066__p2_about_pemegang_saham_tim_eksekutif.txt (ada 28.050 dan 4.950 lembar saham, tetapi milik PT Kami Inovasi Fintek; nama PT tidak cocok, ditolak)"
+    ],
+    "laporan_keuangan": [
+     "S066__p2_about_pemegang_saham_tim_eksekutif.txt (tautan Laporan Keuangan ada, PDF belum diunduh; nama PT tidak cocok)"
+    ],
+    "tahun_berdiri": [
+     "S066__live_01.txt (hanya 'Sejak Berdiri' tanpa tahun)"
+    ],
+    "tkb90": [
+     "S066__live_01.txt (tidak ada TKB90)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S066__p2_about_pemegang_saham_tim_eksekutif.txt (hanya sertifikasi individu dari AFPI, bukan keanggotaan PT)"
+    ],
+    "sertifikasi": [
+     "S066__p2_about_pemegang_saham_tim_eksekutif.txt (sertifikasi individu direksi/legal, bukan sertifikasi PT)"
+    ],
+    "mitra_kerja_sama": [
+     "S066__live_01.txt ('Mitra' hanya angka 12, tanpa nama mitra)"
+    ],
+    "rencana_sdm": [
+     "S066__live_01.txt, S066__p2_faq.txt (tidak ada)"
+    ],
+    "wilayah": [
+     "S066__live_01.txt, S066__p2_faq.txt (tidak ada wilayah layanan)"
+    ]
+   },
+   "catatan": "Nama PT di daftar (PT Dana Kini Indonesia) tidak ditemukan di sumber mana pun. Situs www.bantufazz.id menyebut 'PT. KAMI INOVASI FINTEK' sebagai penyelenggara; fakta tentang PT itu ditolak karena bukan entitas ini. Live tab Chrome gagal dimulai (Chrome bersama sibuk)."
+  },
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "wilayah"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt, S043__p2_tentang_kami.txt (tidak ada nomor akta)",
+     "S043__p2_privasi.txt (tidak ada akta)"
+    ],
+    "modal_disetor_aktual": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt (hanya total aset/ekuitas, tanpa modal disetor)"
+    ],
+    "tahun_berdiri": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt ('Sejak Didirikan' tanpa tahun)"
+    ],
+    "tkb90": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt (ada 'Lancar 89,44%', bukan TKB90)"
+    ],
+    "keanggotaan_asosiasi": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt ('Anggota:' kosong, logo saja)"
+    ],
+    "sertifikasi": [
+     "grep S043 ISO/sertifikasi: tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt (peran Mitra tanpa nama mitra)"
+    ],
+    "wilayah": [
+     "S043__p2_tentang_kami_laporan_keuangan_2025.txt, S043__p2_riplay.txt (tidak ada wilayah)"
+    ]
+   },
+   "catatan": "Laporan keuangan 2025 dan 2024 sudah ada (lengkap). Tidak ada isian baru yang bisa dikutip dari berkas yang tersimpan."
+  },
+  {
+   "kode": "S083",
+   "nama_pt": "PT Doeku Peduli Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "tahun_berdiri",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S083 Akta|Notaris|AHU: tidak ada"
+    ],
+    "modal_disetor_aktual": [
+     "grep S083 modal: tidak ada modal disetor"
+    ],
+    "laporan_keuangan": [
+     "S083__p2_laporan_keuangan.txt (tidak ada tautan PDF, lihat jejak_url_lama)"
+    ],
+    "tahun_berdiri": [
+     "grep S083 'tahun berdiri|didirikan': tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "S083__live_07.txt: hanya menyebut 'Jendela (AFPI)' sebagai kanal pengaduan, bukan keanggotaan; ditolak"
+    ],
+    "sertifikasi": [
+     "grep S083 ISO/sertifikasi: tidak ada"
+    ],
+    "mitra_kerja_sama": [
+     "S083__live_06.txt: 'mitra' hanya kata umum dalam kebijakan privasi, bukan mitra PT"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang memenuhi aturan kutipan. Live tab tidak berhasil dibuka."
+  },
+  {
+   "kode": "S075",
+   "nama_pt": "PT Kredit Pintar Indonesia",
+   "fakta": {
+    "akta_pendirian": {
+     "isi": "Didirikan dengan Akta Pendirian No.46 tanggal 28 Agustus 2017 di hadapan Notaris Emmyra Fauzia Kariana, S.H., M.Kn., disahkan Menteri Hukum dan HAM dengan SK No. AHU-0038539.AH.01.01.TAHUN 2017 tanggal 4 September 2017.",
+     "kutipan": "Akta Pendirian No.46 tanggal 28 Agustus 2017 yang dibuat dihadapan Notaris Emmyra Fauzia Kariana, S.H., M.Kn. Sebagaimana telah disahkan oleh Menteri Hukum dan Hak Asasi Manusia berdasarkan Surat Keputusan No. AHU-0038539.AH.01.01.TAHUN 2017 tanggal 4 September 2017.",
+     "berkas": "S075__live_03.txt",
+     "url": "https://www.kreditpintar.com/about-us",
+     "jenis_sumber": "situs_resmi"
+    }
+   },
+   "masih_kosong": [
+    "direksi_komisaris",
+    "keanggotaan_asosiasi",
+    "sertifikasi",
+    "mitra_kerja_sama",
+    "rencana_sdm"
+   ],
+   "penelusuran": {
+    "direksi_komisaris": [
+     "S075__live_03.txt (tidak ada daftar direksi)"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S075 AFPI|AFSI: tidak ada keanggotaan PT"
+    ],
+    "sertifikasi": [
+     "grep S075 ISO/sertifikasi: tidak ada sertifikasi PT"
+    ],
+    "mitra_kerja_sama": [
+     "grep S075 mitra: tidak ada nama mitra"
+    ],
+    "rencana_sdm": [
+     "grep S075 karyawan/SDM: tidak ada"
+    ]
+   },
+   "catatan": "Akta diambil dari halaman about-us yang tersimpan (S075__live_03.txt), halaman resmi PT Kredit Pintar Indonesia."
+  },
+  {
+   "kode": "S045",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "pemegang_saham",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S045 Akta|Notaris|AHU: tidak ada"
+    ],
+    "pemegang_saham": [
+     "S045__live_03/04/05, S045__p2_wb_20250625_gov_2025.txt, S045__privacy_html.txt (hanya RUPS atau kata umum, tidak ada nama pemegang)"
+    ],
+    "modal_disetor_aktual": [
+     "grep S045 modal disetor: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S045 AFPI|AFSI: tidak ada"
+    ],
+    "sertifikasi": [
+     "S045__live_01.txt baris 66: PSrE 'VIDA' tercantum sebagai 'Rekanan Kami', bukan sertifikasi PT; ditolak"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang dapat dikutip."
+  },
+  {
+   "kode": "S014",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S014_pt_mitrausaha_indonesia_grup.txt (hanya izin OJK KEP-81/D.05/2019 tanggal 30 September 2019, bukan akta); S014__live_13.txt"
+    ],
+    "modal_disetor_aktual": [
+     "grep S014 modal disetor: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "grep S014 AFPI|AFSI|anggota: tidak ada"
+    ],
+    "sertifikasi": [
+     "grep S014 ISO/sertifikasi: tidak ada"
+    ]
+   },
+   "catatan": "Izin OJK bukan akta pendirian; tidak dipakai. Tidak ada isian baru."
+  },
+  {
+   "kode": "S058",
+   "nama_pt": "PT Dana Syariah Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "modal_disetor_aktual",
+    "laporan_keuangan",
+    "kinerja_penyaluran",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "modal_disetor_aktual": [
+     "grep S058 modal: tidak ada"
+    ],
+    "laporan_keuangan": [
+     "S058__en_faq_by_category.txt (tidak ada LK; hanya FAQ)"
+    ],
+    "kinerja_penyaluran": [
+     "grep S058 penyaluran/total pinjaman: tidak ada angka penyaluran"
+    ],
+    "keanggotaan_asosiasi": [
+     "S058__en_faq_by_category.txt baris 219-222: FDC dibentuk AFPI, dan DSN-MUI merekomendasikan Dewan Pengawas Syariah; bukan keanggotaan AFPI; ditolak"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang dapat dikutip."
+  },
+  {
+   "kode": "S086",
+   "nama_pt": "PT Dana Bagus Indonesia",
+   "fakta": {},
+   "masih_kosong": [
+    "tkb90",
+    "keanggotaan_asosiasi",
+    "sertifikasi"
+   ],
+   "penelusuran": {
+    "tkb90": [
+     "grep S086 TKB90: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "S086__live_pdf_02.txt: keputusan AFPI No. 001/TAP/AFPI/X/2021 tentang bunga; bukan keanggotaan; ditolak"
+    ],
+    "sertifikasi": [
+     "S086__live_01.txt baris 90 'Telah Terdaftar dan Tersertifikasi oleh' (tanpa nama lembaga), izin OJK; ditolak"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang dapat dikutip."
+  },
+  {
+   "kode": "S069",
+   "nama_pt": "PT Mekar InvestamaTeknologi",
+   "fakta": {},
+   "masih_kosong": [
+    "akta_pendirian",
+    "keanggotaan_asosiasi"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "grep S069 Akta|Notaris|AHU: tidak ada"
+    ],
+    "keanggotaan_asosiasi": [
+     "S069_pt_mekar_investamateknologi.txt baris 210 'Asosiasi' (label footer tanpa nama); S069__live_11.txt baris 227 (AFPI disebut sebagai pihak berwenang/kerja sama, bukan keanggotaan); ditolak"
+    ]
+   },
+   "catatan": "Tidak ada isian baru yang dapat dikutip."
+  }
+ ]
+}
