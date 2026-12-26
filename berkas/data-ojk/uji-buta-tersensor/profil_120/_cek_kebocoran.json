@@ -535,6 +535,15 @@
    "jumlah_entitas": 2
   },
   {
+   "kata": "AFPI",
+   "jumlah": 2,
+   "entitas": [
+    "ENT-024",
+    "ENT-115"
+   ],
+   "jumlah_entitas": 2
+  },
+  {
    "kata": "Iwan",
    "jumlah": 2,
    "entitas": [
@@ -3315,14 +3324,6 @@
    "jumlah": 1,
    "entitas": [
     "ENT-098"
-   ],
-   "jumlah_entitas": 1
-  },
-  {
-   "kata": "Marketplace",
-   "jumlah": 1,
-   "entitas": [
-    "ENT-099"
    ],
    "jumlah_entitas": 1
   }

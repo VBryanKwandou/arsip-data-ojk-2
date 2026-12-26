@@ -16,7 +16,7 @@ Wilayah: Jangkauan UMKM di seluruh Indonesia.
 
 Jenis pendanaan: Produktif: [platform] pinjaman untuk mendukung pelaku usaha ekonomi lokal.
 
-Sumber pendapatan: Tingkat bunga peminjam 1,7% - 2,5% per bulan (flat); biaya admin 0,5% - 5% per pencairan pinjaman; total biaya tidak melebihi bunga flat 0,4% per hari (kode etik AFPI).
+Sumber pendapatan: Tingkat bunga peminjam 1,7% - 2,5% per bulan (flat); biaya admin 0,5% - 5% per pencairan pinjaman; total biaya tidak melebihi bunga flat 0,4% per hari (kode etik [platform]).
 
 Struktur biaya: Laporan keuangan 2025 (Rupiah; kolom 2025 dan 2024): pendapatan 1.817.570.170 (3.408.272.856); beban pokok pendapatan (409.708.667) (322.331.357); beban umum dan administrasi (2.618.346.439) (2.061.708.782); beban lain-lain (2.149.226.258) (1.311.312).
 

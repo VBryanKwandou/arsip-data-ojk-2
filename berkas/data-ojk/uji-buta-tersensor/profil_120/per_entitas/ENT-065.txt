@@ -22,7 +22,7 @@ Struktur biaya: (tidak ada data publik)
 
 Tenor dan plafon: Plafon hingga Rp350 juta dan tenor maksimal 15 tahun.
 
-Penanganan gagal bayar: Informasi akun dilaporkan ke biro kredit, AFPI, dan agen jasa penagihan sesuai undang-undang.
+Penanganan gagal bayar: Informasi akun dilaporkan ke biro kredit, [platform], dan agen jasa penagihan sesuai undang-undang.
 
 Perlindungan data: Keamanan informasi pribadi adalah prioritas perusahaan.
 

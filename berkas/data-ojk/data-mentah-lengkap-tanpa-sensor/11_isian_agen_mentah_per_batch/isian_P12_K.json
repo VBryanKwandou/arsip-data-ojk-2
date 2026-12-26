@@ -1,0 +1,716 @@
+{
+ "batch": "P12_K",
+ "keterangan": "Koordinator: daftar anggota AFPI (arsip Wayback 2021-2026) untuk keanggotaan_asosiasi, dan tanggal pendirian dari basis data anggota AFPI (arsip 2023) untuk tahun_berdiri.",
+ "entitas": [
+  {
+   "kode": "G001",
+   "nama_pt": "PT Digital Alpha Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek UangTeman tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "UangTeman PT Digital Alpha Indonesia",
+     "berkas": "G001__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926121214/https://www.afpi.or.id/en/members/page/12",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek TaniFund tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "TaniFund PT Tani Fund Madani Indonesia",
+     "berkas": "G003__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016212653/https://www.afpi.or.id/en/members/page/11",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G006",
+   "nama_pt": "PT Crowde Membangun Bangsa",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Crowde tercantum di daftar anggota situs AFPI (arsip Wayback 1 Agustus 2021).",
+     "kutipan": "Crowde Crowde Membangun Bangsa",
+     "berkas": "G006__wb_afpi_anggota_20210801.txt",
+     "url": "https://web.archive.org/web/20210801212049/https://www.afpi.or.id/en/members/page/3",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G008",
+   "nama_pt": "PT Astra Welab Digital Arta",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek maucash tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "maucash ASTRA WELAB DIGITAL ARTA",
+     "berkas": "G008__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G020",
+   "nama_pt": "PT Digital Tunai Kita",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek TunaiKita tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "TunaiKita PT Digital Tunai Kita",
+     "berkas": "G020__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926121214/https://www.afpi.or.id/en/members/page/12",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S002",
+   "nama_pt": "PT Cerita Teknologi Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Restock tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Restock PT Cerita Teknologi Indonesia",
+     "berkas": "S002__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016201343/https://www.afpi.or.id/en/members/page/10",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S003",
+   "nama_pt": "PT Cicil Solusi Mitra Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek CICIL tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"CICIL\"",
+     "berkas": "S003__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S004",
+   "nama_pt": "PT Duha Madani Syariah",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Duha Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021) dengan nama perusahaan \"Duha Syariah\" sebagaimana tertulis di daftar tersebut.",
+     "kutipan": "Duha Syariah Duha Syariah",
+     "berkas": "S004__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S006",
+   "nama_pt": "PT Indonusa Bara Sejahtera",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Taralite tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Taralite Indonusa Bara Sejahtera",
+     "berkas": "S006__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016212653/https://www.afpi.or.id/en/members/page/11",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S012",
+   "nama_pt": "PT Kredit Utama Fintech Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek RUPIAH CEPAT tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "RUPIAH CEPAT PT. KREDIT UTAMA FINTECH INDONESIA",
+     "berkas": "S012__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016201343/https://www.afpi.or.id/en/members/page/10",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S013",
+   "nama_pt": "PT Piranti Alphabet Perkasa",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Papitupi Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Papitupi Syariah PT Piranti Alphabet Perkasa",
+     "berkas": "S013__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S014",
+   "nama_pt": "PT Mitrausaha Indonesia Grup",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Modalku tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Modalku PT Mitrausaha Indonesia Grup",
+     "berkas": "S014__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S015",
+   "nama_pt": "PT KrediFazz Digital Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KrediFazz tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021) dengan nama perusahaan \"PT FinAccel Digital Indonesia\" sebagaimana tertulis di daftar tersebut.",
+     "kutipan": "KrediFazz PT FinAccel Digital Indonesia",
+     "berkas": "S015__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S021",
+   "nama_pt": "PT Esta Kapital Fintek",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Esta Kapital tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "Esta Kapital Esta Kapital Fintek",
+     "berkas": "S021__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S024",
+   "nama_pt": "PT Harapan Fintech Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Klik Kami tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Klik Kami PT Harapan Fintech Indonesia",
+     "berkas": "S024__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Alami Sharia tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Alami Sharia\"",
+     "berkas": "S026__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S027",
+   "nama_pt": "PT Ethis Fintek Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Ethis tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "Ethis PT. Ethis Fintek Indonesia",
+     "berkas": "S027__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KlikUMKM tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "KlikUMKM PT PINJAMAN KEMAKMURAN RAKYAT",
+     "berkas": "S028__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S030",
+   "nama_pt": "PT Akseleran Keuangan Inklusif Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Akseleran tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Akseleran\"",
+     "berkas": "S030__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "2016 (tanggal pendirian perusahaan 2016-12-13 menurut basis data anggota AFPI untuk PT Akseleran Keuangan Inklusif Indonesia, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2016-12-13\"",
+     "berkas": "S030__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S032",
+   "nama_pt": "PT Mulia Inovasi Digital",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DanaIn tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"DanaIn\"",
+     "berkas": "S032__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S039",
+   "nama_pt": "PT Grha Dana Bersama",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Avantee tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Avantee\"",
+     "berkas": "S039__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 2017-07-17 menurut basis data anggota AFPI untuk PT Grha Dana Bersama, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2017-07-17\"",
+     "berkas": "S039__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S041",
+   "nama_pt": "PT Uangme Fintek Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek UangMe tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "UangMe PT. UANGME FINTEK INDONESIA",
+     "berkas": "S041__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926121214/https://www.afpi.or.id/en/members/page/12",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S043",
+   "nama_pt": "PT Aman Cermat Cepat",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KlikACC tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "KlikACC PT Aman Cermat Cepat",
+     "berkas": "S043__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S045",
+   "nama_pt": "PT Rezeki Bersama Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek FinPlus tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "FinPlus PT. Rezeki Bersama Teknologi",
+     "berkas": "S045__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S047",
+   "nama_pt": "PT Toko Modal Mitra Usaha",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek tokomodal tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "tokomodal PT TOKO MODAL MITRA USAHA",
+     "berkas": "S047__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016212653/https://www.afpi.or.id/en/members/page/11",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S048",
+   "nama_pt": "PT Kreasi Anak Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek GandengTangan tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "GandengTangan PT Kreasi Anak Indonesia",
+     "berkas": "S048__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S050",
+   "nama_pt": "PT Kredit Plus Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Pinjam Gampang tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Pinjam Gampang PT Kredit Plus Teknologi",
+     "berkas": "S050__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S054",
+   "nama_pt": "PT Fintegra Homido Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek FINTAG tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "FINTAG PT. Fintegra Homido Indonesia",
+     "berkas": "S054__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S056",
+   "nama_pt": "PT Tri Digi Fin",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek KreditPro tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "KreditPro PT. TRI DIGI FIN",
+     "berkas": "S056__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S058",
+   "nama_pt": "PT Dana Syariah Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dana Syariah tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Dana Syariah\"",
+     "berkas": "S058__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S059",
+   "nama_pt": "PT Qazwa Mitra Hasanah",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Qazwa tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Qazwa PT Qazwa Mitra Hasanah",
+     "berkas": "S059__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016201343/https://www.afpi.or.id/en/members/page/10",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S060",
+   "nama_pt": "PT Adiwisista Finansial Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Danai.id tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Danai.id\"",
+     "berkas": "S060__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S063",
+   "nama_pt": "PT Pindar Berbagi Bersama",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DanaKredi tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"DanaKredi\"",
+     "berkas": "S063__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S065",
+   "nama_pt": "PT Solusi Teknologi Finansial",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Modal Nasional tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Modal Nasional PT. Solusi Teknologi Finansial",
+     "berkas": "S065__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S066",
+   "nama_pt": "PT Dana Kini Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek BantuFazz tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"BantuFazz\"",
+     "berkas": "S066__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 2017-09-15 menurut basis data anggota AFPI untuk PT Dana Kini Indonesia, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2017-09-15\"",
+     "berkas": "S066__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S068",
+   "nama_pt": "PT Fidac Inovasi Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dumi tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "Dumi PT Fidac Inovasi Teknologi",
+     "berkas": "S068__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S069",
+   "nama_pt": "PT Mekar InvestamaTeknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Mekar tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021) dengan nama perusahaan \"PT Mekar Investama Sampoerna\" sebagaimana tertulis di daftar tersebut.",
+     "kutipan": "Mekar PT Mekar Investama Sampoerna",
+     "berkas": "S069__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S071",
+   "nama_pt": "PT Oriente Mas Sejahtera",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek FINMAS tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "FINMAS PT Oriente Mas Sejahtera",
+     "berkas": "S071__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133207/https://www.afpi.or.id/en/members/page/5",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S072",
+   "nama_pt": "PT Pintar Inovasi Digital",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Asetku tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Asetku\"",
+     "berkas": "S072__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S075",
+   "nama_pt": "PT Kredit Pintar Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Kredit Pintar tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Kredit Pintar PT Kredit Pintar Indonesia",
+     "berkas": "S075__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S078",
+   "nama_pt": "PT Indo Fin Tek",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Dompet Kilat tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "Dompet Kilat PT Indo Fin Tek",
+     "berkas": "S078__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S079",
+   "nama_pt": "PT Finansial Integrasi Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Pinjam Modal tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Pinjam Modal PT FINANSIAL INTEGRASI TEKNOLOGI",
+     "berkas": "S079__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S080",
+   "nama_pt": "PT Berdayakan Usaha Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Batumbu tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"Batumbu\"",
+     "berkas": "S080__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S083",
+   "nama_pt": "PT Doeku Peduli Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DoeKu tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "DoeKu PT Doeku Peduli Indonesia",
+     "berkas": "S083__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Kawan Cicil tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Kawan Cicil PT Kawan Cicil Teknologi Utama",
+     "berkas": "S084__wb_afpi_anggota_20211016.txt",
+     "url": "https://web.archive.org/web/20211016203627/https://www.afpi.or.id/en/members/page/7",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S085",
+   "nama_pt": "PT Intekno Raya",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Danamerdeka tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "Danamerdeka PT Intekno Raya",
+     "berkas": "S085__wb_afpi_anggota_20210926.txt",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S086",
+   "nama_pt": "PT Dana Bagus Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek DanaBagus tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"DanaBagus\"",
+     "berkas": "S086__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S088",
+   "nama_pt": "PT Komunal Finansial Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Komunal tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "Komunal PT. Komunal Finansial Indonesia",
+     "berkas": "S088__wb_afpi_anggota_20211201.txt",
+     "url": "https://web.archive.org/web/20211201093929/https://www.afpi.or.id/en/members/page/8",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S090",
+   "nama_pt": "PT Smartec Teknologi Indonesia",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek BantuSaku tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"BantuSaku\"",
+     "berkas": "S090__wb_afpi_anggota_json_20261011.txt",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S001",
+   "nama_pt": "PT Artha Permata Makmur",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2016 (tanggal pendirian perusahaan 2016-05-02 menurut basis data anggota AFPI untuk PT Artha Permata Makmur, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2016-05-02\"",
+     "berkas": "S001__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S025",
+   "nama_pt": "PT Ammana Fintek Syariah",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 2017-06-07 menurut basis data anggota AFPI untuk PT. Ammana Fintek Syariah, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2017-06-07\"",
+     "berkas": "S025__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2018 (tanggal pendirian perusahaan 2018-06-05 menurut basis data anggota AFPI untuk PT Pembiayaan Digital Indonesia, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2018-06-05\"",
+     "berkas": "S064__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S089",
+   "nama_pt": "PT Creative Mobile Adventure",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2016 (tanggal pendirian perusahaan 2016-09-01 menurut basis data anggota AFPI untuk PT Creative Mobile Adventure, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2016-09-01\"",
+     "berkas": "S089__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  }
+ ]
+}

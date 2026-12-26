@@ -121,6 +121,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S001/S001__p2_uji_d1636664.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S001/S001__p2_uji_d1636664__teks.pdf"
     },
+    "tahun_berdiri": {
+     "isi": "2016 (tanggal pendirian perusahaan 2016-05-02 menurut basis data anggota AFPI untuk PT Artha Permata Makmur, arsip Wayback 7 November 2023).",
+     "kutipan": "\"company_establishment_date\": \"2016-05-02\"",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "berkas": "sumber_halaman/S001__wb_afpi_anggota_json_20231107.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S001__wb_afpi_anggota_json_20231107.txt",
+     "sha256_txt": "01e3d73c42fdbc7343d54fc6bdfec780bc6bca68bc390dfe7a4275f0a4c67b85",
+     "bukti_pdf": "bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S001/S001__wb_afpi_anggota_json_20231107__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Halaman Profil Direksi dan Komisaris situs resmi cashcepat.id/director (tanpa tanggal data): INDRA JOSEPHA dengan keterangan 'KOMISARIS DAN PEMEGANG SAHAM', ARIBOWO 'DIREKSI', MAOLANA HAKIM 'DIREKSI', LILI DARMAWAN 'PEMEGANG SAHAM'.",
      "kutipan": "INDRA JOSEPHA KOMISARIS DAN PEMEGANG SAHAM ... ARIBOWO DIREKSI ... MAOLANA HAKIM DIREKSI",
@@ -389,7 +403,7 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 14,
+     "berkas_arsip_diperiksa": 15,
      "daftar_berkas": [
       "S001__live_01.txt",
       "S001__p2_direksi_komisaris_tab.txt",
@@ -404,6 +418,7 @@
       "S001__p2_uji_d1636664.txt",
       "S001__page_privacypolicy_html.txt",
       "S001__privacypolicy.txt",
+      "S001__wb_afpi_anggota_json_20231107.txt",
       "S001_pt_artha_permata_makmur.txt"
      ],
      "penelusuran_tambahan": [
@@ -495,6 +510,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__p2_uji_350a1905.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__p2_uji_350a1905__teks.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Restock tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Restock PT Cerita Teknologi Indonesia",
+     "url": "https://web.archive.org/web/20211016201343/https://www.afpi.or.id/en/members/page/10",
+     "berkas": "sumber_halaman/S002__wb_afpi_anggota_20211016.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S002__wb_afpi_anggota_20211016.txt",
+     "sha256_txt": "85e2b72161974214ad99fe7384c212e3922f57d51e5226a482d9508b7a07d14e",
+     "bukti_pdf": "bukti_pdf/S002/S002__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__wb_afpi_anggota_20211016__teks.pdf"
     },
     "wilayah": {
      "isi": "Halaman Tentang Kami restock.id (arsip Wayback 16 April 2024) menyatakan ekosistem Restock melibatkan mitra penyedia teknologi dan pusat pergudangan di seluruh Indonesia.",
@@ -663,20 +692,6 @@
      "bukti_pdf_asli": "mentah/S002/S002__p2_uji_3698caf8.pdf",
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__p2_uji_3698caf8__teks.pdf"
-    },
-    "keanggotaan_asosiasi": {
-     "isi": "Situs menyatakan catatan kredit penerima pembiayaan dilaporkan secara berkala kepada OJK dan Asosiasi Fintech Pendanaan Bersama Indonesia. Keanggotaan formal tidak dinyatakan secara eksplisit di sumber ini.",
-     "kutipan": "dilaporkan secara berkala kepada Otoritas Jasa Keuangan dan Asosiasi Fintech Pendanaan Bersama Indonesia",
-     "url": "https://restock.id/information/risk",
-     "berkas": "sumber_halaman/S002__live_07.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
-     "jenis_sumber": "situs_resmi",
-     "bukti_txt": "sumber_halaman/S002__live_07.txt",
-     "sha256_txt": "d5fda3b0a04aeb2aa12f89e9578d1eb35338f6bb201f0495e2db030abe6dbe64",
-     "bukti_pdf": "bukti_pdf/S002/S002__live_07.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/S002/S002__live_07.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/S002/S002__live_07__teks.pdf"
     },
     "alamat_kantor": {
      "isi": "PT Cerita Teknologi Indonesia: Sequis Tower Level 19 Unit 7, Jl. Jenderal Sudirman Kav. 71, SCBD, Senayan, Jakarta Selatan 12190.",
@@ -979,6 +994,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S003/S003__p2_uji_88a079d7.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S003/S003__p2_uji_88a079d7__teks.pdf"
     },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek CICIL tercantum di data daftar anggota situs AFPI (members_data, arsip Wayback 11 Oktober 2026).",
+     "kutipan": "\"platform_name\": \"CICIL\"",
+     "url": "https://web.archive.org/web/20261011094329/https://afpi.or.id/frontend/members_data",
+     "berkas": "sumber_halaman/S003__wb_afpi_anggota_json_20261011.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S003__wb_afpi_anggota_json_20261011.txt",
+     "sha256_txt": "fa6ad79b29e2f5e9869c8278680d733e82ab2b19a087eadeae73499cbd5ac112",
+     "bukti_pdf": "bukti_pdf/S003/S003__wb_afpi_anggota_json_20261011.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S003/S003__wb_afpi_anggota_json_20261011.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S003/S003__wb_afpi_anggota_json_20261011__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Yohanes Edward Widjonarko tercantum sebagai Direktur Utama dalam surat pernyataan tanggung jawab atas laporan keuangan PT Cicil Solusi Mitra Teknologi untuk tahun yang berakhir 31 Desember 2024 dan 2023.",
      "kutipan": "Nama/Name   Yohanes Edward Widjonarko ... Direktur Utama/President Director",
@@ -1133,20 +1162,6 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S003/S003__live_09.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S003/S003__live_09__teks.pdf"
     },
-    "keanggotaan_asosiasi": {
-     "isi": "Kebijakan privasi menyebut pelaporan data kredit ke FDC yang dikelola AFPI (asosiasi LPBBTI yang disetujui OJK); pernyataan ini bukan bukti keanggotaan langsung.",
-     "kutipan": "yang dikelola oleh Asosiasi Fintech Pendanaan Bersama Indonesia (AFPI), asosiasi Layanan Pendanaan Bersama Berbasis Teknologi Informasi (LPBBTI) yang disetujui oleh OJK",
-     "url": "https://www.cicil.co.id/privacy-policy",
-     "berkas": "sumber_halaman/S003__live_09.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas",
-     "jenis_sumber": "situs_resmi",
-     "bukti_txt": "sumber_halaman/S003__live_09.txt",
-     "sha256_txt": "955a8eafea416a42828843dd822fd4c2d86378ad83510c9c56a4b73c9c470813",
-     "bukti_pdf": "bukti_pdf/S003/S003__live_09.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/S003/S003__live_09.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/S003/S003__live_09__teks.pdf"
-    },
     "mitra_kerja_sama": {
      "isi": "Situs CICIL menampilkan bagian Mitra Kami dengan kategori Mitra Pendana BPR (nama mitra tidak tercantum dalam teks).",
      "kutipan": "Mitra Kami Mitra Pendana BPR",
@@ -1252,6 +1267,20 @@
    "aplikasi": "Duha SYARIAH",
    "situs": "www.duhasyariah.com",
    "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Duha Syariah tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021) dengan nama perusahaan \"Duha Syariah\" sebagaimana tertulis di daftar tersebut.",
+     "kutipan": "Duha Syariah Duha Syariah",
+     "url": "https://web.archive.org/web/20210926123245/https://www.afpi.or.id/en/members/page/4",
+     "berkas": "sumber_halaman/S004__wb_afpi_anggota_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S004__wb_afpi_anggota_20210926.txt",
+     "sha256_txt": "f6b3788fdf89121c7a31514f3b981778dcf594d8f3f65f0b1493228d2bd61b5a",
+     "bukti_pdf": "bukti_pdf/S004/S004__wb_afpi_anggota_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S004/S004__wb_afpi_anggota_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S004/S004__wb_afpi_anggota_20210926__teks.pdf"
+    },
     "direksi_komisaris": {
      "isi": "Chairul Aslam disebut sebagai Komisaris Duha Syariah (pernyataan tertulis dalam berita Republika, tanggal berita tertulis 'Jumat (10/7)', tahun tidak tertulis di teks).",
      "kutipan": "kata Chairul Aslam selaku Komisaris Duha Syariah melalui keterangan tertulis",
@@ -1559,7 +1588,7 @@
    "penelusuran_isian_kosong": {
     "tenor_dan_plafon": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
       "S004__kebijakan_privasi.txt",
       "S004__margin_biaya.txt",
@@ -1570,6 +1599,7 @@
       "S004__p2_wb_20181222_privasi_2018.txt",
       "S004__resiko_pendanaan.txt",
       "S004__syarat_ketentuan.txt",
+      "S004__wb_afpi_anggota_20210926.txt",
       "S004_pt_duha_madani_syariah.txt"
      ],
      "penelusuran_tambahan": [
@@ -1581,7 +1611,7 @@
     },
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 10,
+     "berkas_arsip_diperiksa": 11,
      "daftar_berkas": [
       "S004__kebijakan_privasi.txt",
       "S004__margin_biaya.txt",
@@ -1592,6 +1622,7 @@
       "S004__p2_wb_20181222_privasi_2018.txt",
       "S004__resiko_pendanaan.txt",
       "S004__syarat_ketentuan.txt",
+      "S004__wb_afpi_anggota_20210926.txt",
       "S004_pt_duha_madani_syariah.txt"
      ],
      "penelusuran_tambahan": [
@@ -2125,6 +2156,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/S006/S006__p2_uji_f99b1378.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S006/S006__p2_uji_f99b1378__teks.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Taralite tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Taralite Indonusa Bara Sejahtera",
+     "url": "https://web.archive.org/web/20211016212653/https://www.afpi.or.id/en/members/page/11",
+     "berkas": "sumber_halaman/S006__wb_afpi_anggota_20211016.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S006__wb_afpi_anggota_20211016.txt",
+     "sha256_txt": "7fc79e965b5c8bbd9dcc4327a32681dc13fbb321c3c4883fd87c9c42adce26df",
+     "bukti_pdf": "bukti_pdf/S006/S006__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S006/S006__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S006/S006__wb_afpi_anggota_20211016__teks.pdf"
     },
     "direksi_komisaris": {
      "isi": "Halaman Tim Kami ovofinansial.com/about: Tjin Eddie Martono (Komisaris), Riady Nata (Direktur Utama), dan Devina Widita Puteri (Direktur); tanggal data tidak tercantum di berkas.",
@@ -4453,6 +4498,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G001/G001__p2_uji_e9edfe0f.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__p2_uji_e9edfe0f__teks.pdf"
     },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek UangTeman tercantum di daftar anggota situs AFPI (arsip Wayback 26 September 2021).",
+     "kutipan": "UangTeman PT Digital Alpha Indonesia",
+     "url": "https://web.archive.org/web/20210926121214/https://www.afpi.or.id/en/members/page/12",
+     "berkas": "sumber_halaman/G001__wb_afpi_anggota_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G001__wb_afpi_anggota_20210926.txt",
+     "sha256_txt": "02afa9355ca07d6b031edc5d8799ff8ab58e9732675e337f289672801ea872d8",
+     "bukti_pdf": "bukti_pdf/G001/G001__wb_afpi_anggota_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G001/G001__wb_afpi_anggota_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G001/G001__wb_afpi_anggota_20210926__teks.pdf"
+    },
     "tkb90": {
      "isi": "TKB90 UangTeman tertera 95.86% pada tangkapan arsip 23 Juli 2019 (TKB90 = 100% - TWP90).",
      "kutipan": "TKB90 95.86% Tingkat Keberhasilan Sesuai dengan prinsip transparansi informasi",
@@ -4819,7 +4878,7 @@
    "penelusuran_isian_kosong": {
     "calon_pelanggan_awal": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 25,
+     "berkas_arsip_diperiksa": 26,
      "daftar_berkas": [
       "G001__faq_apa_itu_biaya_layanan.txt",
       "G001__faq_bagaimana_cara_membayar_pinjaman_uang_teman.txt",
@@ -4845,6 +4904,7 @@
       "G001__p2_uji_27f6ce35.txt",
       "G001__p2_uji_91508621.txt",
       "G001__p2_uji_e9edfe0f.txt",
+      "G001__wb_afpi_anggota_20210926.txt",
       "G001_pt_digital_alpha_indonesia.txt"
      ],
      "penelusuran_tambahan": [
@@ -5299,6 +5359,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__p2_uji_ce615286.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__p2_uji_ce615286__teks.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek TaniFund tercantum di daftar anggota situs AFPI (arsip Wayback 16 Oktober 2021).",
+     "kutipan": "TaniFund PT Tani Fund Madani Indonesia",
+     "url": "https://web.archive.org/web/20211016212653/https://www.afpi.or.id/en/members/page/11",
+     "berkas": "sumber_halaman/G003__wb_afpi_anggota_20211016.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G003__wb_afpi_anggota_20211016.txt",
+     "sha256_txt": "0156dd33c990cb9f8e6486bd8fa110cce50ed13b5bc3e6a26129ead131c75ea9",
+     "bukti_pdf": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016__teks.pdf"
     },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami TaniFund (arsip Wayback 2020-09-19) mencantumkan Ivan Arie Sustiawan sebagai Direktur dan Pamitra Wineka sebagai Komisaris.",
@@ -6546,6 +6620,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/G006/G006__p2_uji_08b67042.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G006/G006__p2_uji_08b67042__teks.pdf"
     },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek Crowde tercantum di daftar anggota situs AFPI (arsip Wayback 1 Agustus 2021).",
+     "kutipan": "Crowde Crowde Membangun Bangsa",
+     "url": "https://web.archive.org/web/20210801212049/https://www.afpi.or.id/en/members/page/3",
+     "berkas": "sumber_halaman/G006__wb_afpi_anggota_20210801.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G006__wb_afpi_anggota_20210801.txt",
+     "sha256_txt": "60ffe34d1f704115257685fd87464ed58d5a1d7ab9c396e0fd972a74f0050aa0",
+     "bukti_pdf": "bukti_pdf/G006/G006__wb_afpi_anggota_20210801.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G006/G006__wb_afpi_anggota_20210801.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G006/G006__wb_afpi_anggota_20210801__teks.pdf"
+    },
     "deskripsi_singkat": {
      "isi": "CROWDE (PT Crowde Membangun Bangsa) adalah platform P2P lending untuk permodalan petani; perusahaan berbadan hukum Indonesia yang diatur dan diawasi OJK (arsip situs Wayback 2019).",
      "kutipan": "CROWDE - Platform P2P Lending untuk Permodalan Petani ... PT. CROWDE Membangun Bangsa (Perusahaan) merupakan badan hukum yang didirikan berdasarkan Hukum Republik Indonesia",
@@ -6820,7 +6908,7 @@
    "penelusuran_isian_kosong": {
     "rencana_sdm": {
      "status": "tidak ditemukan di sumber arsip yang diperiksa",
-     "berkas_arsip_diperiksa": 16,
+     "berkas_arsip_diperiksa": 17,
      "daftar_berkas": [
       "G006__en_contactus.txt",
       "G006__en_institutional_lender.txt",
@@ -6837,6 +6925,7 @@
       "G006__p2_uji_d8b64e03.txt",
       "G006__p2_uji_e71371f8.txt",
       "G006__privacypolicy.txt",
+      "G006__wb_afpi_anggota_20210801.txt",
       "G006_pt_crowde_membangun_bangsa.txt"
      ],
      "penelusuran_tambahan": [
@@ -7388,6 +7477,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G008/G008__p2_uji_e9e87faa.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G008/G008__p2_uji_e9e87faa__teks.pdf"
+    },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): merek maucash tercantum di daftar anggota situs AFPI (arsip Wayback 1 Desember 2021).",
+     "kutipan": "maucash ASTRA WELAB DIGITAL ARTA",
+     "url": "https://web.archive.org/web/20211201101659/https://www.afpi.or.id/en/members/page/9",
+     "berkas": "sumber_halaman/G008__wb_afpi_anggota_20211201.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G008__wb_afpi_anggota_20211201.txt",
+     "sha256_txt": "ebeee5492d88e52670dd2aff46cf3c193161a90a7084f2828ae02fbda686734d",
+     "bukti_pdf": "bukti_pdf/G008/G008__wb_afpi_anggota_20211201.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G008/G008__wb_afpi_anggota_20211201.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G008/G008__wb_afpi_anggota_20211201__teks.pdf"
     },
     "direksi_komisaris": {
      "isi": "Susunan pengurus PT Astra WeLab Digital Arta (AWDA) menurut halaman Tentang Kami (arsip 18 September 2020): Presiden Komisaris Margono Tanuwijaya; Komisaris Indra Gunawan dan Ip Teen Che (Paul Ip); Presiden Direktur Rina Apriana; Direktur Daniel Hartono, Freddy Lee, Budi Hasitiam, dan Michael Sidartawan.",
