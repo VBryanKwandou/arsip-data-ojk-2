@@ -1,0 +1,19 @@
+{
+ "batch": "P12_K3",
+ "keterangan": "Koordinator: susunan direksi dan komisaris ALAMI dari basis data anggota AFPI (arsip Wayback 2023).",
+ "entitas": [
+  {
+   "kode": "S026",
+   "nama_pt": "PT Alami Fintek Sharia",
+   "fakta": {
+    "direksi_komisaris": {
+     "isi": "Direksi: Dima Audra Djani, Bembi Juniar, Arief Setiabudi; Komisaris: Harza Sandityo (basis data anggota AFPI untuk PT Alami Fintek Sharia, arsip Wayback 7 November 2023).",
+     "kutipan": "\"name_director\": \"Dima Audra Djani, Bembi Juniar, Arief Setiabudi\" ... \"name_commissioner\": \"Harza Sandityo\"",
+     "berkas": "S026__wb_afpi_anggota_json_20231107.txt",
+     "url": "https://web.archive.org/web/20231107005824/https://afpi.or.id/frontend/members_data",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  }
+ ]
+}

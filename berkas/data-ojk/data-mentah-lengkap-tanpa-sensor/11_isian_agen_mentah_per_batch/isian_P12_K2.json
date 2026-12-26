@@ -1,0 +1,150 @@
+{
+ "batch": "P12_K2",
+ "keterangan": "Koordinator: halaman profil anggota AFPI (arsip Wayback 2019-2026) untuk keanggotaan_asosiasi dan tahun_berdiri yang masih kosong.",
+ "entitas": [
+  {
+   "kode": "G003",
+   "nama_pt": "PT Tani Fund Madani Indonesia",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 18 January 2017 menurut halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 18 January 2017",
+     "berkas": "G003__wb_afpi_profil_20210926.txt",
+     "url": "https://web.archive.org/web/20210926141936/https://www.afpi.or.id/profilemember/TaniFund",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G010",
+   "nama_pt": "PT Dana Aguna Nusantara",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Danamart memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Danamart, arsip Wayback 19 Agustus 2019).",
+     "kutipan": "Danamart PT. Dana Aguna Nusantara",
+     "berkas": "G010__wb_afpi_profil_20190819.txt",
+     "url": "https://web.archive.org/web/20190819162330/https://afpi.or.id/profilemember/Danamart",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G014",
+   "nama_pt": "PT Satrio Jaya Persada",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Treeplus memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Treeplus, arsip Wayback 26 September 2021).",
+     "kutipan": "Treeplus PT Satrio Jaya Persada",
+     "berkas": "G014__wb_afpi_profil_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "2019 (tanggal pendirian perusahaan 07 August 2019 menurut halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 07 August 2019",
+     "berkas": "G014__wb_afpi_profil_20210926.txt",
+     "url": "https://web.archive.org/web/20210926133122/https://www.afpi.or.id/profilemember/Treeplus",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "G025",
+   "nama_pt": "PT Jayindo Fintek Pratama",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): SolusiKita memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/SolusiKita, arsip Wayback 26 September 2021).",
+     "kutipan": "SolusiKita PT Jayindo Fintek Pratama",
+     "berkas": "G025__wb_afpi_profil_20210926.txt",
+     "url": "https://web.archive.org/web/20210926131446/https://www.afpi.or.id/profilemember/SolusiKita",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S010",
+   "nama_pt": "PT Pasar Dana Pinjaman",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): www.danamas.co.id memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/www.danamas.co.id, arsip Wayback 1 Agustus 2021) dengan nama perusahaan \"PT. Pasar Dana Pinjaman (Danamas)\".",
+     "kutipan": "www.danamas.co.id PT. Pasar Dana Pinjaman (Danamas)",
+     "berkas": "S010__wb_afpi_profil_20210801.txt",
+     "url": "https://web.archive.org/web/20210801192921/https://www.afpi.or.id/profilemember/www.danamas.co.id",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S019",
+   "nama_pt": "PT Indosaku Digital Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indosaku memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/Indosaku, arsip Wayback 1 November 2023).",
+     "kutipan": "Indosaku Berizin dan Diawasi oleh",
+     "berkas": "S019__wb_afpi_profil_20231101.txt",
+     "url": "https://web.archive.org/web/20231101012049/https://www.afpi.or.id/profilemember/Indosaku",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S028",
+   "nama_pt": "PT Pinjaman Kemakmuran Rakyat",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2018 (tanggal pendirian perusahaan 28 May 2018 menurut halaman profil anggota AFPI, arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 28 May 2018",
+     "berkas": "S028__wb_afpi_profil_20211016.txt",
+     "url": "https://web.archive.org/web/20211016212855/https://www.afpi.or.id/profilemember/KlikUMKM",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S040",
+   "nama_pt": "PT Artha Dana Teknologi",
+   "fakta": {
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): Indodana memiliki halaman profil anggota di situs AFPI (afpi.or.id/profilemember/Indodana, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Indodana Berizin dan Diawasi oleh",
+     "berkas": "S040__wb_afpi_profil_20260204.txt",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "jenis_sumber": "arsip_wayback"
+    },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 14 November 2017 menurut halaman profil anggota AFPI, arsip Wayback 4 Februari 2026).",
+     "kutipan": "Didirikan 14 November 2017",
+     "berkas": "S040__wb_afpi_profil_20260204.txt",
+     "url": "https://web.archive.org/web/20260204084547/https://afpi.or.id/profilemember/Indodana",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S055",
+   "nama_pt": "PT Teknologi Merlin Sejahtera",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2018 (tanggal pendirian perusahaan 12 November 2018 menurut halaman profil anggota AFPI, arsip Wayback 1 Agustus 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 12 November 2018",
+     "berkas": "S055__wb_afpi_profil_20210801.txt",
+     "url": "https://web.archive.org/web/20210801205635/https://www.afpi.or.id/profilemember/UKU",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  },
+  {
+   "kode": "S084",
+   "nama_pt": "PT Kawan Cicil Teknologi Utama",
+   "fakta": {
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 06 June 2017 menurut halaman profil anggota AFPI, arsip Wayback 16 Oktober 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 06 June 2017",
+     "berkas": "S084__wb_afpi_profil_20211016.txt",
+     "url": "https://web.archive.org/web/20211016214150/https://www.afpi.or.id/profilemember/Kawan-Cicil",
+     "jenis_sumber": "arsip_wayback"
+    }
+   }
+  }
+ ]
+}

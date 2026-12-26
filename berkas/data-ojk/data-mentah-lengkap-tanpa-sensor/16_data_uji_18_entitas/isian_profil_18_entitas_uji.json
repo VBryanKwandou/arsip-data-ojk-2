@@ -3983,6 +3983,20 @@
      "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__p2_uji_5df97de1.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__p2_uji_5df97de1__teks.pdf"
     },
+    "keanggotaan_asosiasi": {
+     "isi": "Anggota AFPI (Asosiasi Fintech Pendanaan Bersama Indonesia): www.danamas.co.id memiliki halaman profil anggota di situs AFPI (www.afpi.or.id/profilemember/www.danamas.co.id, arsip Wayback 1 Agustus 2021) dengan nama perusahaan \"PT. Pasar Dana Pinjaman (Danamas)\".",
+     "kutipan": "www.danamas.co.id PT. Pasar Dana Pinjaman (Danamas)",
+     "url": "https://web.archive.org/web/20210801192921/https://www.afpi.or.id/profilemember/www.danamas.co.id",
+     "berkas": "sumber_halaman/S010__wb_afpi_profil_20210801.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/S010__wb_afpi_profil_20210801.txt",
+     "sha256_txt": "73e100ccf7c2be9b71534c2aa0923c457126dbef6cc973fbf028457282618ffd",
+     "bukti_pdf": "bukti_pdf/S010/S010__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__wb_afpi_profil_20210801.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__wb_afpi_profil_20210801__teks.pdf"
+    },
     "laporan_keuangan_lengkap": {
      "isi": "Laporan keuangan PT Pasar Dana Pinjaman (Danamas) untuk tahun buku 2025 (per 31 Desember 2025, dengan pembanding 2024): jumlah aset Rp669.315.870.400 (2024: Rp667.525.886.699); jumlah liabilitas Rp19.997.426.278 (2024: Rp21.098.775.129); jumlah ekuitas Rp649.318.444.122 (2024: Rp646.427.111.570). Pendapatan jasa layanan pinjam meminjam uang dan jasa lainnya tahun 2025 Rp17.074.433.795 (2024: Rp5.272.019.456). Rugi usaha 2025 Rp(16.265.954.515). Laba tahun berjalan 2025 Rp2.893.350.466 (2024: Rp73.343.688.720). Nama KAP dan opini auditor tidak terbaca di teks berkas ini.",
      "kutipan": "JUMLAH ASET 669.315.870.400 ... Jumlah Liabilitas 19.997.426.278 ... Jumlah Ekuitas 649.318.444.122 ... LABA TAHUN BERJALAN 2.893.350.466",
@@ -4248,20 +4262,6 @@
      "bukti_pdf_asli": "dokumen_resmi/S010/tahunan_20250909_Laporan_Tahunan_2021.pdf",
      "bukti_pdf_cetak_halaman": "",
      "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__r3_dok_tahunan_1__teks.pdf"
-    },
-    "keanggotaan_asosiasi": {
-     "isi": "Danamas anggota LAPS-SJK (sesuai POJK 22/POJK.07/2023); pengaduan juga bisa lewat portal JENDELA AFPI. Keanggotaan AFPI tidak dinyatakan eksplisit di sumber.",
-     "kutipan": "Danamas merupakan Anggota Dari LAPS-SJK",
-     "url": "https://danamas.co.id/",
-     "berkas": "sumber_halaman/S010__live_01.txt",
-     "asal": "halaman diakses langsung (2026-12-19 (Chrome)) - diaudit otomatis: kutipan ada persis di berkas; pulihan R4_1 (r4work/e_s010.py), kutipan dicocokkan ulang ke berkas yang sama",
-     "jenis_sumber": "",
-     "bukti_txt": "sumber_halaman/S010__live_01.txt",
-     "sha256_txt": "8e7da1f10564fc65f8e4c41bd5f0b48edb698c65330bae3a367d2cdbd3b1bd1f",
-     "bukti_pdf": "bukti_pdf/S010/S010__live_01.pdf",
-     "bukti_pdf_asli": "",
-     "bukti_pdf_cetak_halaman": "bukti_pdf/S010/S010__live_01.pdf",
-     "bukti_pdf_cetak_teks": "bukti_pdf/S010/S010__live_01__teks.pdf"
     },
     "mitra_kerja_sama": {
      "isi": "Bekerja sama dengan Pefindo dan Wiz.Ai untuk meningkatkan kualitas credit analyst (Laporan Tahunan 2021); produk asuransi jiwa bekerja sama dengan perusahaan asuransi; partner: bank/lembaga keuangan, ekosistem platform, agen/referral.",
@@ -5373,6 +5373,20 @@
      "bukti_pdf_asli": "",
      "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016.pdf",
      "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__wb_afpi_anggota_20211016__teks.pdf"
+    },
+    "tahun_berdiri": {
+     "isi": "2017 (tanggal pendirian perusahaan 18 January 2017 menurut halaman profil anggota AFPI, arsip Wayback 26 September 2021).",
+     "kutipan": "Tanggal Pendirian Perusahaan : 18 January 2017",
+     "url": "https://web.archive.org/web/20210926141936/https://www.afpi.or.id/profilemember/TaniFund",
+     "berkas": "sumber_halaman/G003__wb_afpi_profil_20210926.txt",
+     "asal": "arsip situs Wayback - diaudit otomatis: kutipan ada persis di berkas",
+     "jenis_sumber": "arsip_wayback",
+     "bukti_txt": "sumber_halaman/G003__wb_afpi_profil_20210926.txt",
+     "sha256_txt": "5455cd4261e8c4ece709b1f3011194b155af8dc054fde000c36f6fac122e7f88",
+     "bukti_pdf": "bukti_pdf/G003/G003__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_asli": "",
+     "bukti_pdf_cetak_halaman": "bukti_pdf/G003/G003__wb_afpi_profil_20210926.pdf",
+     "bukti_pdf_cetak_teks": "bukti_pdf/G003/G003__wb_afpi_profil_20210926__teks.pdf"
     },
     "direksi_komisaris": {
      "isi": "Halaman Tentang Kami TaniFund (arsip Wayback 2020-09-19) mencantumkan Ivan Arie Sustiawan sebagai Direktur dan Pamitra Wineka sebagai Komisaris.",
