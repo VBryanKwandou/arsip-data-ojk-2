@@ -1,0 +1,99 @@
+{
+ "batch": "P11_1",
+ "entitas": [
+  {
+   "kode": "S037",
+   "nama_pt": "PT Amartha Mikro Fintek",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Pemegang saham PT Amartha Mikro Fintek menurut situs resmi Amartha Financial (diakses 2026-12-26): PT Amartha Financial Group dan PT Amartha Starling Ventura. Persentase tidak disebut.",
+     "kutipan": "Pemegang saham PT Amartha Mikro Fintek adalah PT Amartha Financial Group dan PT Amartha Starling Ventura.",
+     "berkas": "S037__p2_tentang_afg_p11.txt",
+     "url": "https://amarthafinancial.id/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "direksi_komisaris": {
+     "isi": "Key Management pada halaman situs resmi (snapshot 2026-12-26): Aria Widyanto (Komisaris Utama), Budhi Siswoadji (Direktur Utama), Almira Lasty Adindha Haddade (Direktur), Maedyta Annafiandini (Direktur).",
+     "kutipan": "Aria Widyanto Komisaris Utama Budhi Siswoadji Direktur Utama Almira Lasty Adindha Haddade Direktur Maedyta Annafiandini Direktur",
+     "berkas": "S037__p2_tentang_afg_p11.txt",
+     "url": "https://amarthafinancial.id/tentang-kami/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "TKB90 Amartha sebesar 95,61% menurut Kontan (10 Februari 2026), yang mengutip situs resmi perusahaan. Angka di widget situs resmi saat diambil (2026-12-26) tampil 0%, tidak dipakai.",
+     "kutipan": "Berdasarkan situs resmi perusahaan, Amartha mencatatkan Tingkat Keberhasilan Bayar atau TKB90 sebesar 95,61%.",
+     "berkas": "S037__p2_tkb90_kontan_p11.txt",
+     "url": "https://keuangan.kontan.co.id/news/fintech-amartha-nilai-prospek-pembiayaan-ke-sektor-produktif-masih-besar",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S037__r3_dok_tahunan_1.txt (hanya menyebut resolusi dewan komisaris PT Amartha Nusantara Raya, tanpa nomor akta/notaris/AHU)",
+     "S037__p2_tentang_afg_p11.txt (tidak ada akta)",
+     "https://amarthafinancial.id/tentang-kami/ (tidak ada akta)",
+     "https://amartha.com/tentang-kami (tidak ada akta)",
+     "https://amartha.com/blog/seputar-amartha/laporan-keuangan-amartha-2025 (laporan dalam gambar, tanpa tautan PDF)",
+     "cari: \"PT Amartha Mikro Fintek akta pendirian notaris pemegang saham\" (tidak ada akta resmi)"
+    ],
+    "modal_disetor_aktual": [
+     "S037__r3_dok_tahunan_1.txt (tidak ada angka modal)",
+     "https://amarthafinancial.id/tentang-kami/ (tidak ada modal disetor)",
+     "https://amartha.com/blog/seputar-amartha/laporan-keuangan-amartha-2025 (PDF/LK tidak terbaca sebagai teks)"
+    ]
+   },
+   "catatan": "Halaman amarthafinancial.id menyebut PT Amartha Mikro Fintek sebagai pemegang lisensi P2P dan bagian PT Amartha Financial Group. Dokumen laporan keuangan audit 2025 diberitakan terbit tetapi tidak ada berkas teks yang bisa dikutip."
+  },
+  {
+   "kode": "S064",
+   "nama_pt": "PT Pembiayaan Digital Indonesia",
+   "fakta": {
+    "pemegang_saham": {
+     "isi": "Pemegang saham AdaKami menurut situs resmi (diakses 2026-12-26): PT Kami Bersama Indonesia memiliki 99,999% (12.498.040 saham, nilai nominal Rp124.980.400.000) dan PT Dinamika Investasi Indonesia memiliki 0,001% (100 saham, nilai nominal Rp1.000.000).",
+     "kutipan": "PT KBI memiliki kepemilikan 99,999% dari total saham AdaKami yang terdiri dari 12.498.040 saham dengan nilai nominal Rp124.980.400.000. ... PT DII memiliki kepemilikan 0,001% dari total saham AdaKami yang terdiri dari 100 saham dengan nilai nominal Rp1.000.000.",
+     "berkas": "S064__p2_pemegang_saham_p11.txt",
+     "url": "https://www.adakami.id/about/",
+     "jenis_sumber": "situs_resmi"
+    },
+    "tkb90": {
+     "isi": "TKB90 AdaKami sebesar 99,82 persen pada kuartal I 2025 (ANTARA, 22 April 2025), menurut pernyataan Chief of Public Affairs AdaKami.",
+     "kutipan": "tingkat keberhasilan pembayaran (TKB90) yang mencapai 99,82 persen",
+     "berkas": "S064__p2_tkb90_antara_p11.txt",
+     "url": "https://www.antaranews.com/berita/4786745/adakami-salurkan-pembiayaan-rp394-triliun-pada-kuartal-i-2025",
+     "jenis_sumber": "media"
+    }
+   },
+   "masih_kosong": [
+    "akta_pendirian",
+    "modal_disetor_aktual",
+    "tahun_berdiri",
+    "mitra_kerja_sama"
+   ],
+   "penelusuran": {
+    "akta_pendirian": [
+     "S064__p2_lk_2025.txt (hanya angka laporan posisi keuangan, tanpa catatan umum/akta)",
+     "https://www.adakami.id/about/ (tidak ada akta)",
+     "cari: \"PT Pembiayaan Digital Indonesia AdaKami akta pendirian notaris\" (hanya berita dan profil pihak ketiga, tidak dikutip)"
+    ],
+    "modal_disetor_aktual": [
+     "S064__p2_pemegang_saham_p11.txt (nilai nominal per pemegang saham, tanpa total modal disetor)",
+     "S064__p2_lk_2025.txt (tanpa modal disetor)"
+    ],
+    "tahun_berdiri": [
+     "S064__p2_pemegang_saham_p11.txt (tidak ada tahun berdiri)",
+     "S064__p2_about_tab.txt (tidak ada tahun berdiri)",
+     "cari: sumber pihak ketiga menyebut 2018/2019 tetapi bukan sumber resmi, tidak dikutip"
+    ],
+    "mitra_kerja_sama": [
+     "S064__live_04.txt (hanya menyebut keanggotaan AFPI/AFTECH, bukan mitra kerja sama)",
+     "S064__blog_pinjaman_produktif_konsumtif.txt (tidak ada mitra)"
+    ]
+   },
+   "catatan": "Tab about hanya menampilkan pemegang saham setelah diklik 'Informasi Pemegang Saham'. Kalimat 'Periksa TKB' di blog adalah tombol navigasi tanpa angka."
+  }
+ ]
+}

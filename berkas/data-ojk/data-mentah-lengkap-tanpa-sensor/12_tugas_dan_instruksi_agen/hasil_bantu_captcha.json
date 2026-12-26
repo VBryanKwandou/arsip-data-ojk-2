@@ -1,31 +1,13 @@
 {
- "mulai": "2026-12-23 22:23:38",
- "selesai": "2026-12-23 22:25:28",
+ "mulai": "2026-12-26 15:58:49",
+ "selesai": "2026-12-26 16:08:06",
  "hasil": {
-  "14": {
-   "kode": "S043",
-   "tahap": "gagal",
-   "catatan": "halaman tidak ada: KlikA2C",
-   "berkas": []
-  },
-  "22": {
-   "kode": "S010",
-   "tahap": "gagal",
-   "catatan": "berkas PDF tidak tersedia di situs (404 Not Found)",
-   "berkas": []
-  },
-  "31": {
-   "kode": "S028",
-   "tahap": "gagal",
-   "catatan": "berkas PDF tidak tersedia di situs (This XML file does not appear to have any style information )",
-   "berkas": []
-  },
-  "49": {
-   "kode": "S066",
+  "57": {
+   "kode": "S026",
    "tahap": "tersimpan 1 berkas",
    "catatan": "",
    "berkas": [
-    "S066__manual_akta_pendirian_direksi_dan_komisaris_lap_49.pdf"
+    "S026__manual_laporan_keuangan_tahunan_pt_alami_fintek_57.pdf"
    ]
   }
  }
