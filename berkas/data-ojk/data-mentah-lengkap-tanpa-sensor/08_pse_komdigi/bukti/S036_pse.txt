@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Modal Rakyat Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S036_pse.png)
+
+Kata kunci pencarian: Modal Rakyat Indonesia
+Nama PT di dataset: PT Modal Rakyat Indonesia
+
+sistem_elektronik: APLIKASI DAN SISTEM ELEKTRONIK MODAL RAKYAT | domain: modalrakyat.id | pse: MODAL RAKYAT INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: APLIKASI MODAL RAKYAT (ANDROID) | domain: modalrakyat.id | pse: MODAL RAKYAT INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jun 2021
+sistem_elektronik: APLIKASI MODAL RAKYAT (IOS) | domain: modalrakyat.id | pse: MODAL RAKYAT INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jun 2021

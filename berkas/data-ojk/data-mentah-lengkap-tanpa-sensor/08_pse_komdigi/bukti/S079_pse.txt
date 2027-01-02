@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finansial Integrasi Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S079_pse.png)
+
+Kata kunci pencarian: Finansial Integrasi Teknologi
+Nama PT di dataset: PT Finansial Integrasi Teknologi
+
+sistem_elektronik: PINJAM MODAL | domain: pinjammodal.id | pse: FINANSIAL INTEGRASI TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021

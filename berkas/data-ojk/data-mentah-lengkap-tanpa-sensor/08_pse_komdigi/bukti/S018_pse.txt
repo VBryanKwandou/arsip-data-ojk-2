@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Fintech Bina Bangsa)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S018_pse.png)
+
+Kata kunci pencarian: Fintech Bina Bangsa
+Nama PT di dataset: PT Fintech Bina Bangsa
+
+sistem_elektronik: PinjamPas | domain: pipo-fintech.id | pse: FINTECH BINA BANGSA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 21 Oct 2022

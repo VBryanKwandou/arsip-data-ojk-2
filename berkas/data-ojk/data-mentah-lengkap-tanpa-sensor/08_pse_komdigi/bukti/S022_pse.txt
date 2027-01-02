@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lentera Dana Nusantara)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S022_pse.png)
+
+Kata kunci pencarian: Lentera Dana Nusantara
+Nama PT di dataset: PT Lentera Dana Nusantara
+
+sistem_elektronik: LENTERA DANA NUSANTARA | domain: lenteradana.co.id | pse: LENTERA DANA NUSANTARA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 11 May 2021
+sistem_elektronik: Website Lentera Dana Nusantara | domain: lenteradana.co.id | pse: LENTERA DANA NUSANTARA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 04 Sep 2025

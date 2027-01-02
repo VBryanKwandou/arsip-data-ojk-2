@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Perlu Fintech Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G013_pse.png)
+
+Kata kunci pencarian: Perlu Fintech Indonesia
+Nama PT di dataset: PT Perlu Fintech Indonesia
+
+sistem_elektronik: ITERNAK | domain: iternak.id | pse: PERLU FINTECH INDONESIA | jenis: Domestik | status: Dihentikan Sementara | tanggal_terdaftar: 02 Jun 2021

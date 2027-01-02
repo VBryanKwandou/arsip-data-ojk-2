@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pindar Berbagi Bersama)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S063_pse.png)
+
+Kata kunci pencarian: Pindar Berbagi Bersama
+Nama PT di dataset: PT Pindar Berbagi Bersama
+
+sistem_elektronik: DANARUPIAH | domain: danarupiah.id | pse: PINDAR BERBAGI BERSAMA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 11 May 2021
+sistem_elektronik: DanaKredi | domain: danakredi.com | pse: PINDAR BERBAGI BERSAMA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 03 Nov 2025

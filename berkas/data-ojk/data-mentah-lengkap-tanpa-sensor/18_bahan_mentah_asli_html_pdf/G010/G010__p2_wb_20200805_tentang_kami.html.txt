@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="no-js lt-ie10 lt-ie9 lt-ie8 lt-ie7 "> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie10 lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie10 lt-ie9"> <![endif]-->
+<!--[if IE 9]><html class="no-js lt-ie10"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+
+    <!-- Basic Page Needs -->
+    <meta charset="utf-8">
+    <title>Danamart | Tentang Kami</title>
+    <!-- META TAGS FOR SEO -->
+      <meta name="description" content="Layanan pinjam meminjam uang berbasis teknologi informasi.">
+      <meta name="keywords" content="-">
+      <meta name="author" content="Danamart">
+      <meta name="google-site-verification" content="6cxq81sV6a04f0yf249gAnH2tFVM4ogWxwabsJBpmv4" />
+      <!-- META TAG OG -->
+      <meta property="og:title" content="Indonesia Peer to Business Lending | Invoice & Purchase Order Financing">
+      <meta property="og:url" content="https://danamart.id/app/home">
+      <meta property="og:description" content="Layanan pinjam meminjam uang berbasis teknologi informasi.">
+      <meta property="og:image" content="https://danamart.id/app/assets/images/og-picture.png">
+      <meta property="og:locale" content="id_id" >
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Danamart">
+
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="https://danamart.id/app/assets/images/LOGO-favicon.png">
+
+    <!-- FONTS -->
+    <link rel='stylesheet' href='//fonts.googleapis.com/css?family=Roboto:100,300,400,400italic,700'>
+    <link rel='stylesheet' href='//fonts.googleapis.com/css?family=Patua+One:100,300,400,400italic,700'>
+    <link rel="stylesheet" href='//fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700'>
+
+
+    <!-- CSS -->
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/css/global.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/structure.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/danamart.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/custom.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/owl.carousel.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/signika_font/stylesheet.css'>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/solid.css" integrity="sha384-ioUrHig76ITq4aEJ67dHzTvqjsAP/7IzgwE7lgJcg2r7BRNGYSK0LwSmROzYtgzs" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/fontawesome.css" integrity="sha384-sri+NftO+0hcisDKgr287Y/1LVnInHJ1l+XC7+FOabmTTIK0HnE2ID+xxvJ21c5J" crossorigin="anonymous">
+
+    <!-- Revolution Slider -->
+    <link rel="stylesheet" href="https://danamart.id/app/assetsV3/plugins/rs-plugin/css/settings.css">
+
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/css/style-demo.css'>
+    <!-- Facebook Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s){
+    if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)
+    }
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '692124444865279'); 
+    fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+    <img height="1" width="1"src="https://www.facebook.com/tr?id=692124444865279&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+ </head>
+
+<body class="layout-full-width header-classic sticky-header sticky-white subheader-title-left no-content-padding refer">
+    <!--Chat WhatsApp-->
+    <style>
+        .float-chat{
+        	position:fixed;
+        	width:120px;
+        	height:50px;
+        	bottom:20px;
+        	right:20px;
+        	background-color:#25d366;
+        	color:#FFF;
+        	border-radius:50px;
+        	text-align:center;
+            font-size:20px;
+        	box-shadow: 2px 2px 3px #999;
+            z-index:100;
+        }
+
+        .my-float-chat{
+        	margin-top:16px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <a href="https://api.whatsapp.com/send?phone=628111193278&text=Halo%21%20Danamart" class="float-chat" target="_blank">
+        <i class="fa fa-whatsapp my-float-chat"> <span style="font-family: Arial, Helvetica, sans-serif;">Help</span></i>
+    </a>
+
+    <!-- Main Theme Wrapper -->
+    <div id="Wrapper">
+        <!-- Header Wrapper -->
+        <div id="Header_wrapper" class="bg-parallax" data-stellar-background-ratio="0.5">
+            <!-- Header -->
+            <header id="Header">
+
+
+                 <!-- Header -  Logo and Menu area -->
+                    <!-- Header -  Logo and Menu area -->
+                   <div id="Top_bar">
+                       <div class="container">
+                           <div class="column one">
+                               <div class="top_bar_left clearfix">
+                                   <!-- Logo-->
+                                   <div class="logo">
+                                       <h1><a id="logo" href="https://danamart.id/app/home" title="Danamart "><img class="scale-with-grid" src="https://danamart.id/app/assetsV3/content/images/danamart.png" alt="Danamart " /></a></h1>
+                                   </div>
+                                   <div class="d-xl-none d-lg-none d-md-none wrap-npl-mobile">
+                                       <span class="icon-npl npl-mobile" style="font-family:'signikaregular'">NPL90 : 11.79 % &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TKB90 : 88.21 % &nbsp;&nbsp; <a href="#" data-toggle="modal" data-target="#Modalmobile">
+                                           <i class="fas fa-question-circle"></i></a></span>
+                                          </div>
+                                           <!-- Modal mobile -->
+                                           <div class="modal fade" id="Modalmobile" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+                                             <div class="modal-dialog" role="document">
+                                               <div class="modal-content">
+                                                 <div class="modal-content">
+                                           <div class="modal-header">
+                                             <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                             <h5 class="modal-title">Tingkat Keberhasilan</h5>
+                                           </div>
+                                           <div class="modal-body">
+
+                                               <div align="center">
+                                                   <img src="https://danamart.id/app/assets/images/logo-ojk.png" alt="">
+                                               </div>
+                                               <br><br>
+                                               <p style="text-align:justify;">
+                                               Dalam rangka menjalankan prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, Danamart sebagai salah satu Penyelenggara mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo ("Tingkat Keberhasilan 90 atau TKB90")<br><br>
+                                               Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+                                               </p>
+                                               <br><br>
+                                               <center><span style="font-size:18px; text-align:center;">TKB90 = 100% - NPL90</span></center><br><br>
+                                               <p>NPL90 ditentukan menggunakan rumus sebagai berikut:</p>
+                                               <center>
+                                               <table border="0" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:unset !important;">
+                                                   <tbody>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding kredit macet di atas&nbsp;90 hari</center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px;font-size:0.9em;">
+                                                           <center><span style="font-size:18px;">NPL90 =</span></center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">
+                                                           <hr style="display: block; height: 1px; border: 0; border-top: 1px solid #000; margin: 1em 0; padding: 0;"></td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>x 100 %</center>
+                                                           </td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td colspan="3" style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding keseluruhan kredit</center>
+                                                           </td>
+                                                               </tr>
+                                                           </tbody>
+                                                       </table>
+                                                       </center>
+                                                   </div>
+                                                 </div>
+                                               </div>
+                                             </div>
+                                           </div>
+                                           <!--End Modal Mobile-->
+
+                                   <!-- Main menu-->
+                                   <div class="menu_wrapper">
+                                       <nav id="menu">
+                                           <ul id="menu-main-menu" class="menu">
+                                                                                          <li >
+                                                 <a href="https://danamart.id/app/home"><span style="font-family:'signikaregular';font-weight:bold;" >Home</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/pinjaman"><span style="font-family:'signikaregular';font-weight:bold;">Loan</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/pendanaan"><span style="font-family:'signikaregular';font-weight:bold;">Invest</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/mitra_danamart"><span style="font-family:'signikaregular';font-weight:bold;">Refer</span></a>
+                                             </li>
+                                                                            									<li>
+                                                       <a href="https://danamart.id/app/login"><span>Login</span></a>
+                                                   </li>
+                               								
+
+                                           </ul>
+                                       </nav><a class="responsive-menu-toggle" href="#"><i class="icon-menu"></i></a>
+                                   </div>
+                                   <!-- Header Searchform area-->
+
+                               </div>
+                               <div class="top_bar_right">
+                                   <span class="icon-npl" style="font-family:'signikaregular'">NPL90 : 11.79 % &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TKB90 : 88.21 % &nbsp;&nbsp; <a href="#" data-toggle="modal" data-target="#modalNPL">
+                                     <i class="fas fa-question-circle"></i></a></span>
+
+                                   <!-- Modal -->
+                                     <div class="modal fade" id="modalNPL" role="dialog">
+                                       <div class="modal-dialog">
+
+                                         <!-- Modal content-->
+                                         <div class="modal-content">
+                                           <div class="modal-header">
+                                             <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                             <h5 class="modal-title">Tingkat Keberhasilan</h5>
+                                           </div>
+                                           <div class="modal-body">
+
+                                               <div align="center">
+                                                   <img src="https://danamart.id/app/assets/images/logo-ojk.png" alt="">
+                                               </div>
+                                               <br><br>
+                                               <p style="text-align:justify;">
+                                               Dalam rangka menjalankan prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, Danamart sebagai salah satu Penyelenggara mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo ("Tingkat Keberhasilan 90 atau TKB90")<br><br>
+                                               Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+                                               </p>
+                                               <br><br>
+                                               <center><span style="font-size:18px; text-align:center;">TKB90 = 100% - NPL90</span></center><br><br>
+                                               <p>NPL90 ditentukan menggunakan rumus sebagai berikut:</p>
+                                               <center>
+                                               <table border="0" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:unset !important;">
+                                                   <tbody>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding kredit macet di atas&nbsp;90 hari</center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px;font-size:0.9em;">
+                                                           <center><span style="font-size:18px;">NPL90 =</span></center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">
+                                                           <hr style="display: block; height: 1px; border: 0; border-top: 1px solid #000; margin: 1em 0; padding: 0;"></td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>x 100 %</center>
+                                                           </td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td colspan="3" style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding keseluruhan kredit</center>
+                                                           </td>
+                                                       </tr>
+                                                   </tbody>
+                                               </table>
+                                               </center>
+
+                                           </div>
+
+                                         </div>
+
+                                       </div>
+                                     </div>
+
+                                   <div class="top_bar_right_wrapper">
+                                       <div class="wpml-ls-sidebars-sidebar-1 wpml-ls wpml-ls-legacy-dropdown js-wpml-ls-legacy-dropdown">
+                                           <ul>
+                                                                                            <li tabindex="0" class="wpml-ls-slot-sidebar-1 wpml-ls-item wpml-ls-item-en wpml-ls-current-language wpml-ls-first-item wpml-ls-item-legacy-dropdown">
+                                                 <a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/en" class="js-wpml-ls-item-toggle wpml-ls-item-toggle">
+                                                   <img class="wpml-ls-flag" src="https://danamart.id/app/assetsV3/content/images/flag/flag-2.png" alt="en" title="English">
+                                                   <span class="wpml-ls-native">English <i class="fas fa-angle-down"></i></span>
+                                                 </a>
+                                                 <ul class="wpml-ls-sub-menu">
+
+                                                   <li class="wpml-ls-slot-sidebar-1 wpml-ls-item wpml-ls-item-ru wpml-ls-last-item">
+                                                     <a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/id">
+                                                       <img class="wpml-ls-flag" src="https://danamart.id/app/assetsV3/content/images/flag/flag-1.png" alt="fr" title="Indonesia">
+                                                       <span class="wpml-ls-native">Indonesia</span>
+                                                     </a>
+                                                   </li>
+                                                 </ul>
+                                               </li>
+                                             
+                                           </ul>
+                                       </div>
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+            </header>
+        </div>
+<div id="Content">
+    <div class="content_wrapper clearfix">
+        <div class="sections_group">
+            <div class="entry-content">
+                <div class="section" style="padding-top:50px; padding-bottom:0px; background-color:#f4f4f4">
+                    <div class="section_wrapper clearfix">
+                        <div class="items_group clearfix">
+                            <!-- One full width row-->
+                            <div class="column one column_fancy_heading">
+                                <div class="fancy_heading fancy_heading_icon">
+                                    <h2 class="title">ABOUT US</h2>
+
+                                </div>
+                            </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="padding-top:100px; padding-bottom:80px; background-color:#fff; background-image:url(https://danamart.id/app/assetsV3/content/images/home_hosting_section_2.png); background-repeat:no-repeat; background-position:center top; ">
+                    <div class="section_wrapper clearfix">
+                        <div class="items_group clearfix">
+
+                            <div class="container clearfix">
+                                <div class="content_wrapper clearfix">
+                                    <div class="sections_group">
+                                        <div class="entry-content">
+                                            <div class="section mcb-section" style="padding-top:0px; padding-bottom:0px;">
+                                                <div class="section_wrapper mcb-section-inner">
+                                                    <div class="wrap mcb-wrap one  clearfix">
+                                                        <div class="mcb-wrap-inner">
+                                                          <p style="color:#3E2D84;font-size:1.4em;">
+                                                            Danamart is an information technology-based money lending service, financial services to bring together providers loans with loan recipients in the framework of conducting a loan agreement through an electronic system using Internet Network.                                                          </p>
+                                                          <p style="color:#3E2D84;font-size:1.4em;">Danamart brings together parties with excess funds with those who lack funds. The party with excess funds (Funding) can provide funds to those who lack funds (Borrowers) for business needs based on the Borrowers business invoice and purchase orders owned by the Borrower, with the hope that the funder will get the expected return. In addition, the Borrower is easily funded / lacked without going through a complicated and long process.</p>
+                                                            <div class="column mcb-column one column_divider">
+                                                                <hr style="margin: 0 auto 40px">
+                                                            </div>
+
+                                                            <div class="column mcb-column one-two column_column">
+                                                                <div class="column_attr clearfix">
+                                                                    <h3 class="themecolor" style="font-size:2em;font-weight:bold;color: #3E2D84">Vision - <span style="font-size:1.6em;font-weight:bold;color: #E36F2A;font-style:italic;">DANA</span></h3>
+
+                                                                    <p>
+                                                                      <ul>
+                                                                        <li style="list-style:none;"><strong style="font-size:1.4em;line-height:1.4em;"><span class="themecolor" style="font-size:1.3em;color: #E36F2A">D</span>igitally Tr<span class="themecolor" style="font-size:1.3em;color: #E36F2A">A</span>nsparent</strong><br>
+                                                                          <p style="color:#3E2D84;font-weight:bold;">Danamart menyadari bahwa transformasi digital sudah menjadi hal yang umum bagi masyarakat Indonesia, terutama dalam melakukan pembayaran dan berinvestasi. Danamart memiliki tekad untuk melakukan pemerataan ekonomi secara digital di seluruh Indonesia dengan memposisikan diri sebagai partner bagi para peminjam dan pendana dengan memberikan informasi mengenai layanan produk dan jasa kami secara terbuka  melalui akses digital sehingga mereka dapat mengetahui apa saja yang dibutuhkan.</p> </li><br>
+                                                                        <li style="list-style:none;"><strong style="font-size:1.4em;line-height:1.4em;">I<span class="themecolor" style="font-size:1.3em;color: #E36F2A">N</span>vestment Altern<span class="themecolor" style="font-size:1.3em;color: #E36F2A">A</span>tive</strong><br><br><p style="color:#3E2D84;font-weight:bold;">Danamart memiliki tujuan untuk memberikan solusi alternatif untuk mempertemukan peminjam yang membutuhkan dana lebih dan pendana yang ingin mendapat imbal hasil yang lebih dengan cepat dan nyaman melalui akses digital melalui program ‘refer’ kami yaitu dimana para existing peminjam atau pendana dapat mereferensikan peminjam dan pendana yang aktif demi mendapatkan komisi</p> </li>
+                                                                      </ul>
+
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+                                                            <div class="column mcb-column one-two column_column">
+                                                                <div class="column_attr clearfix">
+                                                                    <h3 class="themecolor" style="font-size:2em;font-weight:bold;color: #3E2D84;">Mission - <span style="font-size:1.6em;font-weight:bold;color: #E36F2A;font-style:italic;">MART</span></h3>
+
+                                                                    <p>
+                                                                      <ul>
+                                                                        <li style="list-style:none;"><strong style="font-size:1.4em;line-height:1.4em;">Co<span class="themecolor" style="font-size:1.3em;color: #E36F2A">M</span>passionate M<span class="themecolor" style="font-size:1.3em;color: #E36F2A">A</span>rket</strong><br>
+                                                                          <p style="color:#3E2D84;font-weight:bold;">Danamart berusaha untuk memberikan arahan kepada para peminjam dan pendana kami untuk pintar berinvestasi melalui edukasi digital dengan harapan untuk mengajak mereka untuk membuat perubahan di sekitar lingkungannya</p></li>
+                                                                        <li style="list-style:none;"><strong style="font-size:1.4em;line-height:1.4em;"><span class="themecolor" style="font-size:1.3em;color: #E36F2A">R</span>esponsibly <span class="themecolor" style="font-size:1.3em;color: #E36F2A">T</span>rusted</strong><br>
+                                                                          <p style="color:#3E2D84;font-weight:bold;">Danamart menyadari adanya kekhawatiran setiap peminjam dan pendana di Danamart terhadap privasi data. Dengan ini, kami menciptakan sistem informasi yang aktif dan bertanggungjawab demi mengurangi adanya risiko penipuan untuk membangun kepercayaan peminjam dan pendana terhadap Danamart dalam menjaga data privasi setiap individual. Kami percaya bahwa informasi yang bertanggungjawab dan aman akan diperlukan agar Danamart diterima sebagai perusahaan terdepan dan demi menjalin hubungan yang baik antara Danamart dan para peminjam dan pendana</p></li>
+                                                                      </ul>
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="clear"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer-->
+<footer class="aheto-footer aheto-footer-15" style="background:#3E2B84;">
+    <div class="aheto-footer-15__main">
+      <div class="container">
+        <div class="row">
+                <div class="wrp-disclaimer">
+                               <div class="background-grey">
+                                   <div class="line"></div>
+
+                                   <!-- Desktop-view -->
+
+                                   <div class="col-md-6 col_half animated fadeInLeft visible d-none d-sm-block d-sm-none d-md-block d-md-none d-lg-block" style="text-align:left;">
+                                       <h5>Risk <em>Disclaimer</em></h5>
+                                       <ol style="margin-left:25px; color:#424242;">
+                                           <li>
+                      The Information Technology Based Lending Service is a civil agreement between the Lender and the Loan Recipient, so that all risks arising from the agreement are borne entirely by each party.
+                  </li>
+                  <li>
+                      Credit risk or default is borne entirely by the Lender. There is no state institution or authority responsible for the risk of default.
+                  </li>
+                  <li>
+                      The Operator with the approval of each User (Lender and / or Loan Recipient) accesses, obtains, saves, manages and / or uses the Users personal data ("Utilization of Data") on or inside objects, electronic devices (including smartphones or cellular telephone), hardware (software), software (software), electronic documents, applications or electronic systems belonging to the User or controlled by the User, by notifying the purpose, limits and mechanism of the Utilization of the Data to the User before obtaining the intended consent.
+                  </li>
+                  <li>
+                      Lenders who do not have the knowledge and experience of lending and borrowing are advised not to use this service.
+                  </li>
+                  <li>
+                      The Loan Recipient must consider the loan interest rate and other fees in accordance with the ability to repay the loan.
+                  </li>
+                  <li>
+                      Every fraud is digitally recorded in cyberspace and can be known to the wider community on social media.
+                  </li>
+                  <li>
+                      Users must read and understand this information before making a decision to become a Lender or Loan Recipient.
+                  </li>
+                  <li>
+                      The Government, in this case the Financial Services Authority, is not responsible for any violations or non-compliance by Users, both Lenders and Loan Recipients (either due to intentions or negligence of Users) to the provisions of laws and agreements or agreements between the Provider and the Lenders and / or Loan Recipients.
+                  </li>
+                  <li>
+                      Every loan and lending transaction or activity or implementation of an agreement regarding lending and borrowing involving or Providers, Lenders, and / or Recipients must be carried out through an escrow account and virtual account as required under the Financial Services Authority Regulation Number 77 / POJK.01 / 2016 regarding Information Technology-Based Lending and Borrowing Services and violations or non-compliance with these provisions is evidence of violation of law by the Operator so that the Operator must bear the compensation suffered by each User as a direct result of the violation of the aforementioned law without reducing User rights suffered losses according to the Civil Code.
+                  </li>                                       </ol>
+                                       </div>
+
+                                       <div class="col-md-6 col_half footer_p col_last animated fadeInRight visible d-none d-sm-block" style="color:#424242; text-align:left;">
+
+                                         <p>PT Dana Aguna Nusantara is a limited liability company engaged in information technology-based lending services  ("Organizer"). The organizer has the authority to operate a service site that is engaged in information technology-based money lending services, with the domain name www.danamart.id or as changed from time to time by the Operator ("Platform").</p>
+                                         <p>The Organizer hereby declares that any information contained in the Platform is only information or general description. That what is contained in the Platform is not intended as professional advice and Platform users can ask professional advice from other parties who are more competent in accordance with the problems at hand. The Operator is not responsible for losses suffered by users of the Platform in any form.</p>
+                                         <p>Users understand and agree that the use and implementation of activities on the Platform is based on the policies and risks of the users themselves and not as an offer, request, invitation, suggestion, or recommendation to invest in securities, capital market products, or other financial services. The user further understands that the Provider in providing services on the Platform is only limited to administrative functions, namely as a liaison between the lender and the recipient of the loan.</p>
+                                         <p>Any funding or flow of funds managed by the Operator is not and will not be considered as a deposit held by the Operator as stipulated in legislation concerning the banking sector in Indonesia. The user agrees to release, defend and release the Operator, affiliated company and the directors, officials, employees and agents of and against any and all claims, obligations, losses and costs (including legal fees and reasonable settlement amounts) arising from or relating to or that may arise from the use and / or access of the Operators services on the Platform.</p>
+                                               </div>
+
+                                       <!-- end : Desktop-view -->
+
+                                       <!-- Mobile-view -->
+
+                                       <div class="d-xl-none d-lg-none d-md-none">
+                                            <div class="container">
+                                               <div class="row">
+                                                   <div id="integration-list">
+                                                       <ul>
+                                                           <li>
+
+                                                                   <h5 class="ac-title">Risk <em>Disclaimer</em></h5>
+
+                                                               <div class="detail">
+                                                                       <ol style="margin-left:25px; color:#424242;">
+                                                                               <li>
+                      The Information Technology Based Lending Service is a civil agreement between the Lender and the Loan Recipient, so that all risks arising from the agreement are borne entirely by each party.
+                  </li>
+                  <li>
+                      Credit risk or default is borne entirely by the Lender. There is no state institution or authority responsible for the risk of default.
+                  </li>
+                  <li>
+                      The Operator with the approval of each User (Lender and / or Loan Recipient) accesses, obtains, saves, manages and / or uses the Users personal data ("Utilization of Data") on or inside objects, electronic devices (including smartphones or cellular telephone), hardware (software), software (software), electronic documents, applications or electronic systems belonging to the User or controlled by the User, by notifying the purpose, limits and mechanism of the Utilization of the Data to the User before obtaining the intended consent.
+                  </li>
+                  <li>
+                      Lenders who do not have the knowledge and experience of lending and borrowing are advised not to use this service.
+                  </li>
+                  <li>
+                      The Loan Recipient must consider the loan interest rate and other fees in accordance with the ability to repay the loan.
+                  </li>
+                  <li>
+                      Every fraud is digitally recorded in cyberspace and can be known to the wider community on social media.
+                  </li>
+                  <li>
+                      Users must read and understand this information before making a decision to become a Lender or Loan Recipient.
+                  </li>
+                  <li>
+                      The Government, in this case the Financial Services Authority, is not responsible for any violations or non-compliance by Users, both Lenders and Loan Recipients (either due to intentions or negligence of Users) to the provisions of laws and agreements or agreements between the Provider and the Lenders and / or Loan Recipients.
+                  </li>
+                  <li>
+                      Every loan and lending transaction or activity or implementation of an agreement regarding lending and borrowing involving or Providers, Lenders, and / or Recipients must be carried out through an escrow account and virtual account as required under the Financial Services Authority Regulation Number 77 / POJK.01 / 2016 regarding Information Technology-Based Lending and Borrowing Services and violations or non-compliance with these provisions is evidence of violation of law by the Operator so that the Operator must bear the compensation suffered by each User as a direct result of the violation of the aforementioned law without reducing User rights suffered losses according to the Civil Code.
+                  </li>                                                                           </ol>
+                                                               </div>
+                                                           </li>
+                                                       </ul>
+                                                   </div>
+
+                                                   <div id="integration-list">
+                                                           <ul style="margin-left:25px;">
+                                                               <li>
+
+                                                                   <div class="detail footer_p">
+                                                                     <p>PT Dana Aguna Nusantara is a limited liability company engaged in information technology-based lending services  ("Organizer"). The organizer has the authority to operate a service site that is engaged in information technology-based money lending services, with the domain name www.danamart.id or as changed from time to time by the Operator ("Platform").</p>
+                                                                     <p>The Organizer hereby declares that any information contained in the Platform is only information or general description. That what is contained in the Platform is not intended as professional advice and Platform users can ask professional advice from other parties who are more competent in accordance with the problems at hand. The Operator is not responsible for losses suffered by users of the Platform in any form.</p>
+                                                                     <p>Users understand and agree that the use and implementation of activities on the Platform is based on the policies and risks of the users themselves and not as an offer, request, invitation, suggestion, or recommendation to invest in securities, capital market products, or other financial services. The user further understands that the Provider in providing services on the Platform is only limited to administrative functions, namely as a liaison between the lender and the recipient of the loan.</p>
+                                                                     <p>Any funding or flow of funds managed by the Operator is not and will not be considered as a deposit held by the Operator as stipulated in legislation concerning the banking sector in Indonesia. The user agrees to release, defend and release the Operator, affiliated company and the directors, officials, employees and agents of and against any and all claims, obligations, losses and costs (including legal fees and reasonable settlement amounts) arising from or relating to or that may arise from the use and / or access of the Operators services on the Platform.</p>
+                                                                   </div>
+                                                               </li>
+                                                           </ul>
+                                                          </div>
+
+                                                </div>
+                                           </div>
+                                           <!-- end : Mobile-view -->
+                               <div class="line"></div>
+                           </div>
+                       </div>
+                   </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_aheto ">
+              <div class="widget_aheto__logo">
+                <img src="https://danamart.id/app/assetsV3/content/images/logo2-footer.png" alt="footer">
+              </div>
+              <div class="widget_aheto__infos">
+                <p style="color:white;" class="widget_aheto__info widget_aheto__info--address">
+                  <i class="widget_aheto__icon icon ion-android-map"></i>
+                  Citylofts Sudirman lt. 22 unit 2216<br/>
+                  Jl. K.H. Mas Mansyur No.121 <br/>
+                  Tanah Abang, Jakarta Pusat 10250 <br/>
+                </p>
+
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_nav_menu widget_nav_menu_2">
+              <h2 class="widget-title" style="color:white;">Operational Hours</h2>
+              <div class="menu-main-container">
+                <p class="widget_aheto__info widget_aheto__info--address" style="color:white;">
+                    Monday - Friday <br/> 09.00 AM – 06.00 PM WIB              </p>
+              <p class="widget_aheto__info widget_aheto__info--tel" style="color:white;">
+                    <i class="icon-phone"></i>
+                <a class="widget_aheto__link" href="tel:+622125556719" style="padding-left: 5px;color:white;">+6221-2555-6719</a>
+              </p>
+              <p class="widget_aheto__info widget_aheto__info--mail" style="color:white;">
+                    <i class="icon-email"></i>
+                <a class="widget_aheto__link" href="mailto:halo@danamart.id" style="padding-left: 5px;color:white;">halo@danamart.id</a>
+              </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_nav_menu widget_nav_menu_2">
+              <h2 class="widget-title">Supports</h2>
+              <div class="menu-main-container">
+                <ul class="menu">
+                  <li  class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/tentang_kami">About Us</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/kontak">Contact Us</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/faq">FAQ</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/biaya_bunga">Cost and Interest</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+               <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_recent_entries widget_recent_entries_2">
+              <h2 class="widget-title">Extra Links</h2>
+              <div class="menu-main-container">
+                <ul class="menu">
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/blog/">Blog</a></li>
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/kebijakan_privasi">Privacy Policy</a></li>
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/syarat_ketentuan">Terms and Condition</a></li>
+                                        <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/id">Indonesian Language</a></li>
+                  
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="aheto-footer-15__bottom">
+        <div class="row">
+          <div class="col-md-6 col-lg-7">
+            <div class="aheto-footer-15__cr margin-lg-40t margin-lg-40b margin-sm-0b">
+              <p class="aheto-footer-15__cr-text" style="color:white;">Danamart. All Right Reserved 2019.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-5 text-right">
+            <div class="aheto-footer-menu margin-lg-40t margin-lg-40b margin-sm-20t">
+              <nav class="menu-main-container">
+                     <div class="column_attr clearfix">
+                        <a href="#" class="icon_bar icon_bar_facebook icon_bar_small"> <span class="t"><i class="icon-facebook"></i></span> <span class="b"><i class="icon-facebook"></i></span> </a>
+                        <a href="#" class="icon_bar icon_bar_twitter icon_bar_small"> <span class="t"><i class="icon-twitter"></i></span> <span class="b"><i class="icon-twitter"></i></span> </a>
+                        <a href="#" class="icon_bar icon_bar_instagram icon_bar_small"> <span class="t"><i class="icon-instagram"></i></span> <span class="b"><i class="icon-instagram"></i></span> </a>
+                    </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+        <!-- JS -->
+        <script src="https://danamart.id/app/assetsV3/js/jquery-2.1.4.min.js"></script>
+        <!-- <script src="js/custom.js"></script> -->
+        <script src="https://danamart.id/app/assetsV3/js/mfn.menu.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.plugins.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.jplayer.min.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/animations/animations.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/scripts.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.magnific-popup.min.js"></script>
+
+        <script src="https://danamart.id/app/assetsV3/plugins/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+        <script src="https://danamart.id/app/assetsV3/plugins/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+
+        <!-- bootstrap 4.0 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+        <script>
+           jQuery(window).load(function() {
+               var retina = window.devicePixelRatio > 1 ? true : false;
+               if (retina) {
+                   var retinaEl = jQuery("#logo img");
+                   var retinaLogoW = retinaEl.width();
+                   var retinaLogoH = retinaEl.height();
+                   retinaEl.attr("src", "https://danamart.id/app/assetsV3/content/images/footer_danamart.svg").width(retinaLogoW).height(retinaLogoH)
+               }
+           });
+       </script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-130280903-1"></script>
+    <script>
+    	window.dataLayer = window.dataLayer || [];
+    	function gtag(){dataLayer.push(arguments);}
+    	gtag('js', new Date());
+    	gtag('config', 'UA-130280903-1');
+    </script>
+
+</body>
+
+</html>

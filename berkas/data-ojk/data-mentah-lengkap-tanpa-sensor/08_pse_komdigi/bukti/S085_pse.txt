@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Intekno Raya)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S085_pse.png)
+
+Kata kunci pencarian: Intekno Raya
+Nama PT di dataset: PT Intekno Raya
+
+sistem_elektronik: ALADINKU | domain: aladinku.co.id | pse: INTEKNO RAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Mar 2022
+sistem_elektronik: BOOSTER | domain: boosterku.co.id | pse: INTEKNO RAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 19 Jan 2022
+sistem_elektronik: DANAMERDEKA | domain: danamerdeka.co.id | pse: INTEKNO RAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Oct 2021

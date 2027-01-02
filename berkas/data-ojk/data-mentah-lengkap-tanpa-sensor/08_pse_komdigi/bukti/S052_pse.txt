@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Sejahtera Sama Kita)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S052_pse.png)
+
+Kata kunci pencarian: Sejahtera Sama Kita
+Nama PT di dataset: PT Sejahtera Sama Kita
+
+sistem_elektronik: APLIKASI SAMAKITA | domain:  | pse: SEJAHTERA SAMA KITA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 14 Aug 2024
+sistem_elektronik: Aplikasi SamaKita | domain:  | pse: SEJAHTERA SAMA KITA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 09 Oct 2025
+sistem_elektronik: SAMAKITA | domain: samakita.co.id | pse: SEJAHTERA SAMA KITA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Jul 2022

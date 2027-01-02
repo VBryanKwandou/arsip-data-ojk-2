@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Toko Modal Mitra Usaha)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S047_pse.png)
+
+Kata kunci pencarian: Toko Modal Mitra Usaha
+Nama PT di dataset: PT Toko Modal Mitra Usaha
+
+sistem_elektronik: TOKOMODAL | domain: tokomodal.co.id | pse: TOKO MODAL MITRA USAHA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 08 Nov 2021
+sistem_elektronik: VIRGOFLEX | domain: virgoflex.co.id | pse: TOKO MODAL MITRA USAHA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 13 Feb 2023

@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Aguna Nusantara)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G010_pse.png)
+
+Kata kunci pencarian: Dana Aguna Nusantara
+Nama PT di dataset: PT Dana Aguna Nusantara
+
+sistem_elektronik: DANAMART | domain: danamart.id | pse: DANA AGUNA NUSANTARA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021

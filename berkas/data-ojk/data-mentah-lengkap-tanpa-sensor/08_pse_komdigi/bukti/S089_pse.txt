@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Creative Mobile Adventure)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S089_pse.png)
+
+Kata kunci pencarian: Creative Mobile Adventure
+Nama PT di dataset: PT Creative Mobile Adventure
+
+sistem_elektronik: ASPIRASI | domain: aspirasi.co.id | pse: CREATIVE MOBILE ADVENTURE | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: BOOST | domain: myboost.co.id | pse: CREATIVE MOBILE ADVENTURE | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 21 Dec 2021

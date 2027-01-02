@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Kredit Pintar Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S075_pse.png)
+
+Kata kunci pencarian: Kredit Pintar Indonesia
+Nama PT di dataset: PT Kredit Pintar Indonesia
+
+sistem_elektronik: KREDIT PINTAR | domain: kreditpintar.com | pse: KREDIT PINTAR INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 06 Jul 2022
+sistem_elektronik: PT KREDIT PINTAR INDONESIA | domain: kreditpintar.com | pse: KREDIT PINTAR INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 05 Jul 2022

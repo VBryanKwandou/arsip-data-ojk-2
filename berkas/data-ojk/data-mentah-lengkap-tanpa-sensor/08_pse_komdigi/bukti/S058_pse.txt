@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Syariah Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S058_pse.png)
+
+Kata kunci pencarian: Dana Syariah Indonesia
+Nama PT di dataset: PT Dana Syariah Indonesia
+
+sistem_elektronik: DANASYARIAH.ID | domain: danasyariah.id | pse: DANA SYARIAH INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 07 Mar 2022

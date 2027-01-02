@@ -1,0 +1,12 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Uangme Fintek Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S041_pse.png)
+
+Kata kunci pencarian: Uangme Fintek Indonesia
+Nama PT di dataset: PT Uangme Fintek Indonesia
+
+sistem_elektronik: APLIKASI "UANGME" (ANDROID) | domain:  | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: APLIKASI "UANGME" (IOS) | domain:  | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Jun 2021
+sistem_elektronik: UANGME | domain: uangme.id | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 22 Dec 2023
+sistem_elektronik: UANGME (ANDROID) | domain:  | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 22 Dec 2023
+sistem_elektronik: UANGME (IOS) | domain:  | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 22 Dec 2023
+sistem_elektronik: UANGME.ID | domain: uangme.id | pse: UANGME FINTEK INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 02 Jun 2021

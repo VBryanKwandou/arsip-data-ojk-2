@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Akur Dana Abadi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G004_pse.png)
+
+Kata kunci pencarian: Akur Dana Abadi
+Nama PT di dataset: PT Akur Dana Abadi
+
+sistem_elektronik: PT AKUR DANA ABADI (JEMBATAN EMAS) | domain: jembatanemas.id | pse: AKUR DANA ABADI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Oct 2021
+sistem_elektronik: PT AKUR DANA ABADI (JEMBATAN EMAS) | domain: jembatanemas.id | pse: AKUR DANA ABADI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 07 May 2021

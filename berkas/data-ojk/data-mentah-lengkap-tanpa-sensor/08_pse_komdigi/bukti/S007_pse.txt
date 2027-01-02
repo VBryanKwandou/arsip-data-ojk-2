@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: JULO Teknologi Finansial)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S007_pse.png)
+
+Kata kunci pencarian: JULO Teknologi Finansial
+Nama PT di dataset: PT JULO Teknologi Finansial
+
+sistem_elektronik: JULO (APLIKASI) | domain:  | pse: JULO TEKNOLOGI FINANSIAL | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 03 Sep 2024
+sistem_elektronik: JULO (WEBSITE) | domain: julo.co.id | pse: JULO TEKNOLOGI FINANSIAL | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 May 2021

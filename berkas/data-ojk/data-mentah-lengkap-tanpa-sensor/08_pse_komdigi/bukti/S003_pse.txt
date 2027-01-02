@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Cicil Solusi Mitra Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S003_pse.png)
+
+Kata kunci pencarian: Cicil Solusi Mitra Teknologi
+Nama PT di dataset: PT Cicil Solusi Mitra Teknologi
+
+sistem_elektronik: APLIKASI MOBILE CICIL CICILAN KHUSUS MAHASISWA | domain: cicil.co.id | pse: CICIL SOLUSI MITRA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Jul 2022
+sistem_elektronik: WEBSITE CICIL.CO.ID | domain: cicil.co.id | pse: CICIL SOLUSI MITRA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Jul 2022

@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Pohon Dana Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S044_pse.png)
+
+Kata kunci pencarian: Pohon Dana Indonesia
+Nama PT di dataset: PT Pohon Dana Indonesia
+
+sistem_elektronik: POHON DANA | domain: pohondana.id | pse: POHON DANA INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Jun 2021

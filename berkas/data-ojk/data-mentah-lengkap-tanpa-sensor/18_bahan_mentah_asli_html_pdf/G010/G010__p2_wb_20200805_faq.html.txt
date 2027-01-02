@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]><html class="no-js lt-ie10 lt-ie9 lt-ie8 lt-ie7 "> <![endif]-->
+<!--[if IE 7]><html class="no-js lt-ie10 lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]><html class="no-js lt-ie10 lt-ie9"> <![endif]-->
+<!--[if IE 9]><html class="no-js lt-ie10"> <![endif]-->
+<!--[if gt IE 8]><!-->
+<html class="no-js">
+<!--<![endif]-->
+
+<head>
+
+    <!-- Basic Page Needs -->
+    <meta charset="utf-8">
+    <title>Danamart | FAQ</title>
+    <!-- META TAGS FOR SEO -->
+      <meta name="description" content="Layanan pinjam meminjam uang berbasis teknologi informasi.">
+      <meta name="keywords" content="-">
+      <meta name="author" content="Danamart">
+      <meta name="google-site-verification" content="6cxq81sV6a04f0yf249gAnH2tFVM4ogWxwabsJBpmv4" />
+      <!-- META TAG OG -->
+      <meta property="og:title" content="Indonesia Peer to Business Lending | Invoice & Purchase Order Financing">
+      <meta property="og:url" content="https://danamart.id/app/home">
+      <meta property="og:description" content="Layanan pinjam meminjam uang berbasis teknologi informasi.">
+      <meta property="og:image" content="https://danamart.id/app/assets/images/og-picture.png">
+      <meta property="og:locale" content="id_id" >
+      <meta property="og:type" content="website">
+      <meta property="og:site_name" content="Danamart">
+
+    <!-- Mobile Specific Metas -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="https://danamart.id/app/assets/images/LOGO-favicon.png">
+
+    <!-- FONTS -->
+    <!-- <link rel='stylesheet' href='//fonts.googleapis.com/css?family=Roboto:100,300,400,400italic,700'>
+    <link rel='stylesheet' href='//fonts.googleapis.com/css?family=Patua+One:100,300,400,400italic,700'>
+    <link rel="stylesheet" href='//fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700'> -->
+
+
+    <!-- CSS -->
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/css/global.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/bootstrap.min.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/structure.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/danamart.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/custom.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/css/owl.carousel.css'>
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/content/signika_font/stylesheet.css'>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/solid.css" integrity="sha384-ioUrHig76ITq4aEJ67dHzTvqjsAP/7IzgwE7lgJcg2r7BRNGYSK0LwSmROzYtgzs" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/fontawesome.css" integrity="sha384-sri+NftO+0hcisDKgr287Y/1LVnInHJ1l+XC7+FOabmTTIK0HnE2ID+xxvJ21c5J" crossorigin="anonymous">
+
+    <!-- Revolution Slider -->
+    <link rel="stylesheet" href="https://danamart.id/app/assetsV3/plugins/rs-plugin/css/settings.css">
+
+    <link rel='stylesheet' href='https://danamart.id/app/assetsV3/css/style-demo.css'>
+    <!-- Facebook Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s){
+    if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)
+    }
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '692124444865279'); 
+    fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+    <img height="1" width="1"src="https://www.facebook.com/tr?id=692124444865279&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Facebook Pixel Code -->
+ </head>
+
+<body class="home page template-slider layout-full-width header-classic sticky-header sticky-white subheader-title-left no-content-padding">
+    <!--Chat WhatsApp-->
+    <style>
+        .float-chat{
+        	position:fixed;
+        	width:120px;
+        	height:50px;
+        	bottom:20px;
+        	right:20px;
+        	background-color:#25d366;
+        	color:#FFF;
+        	border-radius:50px;
+        	text-align:center;
+            font-size:20px;
+        	box-shadow: 2px 2px 3px #999;
+            z-index:100;
+        }
+
+        .my-float-chat{
+        	margin-top:16px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+    <a href="https://api.whatsapp.com/send?phone=628111193278&text=Halo%21%20Danamart" class="float-chat" target="_blank">
+        <i class="fa fa-whatsapp my-float-chat"> <span style="font-family: Arial, Helvetica, sans-serif;">Help</span></i>
+    </a>
+
+    <!-- Main Theme Wrapper -->
+    <div id="Wrapper">
+        <!-- Header Wrapper -->
+        <div id="Header_wrapper" class="bg-parallax" data-stellar-background-ratio="0.5">
+            <!-- Header -->
+            <header id="Header">
+
+
+                 <!-- Header -  Logo and Menu area -->
+                    <!-- Header -  Logo and Menu area -->
+                   <div id="Top_bar">
+                       <div class="container">
+                           <div class="column one">
+                               <div class="top_bar_left clearfix">
+                                   <!-- Logo-->
+                                   <div class="logo">
+                                       <h1><a id="logo" href="https://danamart.id/app/home" title="Danamart "><img class="scale-with-grid" src="https://danamart.id/app/assetsV3/content/images/danamart.png" alt="Danamart " /></a></h1>
+                                   </div>
+                                   <div class="d-xl-none d-lg-none d-md-none wrap-npl-mobile">
+                                       <span class="icon-npl npl-mobile" style="font-family:'signikaregular'">NPL90 : 11.79 % &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TKB90 : 88.21 % &nbsp;&nbsp; <a href="#" data-toggle="modal" data-target="#Modalmobile">
+                                           <i class="fas fa-question-circle"></i></a></span>
+                                          </div>
+                                           <!-- Modal mobile -->
+                                           <div class="modal fade" id="Modalmobile" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+                                             <div class="modal-dialog" role="document">
+                                               <div class="modal-content">
+                                                 <div class="modal-content">
+                                           <div class="modal-header">
+                                             <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                             <h5 class="modal-title">Tingkat Keberhasilan</h5>
+                                           </div>
+                                           <div class="modal-body">
+
+                                               <div align="center">
+                                                   <img src="https://danamart.id/app/assets/images/logo-ojk.png" alt="">
+                                               </div>
+                                               <br><br>
+                                               <p style="text-align:justify;">
+                                               Dalam rangka menjalankan prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, Danamart sebagai salah satu Penyelenggara mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo ("Tingkat Keberhasilan 90 atau TKB90")<br><br>
+                                               Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+                                               </p>
+                                               <br><br>
+                                               <center><span style="font-size:18px; text-align:center;">TKB90 = 100% - NPL90</span></center><br><br>
+                                               <p>NPL90 ditentukan menggunakan rumus sebagai berikut:</p>
+                                               <center>
+                                               <table border="0" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:unset !important;">
+                                                   <tbody>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding kredit macet di atas&nbsp;90 hari</center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px;font-size:0.9em;">
+                                                           <center><span style="font-size:18px;">NPL90 =</span></center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">
+                                                           <hr style="display: block; height: 1px; border: 0; border-top: 1px solid #000; margin: 1em 0; padding: 0;"></td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>x 100 %</center>
+                                                           </td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td colspan="3" style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding keseluruhan kredit</center>
+                                                           </td>
+                                                               </tr>
+                                                           </tbody>
+                                                       </table>
+                                                       </center>
+                                                   </div>
+                                                 </div>
+                                               </div>
+                                             </div>
+                                           </div>
+                                           <!--End Modal Mobile-->
+
+                                   <!-- Main menu-->
+                                   <div class="menu_wrapper">
+                                       <nav id="menu">
+                                           <ul id="menu-main-menu" class="menu">
+                                                                                          <li >
+                                                 <a href="https://danamart.id/app/home"><span style="font-family:'signikaregular';font-weight:bold;" >Home</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/pinjaman"><span style="font-family:'signikaregular';font-weight:bold;">Loan</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/pendanaan"><span style="font-family:'signikaregular';font-weight:bold;">Invest</span></a>
+                                             </li>
+                                             <li >
+                                                 <a href="https://danamart.id/app/mitra_danamart"><span style="font-family:'signikaregular';font-weight:bold;">Refer</span></a>
+                                             </li>
+                                                                            									<li>
+                                                       <a href="https://danamart.id/app/login"><span>Login</span></a>
+                                                   </li>
+                               								
+
+                                           </ul>
+                                       </nav><a class="responsive-menu-toggle" href="#"><i class="icon-menu"></i></a>
+                                   </div>
+                                   <!-- Header Searchform area-->
+
+                               </div>
+                               <div class="top_bar_right">
+                                   <span class="icon-npl" style="font-family:'signikaregular'">NPL90 : 11.79 % &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TKB90 : 88.21 % &nbsp;&nbsp; <a href="#" data-toggle="modal" data-target="#modalNPL">
+                                     <i class="fas fa-question-circle"></i></a></span>
+
+                                   <!-- Modal -->
+                                     <div class="modal fade" id="modalNPL" role="dialog">
+                                       <div class="modal-dialog">
+
+                                         <!-- Modal content-->
+                                         <div class="modal-content">
+                                           <div class="modal-header">
+                                             <button type="button" class="close" data-dismiss="modal">&times;</button>
+                                             <h5 class="modal-title">Tingkat Keberhasilan</h5>
+                                           </div>
+                                           <div class="modal-body">
+
+                                               <div align="center">
+                                                   <img src="https://danamart.id/app/assets/images/logo-ojk.png" alt="">
+                                               </div>
+                                               <br><br>
+                                               <p style="text-align:justify;">
+                                               Dalam rangka menjalankan prinsip transparansi sesuai dengan ketentuan Pasal 29 huruf a Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi, Danamart sebagai salah satu Penyelenggara mempublikasikan tingkat keberhasilan Penyelenggara dalam memfasilitasi penyelesaian kewajiban pinjam meminjam antara Penerima Pinjaman kepada Pemberi Pinjaman dalam jangka waktu sampai dengan 90 hari terhitung sejak jatuh tempo ("Tingkat Keberhasilan 90 atau TKB90")<br><br>
+                                               Rumus perhitungan yang digunakan untuk menentukan TKB90 adalah sebagai berikut:
+                                               </p>
+                                               <br><br>
+                                               <center><span style="font-size:18px; text-align:center;">TKB90 = 100% - NPL90</span></center><br><br>
+                                               <p>NPL90 ditentukan menggunakan rumus sebagai berikut:</p>
+                                               <center>
+                                               <table border="0" cellpadding="0" cellspacing="0" style="width:100%; border-collapse:unset !important;">
+                                                   <tbody>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding kredit macet di atas&nbsp;90 hari</center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">&nbsp;</td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td style="padding:0px 0px;font-size:0.9em;">
+                                                           <center><span style="font-size:18px;">NPL90 =</span></center>
+                                                           </td>
+                                                           <td style="padding:0px 0px">
+                                                           <hr style="display: block; height: 1px; border: 0; border-top: 1px solid #000; margin: 1em 0; padding: 0;"></td>
+                                                           <td style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>x 100 %</center>
+                                                           </td>
+                                                       </tr>
+                                                       <tr>
+                                                           <td colspan="3" style="padding:0px 0px;font-size:0.8em;">
+                                                           <center>Outstanding keseluruhan kredit</center>
+                                                           </td>
+                                                       </tr>
+                                                   </tbody>
+                                               </table>
+                                               </center>
+
+                                           </div>
+
+                                         </div>
+
+                                       </div>
+                                     </div>
+
+                                   <div class="top_bar_right_wrapper">
+                                       <div class="wpml-ls-sidebars-sidebar-1 wpml-ls wpml-ls-legacy-dropdown js-wpml-ls-legacy-dropdown">
+                                           <ul>
+                                                                                            <li tabindex="0" class="wpml-ls-slot-sidebar-1 wpml-ls-item wpml-ls-item-en wpml-ls-current-language wpml-ls-first-item wpml-ls-item-legacy-dropdown">
+                                                 <a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/en" class="js-wpml-ls-item-toggle wpml-ls-item-toggle">
+                                                   <img class="wpml-ls-flag" src="https://danamart.id/app/assetsV3/content/images/flag/flag-2.png" alt="en" title="English">
+                                                   <span class="wpml-ls-native">English <i class="fas fa-angle-down"></i></span>
+                                                 </a>
+                                                 <ul class="wpml-ls-sub-menu">
+
+                                                   <li class="wpml-ls-slot-sidebar-1 wpml-ls-item wpml-ls-item-ru wpml-ls-last-item">
+                                                     <a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/id">
+                                                       <img class="wpml-ls-flag" src="https://danamart.id/app/assetsV3/content/images/flag/flag-1.png" alt="fr" title="Indonesia">
+                                                       <span class="wpml-ls-native">Indonesia</span>
+                                                     </a>
+                                                   </li>
+                                                 </ul>
+                                               </li>
+                                             
+                                           </ul>
+                                       </div>
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+                   </div>
+            </header>
+          </div>
+
+
+<div id="Content">
+    <div class="content_wrapper clearfix">
+        <div class="sections_group">
+            <div class="entry-content">
+                <div class="section" style="padding-top:50px; padding-bottom:0px; background-color:#f4f4f4">
+                    <div class="section_wrapper clearfix">
+                        <div class="items_group clearfix">
+                            <!-- One full width row-->
+                            <div class="column one column_fancy_heading">
+                                <div class="fancy_heading fancy_heading_icon">
+                                    <h2 class="title">FAQ</h2>
+
+                                </div>
+                            </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="section" style="padding-top:100px; padding-bottom:80px; background-color:#fff; background-image:url(content/images/home_hosting_section_2.png); background-repeat:no-repeat; background-position:center top; ">
+                    <div class="section_wrapper clearfix">
+                        <div class="items_group clearfix">
+
+                            <div class="container clearfix">
+                                <div class="postcontent nobottommargin clearfix">
+                                    <div id="side-navigation" class="faq-custom">
+                                        <div class="col_one_third nobottommargin">
+                                            <ul class="nav nav-tabs" role="tablist">
+                                                <li class="nav-item">
+                                                    <a class="nav-link active" data-toggle="tab" href="#snav-content1" style="color: #E36F2A;font-weight:bold;">Frequently Asked Questions<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content2" style="color: #E36F2A;font-weight:bold;">Borrower<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content3" style="color: #E36F2A;font-weight:bold;">Invoice Financing<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content4" style="color: #E36F2A;font-weight:bold;">Purchase Order Financing<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content5" style="color: #E36F2A;font-weight:bold;">Cost and Interest<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content6" style="color: #E36F2A;font-weight:bold;">Funders<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content7" style="color: #E36F2A;font-weight:bold;">Partners<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content8" style="color: #E36F2A;font-weight:bold;">Virtual account<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content9" style="color: #E36F2A;font-weight:bold;">Electronic Signature Agreement<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content10" style="color: #E36F2A;font-weight:bold;">Tax<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                                <li class="nav-item">
+                                                    <a class="nav-link" data-toggle="tab" href="#snav-content11" style="color: #E36F2A;font-weight:bold;">Risk<i class="fas fa-chevron-right"></i></a>
+                                                </li>
+                                            </ul>
+                                        </div>
+
+                                        <div class="tab-content">
+                                            <div id="snav-content1" aria-labelledby="ui-id-1" role="tabpanel" class="tab-pane active" aria-hidden="false" style="">
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What is Danamart?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Financial technology-based money lending services, we are here to make credit needs easier and more affordable and safer and more profitable.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What is financial technology-based money lending service?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">The implementation of financial services to bring lenders to loan recipients in order to enter into a loan agreement borrows directly through an electronic system using the internet network.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>How does financial technology-based money lending services work?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Financial technology-based money lending services are used to borrow and lend money. Where the Borrower is connected with the prospective Funder to get a loan, so the Funding will be linked to the Borrower who needs Funding.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What are the benefits of financial technology-based money lending services for borrowers / MSME entrepreneurs?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">For entrepreneurs and SMEs it aims to provide a simple and better way to get loan funds. Simple, because borrowers can take advantage of standard templates and online processes that are easy to configure loan application. Better, because the Borrower can now use financial technology-based money lending services through the internet to conduct loan fundraising.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What are the benefits of financial technology-based money lending services for funders?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">For funders, financial technology-based money lending services aim to provide a more transparent and diverse approach to funding opportunities. Every funder has access to funding opportunities on MSME loans. All information from each loan can be accessed easily through the website / platform. The minimum funding amount is low, funders have the potential to spread funding in several funding opportunities and can diversify their portfolio. In the end, funders can easily track the results of their funding, anytime and anywhere.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Is the information and personal data provided safe?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">We will store your personal information safely. Danamart will not provide personal information and data to third parties without permission and will not contact you to ask for personal data other than for complete verification.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Does Danamart provide funds?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">No, when the Funders make funding on a loan at Danamart they make funding on their chosen loan.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Does Danamart recommend funding for certain loans?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Not. Danamart is not authorized to provide financial advice. We confirm and approve all information available on each loan, we do not make our own judgment about whether the loan is an opportunity good funding or not. We believe that the large number of diverse funders is more suitable for assessing business prospects than some professional staff.</div>
+                                                </div>
+                                                <div class="toggle faq faq-umum">
+                                                    <div class="togglet" style="color:#3E2D84;;font-weight:bold;"><i class="fas fa-question-circle"></i>Is Danamart regulated by the OJK?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Danamart (PT. Dana Aguna Nusantara) is an information technology lending and lending service provider. Lending and borrowing activities at Danamart refer to regulations as regulated by the Financial Services Authority (OJK) in accordance with OJK regulations number 77 / POJK.01 / 2016. <br>Danamart has been registered in OJK.</div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content2" aria-labelledby="ui-id-2" role="tabpanel" class="tab-pane fade" >
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What is a loan?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Danamart loans are fast loans for business capital needs. Fund loans start from Rp. 100 million to Rp. 2 billion, with a tenor of 1 to 6 months.</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Who is the Borrower?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Borrowers are business entities in the form of PT / CV that apply for loans for their business needs through the Danamart website that has been verified and has gone through a process of analysis and credit scoring conducted by Danamart.</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Who can become a Borrower?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Companies / MSMEs that have formed a business entity PT / CV.</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>How do you apply for a loan through Danamart?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">To be approved as a borrower at Danamart you must undergo the analysis and credit scoring process and also submit company information.</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>How do I get a loan?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">When your loan application has been approved, your application will be available on the Danamart website to be funded by the Funders. You can check your loan funding process on the Borrowers account dashboard. If the funding progress bar has reached 100% or at least 60% in 14 days, the loan funds will be transferred to the designated account.</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What is the minimum and maximum loan that can be submitted to Danamart?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Borrowers can apply for loans starting from Rp. 100,000,000 and a maximum of Rp. 2,000,000,000</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>What information / documents are needed to apply for a loan?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        <ol>
+                                                            <li>Company deed</li>
+                                                            <li>Company NPWP</li>
+                                                            <li>SIUP</li>
+                                                            <li>Company TDP</li>
+                                                            <li>Owner ID Card</li>
+                                                            <li>Managing Director / Person in Charge ID Card</li>
+                                                            <li>Name &amp; Bank account number</li>
+                                                            <li>SKDU</li>
+                                                            <li>Last 2 Years Financial Report</li>
+                                                            <li>Last 24 Months Bank Statement</li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>How long does it take to get a loan from Danamart?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">The time needed to submit a loan to get a decision is 7 working days from the receipt of the complete document If the loan is approved, the loan fundraising process will be carried out for 14 days, starting after the Borrower confirms the loan collection. If before the 14 days the amount of funds has fulfilled the proposed loan, the loan fundraising process will be closed and proceed to the process of disbursing funds. If after 14 days the amount of funds has not fulfilled the loan submitted and or has not reached 60%, further discussions will be held between Danamart and the relevant Borrower.                                   </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Does Danamart check every loan that comes in?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">Yes. Each incoming loan proposal will be verified and through the analysis process and credit scoring from Danamart</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;"><i class="fas fa-question-circle"></i>Do we have to provide collateral to get a loan?</div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">No. Basically a loan at Danamart does not require a guarantee to be included in the loan application. However, if the Borrower includes a guarantee, it will affect credit scoring which can reduce the interest charged to the Borrower for loans submitted through Danamart</div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How do I pay installments?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Your loan must be paid You can send your payment to your virtual account number. Information about your virtual account number can be seen on the borrower dashboard.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Will the loan that has been published on the Danamart website be sure to be funded by lenders?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        No. To fund a loan is entirely the decision of the Funders who will choose which loan will be funded.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can everyone see loan information published on the Danamart website?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        All users who are approved and registered on the Danamart website / platform can view information on loans and loans issued.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can Danamart do promotions on the proposed loan?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        No. You will be reunited to the Funder on the Danamart website. However, we do not act as promoters for each Borrower.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Will the borrower receive direct disbursement of funds after the funder has made funding?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes. Borrowers are allowed to access Funding funds if they have reached the loan target amount before the end of the raising period and. If it does not reach the target loan amount, the funds are returned to the Funder.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        If the loan has been funded, how does the Borrower receive the loan money?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Dana pinjaman yang berasal dari Pendana akan diterima oleh Peminjam pada rekening yang ditunjuk Peminjam. Namun, jika jenis pinjaman adalah Purchase Order Financing, maka proses pencairan pinjaman akan dilakukan langsung ke rekening supplier yang ditunjuk oleh Peminjam. Namun, jika jenis pinjaman adalah Purchase Order Financing, maka proses pencairan pinjaman akan dilakukan langsung ke rekening supplier yang ditunjuk oleh Peminjam.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        When will the installment payment start?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        One month after the loan disbursement date, in accordance with the Lending and Borrowing contract.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can we pay installments before the specified date?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes. However, payments must be made with the full installments per month.                                   </div>
+                                                </div>
+                                                <div class="toggle faq faq-peminjam">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can you apply for a new loan if the previous loan has not been paid off?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes. While the borrower has sufficient financial conditions to pay installments per month.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content3" aria-labelledby="ui-id-3" role="tabpanel" class="tab-pane fade" >
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        What is the Invoice Financing?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Invoice financing is a loan product for business people who need fast business capital but their income is still in the form of invoices that have not been paid by the client / buyer. When the invoice is paid, the Borrower will pay the invoice financing loan with the agreed conditions.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the minimum and maximum loan that can be submitted with the Invoice Financing?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Minimum Rp. 100,000,000 and a maximum of Rp. 2,000,000,000.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How long is the tenor available for Invoice Financing?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Minimum of 1 month and a maximum of 3 months.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How safe is the invoice financing product?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        The advantage of invoice financing is the relationship that has been established both between the borrower and the client / buyer so that the risk is smaller and the element of fraud can be handled properly. Danamart still guarantees that each loan application will go through a rigorous credit assessment process. After disbursing funds, we continue to monitor the borrower and will remind the borrower to repay loans in a timely manner. <br> <br> The Collection Department and / or third parties who assist the fundraising process will be prepared to seek a loan repayment. But keep in mind the risk of default (bad credit) will still be there, you can lose some or all of your funding. So we strongly recommend that you continue to do diversification of the loans we offer at Danamart.                                   </div>
+                                                </div>
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can all types of invoices / invoices be the basis for applying for a loan?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Basically, all types of invoices can be used as the basis for invoicing financing, but there are several invoices that might be the basis for proposing invoice financing, namely prospective borrowers who have a business relationship with one of the companies below, namely:                                       <ol>
+                                                            <li>Foreign companies</li>
+                                                            <li>BUMN / Government Institution</li>
+                                                            <li>Public Company (Tbk.)</li>
+                                                            <li>Conglomerate Company</li>
+                                                            <li>Multinational Company</li>
+                                                        </ol>
+                                                        However, invoices / invoices submitted as the basis of the loan will still be analyzed the relationship between the prospective borrower and Bohir (client / buyer company) that issues purchase orders by the Danamart credit assessment team.</div>
+                                                </div>
+                                                <div class="toggle faq faq-ifinancing">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How does Danamart assess the feasibility of invoices to be funded?                                  </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Submission of invoice financing is evaluated and approved based on the criteria and testing carried out by the Danamart team. We evaluate the hard data and soft data provided by prospective borrowers and validate the data through third parties and check the field. All assessment processes will be poured into the Danamart Factsheet, that is Danamarts assessment of the Borrower and its capacity and desire to repay the loan.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content4" aria-labelledby="ui-id-4" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-pof">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        What is a Purchase Order Financing?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Buy order financing is a funding option for businesses that need cash to fulfill single or multiple customer orders. In many businesses there are cash flow problems. There will be times when there is only enough money available to cover the costs of doing business. As a result, there may be orders from clients that cannot be fulfilled due to lack of money. <br> <br> But if the company diverts a purchase order because they are unable to complete the job, customer trust decreases. Therefore, to avoid that scenario, it is very important that businesses find the money they need. And because of that, buying this order financing is the best way as an alternative for financing.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pof">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the minimum and maximum loan that can be submitted with a Purchase Order Financing?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Minimum Rp. 100,000,000 and a maximum of Rp. 2,000,000,000                                 </div>
+                                                </div>
+                                                <div class="toggle faq faq-pof">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How long is the tenor available for Purchase Order Financing?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Minimum 1 month and maximum 6 months                                   </div>
+                                                </div>
+                                                <div class="toggle faq faq-pof">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Are all types of purchase orders the basis for applying for a loan?                                  </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Basically, all types of purchase orders can be used as the basis for purchase order financing, but there are several purchase orders that might be the basis for applying purchase order financing, namely prospective borrowers who have business relationships with one of the companies below, namely:                                       <ol>
+                                                            <li>Foreign companies</li>
+                                                            <li>BUMN / Government Institution</li>
+                                                            <li>Public Company (Tbk.)</li>
+                                                            <li>Conglomerate Company</li>
+                                                            <li>Multinational Company</li>
+                                                        </ol>
+                                                        However, purchase order financing proposed as the basis of the loan will still be analyzed the relationship between the prospective borrower and Bohir (client / buyer company) that issues purchase orders by the Danamart credit assessment team.                                  </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content5" aria-labelledby="ui-id-5" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-bunga">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        Is there a registration fee if you want to become a funder and fund a loan found on Danamart?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Nothing.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-bunga">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Are there fees charged to the Borrower if applying for a loan to Danamart and what are the costs?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes. The costs to be charged is a Platform commission.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-bunga">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How much is the Platform Commission charged to the Borrower by Danamart?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        The Platform commissions charged to borrowers vary depending on credit analysis and the Borrowers credit rating. For more details, please see the "Costs and Interest" page.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-bunga">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        When will the Platform commission be paid?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Before disbursing funding to the Borrower, funding from the Funder was first deducted by the Platform Commission. For more details, please see the "Costs and Interest" page.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content6" aria-labelledby="ui-id-6" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        Who is meant by Funders?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Funders are people, legal entities, and / or business entities that provide funding to be channeled to loans issued through Danamart which are bound by Information Technology-Based Lending and Borrowing Services at Danamart.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Who can become a Funder?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        <ol>
+                                                            <li>Indonesia Citizen;</li>
+                                                            <li>Individual Foreigner;</li>
+                                                            <li>Indonesian / Foreign legal Institution;</li>
+                                                            <li>Indonesian / Foreign business Institution; and / or</li>
+                                                            <li>International institution.</li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Is funding at Danamart safe?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        We still guarantee that loan applications will go through a rigorous credit assessment process. After disbursing funds, we monitor and remind the Borrower to pay monthly returns in a timely manner.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the minimum and maximum amount to fund at Danamart?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Funding that can be channeled starts from Rp. 1,000,000 up to Rp. 2,000,000,000 - on a loan..                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What if my borrower fails to pay?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        We will continue to monitor and remind Borrowers to pay monthly returns in a timely manner. If there is a late payment, Danamart and third parties who assist the fundraising process will be ready to seek a loan repayment. <br> But if you do not meet the meeting point for the Borrower to repay the loan, Danamart will file a claim for the Borrowers default on insurance, because all loans issued through Danamart are basically guaranteed by insurance.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        How do I send funds to fund a loan at Danamart?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        The funder must first transfer to each of the funders virtual accounts, then funds from the virtual account of the funder can be channeled to the loan chosen by the funders.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        When will I get payment from the loan?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        After 1 month from the date of disbursement of the loan to the Borrower, the Funder will get an interest payment, for the loan principal will be received at the end of the loan period.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pendana">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Will information about the Borrower be notified to the Funder?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        No. Referring to POJK No.77 / POJK.01 / 2017 Article 19 Number 4, Access to information as intended does not include information regarding the identity of the Borrower (Borrower).                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content7" aria-labelledby="ui-id-7" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-mitra">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        Who is the Partner?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Partners are those who refer the Funding Party and / or Borrower to Fund and / or Borrow through Danamart who will get a benefit in the form of commission for the Lenders / Borrower transactions that occur at Danamart.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-mitra">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Who can be a partner?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        <ol>
+                                                            <li>Indonesia Citizen;</li>
+                                                            <li>Individual Foreigner;</li>
+                                                            <li>Indonesian / Foreign legal Institution;</li>
+                                                            <li>Indonesian / Foreign business Institution; and / or</li>
+                                                            <li>International institution.</li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content8" aria-labelledby="ui-id-8" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-vaccount">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        What is virtual account number?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Virtual accounts provide a unique number for you to transfer funds for deposit purposes and / or installments or principal payments.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-vaccount">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Why must use a virtual account?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Virtual accounts are managed by the cash management bank appointed by Danamart, thus we ensure that your funds will be received by credible financial institutions, supervised and registered with the Financial Services Authority (OJK) and then distributed to pay interest payments or fund a loan.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-vaccount">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        When do I get virtual account number?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Virtual accounts are obtained after verification of the Successful Funder and for the Borrower, after the loan has been approved.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-vaccount">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Is the virtual account safe to use?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes, virtual accounts are safe to use because information is delivered directly from the lenders bank account and banks virtual account.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-vaccount">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the minimum balance limit on a virtual account?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        There is no minimum balance on the virtual account.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content9" aria-labelledby="ui-id-9" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        What is Electronic Document?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Electronic Documents are any electronic information that is made, forwarded, sent, received, or stored in analog, digital, electromagnetic, optical, or the like, which can be seen, displayed and / or heard through a computer or Electronic System including but not limited to writing, sound, image, design map, photo or the like, letters, signs, numbers, access codes, symbols or perforations that have meaning or meaning or can be understood by people who are able to understand it as referred to in Law Number 11 of 2008 concerning Information and Transactions Electronic.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the process of signing a contract for the Funder?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Funders must first sign an agreement. We will send electronic documents to the Funder when the Funding registration form data has been filled. After the electronic agreement is signed, we will carry out final verification and activate the Funding account.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is the process of signing a contract for the Borrower?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        After the borrower passes the credit scoring process from Danamart, the borrower will get a letter of offer to issue a loan from Danamart through a registered account. After the borrower approves the letter, the fundraising process will begin. When the fundraising process is successful, the signing of the loan contract will be made directly between the borrower and Danamart.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What is an electronic signature? And under what conditions can a person be declared as your hand? What legal basis governs it in Indonesia?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        An Electronic Signature is a signature consisting of Electronic Information that is attached, associated or related to other Electronic Information which is used as a verification and authentication tool. Signatories are legal subjects associated with or associated with Electronic Signatures. Legal basis is Article 1 point 12 and 13 of Law No. 11 of 2008 on Information and Electronic Transactions (GAZETTE OF THE REPUBLIC OF INDONESIA YEAR 2008 NUMBER 58)                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Does the electronic signature have legal force and the same legal consequences as the signature on paper?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Explanation of Article 11 Paragraph (1) of Law Number 11 Year 2008 concerning Electronic Information and Transactions gives a firm acknowledgment that even though it is only a code, Electronic Signatures have the same position as manual signatures in general which have legal force and consequently law. This provision opens the widest opportunity for anyone to develop methods, techniques, or the process of making Electronic Signatures. (SUPPLEMENT TO THE STATE GAZETTE OF THE REPUBLIC OF INDONESIA NUMBER 4843).                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Can agreements made electronically be used as evidence in court proceedings? What is the legal basis?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes. Electronic Information and / or Electronic Documents and / or their printouts are valid legal evidence. Electronic information and / or electronic documents and / or printed results referred to above are extensions of valid evidence in accordance with the applicable procedural law in Indonesia. Exceptions to the above are for letters which according to the law must be made as deeds before a public official or made in writing. Letters which according to the law must be written include but are not limited to securities, valuable letters, and letters used in civil, criminal and state administrative law enforcement processes. The legal basis is Article 5 of Law Number 11 of 2008 concerning Information and Electronic Transactions (STATE GAZETTE OF THE REPUBLIC OF INDONESIA NUMBER 58 OF 2008).                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Does an agreement or other document that is signed without using stamp duty have legal power?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Yes, in the absence of stamp duty in an agreement letter (for example a sale and purchase agreement) does not mean that the legal action (sale and purchase agreement) is not valid, but only does not fulfill the requirements as a proofing tool. Whereas the legal actions themselves are still valid, because the validity of an agreement is not valid or not, but is determined by Article 1320-1328 of the Civil Code. If a letter that was not originally stamped and will be used as evidence in court, then the work can be done later. <br> <br> If you need stamp duty for an agreement made and signed using our application, you just need to come to the post office closest to the stamp stamped after the agreement is signed (or called "nazegel").                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        If there are other people and the person signs an electronic agreement for me, am I bound by the contents of the agreement?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Basically all forms of negligence to secure your Access Code and access to your e-mail are entirely your responsibility. Electronic System Providers are not responsible in the event of errors and / or negligence by users of the Electronic System. The legal basis is Article 15 paragraph (3) of Law Number 11 Year 2008 concerning Information and Electronic Transactions (STATE GAZETTE OF THE REPUBLIC OF INDONESIA NUMBER 58 OF 2008).                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-ptte">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Who are the Electronic Signature Organizers based on laws and regulations?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        The Electronic Signature Operator is a legal entity that functions as a trusted party that facilitates the making of Electronic Signatures. The legal basis is Article 1 number 6 PP 82 of 2012 concerning the Implementation of Systems and Electronic Transactions.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content10" aria-labelledby="ui-id-10" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-pajak">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        Note                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Under this is not or can be used as a basis for tax or investment instructions. Borrowers and funders must consult with a personal tax advisor to understand the tax implications relating to the current personal situation.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pajak">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What are the tax implications for the Borrower?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        For Borrowers, no applicable tax arises from the submission of a loan as long as it is recognized as a fee. However, when borrowers experience default, then the applicable tax laws are required to recognize their loans that fail to be paid as income on their tax reporting.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pajak">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        What are the tax implications for Funders?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        For funders, there are two optimal tax reporting methods:                                        <ol>
+                                                            <li>Interest income tax of 15%.</li>
+                                                            <li>Income tax for NET profits from investments. The first choice will be better if there is no bad credit or very minimal in your loan portfolio. While the second will be better to offset the loss from bad credit. In addition to these two options, there are still other ways to incorporate this income into your tax reporting. We recommend funders to consult a tax consultant to make efficient tax reporting.</li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pajak">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Is interest income earned from loan funding at Danamart tax free?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Interest earned from the Borrower will be subject to Income Tax Article 23. Income Tax (PPh) Article 23 is tax deducted by tax collectors from taxpayers on income derived from capital (dividends, interest, royalties, etc.) delivery of services, or administration activities other than those deducted in Article 21 Income Tax.                                    </div>
+                                                </div>
+                                                <div class="toggle faq faq-pajak">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+
+                                                        Will the Funder get the Proof of State Revenue / Proof of Withholding Tax?                                   </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        Not. You will not get Proof of State Revenue from the Borrower that you fund.                                    </div>
+                                                </div>
+                                            </div>
+                                            <div id="snav-content11" aria-labelledby="ui-id-11" role="tabpanel" class="tab-pane fade">
+                                                <div class="toggle faq faq-risiko">
+                                                    <div class="togglet" style="color:#3E2D84;font-weight:bold;">
+                                                        <i class="fas fa-question-circle"></i>
+                                                        What are the risks that might occur in this information technology-based lending service?                                    </div>
+                                                    <div class="togglec" style="display: none;color:#E36F2A;;font-weight:bold;">
+                                                        <ol>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Authority Regulation</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Changes in government regulations on information technology-based lending services.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Use and disclosure of personal data to authorized parties.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Income tax for NET profits from investments. The first choice will be better if there is no bad credit or very minimal in your loan portfolio. While the second will be better to offset the loss from bad credit. In addition to these two options, there are still other ways to incorporate this income into your tax reporting. We recommend funders to consult a tax consultant to make efficient tax reporting.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Risks in Funding</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">The risk of default on loans in Danamart</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Borrowers make early repayments of loans.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Late Loan Payments</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Borrowers can provide false information.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Income tax for NET profits from investments. The first choice will be better if there is no bad credit or very minimal in your loan portfolio. While the second will be better to offset the loss from bad credit. In addition to these two options, there are still other ways to incorporate this income into your tax reporting. We recommend funders to consult a tax consultant to make efficient tax reporting.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Loans are not transferable.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Internal Risk</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">The web assessment conducted by Danamart is inaccurate.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">There was a problem with the website / Danamart software</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">External Risk</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Interest rate fluctuations in the market.</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Service constraints on third parties</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Hacking, Virus and Infiltration</li>
+                                                            <li style="color:#E36F2A;;font-weight:bold;">Disaster</li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="clear"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </div>
+             </div>
+          </div>
+        </div>
+<!-- Footer-->
+<footer class="aheto-footer aheto-footer-15" style="background:#3E2B84;">
+    <div class="aheto-footer-15__main">
+      <div class="container">
+        <div class="row">
+                <div class="wrp-disclaimer">
+                               <div class="background-grey">
+                                   <div class="line"></div>
+
+                                   <!-- Desktop-view -->
+
+                                   <div class="col-md-6 col_half animated fadeInLeft visible d-none d-sm-block d-sm-none d-md-block d-md-none d-lg-block" style="text-align:left;">
+                                       <h5>Risk <em>Disclaimer</em></h5>
+                                       <ol style="margin-left:25px; color:#424242;">
+                                           <li>
+                      The Information Technology Based Lending Service is a civil agreement between the Lender and the Loan Recipient, so that all risks arising from the agreement are borne entirely by each party.
+                  </li>
+                  <li>
+                      Credit risk or default is borne entirely by the Lender. There is no state institution or authority responsible for the risk of default.
+                  </li>
+                  <li>
+                      The Operator with the approval of each User (Lender and / or Loan Recipient) accesses, obtains, saves, manages and / or uses the Users personal data ("Utilization of Data") on or inside objects, electronic devices (including smartphones or cellular telephone), hardware (software), software (software), electronic documents, applications or electronic systems belonging to the User or controlled by the User, by notifying the purpose, limits and mechanism of the Utilization of the Data to the User before obtaining the intended consent.
+                  </li>
+                  <li>
+                      Lenders who do not have the knowledge and experience of lending and borrowing are advised not to use this service.
+                  </li>
+                  <li>
+                      The Loan Recipient must consider the loan interest rate and other fees in accordance with the ability to repay the loan.
+                  </li>
+                  <li>
+                      Every fraud is digitally recorded in cyberspace and can be known to the wider community on social media.
+                  </li>
+                  <li>
+                      Users must read and understand this information before making a decision to become a Lender or Loan Recipient.
+                  </li>
+                  <li>
+                      The Government, in this case the Financial Services Authority, is not responsible for any violations or non-compliance by Users, both Lenders and Loan Recipients (either due to intentions or negligence of Users) to the provisions of laws and agreements or agreements between the Provider and the Lenders and / or Loan Recipients.
+                  </li>
+                  <li>
+                      Every loan and lending transaction or activity or implementation of an agreement regarding lending and borrowing involving or Providers, Lenders, and / or Recipients must be carried out through an escrow account and virtual account as required under the Financial Services Authority Regulation Number 77 / POJK.01 / 2016 regarding Information Technology-Based Lending and Borrowing Services and violations or non-compliance with these provisions is evidence of violation of law by the Operator so that the Operator must bear the compensation suffered by each User as a direct result of the violation of the aforementioned law without reducing User rights suffered losses according to the Civil Code.
+                  </li>                                       </ol>
+                                       </div>
+
+                                       <div class="col-md-6 col_half footer_p col_last animated fadeInRight visible d-none d-sm-block" style="color:#424242; text-align:left;">
+
+                                         <p>PT Dana Aguna Nusantara is a limited liability company engaged in information technology-based lending services  ("Organizer"). The organizer has the authority to operate a service site that is engaged in information technology-based money lending services, with the domain name www.danamart.id or as changed from time to time by the Operator ("Platform").</p>
+                                         <p>The Organizer hereby declares that any information contained in the Platform is only information or general description. That what is contained in the Platform is not intended as professional advice and Platform users can ask professional advice from other parties who are more competent in accordance with the problems at hand. The Operator is not responsible for losses suffered by users of the Platform in any form.</p>
+                                         <p>Users understand and agree that the use and implementation of activities on the Platform is based on the policies and risks of the users themselves and not as an offer, request, invitation, suggestion, or recommendation to invest in securities, capital market products, or other financial services. The user further understands that the Provider in providing services on the Platform is only limited to administrative functions, namely as a liaison between the lender and the recipient of the loan.</p>
+                                         <p>Any funding or flow of funds managed by the Operator is not and will not be considered as a deposit held by the Operator as stipulated in legislation concerning the banking sector in Indonesia. The user agrees to release, defend and release the Operator, affiliated company and the directors, officials, employees and agents of and against any and all claims, obligations, losses and costs (including legal fees and reasonable settlement amounts) arising from or relating to or that may arise from the use and / or access of the Operators services on the Platform.</p>
+                                               </div>
+
+                                       <!-- end : Desktop-view -->
+
+                                       <!-- Mobile-view -->
+
+                                       <div class="d-xl-none d-lg-none d-md-none">
+                                            <div class="container">
+                                               <div class="row">
+                                                   <div id="integration-list">
+                                                       <ul>
+                                                           <li>
+
+                                                                   <h5 class="ac-title">Risk <em>Disclaimer</em></h5>
+
+                                                               <div class="detail">
+                                                                       <ol style="margin-left:25px; color:#424242;">
+                                                                               <li>
+                      The Information Technology Based Lending Service is a civil agreement between the Lender and the Loan Recipient, so that all risks arising from the agreement are borne entirely by each party.
+                  </li>
+                  <li>
+                      Credit risk or default is borne entirely by the Lender. There is no state institution or authority responsible for the risk of default.
+                  </li>
+                  <li>
+                      The Operator with the approval of each User (Lender and / or Loan Recipient) accesses, obtains, saves, manages and / or uses the Users personal data ("Utilization of Data") on or inside objects, electronic devices (including smartphones or cellular telephone), hardware (software), software (software), electronic documents, applications or electronic systems belonging to the User or controlled by the User, by notifying the purpose, limits and mechanism of the Utilization of the Data to the User before obtaining the intended consent.
+                  </li>
+                  <li>
+                      Lenders who do not have the knowledge and experience of lending and borrowing are advised not to use this service.
+                  </li>
+                  <li>
+                      The Loan Recipient must consider the loan interest rate and other fees in accordance with the ability to repay the loan.
+                  </li>
+                  <li>
+                      Every fraud is digitally recorded in cyberspace and can be known to the wider community on social media.
+                  </li>
+                  <li>
+                      Users must read and understand this information before making a decision to become a Lender or Loan Recipient.
+                  </li>
+                  <li>
+                      The Government, in this case the Financial Services Authority, is not responsible for any violations or non-compliance by Users, both Lenders and Loan Recipients (either due to intentions or negligence of Users) to the provisions of laws and agreements or agreements between the Provider and the Lenders and / or Loan Recipients.
+                  </li>
+                  <li>
+                      Every loan and lending transaction or activity or implementation of an agreement regarding lending and borrowing involving or Providers, Lenders, and / or Recipients must be carried out through an escrow account and virtual account as required under the Financial Services Authority Regulation Number 77 / POJK.01 / 2016 regarding Information Technology-Based Lending and Borrowing Services and violations or non-compliance with these provisions is evidence of violation of law by the Operator so that the Operator must bear the compensation suffered by each User as a direct result of the violation of the aforementioned law without reducing User rights suffered losses according to the Civil Code.
+                  </li>                                                                           </ol>
+                                                               </div>
+                                                           </li>
+                                                       </ul>
+                                                   </div>
+
+                                                   <div id="integration-list">
+                                                           <ul style="margin-left:25px;">
+                                                               <li>
+
+                                                                   <div class="detail footer_p">
+                                                                     <p>PT Dana Aguna Nusantara is a limited liability company engaged in information technology-based lending services  ("Organizer"). The organizer has the authority to operate a service site that is engaged in information technology-based money lending services, with the domain name www.danamart.id or as changed from time to time by the Operator ("Platform").</p>
+                                                                     <p>The Organizer hereby declares that any information contained in the Platform is only information or general description. That what is contained in the Platform is not intended as professional advice and Platform users can ask professional advice from other parties who are more competent in accordance with the problems at hand. The Operator is not responsible for losses suffered by users of the Platform in any form.</p>
+                                                                     <p>Users understand and agree that the use and implementation of activities on the Platform is based on the policies and risks of the users themselves and not as an offer, request, invitation, suggestion, or recommendation to invest in securities, capital market products, or other financial services. The user further understands that the Provider in providing services on the Platform is only limited to administrative functions, namely as a liaison between the lender and the recipient of the loan.</p>
+                                                                     <p>Any funding or flow of funds managed by the Operator is not and will not be considered as a deposit held by the Operator as stipulated in legislation concerning the banking sector in Indonesia. The user agrees to release, defend and release the Operator, affiliated company and the directors, officials, employees and agents of and against any and all claims, obligations, losses and costs (including legal fees and reasonable settlement amounts) arising from or relating to or that may arise from the use and / or access of the Operators services on the Platform.</p>
+                                                                   </div>
+                                                               </li>
+                                                           </ul>
+                                                          </div>
+
+                                                </div>
+                                           </div>
+                                           <!-- end : Mobile-view -->
+                               <div class="line"></div>
+                           </div>
+                       </div>
+                   </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_aheto ">
+              <div class="widget_aheto__logo">
+                <img src="https://danamart.id/app/assetsV3/content/images/logo2-footer.png" alt="footer">
+              </div>
+              <div class="widget_aheto__infos">
+                <p style="color:white;" class="widget_aheto__info widget_aheto__info--address">
+                  <i class="widget_aheto__icon icon ion-android-map"></i>
+                  Citylofts Sudirman lt. 22 unit 2216<br/>
+                  Jl. K.H. Mas Mansyur No.121 <br/>
+                  Tanah Abang, Jakarta Pusat 10250 <br/>
+                </p>
+
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_nav_menu widget_nav_menu_2">
+              <h2 class="widget-title" style="color:white;">Operational Hours</h2>
+              <div class="menu-main-container">
+                <p class="widget_aheto__info widget_aheto__info--address" style="color:white;">
+                    Monday - Friday <br/> 09.00 AM – 06.00 PM WIB              </p>
+              <p class="widget_aheto__info widget_aheto__info--tel" style="color:white;">
+                    <i class="icon-phone"></i>
+                <a class="widget_aheto__link" href="tel:+622125556719" style="padding-left: 5px;color:white;">+6221-2555-6719</a>
+              </p>
+              <p class="widget_aheto__info widget_aheto__info--mail" style="color:white;">
+                    <i class="icon-email"></i>
+                <a class="widget_aheto__link" href="mailto:halo@danamart.id" style="padding-left: 5px;color:white;">halo@danamart.id</a>
+              </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_nav_menu widget_nav_menu_2">
+              <h2 class="widget-title">Supports</h2>
+              <div class="menu-main-container">
+                <ul class="menu">
+                  <li  class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/tentang_kami">About Us</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/kontak">Contact Us</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/faq">FAQ</a></li>
+                  <li class="menu-item  menu-item-type-post_type menu-item-object-page"><a style="color:white;" href="https://danamart.id/app/biaya_bunga">Cost and Interest</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+               <div class="col-sm-6 col-lg-3">
+            <div class="widget widget_recent_entries widget_recent_entries_2">
+              <h2 class="widget-title">Extra Links</h2>
+              <div class="menu-main-container">
+                <ul class="menu">
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/blog/">Blog</a></li>
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/kebijakan_privasi">Privacy Policy</a></li>
+                  <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/syarat_ketentuan">Terms and Condition</a></li>
+                                        <li style="color:white;" class="menu-item  menu-item-type-post_type menu-item-object-page"><a href="https://danamart.id/app/index.php/languageswitch/gantibahasa/id">Indonesian Language</a></li>
+                  
+                </ul>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="aheto-footer-15__bottom">
+        <div class="row">
+          <div class="col-md-6 col-lg-7">
+            <div class="aheto-footer-15__cr margin-lg-40t margin-lg-40b margin-sm-0b">
+              <p class="aheto-footer-15__cr-text" style="color:white;">Danamart. All Right Reserved 2019.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-5 text-right">
+            <div class="aheto-footer-menu margin-lg-40t margin-lg-40b margin-sm-20t">
+              <nav class="menu-main-container">
+                     <div class="column_attr clearfix">
+                        <a href="#" class="icon_bar icon_bar_facebook icon_bar_small"> <span class="t"><i class="icon-facebook"></i></span> <span class="b"><i class="icon-facebook"></i></span> </a>
+                        <a href="#" class="icon_bar icon_bar_twitter icon_bar_small"> <span class="t"><i class="icon-twitter"></i></span> <span class="b"><i class="icon-twitter"></i></span> </a>
+                        <a href="#" class="icon_bar icon_bar_instagram icon_bar_small"> <span class="t"><i class="icon-instagram"></i></span> <span class="b"><i class="icon-instagram"></i></span> </a>
+                    </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+        <!-- JS -->
+        <script src="https://danamart.id/app/assetsV3/js/jquery-2.1.4.min.js"></script>
+        <!-- <script src="js/custom.js"></script> -->
+        <script src="https://danamart.id/app/assetsV3/js/custom2.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/mfn.menu.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.plugins.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.jplayer.min.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/animations/animations.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/scripts.js"></script>
+        <script src="https://danamart.id/app/assetsV3/js/jquery.magnific-popup.min.js"></script>
+
+        <script src="https://danamart.id/app/assetsV3/plugins/rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+        <script src="https://danamart.id/app/assetsV3/plugins/rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+
+        <!-- bootstrap 4.0 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+        <script>
+           jQuery(window).load(function() {
+               var retina = window.devicePixelRatio > 1 ? true : false;
+               if (retina) {
+                   var retinaEl = jQuery("#logo img");
+                   var retinaLogoW = retinaEl.width();
+                   var retinaLogoH = retinaEl.height();
+                   retinaEl.attr("src", "https://danamart.id/app/assetsV3/content/images/footer_danamart.svg").width(retinaLogoW).height(retinaLogoH)
+               }
+           });
+       </script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-130280903-1"></script>
+    <script>
+    	window.dataLayer = window.dataLayer || [];
+    	function gtag(){dataLayer.push(arguments);}
+    	gtag('js', new Date());
+    	gtag('config', 'UA-130280903-1');
+    </script>
+
+</body>
+
+</html>

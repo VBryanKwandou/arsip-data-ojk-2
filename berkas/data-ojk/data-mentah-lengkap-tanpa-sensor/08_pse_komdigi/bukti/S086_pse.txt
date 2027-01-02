@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Dana Bagus Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S086_pse.png)
+
+Kata kunci pencarian: Dana Bagus Indonesia
+Nama PT di dataset: PT Dana Bagus Indonesia
+
+sistem_elektronik: DANABAGUS | domain: danabagus.id | pse: DANA BAGUS INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Aug 2022

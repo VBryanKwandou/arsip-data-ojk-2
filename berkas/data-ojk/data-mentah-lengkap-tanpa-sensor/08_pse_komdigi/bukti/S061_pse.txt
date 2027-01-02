@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Progo Puncak Group)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S061_pse.png)
+
+Kata kunci pencarian: Progo Puncak Group
+Nama PT di dataset: PT Progo Puncak Group
+
+sistem_elektronik: PINJAMIN | domain: pinjamin.com | pse: PROGO PUNCAK GROUP | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 25 Apr 2024
+sistem_elektronik: PINJAMWINWIN | domain: pinjamwinwin.com | pse: PROGO PUNCAK GROUP | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 14 Oct 2024
+sistem_elektronik: PINJAMWINWIN | domain: pinjamwinwin.com | pse: PROGO PUNCAK GROUP | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Oct 2021

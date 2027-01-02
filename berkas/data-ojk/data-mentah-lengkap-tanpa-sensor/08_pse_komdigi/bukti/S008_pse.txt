@@ -1,0 +1,13 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Klikcair Magga Jaya)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S008_pse.png)
+
+Kata kunci pencarian: Klikcair Magga Jaya
+Nama PT di dataset: PT Klikcair Magga Jaya
+
+sistem_elektronik: APLIKASI KLIKCAIR | domain:  | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 13 Oct 2025
+sistem_elektronik: KLIKCAIR | domain: klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 10 Oct 2025
+sistem_elektronik: KLIKCAIR | domain: klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 26 Apr 2021
+sistem_elektronik: SISTEM PEMBERI PINJAMAN KLIKCAIR | domain: lender.klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 13 Oct 2025
+sistem_elektronik: SISTEM PEMBERI PINJAMAN KLIKCAIR | domain: lender.klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 01 Jul 2021
+sistem_elektronik: SISTEM PENERIMA PINJAMAN KLIKCAIR | domain: borrower.klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 01 Jul 2021
+sistem_elektronik: SISTEM PENERIMA PINJAMAN KLIKCAIR | domain: borrower.klikcair.com | pse: KLIKCAIR MAGGA JAYA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 10 Oct 2025

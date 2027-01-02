@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Abadi Sejahtera Finansindo)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S017_pse.png)
+
+Kata kunci pencarian: Abadi Sejahtera Finansindo
+Nama PT di dataset: PT Abadi Sejahtera Finansindo
+
+sistem_elektronik: SINGA | domain: singa.id | pse: ABADI SEJAHTERA FINANSINDO | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 Aug 2022
+sistem_elektronik: Singa Fintech | domain: singa.id | pse: ABADI SEJAHTERA FINANSINDO | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 Jul 2025

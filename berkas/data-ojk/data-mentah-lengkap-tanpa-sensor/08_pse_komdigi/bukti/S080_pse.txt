@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Berdayakan Usaha Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S080_pse.png)
+
+Kata kunci pencarian: Berdayakan Usaha Indonesia
+Nama PT di dataset: PT Berdayakan Usaha Indonesia
+
+sistem_elektronik: BATUMBU | domain: batumbu.id | pse: BERDAYAKAN USAHA INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 16 Jan 2025
+sistem_elektronik: BATUMBU PLATFORM | domain: platform.batumbu.id | pse: BERDAYAKAN USAHA INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 28 Jul 2022

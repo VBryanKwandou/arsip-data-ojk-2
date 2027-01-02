@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Inovasi Terdepan Nusantara)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S038_pse.png)
+
+Kata kunci pencarian: Inovasi Terdepan Nusantara
+Nama PT di dataset: PT Inovasi Terdepan Nusantara
+
+sistem_elektronik: 360KREDI | domain: 360kredi.id | pse: INOVASI TERDEPAN NUSANTARA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 22 Jun 2022
+sistem_elektronik: KREDIONE | domain: kredione.id | pse: INOVASI TERDEPAN NUSANTARA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Nov 2024

@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Satrio Jaya Persada)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G014_pse.png)
+
+Kata kunci pencarian: Satrio Jaya Persada
+Nama PT di dataset: PT Satrio Jaya Persada
+
+sistem_elektronik: TREE+ | domain: treeplus.co.id | pse: SATRIO JAYA PERSADA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 26 Apr 2021

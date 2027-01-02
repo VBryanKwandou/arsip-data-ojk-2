@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Finansia Aira Teknologi)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S016_pse.png)
+
+Kata kunci pencarian: Finansia Aira Teknologi
+Nama PT di dataset: PT Finansia Aira Teknologi
+
+sistem_elektronik: IVOJI | domain: ivoji.id | pse: FINANSIA AIRA TEKNOLOGI | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 19 Aug 2022

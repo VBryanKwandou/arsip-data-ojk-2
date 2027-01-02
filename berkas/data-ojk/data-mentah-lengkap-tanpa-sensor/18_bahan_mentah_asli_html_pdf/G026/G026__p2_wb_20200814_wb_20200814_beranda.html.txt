@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="HandheldFriendly" content="true">
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <title>Pinjamindo</title>
+    <link rel="shortcut icon" href="image/img/pic_hd.jpg">
+    <script type="text/javascript" src="js/jquery-1.12.4.js"></script>
+    <script type="text/javascript" src="https://libs.baidu.com/bootstrap/3.0.3/js/bootstrap.min.js"></script>
+    <script type="text/javascript">
+        $(window).on('load',function(){
+            $('#myModal').modal('show');
+        });
+    </script>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+        .header{
+            width: 100%;
+            height: 67px;
+            position:relative;
+        }
+
+        .headercontain{
+            width: 60%;
+            height: 67px;
+            display: table;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        @media  screen and (max-width: 800px) {
+            .headercontain{
+                width: 90%;
+                height: 67px;
+                display: table;
+                margin: 0 auto;
+                position: relative;
+            }
+        }
+
+        @media  screen and (max-width: 600px) {
+            .headercontain{
+                width: 90%;
+                height: 67px;
+                display: table;
+                margin: 0 auto;
+                position: relative;
+            }
+        }
+        .myButton{
+            color: #476BCC;
+            font-size: 17px;
+            text-align: center;
+        }
+        .headercontain_left{
+            width: 30%;
+            height: 67px;
+            display: table-cell;
+            vertical-align: middle;
+        }
+        .headercontain_leftmenu{
+            /* width: 50%; */
+            height: 67px;
+            display: table-cell;
+            vertical-align: baseline;
+        }
+        .headercontain_leftmenu .box{
+            padding-left: 5px;
+        }
+        .headercontain_leftmenu .box .line{
+            width: 38%;
+            height: 2px;
+            margin-top: 8px;
+            background-color: #476BCC;
+            position: relative;
+        }
+        .headercontain_right{
+            width: 10%;
+            height: 35px;
+            display: table-cell;
+            margin-right: 130px;
+        }
+        .headercontain_right .box{
+            width:30%;
+            height: 67px;
+            display: table-cell;
+            text-align: center;
+            padding-top: 25px;
+        }
+        .headercontain_right .box p{
+            color: #476BCC;
+            font-size: 20px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .headercontain_right .box .line{
+            width: 50%;
+            height: 2px;
+            margin: 8px auto 0;
+            background-color: #476BCC;
+        }
+        .secondcontent{
+            width: 100%;
+            height: 400px;
+            background:url(image/img/new-banner.png) no-repeat center;
+            background-size: cover;
+        }
+
+
+        @media  screen and (max-width: 800px) {
+            .secondcontent{
+                height: 300px;
+            }
+        }
+
+        @media  screen and (max-width: 600px) {
+            .secondcontent{
+                height: 200px;
+            }
+        }
+
+        .secondcontent .right{
+            width: 50%;
+            height: 100px;
+            float: right;
+        }
+        .secondcontent .right .left{
+            width: 72%;
+            height: 100px;
+            float: left;
+        }
+        .secondcontent .right .left p{
+            font-size: 18px;
+            color: #000000;
+            margin-top: 2%;
+            float: right;
+        }
+
+        @media  screen and (max-width: 600px){
+            .secondcontent .right .left p{
+                font-size: 14px;
+            }
+        }
+        .thirdcontent{
+            width:100%;
+            height: 481.6px;
+        }
+        .thirdcontentcontain{
+            width: 60%;
+            height: 481.6px;
+            margin: 0 auto;
+        }
+
+        @media  screen and (max-width: 800px){
+            .thirdcontentcontain{
+                width: 90%;
+            }
+        }
+
+        @media  screen and (max-width: 600px){
+            .thirdcontentcontain{
+                width: 90%;
+            }
+        }
+
+        .thirdcontentcontain_top{
+            width: 100%;
+            height: 30px;
+        }
+        .thirdcontentcontain_top p{
+            font-size: 24px;
+            color: #476BCC;
+            margin-top: 44px;
+        }
+        .thirdcontentcontain_sec{
+            width: 100%;
+            height: 6.4px;
+            margin-top: 16px;
+        }
+        .thirdcontentcontain_line{
+            width: 92.8px;
+            height: 6.4px;
+            background-color: #476BCC;
+        }
+        .thirdcontentcontain_third{
+            width: 100%;
+            height: 308.8px;
+            margin-top: 20px;
+        }
+        .thirdcontentcontain_third .top{
+            width: 100%;
+            height: 154.4px;
+        }
+        .thirdcontentcontain_third .bottom{
+            width: 100%;
+            height: 154.4px;
+        }
+
+        .thirdcontentcontain_third .bottom .child{
+            width: 33%;
+            height: 154.4px;
+            display: inline-block;
+            float: left;
+        }
+        .thirdcontentcontain_third .bottom .child .img1{
+            width: 39%;
+            height: 154.4px;
+            display: inline-block;
+            float: left;
+            padding-top: 24px;
+            text-align: right;
+        }
+        .thirdcontentcontain_third .bottom .child .word1{
+            width: 60%;
+            height: 154.4px;
+            float: left;
+            text-align: left;
+        }
+        .thirdcontentcontain_third .top .left{
+            width: 49%;
+            height: 154.4px;
+            display: inline-block;
+        }
+        .thirdcontentcontain_third .top .right{
+            width: 50%;
+            height: 154.4px;
+            display: inline-block;
+        }
+        .thirdcontentcontain_third .top .img{
+            width: 39%;
+            height: 154.4px;
+            float: left;
+            display: inline-block;
+            text-align: right;
+        }
+        .thirdcontentcontain_third .top .word{
+            width: 60%;
+            height: 154.4px;
+            display: inline-block;
+            text-align: left;
+        }
+        .third_p_one{
+            margin-top: 28px;
+            font-size: 28px;
+            color: #476BCC;
+            margin-left: 30px;
+        }
+
+        .third_p_two{
+            margin-top:12px ;
+            font-size: 14px;
+            color: #0D2F8B;
+            margin-left:20px ;
+        }
+        .fourthcontent{
+            width: 100%;
+            background-color: #E8EDF3;
+        }
+        .fourthcontentcontain{
+            width: 60%;
+            margin:0 auto;
+        }
+
+        .hoverActive {
+            background-color: #476BCC;
+        }
+
+        a{text-decoration:none}
+        a:visited{text-decoration:none}
+        a:hover{text-decoration:none}
+        a:active{text-decoration:none}
+
+        /*------------------------------------------------------------------------------------------*/
+         /* Dropdown Button */
+            .dropbtn {
+                background-color: #FFFFFF;
+                color: #476BCC;
+                padding: 16px;
+                font-size: 16px;
+                border: none;
+            }
+
+            /* The container <div> - needed to position the dropdown content */
+            .dropdown {
+                position: relative;
+                display: inline-block;
+            }
+
+            .dropdown .line{
+                width: 60%;
+                height: 2px;
+                margin-top: -8px;
+                margin-right: auto;
+                margin-left: auto;
+                margin-bottom: auto;
+                background-color: #476BCC;
+                position: relative;
+            }
+
+            /* Dropdown Content (Hidden by Default) */
+            .dropdown-content {
+                display: none;
+                position: absolute;
+                background-color: #f1f1f1;
+                min-width: 160px;
+                box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+                z-index: 1;
+            }
+
+            /* Links inside the dropdown */
+            .dropdown-content a {
+                color: black;
+                padding: 12px 16px;
+                text-decoration: none;
+                display: block;
+            }
+
+            /* Change color of dropdown links on hover */
+            .dropdown-content a:hover {background-color: #ddd;}
+
+            /* Show the dropdown menu on hover */
+            .dropdown:hover .dropdown-content {display: block;}
+
+            /* Change the background color of the dropdown button when the dropdown content is shown */
+            .dropdown:hover .dropbtn {background-color: #FFFFFF;}
+
+            /*------------------------------------------------------------------------------------------*/
+
+        @media  screen and (max-width: 800px) {
+            .fourthcontentcontain{
+                width: 90%;
+                margin:0 auto;
+            }
+        }
+
+        @media  screen and (max-width: 600px) {
+            .fourthcontentcontain{
+                width: 90%;
+                margin:0 auto;
+            }
+        }
+
+        .fourthcontentcontain_first{
+            width: 100%;
+            height:46.4px;
+            display: inline-block;
+            margin-top: 44px;
+        }
+        .fourthcontentcontain_first p{
+            font-size: 24px;
+            color: #476BCC;
+        }
+        .fourthcontentcontain_sec{
+            width: 100%;
+            height: 6.4px;
+            margin-top: 16px;
+        }
+        .fourthcontentcontain_line{
+            width: 92.8px;
+            height: 6.4px;
+            background-color: #476BCC;
+        }
+        .fourthcontentcontain_second{
+            width: 100%;
+            margin-top: 20px;
+            display: block;
+        }
+        .fourthcontentcontain_second .left{
+            width: 49%;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        @media  screen and (max-width: 600px) {
+            .fourthcontentcontain_second .left{
+                width: 100%;
+                display: block;
+                vertical-align: top;
+            }
+        }
+
+        .fourthcontentcontain_second .left .top{
+            width: 100%;
+            margin-top: 50px;
+        }
+        .fourthcontentcontain_second .left .bottom{
+            width:100% ;
+            height: 444.8px;
+            margin-top: 50px;
+        }
+        .fourthcontentcontain_second .left p{
+            font-size: 14px;
+            color: #333333;
+            line-height: 22px;
+        }
+        .fourthcontentcontain_second .right{
+            width: 50%;
+            height: 800.2px;
+            display: inline-block;
+        }
+        .fourthcontentcontain_second .right .top{
+            width: 100%;
+            height: 444.8px;
+        }
+        .fourthcontentcontain_second .right .bottom{
+            width: 100%;
+            height: 160px;
+            margin-top: 50px;
+        }
+        .fourthcontentcontain_second .right p{
+            font-size: 14px;
+            color: #333333;
+            line-height: 22px;
+        }
+        .footcontent{
+            width: 100%;
+            background: url(image/img/tab_pic.png) no-repeat center;
+            background-size: cover;
+        }
+        .footcontentcontain{
+            width: 60%;
+            margin: 0 auto;
+        }
+
+        @media  screen and (max-width: 800px)  {
+            .footcontentcontain{
+                width: 90%;
+                margin: 0 auto;
+            }
+
+        }
+
+        @media  screen and (max-width: 600px) {
+            .footcontentcontain{
+                width: 100%;
+                margin: 0 auto;
+            }
+
+        }
+        .footcontentcontain .left{
+            width: 29%;
+            height: 230px;
+            display: inline-block;
+            vertical-align: top;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        .footcontentcontain .right{
+            width: 70%;
+            height: 230px;
+            display: inline-block;
+        }
+
+
+        .footcontentcontain .right p{
+            margin-left: 1%;
+            font-size: 18px;
+            color: #FFFFFF;
+            line-height: 25px;
+        }
+        .thirdcontentcontain_third .top .left img{
+            margin-top: 24px;
+        }
+        .thirdcontentcontain_third .top .right img{
+            margin-top: 24px;
+        }
+        .thirdcontentcontain_third .top .left .word p:nth-child(3){
+            margin-top: 0px;
+        }
+        .thirdcontentcontain_third .top .right .word p:nth-child(3){
+            margin-top: 0px;
+        }
+        .thirdcontentcontain_third .bottom .word2 p:nth-child(1){
+            margin-left: 14px;
+        }
+        .thirdcontentcontain_third .bottom .word2 p:nth-child(2){
+            margin-top: 8px;
+            margin-left: 16px;
+        }
+        .thirdcontentcontain_third .bottom .word2 p:nth-child(3){
+            margin-left: 16px;
+            margin-top: 0px;
+        }
+        .thirdcontentcontain_third .bottom .word2 p:nth-child(4){
+            margin-left: 16px;
+            margin-top: 0px;
+        }
+        .thirdcontentcontain_third .bottom .word4 p:nth-child(1){
+            margin-left: 18px;
+        }
+        .thirdcontentcontain_third .bottom .word4 p:nth-child(2){
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        .thirdcontentcontain_third .bottom .word4 p:nth-child(3){
+            margin-top: 0px;
+            margin-left: 20px;
+        }
+        .thirdcontentcontain_third .bottom .word4 p:nth-child(4){
+            margin-top: 0px;
+            margin-left: 20px;
+        }
+        .fourthcontent .left .top p:nth-child(1){
+            margin-left: -6px;
+        }
+
+        .footcontentcontain .right p:nth-child(1){
+            font-size: 24px;
+            margin-top: 60px;
+        }
+        .footcontentcontain .right p:nth-child(2){
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="headercontain">
+            <div class="headercontain_left">
+                <img src="image/img/tab_left.png" width="202.4px" height="40px"/>
+            </div>
+
+                                                <div class="headercontain_right">
+                        <div class="box">
+                        <a href="/" class="myButton"> Home</a>
+                            <div class="line"></div>
+                        </div>
+                    </div>
+                            
+            <div class="dropdown">
+                                    <div class="dropbtn">Produk</div>
+                                    <div class="dropdown-content">
+                                            <a href="pinjaman-usaha">Pinjaman Usaha</a>
+                                        </div>
+            </div>
+
+                                                <div class="headercontain_leftmenu">
+                        <div class="box">
+                            <a href="tentang-kami" class="myButton"> Tentang Kami</a>
+                        </div>
+                    </div>
+                                                                <div class="headercontain_leftmenu">
+                        <div class="box">
+                            <a href="pengaduan" class="myButton"> Pengaduan</a>
+                        </div>
+                    </div>
+                                                                <div class="headercontain_leftmenu">
+                        <div class="box">
+                            <a href="faq" class="myButton"> FAQ</a>
+                        </div>
+                    </div>
+                                                                <div class="headercontain_leftmenu">
+                        <div class="box">
+                            <a href="syarat-dan-ketentuan" class="myButton"> Syarat dan Ketentuan</a>
+                        </div>
+                    </div>
+                                    </div>
+    </div>
+    <div class="secondcontent">
+        <div class="right">
+            <div class="left">
+                <p>
+                    Hari ini TKB90=100%
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="thirdcontent">
+        <div class="thirdcontentcontain">
+            <div class="thirdcontentcontain_top">
+                <p>Konsep Proses Bisnis PinjamIndo</p>
+            </div>
+            <div class="thirdcontentcontain_sec">
+                <div class="thirdcontentcontain_line"></div>
+            </div>
+            <div class="left">
+                <img src="image/img/concep.png" width="750px" height="450spx" />
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="thirdcontent">
+        <div class="thirdcontentcontain">
+            <div class="thirdcontentcontain_top">
+                <p>Keuntungan Menggunakan PinjamIndo</p>
+            </div>
+            <div class="thirdcontentcontain_sec">
+                <div class="thirdcontentcontain_line"></div>
+            </div>
+            <div class="thirdcontentcontain_third">
+                <div class="top">
+                    <div class="left">
+                        <div class="img">
+                            <img src="image/img/lender.jpg" width="350px" height="350px"/>
+                        </div>
+                    </div>
+                    <div class="right">
+                        <div class="img">
+                            <img src="image/img/borrower.jpg" width="350px" height="350px"  />
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="thirdcontent">
+        <div class="thirdcontentcontain">
+            <div class="thirdcontentcontain_top">
+                <p>Total Detail Bisnis PinjamIndo</p>
+            </div>
+            <div class="thirdcontentcontain_sec">
+                <div class="thirdcontentcontain_line"></div>
+            </div>
+            <div class="thirdcontentcontain_third">
+                <div class="top">
+                    <div class="left">
+                        <div class="img">
+                            <img src="image/img/icon1.png" width="92px" height="92px"/>
+                        </div>
+                        <div class="word">
+                            <p class="third_p_one">RP.0</p>
+                            <p class="third_p_two">Total Pinjaman yang Disalurkan</p>
+                            <p class="third_p_two">(Sejak Berdiri)</p>
+                        </div>
+
+                    </div>
+                    <div class="right">
+                        <div class="img">
+                            <img src="image/img/icon2.png" width="92px" height="92px"  />
+                        </div>
+                        <div class="word">
+                            <p class="third_p_one ">RP.0</p>
+                            <p class="third_p_two">Total Pinjaman yang Disalurkan</p>
+                            <p class="third_p_two">(Tahun Berjalan)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bottom">
+                    <div class="child">
+                        <div class="img1">
+                            <img src="image/img/icon3.png" width="92px" height="92px" />
+                        </div>
+                        <div class="word1">
+                            <p class="third_p_one">RP.0</p>
+                            <p class="third_p_two">Total Outstanding Pinjaman</p>
+                        </div>
+                    </div>
+                    <div class="child">
+                        <div class="img1">
+                            <img src="image/img/icon4.png" width="92px" height="92px"/>
+                        </div>
+                        <div class="word1">
+                            <p class="third_p_one">RP.0</p>
+                            <p class="third_p_two">Total Borrower (Unique Number)</p>
+                            <p class="third_p_two">1.Individu</p>
+                            <p class="third_p_two">2.Institusi</p>
+                        </div>
+                    </div>
+                    <div class="child">
+                        <div class="img1">
+                            <img src="image/img/icon5.png" width="92px" height="92px" />
+                        </div>
+                        <div class="word1">
+                            <p class="third_p_one">RP.0</p>
+                            <p class="third_p_two">Jumlah Peminjam Aktif</p>
+                            <p class="third_p_two">1.Individu</p>
+                            <p class="third_p_two">2.Institusi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footcontent">
+        <div class="footcontentcontain">
+            <div class="left">
+                <img src="image/img/tab_logo_pic.png" width="210px" height="210px" />
+            </div>
+            <div class="right" style="margin-top:5px;">
+                <p style="font-size:12px;margin-top:10px;">
+                    <strong>Pinjamindo</strong>
+                    <br>
+                    <strong>email</strong>: help@pinjamindo.co.id
+                    <br>
+                    <strong>address</strong>: Ruko Alicante Blok C Nomor 08, Paramount, Gading Serpong,Tangerang, Banten, 15143
+                    <br>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.988447420548!2d106.62548581476932!3d-6.265248895465134!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xaaf3940a8fdf10df!2sRuko%20Alicante!5e0!3m2!1sen!2sid!4v1575362673560!5m2!1sen!2sid" width="600" height="200" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" tabindex="-1" role="dialog" id="myModal">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                                aria-hidden="true">&times;</span></button>
+                    <h4 class="modal-title">PERHATIAN</h4>
+                </div>
+                <div class="modal-body">
+                    <html>
+                    <head>
+                        <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+                        <meta http-equiv="Content-Style-Type" content="text/css"/>
+                        <meta name="generator" content="Aspose.Words for .NET 17.1.0.0"/>
+                        <title></title></head>
+                    <body>
+                    <div>
+                        <ol type="1" style="margin:0pt; padding-left:0pt">
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Layanan Pinjam Meminjam Berbasis Teknologi Informasi merupakan kesepakatan perdata antara Pemberi Pinjaman dengan Penerima Pinjaman, sehingga segala risiko yang timbul dari kesepakatan tersebut ditanggung sepenuhnya oleh masing-masing pihak</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Risiko kredit atau gagal bayar ditanggung sepenuhnya oleh pemberi pinjaman. Tidak ada lembaga atau otoritas negara yang bertanggung jawab atas risiko gagal bayar ini.</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Penyelenggara dengan persetujuan dari masing-masing Pengguna (Pemberi Pinjaman dan/atau Penerima Pinjaman) mengakses, memperoleh, menyimpan, mengelola dan/atau menggunakan data pribadi Pengguna ("Pemanfaatan Data") pada atau di dalam benda, perangkat elektronik (termasuk smartphone atau telepon seluler), perangkat keras (hardware) maupun lunak (software), dokumen elektronik, aplikasi atau sistem elektronik milik Pengguna atau yang dikuasai Pengguna, dengan memberitahukan tujuan, batasan dan mekanisme Pemanfaatan Data tersebut kepada Pengguna yang bersangkutan sebelum memperoleh persetujuan yang dim</span><span>aksud</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Pemberi pinjaman yang belum memiliki pengetahuan dan pengalaman pinjam-meminjam, disarankan tidak menggunakan layanan ini.</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Penerima pinjaman wajib mempertimbangkan tingkat bunga pinjaman dan biaya-biaya lainnya sesuai dengan kemampuan dalam melunasi pinjaman.</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Setiap kecurangan tercatat secara digital di dunia maya dan dapat diketaui masyarakat luas di media sosial.</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Pengguna harus membaca dan memahami informasi ini sebelum membuat keputusan sebagai pemberi pinjaman maupun penerima pinjaman.</span>
+                            </li>
+                            <li style="margin-left:31.76pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Pemerintah yaitu dalam hal ini Otoritas Jasa Keuangan, tidak bertanggung jawab atas setiap pelanggaran atau ketidakpatuhan oleh Pengguna, baik Pemberi Pinjaman maupun Penerima Pinjaman (baik karena kesengajaan atau kelalaian Pengguna) terhadap ketentuan peraturan perundang-undangan maupun kesepakatan atau perikatan antara Penyelenggara dengan Pemberi Pinjaman dan/atau Penerima Pinjaman</span>
+                            </li>
+                            <li style="margin-left:31.76pt; margin-bottom:14pt; padding-left:4.24pt; font-family:Arial; font-size:10.5pt">
+                                <span>Setiap transaksi dan kegiatan pinjam meminjam atau pelaksanaan kesepakatan mengenai pinjam meminjam antara atau yang melibatkan Penyelenggara, Pemberi Pinjaman dan/atau Penerima Pinjaman wajib dilakukan melalui escrow account dan virtual account sebagaimana yang diwajibkan berdasarkan Peraturan Otoritas Jasa Keuangan Nomor 77/POJK.01/2016 tentang Layanan Pinjam Meminjam Uang Berbasis Teknologi Informasi dan pelanggaran atau ketidakpatuhan terhadap ketentuan tersebut merupakan bukti telah terjadinya pelanggaran hukum oleh Penyelenggara sehingga Penyelenggara wajib menanggung ganti rugi yang diderita oleh masingmasing Pengguna sebagai akibat langsung dari pelanggaran hukum tersebut di atas tanpa mengurangi hak Pengguna yang menderita kerugian menurut Kitab Undang-Undang Hukum Perdata.</span>
+                            </li>
+                        </ol>
+                        <p style="margin-top:0pt; margin-bottom:8pt; line-height:108%; font-size:11pt"><span
+                                    style="font-family:Calibri">&#xa0;</span></p></div>
+                    </body>
+                    </html>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">SETUJU</button>
+                </div>
+            </div><!-- /.modal-content -->
+        </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+</body>
+</html>

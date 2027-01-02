@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Investdana Fintek Nusantara)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/G029_pse.png)
+
+Kata kunci pencarian: Investdana Fintek Nusantara
+Nama PT di dataset: PT Investdana Fintek Nusantara
+
+sistem_elektronik: IKREDO | domain: ikredo.id | pse: INVESTDANA FINTEK NUSANTARA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 11 May 2021

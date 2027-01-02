@@ -1,0 +1,9 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Lumbung Dana Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S074_pse.png)
+
+Kata kunci pencarian: Lumbung Dana Indonesia
+Nama PT di dataset: PT Lumbung Dana Indonesia
+
+sistem_elektronik: LUMBUNG DANA | domain: lumbungdana.co.id | pse: LUMBUNG DANA INDONESIA | jenis: Domestik | status: Dicabut Mandiri | tanggal_terdaftar: 18 Jul 2022
+sistem_elektronik: Lumbung Dana | domain: lumbungdana.co.id | pse: LUMBUNG DANA INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 24 Jul 2025
+sistem_elektronik: RpDana | domain: rpdana.co.id | pse: LUMBUNG DANA INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 02 Sep 2026

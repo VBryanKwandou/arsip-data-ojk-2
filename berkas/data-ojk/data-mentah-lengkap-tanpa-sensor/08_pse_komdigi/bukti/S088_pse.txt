@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Komunal Finansial Indonesia)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S088_pse.png)
+
+Kata kunci pencarian: Komunal Finansial Indonesia
+Nama PT di dataset: PT Komunal Finansial Indonesia
+
+sistem_elektronik: KOMUNAL CORE SYSTEM | domain: komunal.co.id | pse: KOMUNAL FINANSIAL INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 May 2022
+sistem_elektronik: KOMUNAL P2P | domain: - | pse: KOMUNAL FINANSIAL INDONESIA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 14 Jul 2022

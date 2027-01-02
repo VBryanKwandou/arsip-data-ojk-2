@@ -1,0 +1,7 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Oriente Mas Sejahtera)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S071_pse.png)
+
+Kata kunci pencarian: Oriente Mas Sejahtera
+Nama PT di dataset: PT Oriente Mas Sejahtera
+
+sistem_elektronik: FINMAS | domain: finmas.co.id | pse: ORIENTE MAS SEJAHTERA | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 May 2021

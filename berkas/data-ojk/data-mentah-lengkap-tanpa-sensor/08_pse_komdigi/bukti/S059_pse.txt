@@ -1,0 +1,8 @@
+Sumber: https://pse.komdigi.go.id/pse (menu CARI PSE, kata kunci: Qazwa Mitra Hasanah)
+Diakses langsung: 2026-12-19 (Chrome, tangkapan layar pse_komdigi/tangkapan/S059_pse.png)
+
+Kata kunci pencarian: Qazwa Mitra Hasanah
+Nama PT di dataset: PT Qazwa Mitra Hasanah
+
+sistem_elektronik: QAZWA FINTECH P2P LENDING SYARIAH | domain: qazwa.co.id | pse: QAZWA MITRA HASANAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 20 Jul 2022
+sistem_elektronik: QAZWA.ID | domain: qazwa.id | pse: QAZWA MITRA HASANAH | jenis: Domestik | status: Terdaftar | tanggal_terdaftar: 18 Jul 2022
